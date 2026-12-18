@@ -1,0 +1,4 @@
+sample	reads	e1	e2	e3	e4	e5	e6	e7	e8	e9	e10	e11	e12	e13	e14	e15	e16	e17	del(7-11)_reads	flank_reads	del_per_kb_vs_flank_per_kb
+515thy_FLT_F1_R1.fq.gz	633749	0	0	0	0	0	0	0	0	0	1	0	0	1	2	1	0	0	1	4	0.494
+515thy_GC_G2_R1.fq.gz	391157	3	3	0	0	0	0	1	1	0	2	2	1	1	1	0	0	0	6	9	1.316
+515thy_VIV_V2_R1.fq.gz	281819	0	3	2	0	0	0	1	0	0	1	0	0	0	1	0	0	0	2	6	0.658

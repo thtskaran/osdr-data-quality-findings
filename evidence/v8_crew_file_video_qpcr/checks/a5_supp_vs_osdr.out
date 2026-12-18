@@ -1,0 +1,17 @@
+note row: # The results of the two pipelines (featureCounts+SARTools, pipeline-transcriptome-de): gene expression quantification (with featureCounts and salmon, respectively), and differential expression analyses (with SARTools/DESeq2 and edgeR, respectively). Only the genes for which at least one assessed pr
+445 rows; 78 non-count columns; first few: [(57, ('I4-FP1', 'DESeq2', 'log2FC')), (58, ('I4-FP1', 'DESeq2', 'p-value')), (59, ('I4-FP1', 'DESeq2', 'adjusted p-value')), (60, ('I4-FP1', 'edgeR', 'log2FC')), (61, ('I4-FP1', 'edgeR', 'p-value')), (62, ('I4-FP1', 'edgeR', 'adjusted p-value')), (63, ('I4-FP2', 'DESeq2', 'log2FC')), (64, ('I4-FP2', 'DESeq2', 'p-value'))]
+{'I4-FP1': [('DESeq2', 'log2FC'), ('DESeq2', 'p-value'), ('DESeq2', 'adjusted p-value'), ('edgeR', 'log2FC'), ('edgeR', 'p-value'), ('edgeR', 'adjusted p-value')], 'I4-FP2': [('DESeq2', 'log2FC'), ('DESeq2', 'p-value'), ('DESeq2', 'adjusted p-value'), ('edgeR', 'log2FC'), ('edgeR', 'p-value'), ('edgeR', 'adjusted p-value')]}
+   profile  n_edgeR  rho_edgeR  sign_agree_edgeR  n_DESeq2  sign_agree_DESeq2_nonzero_in_OSDR  n_nonzero
+0   I4-FP1      425        1.0               1.0       440                                1.0        122
+1   I4-FP2      430        1.0               1.0       440                                1.0          9
+2   I4-FP3      431        1.0               1.0       440                                1.0          8
+3   I4-LP1      430        1.0               1.0       440                                1.0        384
+4   I4-LP2      424        1.0               1.0       440                                1.0        409
+5   I4-LP4      423        1.0               1.0       440                                1.0         23
+6   I4-LP5      427        1.0               1.0       440                                1.0        396
+7   I4-LP6      431        1.0               1.0       440                                1.0         90
+8   I4-RP1      425        1.0               1.0       440                                1.0        401
+9   I4-RP2      407        1.0               1.0       440                                1.0        404
+10  I4-RP4      406        1.0               1.0       440                                1.0        277
+11  I4-RP5      410        1.0               1.0       440                                1.0        404
+12  I4-RP6      424        1.0               1.0       440                                1.0        409

@@ -1,0 +1,61 @@
+<project>/research_notes/NASA record verification/v4_plant_root_leaf/checks/c16_osd522_proteomics.py:44: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  m = t.Description.str.contains(ph, regex=True, na=False)
+<project>/research_notes/NASA record verification/v4_plant_root_leaf/checks/c16_osd522_proteomics.py:44: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  m = t.Description.str.contains(ph, regex=True, na=False)
+<project>/research_notes/NASA record verification/v4_plant_root_leaf/checks/c16_osd522_proteomics.py:44: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  m = t.Description.str.contains(ph, regex=True, na=False)
+<project>/research_notes/NASA record verification/v4_plant_root_leaf/checks/c16_osd522_proteomics.py:44: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  m = t.Description.str.contains(ph, regex=True, na=False)
+
+GLDS-522_proteomics_GO_Root_MEM_Report_20220223_Proteins.csv: 3973 proteins
+  Rubisco small chain    n=  3  median abundance percentile  76.1  max  99.7
+  LHC a-b binding        n= 11  median abundance percentile  96.2  max  99.2
+  Rubisco activase       n=  1  median abundance percentile  99.0  max  99.0
+  PsbO                   n=  2  median abundance percentile  86.6  max  98.8
+  Rubisco large chain    n=  1  median abundance percentile 100.0  max 100.0
+  root marker PRP3     percentile  44.3
+  root marker PIP2-7   percentile  84.2
+
+GLDS-522_proteomics_GO_Root_SOL_Report_20220223_Proteins.csv: 3412 proteins
+  Rubisco small chain    n=  2  median abundance percentile  85.9  max  99.9
+  LHC a-b binding        n=  3  median abundance percentile  38.4  max  86.4
+  Rubisco activase       n=  1  median abundance percentile  99.9  max  99.9
+  PsbO                   n=  2  median abundance percentile  72.2  max  98.7
+  Rubisco large chain    n=  1  median abundance percentile 100.0  max 100.0
+
+GLDS-522_proteomics_GO_Shoot_MEM_Report_20220223_Proteins.csv: 3965 proteins
+  Rubisco small chain    n=  2  median abundance percentile  89.1  max  99.9
+  LHC a-b binding        n= 11  median abundance percentile  87.8  max  99.1
+  Rubisco activase       n=  1  median abundance percentile  99.0  max  99.0
+  PsbO                   n=  2  median abundance percentile  92.2  max  97.6
+  Rubisco large chain    n=  1  median abundance percentile 100.0  max 100.0
+  root marker PIP2-7   percentile  92.3
+
+GLDS-522_proteomics_GO_Shoot_SOL_Report_20220223_Proteins.csv: 3537 proteins
+  Rubisco small chain    n=  3  median abundance percentile  59.1  max  99.8
+  LHC a-b binding        n=  2  median abundance percentile  64.9  max  77.0
+  Rubisco activase       n=  1  median abundance percentile  99.9  max  99.9
+  PsbO                   n=  2  median abundance percentile  77.6  max  97.0
+  Rubisco large chain    n=  1  median abundance percentile 100.0  max 100.0
+  root marker PIP2-7   percentile  45.2
+
+RNA-seq run sheet organ-related columns: ['Sample Name', 'organism', 'Factor Value[Organism Part]', 'Original Sample Name']
+       Sample Name              organism Factor Value[Organism Part] Original Sample Name
+0    GC-A2_S1_L001  Arabidopsis thaliana                Plant Shoots        GC-A2_S1_L001
+1    GC-B2_S2_L001  Arabidopsis thaliana                Plant Shoots        GC-B2_S2_L001
+2    GC-C2_S3_L001  Arabidopsis thaliana                Plant Shoots        GC-C2_S3_L001
+3    GC-D2_S4_L001  Arabidopsis thaliana                Plant Shoots        GC-D2_S4_L001
+4    GC-E2_S5_L001  Arabidopsis thaliana                Plant Shoots        GC-E2_S5_L001
+5    GC-F2_S6_L001  Arabidopsis thaliana                Plant Shoots        GC-F2_S6_L001
+6    FT-A2_S7_L001  Arabidopsis thaliana                Plant Shoots        FT-A2_S7_L001
+7    FT-B2_S8_L001  Arabidopsis thaliana                Plant Shoots        FT-B2_S8_L001
+8    FT-C2_S9_L001  Arabidopsis thaliana                Plant Shoots        FT-C2_S9_L001
+9   FT-D2_S10_L001  Arabidopsis thaliana                Plant Shoots       FT-D2_S10_L001
+10  FT-E2_S11_L001  Arabidopsis thaliana                Plant Shoots       FT-E2_S11_L001
+11  FT-F2_S12_L001  Arabidopsis thaliana                Plant Shoots       FT-F2_S12_L001
+
+Share of summed normalised abundance (all channels) from photosynthesis proteins:
+  GLDS-522_proteomics_GO_Root_MEM_Report_20220223_Proteins.csv photosynthesis proteins n= 55; share per channel: 5.0%, 4.8%, 4.7%, 3.9%, 4.0%, 3.7%
+  GLDS-522_proteomics_GO_Root_SOL_Report_20220223_Proteins.csv photosynthesis proteins n= 36; share per channel: 4.6%, 4.2%, 4.3%, 3.5%, 3.5%, 3.4%
+  GLDS-522_proteomics_GO_Shoot_MEM_Report_20220223_Proteins.csv photosynthesis proteins n= 51; share per channel: 5.1%, 4.8%, 4.4%, 4.0%, 3.7%, 3.4%
+  GLDS-522_proteomics_GO_Shoot_SOL_Report_20220223_Proteins.csv photosynthesis proteins n= 37; share per channel: 3.8%, 3.9%, 4.0%, 3.1%, 3.1%, 3.1%

@@ -1,0 +1,14 @@
+ground_model_unloading_state_no_g_level distinct values 23 sample rows 3693
+ground_control_1g_or_simple_level distinct values 14 sample rows 1523
+duration_not_gravity_level distinct values 28 sample rows 1423
+real_gravity_level_with_platform distinct values 54 sample rows 1014
+ground_simulator_with_nominal_g_level distinct values 39 sample rows 939
+ground_model_with_nominal_g_level distinct values 3 sample rows 914
+other_not_gravity distinct values 5 sample rows 304
+not_applicable_or_blank distinct values 5 sample rows 247
+device_name distinct values 12 sample rows 161
+control_or_flight_phase_label distinct values 10 sample rows 124
+placeholder_ontology_term_no_level distinct values 1 sample rows 44
+
+ground_simulator_with_nominal_g_level | Altered Gravity | 0.1G by Magnetic Levitation | 3 OSD-8
+ground_model_with_nominal_g_level | Altered Gravity | 0.4G with partial weight bearing | 453 OSD-616 OSD-617 OSD-652 OSD-653

@@ -1,0 +1,52 @@
+group thresholds {'Hom_43931': np.float64(0.556), 'Hom_45015': np.float64(0.505), 'Mus_22690': np.float64(0.335), 'Mus_35556': np.float64(0.482), 'Mus_45018': np.float64(0.313), 'Mus_45101': np.float64(0.361), 'Hom_22277': np.float64(0.53), 'Hom_22283': np.float64(0.53), 'Hom_33297': np.float64(0.53), 'Hom_44495': np.float64(0.53), 'Hom_49395': np.float64(0.53), 'Hom_53617': np.float64(0.53), 'Hom_54675': np.float64(0.53), 'Hom_70523': np.float64(0.53), 'Mus_44397': np.float64(0.348), 'Mus_62976': np.float64(0.348), 'Rat_31099': 0.3, 'Rat_62976': np.float64(0.3)}
+{'Hom_22277': 'Y_unvalidated', 'Hom_22283': 'Y_unvalidated', 'Hom_33297': 'Y_unvalidated', 'Hom_43931': 'validated', 'Hom_44495': 'Y_unvalidated', 'Hom_45015': 'validated', 'Hom_49395': 'Y_unvalidated', 'Hom_53617': 'Y_unvalidated', 'Hom_54675': 'Y_unvalidated', 'Hom_70523': 'Y_unvalidated', 'Mus_22690': 'validated', 'Mus_35556': 'validated', 'Mus_44397': 'Y_unvalidated', 'Mus_45018': 'validated', 'Mus_45101': 'validated', 'Mus_62976': 'Y_unvalidated', 'Rat_31099': 'Y_unvalidated', 'Rat_62976': 'Y_unvalidated'}
+unmatched sample names: {'OSD-152': 50, 'OSD-79': 56, 'OSD-92': 27, 'OSD-93': 108}
+OSD-109 Mus_35556 validated male>male:15
+OSD-111 Mus_22690 validated male>male:18
+OSD-117 Mus_35556 validated male>male:15
+OSD-124 Hom_53617 Y_unvalidated none>ambiguous:5 none>male:1
+OSD-125 Hom_49395 Y_unvalidated none>ambiguous:4 none>male:4
+OSD-129 Hom_45015 validated none>male:20
+OSD-13 Hom_54675 Y_unvalidated none>ambiguous:2 none>female:7
+OSD-135 Mus_22690 validated male>male:23
+OSD-151 Hom_45015 validated none>male:30
+OSD-152 Hom_43931 validated unmatched>ambiguous:2 unmatched>female:25 unmatched>male:23
+OSD-153 Mus_45101 validated female>female:17
+OSD-154 Hom_22283 Y_unvalidated none>female?:30
+OSD-155 Hom_45015 validated female>female:47 male>male:48
+OSD-160 Mus_45101 validated female>female:11 female>male:1
+OSD-172 Hom_70523 Y_unvalidated none>male:24
+OSD-178 Hom_45015 validated none>female:72
+OSD-182 Hom_45015 validated none>female:12
+OSD-183 Hom_44495 Y_unvalidated none>female?:50
+OSD-188 Hom_70523 Y_unvalidated none>ambiguous:24 none>male:15
+OSD-189 Hom_70523 Y_unvalidated none>ambiguous:17 none>male:7
+OSD-21 Mus_22690 validated female>female:23
+OSD-227 Mus_45018 validated male>male:20
+OSD-25 Mus_35556 validated female>female:17
+OSD-271 Rat_62976 Y_unvalidated female>male:19
+OSD-29 Mus_35556 validated none>female:8
+OSD-30 Mus_45101 validated none>male:6
+OSD-304 Mus_44397 Y_unvalidated male>ambiguous:16 male>male:8
+OSD-367 Hom_45015 validated none>ambiguous:1 none>male:15
+OSD-368 Hom_45015 validated none>male:12
+OSD-369 Hom_45015 validated none>male:6
+OSD-370 Hom_45015 validated male>male:60
+OSD-4 Mus_35556 validated female>female:8
+OSD-455 Mus_44397 Y_unvalidated male>ambiguous:185 male>male:61 male>no_signal:2
+OSD-50 Mus_45101 validated NA>mixed:4
+OSD-52 Hom_33297 Y_unvalidated none>female?:6
+OSD-542 Hom_44495 Y_unvalidated male>ambiguous:13 male>male:17
+OSD-546 Hom_33297 Y_unvalidated none>male:13
+OSD-548 Mus_62976 Y_unvalidated male>male:6
+OSD-6 Rat_31099 Y_unvalidated none>ambiguous:6
+OSD-61 Mus_45101 validated male>male:6
+OSD-63 Rat_31099 Y_unvalidated female>female?:72
+OSD-71 Hom_33297 Y_unvalidated none>female?:4 none>male:12
+OSD-74 Mus_35556 validated none>ambiguous:1 none>female:44
+OSD-78 Hom_22277 Y_unvalidated none>female?:15
+OSD-79 Mus_45101 validated unmatched>female:56
+OSD-80 Mus_35556 validated female>ambiguous:1 female>female:36
+OSD-87 Mus_45101 validated female>female:6
+OSD-92 Hom_45015 validated unmatched>ambiguous:1 unmatched>male:26
+OSD-93 Mus_45018 validated unmatched>female:108

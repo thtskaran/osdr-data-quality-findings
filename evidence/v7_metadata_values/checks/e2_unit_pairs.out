@@ -1,0 +1,19 @@
+51 columns with >=2 real units
+OSD-1012 Parameter Value[absorbed radiation dose rate] || gray per hour | gray per minute || 1.23|gray per minute|n=41 ; 1.88 (1.55 Gy/hr neutrons + 0.33 Gy/hr gammas)|gray per hour|n=40
+OSD-1042 Parameter Value[ionizing radiation energy] || Megaelectronvolt | megaelectronvolt per nucleon || 0.662|Megaelectronvolt|n=768 ; 600|megaelectronvolt per nucleon|n=768
+OSD-117 Parameter Value[absorbed radiation dose] || centigray | gray || 0|gray|n=3 ; 90|centigray|n=12
+OSD-153 Parameter Value[absorbed radiation dose] || centigray | gray || 0|gray|n=6 ; 10|centigray|n=11
+OSD-2 Parameter Value[ionizing radiation energy] || Megaelectronvolt | megaelectronvolt per nucleon || 0.662|Megaelectronvolt|n=3 ; 1000|megaelectronvolt per nucleon|n=3
+OSD-285 Parameter Value[absorbed radiation dose rate] || centigray per minute | microgray per minute || 0.48|centigray per minute|n=16 ; 16.2-17.8|microgray per minute|n=8
+OSD-317 Parameter Value[ionizing radiation energy] || kilovolt | megaelectronvolt per nucleon || 300|megaelectronvolt per nucleon|n=24 ; 320|kilovolt|n=12 ; 600|megaelectronvolt per nucleon|n=32
+OSD-320 Parameter Value[ionizing radiation energy] || Megaelectronvolt | gigaelectronvolt per nucleon || 0.662|Megaelectronvolt|n=18 ; 1|gigaelectronvolt per nucleon|n=18
+OSD-322 Parameter Value[ionizing radiation energy] || gigaelectronvolt per nucleon | megaelectronvolt per nucleon || 1|gigaelectronvolt per nucleon|n=15 ; 350|megaelectronvolt per nucleon|n=15 ; 600|megaelectronvolt per nucleon|n=15
+OSD-360 Parameter Value[ionizing radiation energy] || MeV | Mev | gigaelectronvolt per nucleon | megaelectronvolt per nucleon || 0.6617|MeV|n=25 ; 0.6617|Mev|n=5 ; 1|gigaelectronvolt per nucleon|n=30 ; 600|megaelectronvolt per nucleon|n=30
+OSD-366 Parameter Value[ionizing radiation energy] || Kilovolt Peak | megaelectronvolt per nucleon || |Kilovolt Peak|n=1246 ; 350|megaelectronvolt per nucleon|n=2269 ; 600|megaelectronvolt per nucleon|n=1152
+OSD-435 Parameter Value[ionizing radiation energy] || Megaelectronvolt | Megaelectronvolt, Megaelectronvolt per nucleon | megaelectronvolt per nucleon || 0.662|Megaelectronvolt|n=206 ; 150|Megaelectronvolt|n=210 ; 150, 600|Megaelectronvolt, Megaelectronvolt per nucleon|n=256 ; 600|megaelectronvolt per nucleon|n=266
+OSD-591 Parameter Value[ionizing radiation energy] || Megaelectronvolt | Megaelectronvolt, Megaelectronvolt Per Nucleon | megaelectronvolt per nucleon || 0.662|Megaelectronvolt|n=103 ; 150|Megaelectronvolt|n=70 ; 150, 600|Megaelectronvolt, Megaelectronvolt Per Nucleon|n=110 ; 600|megaelectronvolt per nucleon|n=100
+OSD-74 Factor Value[Absorbed Radiation Dose] || centigray | gray || 0|gray|n=18 ; 10|centigray|n=9 ; 30|centigray|n=10 ; 80|centigray|n=8
+OSD-92 Factor Value[absorbed radiation dose] || centigray | gray || 0|gray|n=9 ; 10|centigray|n=9 ; 2.5|gray|n=9
+OSD-93 Parameter Value[ionizing radiation energy] || megaelectronvolt | megaelectronvolt per nucleon || 0.662|megaelectronvolt|n=27 ; 290|megaelectronvolt per nucleon|n=27
+OSD-992 Parameter Value[ionizing radiation energy] || Megaelectronvolt | megaelectronvolt per nucleon || 0.662|Megaelectronvolt|n=1 ; 150|megaelectronvolt per nucleon|n=1 ; 238|megaelectronvolt per nucleon|n=1 ; 600|megaelectronvolt per nucleon|n=1
+OSD-993 Parameter Value[ionizing radiation energy] || Megaelectronvolt | megaelectronvolt per nucleon || 0.662|Megaelectronvolt|n=3 ; 150|megaelectronvolt per nucleon|n=3 ; 238|megaelectronvolt per nucleon|n=3 ; 600|megaelectronvolt per nucleon|n=3

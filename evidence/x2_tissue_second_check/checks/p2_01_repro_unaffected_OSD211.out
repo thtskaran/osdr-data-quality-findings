@@ -1,0 +1,27 @@
+OSD 211 samples 21 groups: {'Normally.Loaded.Control...non.irradiated': 6, 'Normally.Loaded.Control...cobalt.57.gamma.radiation': 6, 'Hindlimb.Unloaded...cobalt.57.gamma.radiation': 6, 'Hindlimb.Unloaded...non.irradiated': 3}
+panel medians/max: {'liver': 222.0, 'skmuscle': 6.0, 'heart': 8.0, 'blood': 10641.0, 'lymphoid': 17165.0, 'fat': 7.0, 'lung': 118.0, 'thymocyte': 267.0, 'myelin': 77.0} {'liver': 317.0, 'skmuscle': 90.0, 'heart': 9.0, 'blood': 129391.0, 'lymphoid': 29210.0, 'fat': 78.0, 'lung': 163.0, 'thymocyte': 351.0, 'myelin': 104.0}
+pydeseq2 time 48 s
+   n_nasa   n_py  n_both  pearson_lfc  spearman_lfc  median_abs_lfc_diff  spearman_logp  nasa_sig_padj<0.05  py_sig_padj<0.05  overlap_0.05  jaccard_0.05  nasa_sig_padj<0.1  py_sig_padj<0.1  overlap_0.1  jaccard_0.1
+0   28111  28111   28111       0.9786        0.9615               0.0131         0.8776                   1                 2             1        0.5000                  3                4            3       0.7500
+1   28111  28111   28111       0.9795        0.9632               0.0097         0.8810                 473               468           403        0.7491                820              812          716       0.7817
+2   28111  28111   28111       0.9850        0.9641               0.0112         0.8768                   2                 2             1        0.3333                 56                2            2       0.0357
+3   28111  28111   28111       0.9767        0.9519               0.0130         0.8507                   0                 0             0        0.0000                  0                0            0       0.0000
+4   28111  28111   28111       0.9843        0.9569               0.0143         0.8603                   7                 6             6        0.8571                  9                7            7       0.7778
+5   28111  28111   28111       0.9839        0.9526               0.0110         0.8638                   1                 1             1        1.0000                  1                1            1       1.0000
+
+MEDIANS across contrasts:
+ n_nasa                 28111.0000
+n_py                   28111.0000
+n_both                 28111.0000
+pearson_lfc                0.9817
+spearman_lfc               0.9592
+median_abs_lfc_diff        0.0121
+spearman_logp              0.8703
+nasa_sig_padj<0.05         1.5000
+py_sig_padj<0.05           2.0000
+overlap_0.05               1.0000
+jaccard_0.05               0.6245
+nasa_sig_padj<0.1          6.0000
+py_sig_padj<0.1            3.0000
+overlap_0.1                2.5000
+jaccard_0.1                0.7639

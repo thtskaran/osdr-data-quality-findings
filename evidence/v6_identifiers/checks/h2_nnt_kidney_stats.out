@@ -1,0 +1,15 @@
+             sample                              group   reads  del  flank  del_per_M  flank_per_M
+457kdnKO_GSM4614069              OSD-457 Nrf2KO kidney  699914   21     56       30.0         80.0
+  457kdn_GSM4614067           OSD-457 wild-type kidney  623755   12     19       19.2         30.5
+    513kdn_GC_G2_R1 6J kidney control (RR-23, Jackson)  784833    7     28        8.9         35.7
+     771_kdn_BY1_R1      6NTac kidney control (RRRM-2) 1514935   63    187       41.6        123.4
+                                      reads  del  flank  del_per_M  flank_per_M  del_fraction
+group                                                                                        
+6J kidney control (RR-23, Jackson)   784833    7     28      8.919       35.676         0.200
+6NTac kidney control (RRRM-2)       1514935   63    187     41.586      123.438         0.252
+OSD-457 Nrf2KO kidney                699914   21     56     30.004       80.010         0.273
+OSD-457 wild-type kidney             623755   12     19     19.238       30.461         0.387
+del-vs-flank Fisher OSD-457 wild-type kidney vs 6J kidney control (RR-23, Jackson): odds 2.53, p=0.11
+del-vs-flank Fisher OSD-457 wild-type kidney vs 6NTac kidney control (RRRM-2): odds 1.87, p=0.13
+del-vs-flank Fisher OSD-457 Nrf2KO kidney vs 6J kidney control (RR-23, Jackson): odds 1.50, p=0.49
+del-vs-flank Fisher OSD-457 Nrf2KO kidney vs 6NTac kidney control (RRRM-2): odds 1.11, p=0.77

@@ -1,0 +1,195 @@
+factor,value,unit,n_studies,n_samples,studies
+Altered Gravity,0.004G by centrifugation,,1,32,OSD-480
+Altered Gravity,0.006G by centrifugation,,1,32,OSD-480
+Altered Gravity,0.011G by centrifugation,,1,32,OSD-480
+Altered Gravity,0.09G by centrifugation,,1,3,OSD-251
+Altered Gravity,0.107G by centrifugation,,1,32,OSD-480
+Altered Gravity,0.127G by centrifugation,,1,32,OSD-480
+Altered Gravity,0.166G by centrifugation,,1,32,OSD-480
+Altered Gravity,0.18G by centrifugation,,1,3,OSD-251
+Altered Gravity,0.1G by Magnetic Levitation,,1,3,OSD-8
+Altered Gravity,0.1G by centrifugation,,1,6,OSD-346
+Altered Gravity,0.25G by centrifugation,,1,2,OSD-346
+Altered Gravity,0.29G by centrifugation,,1,40,OSD-480
+Altered Gravity,0.33G by centrifugation,,3,18,OSD-758 OSD-759 OSD-1003
+Altered Gravity,0.34G by centrifugation,,1,6,OSD-314
+Altered Gravity,0.36G by centrifugation,,1,3,OSD-251
+Altered Gravity,0.38G by centrifugation,,2,52,OSD-346 OSD-480
+Altered Gravity,0.3G by centrifugation,,1,2,OSD-346
+Altered Gravity,0.4G with partial weight bearing,,4,453,OSD-616 OSD-617 OSD-652 OSD-653
+Altered Gravity,0.526G by centrifugation,,1,32,OSD-480
+Altered Gravity,0.57G by centrifugation,,1,4,OSD-251
+Altered Gravity,0.5G by centrifugation,,1,2,OSD-346
+Altered Gravity,0.645G by centrifugation,,1,32,OSD-480
+Altered Gravity,0.64G by centrifugation,,1,3,OSD-346
+Altered Gravity,0.65G by centrifugation,,1,3,OSD-346
+Altered Gravity,0.66G by centrifugation,,2,12,OSD-758 OSD-759
+Altered Gravity,0.67G by centrifugation,,1,6,OSD-1003
+Altered Gravity,0.763G by centrifugation,,1,32,OSD-480
+Altered Gravity,0.76G by centrifugation,,1,14,OSD-223
+Altered Gravity,0G with hindlimb unloading,,4,459,OSD-616 OSD-617 OSD-652 OSD-653
+Altered Gravity,1.8G by parabolic flight,,3,29,OSD-172 OSD-283 OSD-485
+Altered Gravity,1.9G by Magnetic Levitation,,1,2,OSD-8
+Altered Gravity,1/6G with centrifugation,,1,6,OSD-714
+Altered Gravity,10G by centrifugation,,1,3,OSD-190
+Altered Gravity,10G with centrifugation,,1,3,OSD-36
+Altered Gravity,12G with centrifugation,,1,10,OSD-70
+Altered Gravity,13.5G by parabolic flight,,1,5,OSD-297
+Altered Gravity,15G by centrifugation,,1,3,OSD-190
+Altered Gravity,1G,,3,93,OSD-514 OSD-592 OSD-596
+Altered Gravity,1G  with centrifugation,,1,11,OSD-70
+Altered Gravity,1G In-flight Control in Reference Centrifuge,,1,9,OSD-188
+Altered Gravity,1G by CBEF,,1,24,OSD-425
+Altered Gravity,1G by Magnetic Levitation,,1,3,OSD-8
+Altered Gravity,1G by centrifugation,,23,133,OSD-8 OSD-13 OSD-41 OSD-75 OSD-112 OSD-238 OSD-239 OSD-251 OSD-288 OSD-289 OSD-346 OSD-426 OSD-431 OSD-437 OSD-480 OSD-532 OSD-686 OSD-758 OSD-759 OSD-811 OSD-936 OSD-956 OSD-1003
+Altered Gravity,1G by horizontal flight,,3,21,OSD-172 OSD-283 OSD-485
+Altered Gravity,1G by random positioning machine,,2,5,OSD-8 OSD-1005
+Altered Gravity,1G controls,,4,460,OSD-616 OSD-617 OSD-652 OSD-653
+Altered Gravity,1G in centrifuge,,4,97,OSD-514 OSD-592 OSD-595 OSD-596
+Altered Gravity,1G on Earth,,34,308,OSD-8 OSD-29 OSD-34 OSD-35 OSD-36 OSD-41 OSD-63 OSD-70 OSD-75 OSD-112 OSD-123 OSD-172 OSD-189 OSD-190 OSD-223 OSD-238 OSD-239 OSD-283 OSD-288 OSD-289 OSD-297 OSD-314 OSD-426 OSD-431 OSD-437 OSD-532 OSD-541 OSD-686 OSD-714 OSD-758 OSD-759 OSD-936 OSD-1003 OSD-1005
+Altered Gravity,1G on Earth Baseline,,1,7,OSD-189
+Altered Gravity,1G with centrifugation,,2,5,OSD-29 OSD-714
+Altered Gravity,1G with magnetic levitator,,1,6,OSD-70
+Altered Gravity,2G by Magnetic Levitation,,1,3,OSD-8
+Altered Gravity,2G by centrifugation,,2,33,OSD-8 OSD-63
+Altered Gravity,2G with centrifugation,,1,8,OSD-34
+Altered Gravity,2G with magnetic levitation,,1,3,OSD-34
+Altered Gravity,2G with magnetic levitator,,1,6,OSD-70
+Altered Gravity,3G with centrifugation,,2,6,OSD-35 OSD-123
+Altered Gravity,5G by centrifugation,,1,3,OSD-190
+Altered Gravity,5G with centrifugation,,1,3,OSD-123
+Altered Gravity,6G with centrifugation,,1,8,OSD-70
+Altered Gravity,9G by centrifugation,,1,5,OSD-189
+Altered Gravity,Cell Culture Control,,1,7,OSD-188
+Altered Gravity,"Gravity, Altered",,4,44,OSD-428 OSD-434 OSD-436 OSD-450
+Altered Gravity,Ground Control,,2,30,OSD-406 OSD-624
+Altered Gravity,Ground control,,2,6,OSD-428 OSD-434
+Altered Gravity,Hardware 1G Ground Control,,1,7,OSD-188
+Altered Gravity,In-flight Baseline Control,,1,7,OSD-188
+Altered Gravity,Level flight,,1,4,OSD-450
+Altered Gravity,Suborbital Flight,,2,30,OSD-406 OSD-624
+Altered Gravity,uG,,34,262,OSD-13 OSD-29 OSD-35 OSD-36 OSD-41 OSD-63 OSD-75 OSD-112 OSD-223 OSD-238 OSD-239 OSD-251 OSD-288 OSD-289 OSD-314 OSD-346 OSD-425 OSD-426 OSD-431 OSD-437 OSD-514 OSD-532 OSD-592 OSD-595 OSD-596 OSD-686 OSD-714 OSD-758 OSD-759 OSD-811 OSD-936 OSD-956 OSD-1003 OSD-1005
+Altered Gravity,uG In-flight,,1,9,OSD-188
+Altered Gravity,uG by Magnetic Levitation,,1,3,OSD-8
+Altered Gravity,uG by clinostat,,2,9,OSD-189 OSD-541
+Altered Gravity,uG by parabolic flight,,4,33,OSD-172 OSD-283 OSD-297 OSD-485
+Altered Gravity,uG by random positioning machine,,3,15,OSD-8 OSD-936 OSD-1005
+Altered Gravity,uG with clinorotation,,1,1,OSD-35
+Altered Gravity,uG with magnetic levitation,,1,5,OSD-34
+Altered Gravity,uG with magnetic levitator,,1,6,OSD-70
+Altered Gravity,uG with random positioning machine,,3,22,OSD-34 OSD-36 OSD-70
+Altered Gravity Duration,1,hour,1,2,OSD-936
+Altered Gravity Duration,24,hour,1,10,OSD-936
+Altered Gravity Duration,48,hour,1,4,OSD-936
+Altered Gravity Simulator,LDC,,2,37,OSD-34 OSD-70
+Altered Gravity Simulator,LDC rotational control,,1,4,OSD-34
+Altered Gravity Simulator,Magnetic Levitator,,2,31,OSD-34 OSD-70
+Altered Gravity Simulator,MidiCAR centrifuge,,1,6,OSD-36
+Altered Gravity Simulator,Not Applicable,,1,5,OSD-36
+Altered Gravity Simulator,Outside LDC,,1,4,OSD-34
+Altered Gravity Simulator,Outside Magnetic Levitator,,1,8,OSD-34
+Altered Gravity Simulator,Outside RPM,,1,6,OSD-34
+Altered Gravity Simulator,Outside the LDC,,1,11,OSD-70
+Altered Gravity Simulator,Outside the Magnetic Levitator,,1,12,OSD-70
+Altered Gravity Simulator,Outside the RPM,,1,10,OSD-70
+Altered Gravity Simulator,RPM,,3,27,OSD-34 OSD-36 OSD-70
+Gravity environment at imbibition,1g,,1,5,OSD-622
+Gravity environment at imbibition,ug,,1,6,OSD-622
+Hindlimb Reloading Duration,,Not Applicable,2,34,OSD-228 OSD-295
+Hindlimb Reloading Duration,0,day,1,6,OSD-228
+Hindlimb Reloading Duration,1,day,1,6,OSD-228
+Hindlimb Reloading Duration,14,day,1,58,OSD-679
+Hindlimb Reloading Duration,28,day,1,16,OSD-679
+Hindlimb Reloading Duration,3,day,1,8,OSD-295
+Hindlimb Reloading Duration,7,day,2,29,OSD-228 OSD-679
+Hindlimb Reloading Duration,90,day,1,76,OSD-679
+Hindlimb Reloading Duration,Not Applicable,,1,456,OSD-679
+Hindlimb Reloading Duration,Not Available,,1,14,OSD-679
+Hindlimb Unloading,,,1,1,OSD-681
+Hindlimb Unloading,Baseline,,1,40,OSD-679
+Hindlimb Unloading,Baseline Control,,1,60,OSD-980
+Hindlimb Unloading,Hindlimb Suspension,,1,10,OSD-227
+Hindlimb Unloading,Hindlimb Unloaded,,34,1315,OSD-19 OSD-21 OSD-32 OSD-202 OSD-203 OSD-211 OSD-214 OSD-225 OSD-228 OSD-237 OSD-295 OSD-334 OSD-335 OSD-336 OSD-337 OSD-467 OSD-618 OSD-640 OSD-661 OSD-679 OSD-680 OSD-681 OSD-832 OSD-833 OSD-834 OSD-835 OSD-836 OSD-837 OSD-876 OSD-880 OSD-935 OSD-949 OSD-980 OSD-984
+Hindlimb Unloading,Hindlimb Unloaded and Reloaded,,3,14,OSD-21 OSD-876 OSD-880
+Hindlimb Unloading,Normal Loading Control,,3,552,OSD-467 OSD-618 OSD-640
+Hindlimb Unloading,Normally Loaded Control,,30,1029,OSD-19 OSD-21 OSD-32 OSD-202 OSD-203 OSD-211 OSD-214 OSD-225 OSD-228 OSD-237 OSD-295 OSD-334 OSD-335 OSD-336 OSD-337 OSD-679 OSD-680 OSD-681 OSD-832 OSD-833 OSD-834 OSD-835 OSD-836 OSD-837 OSD-876 OSD-880 OSD-935 OSD-949 OSD-980 OSD-984
+Hindlimb Unloading,Not Applicable,,5,102,OSD-21 OSD-832 OSD-833 OSD-834 OSD-984
+Hindlimb Unloading,Not Available,,1,26,OSD-679
+Hindlimb Unloading,Sham Hindlimb Unloading Control,,1,36,OSD-837
+Hindlimb Unloading,active recovery (AR),,1,9,OSD-540
+Hindlimb Unloading,after training and before unloading,,1,109,OSD-354
+Hindlimb Unloading,after training and unloading,,1,12,OSD-354
+Hindlimb Unloading,baseline,,1,11,OSD-540
+Hindlimb Unloading,before training and unloading,,1,109,OSD-354
+Hindlimb Unloading,control,,1,10,OSD-227
+Hindlimb Unloading,sham,,1,3,OSD-548
+Hindlimb Unloading,tail suspension,,1,3,OSD-548
+Hindlimb Unloading,unilateral lower limb suspension (ULLS),,1,11,OSD-540
+Hindlimb Unloading Duration,14,day,1,44,OSD-679
+Hindlimb Unloading Duration,28,day,1,20,OSD-679
+Hindlimb Unloading Duration,7,day,1,20,OSD-679
+Hindlimb Unloading Duration,90,day,1,218,OSD-679
+Hindlimb Unloading Duration,Not Applicable,,1,316,OSD-679
+Hindlimb Unloading Duration,Not Available,,1,26,OSD-679
+Hindlimb unloading,Hindlimb Loaded Control,,1,16,OSD-201
+Hindlimb unloading,Hindlimb Unloaded,,1,16,OSD-201
+Hypergravity,1G Control,,2,16,OSD-990 OSD-998
+Hypergravity,1G on Earth,,1,4,OSD-85
+Hypergravity,1G on Earth for 6 days,,1,4,OSD-60
+Hypergravity,300G by centrifugation,,1,12,OSD-998
+Hypergravity,3G by centrifugation,,1,4,OSD-85
+Hypergravity,3G by centrifugation for 5 days followed by 1G on Earth for 1 day,,1,4,OSD-60
+Hypergravity,3G by centrifugation for 5 days followed by 1G on the axis of the centrifuge,,1,4,OSD-60
+Hypergravity,3G by centrifugation for 6 days,,1,12,OSD-60
+Hypergravity,9G by centrifugation,,1,48,OSD-990
+Hypergravity,Heat Stress Control,,1,4,OSD-998
+Hypergravity Duration,,Not Applicable,1,12,OSD-990
+Hypergravity Duration,15,minute,1,6,OSD-990
+Hypergravity Duration,20,second,1,6,OSD-990
+Hypergravity Duration,3,minute,1,6,OSD-990
+Hypergravity Duration,5,minute,1,6,OSD-990
+Hypergravity Duration,60,minute,1,6,OSD-990
+Hypergravity Duration,7,minute,1,6,OSD-990
+Hypergravity Duration,75,second,1,6,OSD-990
+Hypergravity Duration,9,minute,1,6,OSD-990
+Microgravity Simulation,1/6G by suspension,,1,2,OSD-72
+Microgravity Simulation,1G by HARV,,5,29,OSD-12 OSD-86 OSD-106 OSD-119 OSD-683
+Microgravity Simulation,1G by RWV,,8,117,OSD-14 OSD-56 OSD-90 OSD-356 OSD-722 OSD-788 OSD-812 OSD-987
+Microgravity Simulation,1G by clinostat,,1,12,OSD-45
+Microgravity Simulation,1G by magnetic levitator,,1,12,OSD-27
+Microgravity Simulation,1G by random positioning machine,,1,3,OSD-127
+Microgravity Simulation,1G by static RWV,,1,40,OSD-728
+Microgravity Simulation,1G in 3D clinostat,,1,4,OSD-940
+Microgravity Simulation,1G in RWV,,1,12,OSD-729
+Microgravity Simulation,1G in incubator,,2,50,OSD-728 OSD-729
+Microgravity Simulation,1G on Earth,,28,315,OSD-5 OSD-15 OSD-18 OSD-27 OSD-30 OSD-31 OSD-43 OSD-55 OSD-72 OSD-76 OSD-91 OSD-107 OSD-110 OSD-122 OSD-125 OSD-129 OSD-144 OSD-199 OSD-215 OSD-216 OSD-277 OSD-315 OSD-331 OSD-528 OSD-598 OSD-689 OSD-792 OSD-810
+Microgravity Simulation,2G by magnetic levitator,,1,7,OSD-27
+Microgravity Simulation,Baseline Control,,2,25,OSD-728 OSD-729
+Microgravity Simulation,Clinorotated for 4 minutes,,1,6,OSD-565
+Microgravity Simulation,Not Applcable,,1,3,OSD-722
+Microgravity Simulation,Not Applicable,,8,115,OSD-15 OSD-72 OSD-110 OSD-119 OSD-122 OSD-277 OSD-315 OSD-565
+Microgravity Simulation,pool,,1,4,OSD-122
+Microgravity Simulation,uG,,1,3,OSD-31
+Microgravity Simulation,uG by 2D clinostat,,1,4,OSD-76
+Microgravity Simulation,uG by 2D-clinostat,,1,55,OSD-110
+Microgravity Simulation,uG by 3D clinostat,,4,16,OSD-31 OSD-528 OSD-792 OSD-940
+Microgravity Simulation,uG by HARV,,8,36,OSD-12 OSD-86 OSD-91 OSD-106 OSD-119 OSD-215 OSD-216 OSD-683
+Microgravity Simulation,uG by RWV,,19,316,OSD-5 OSD-14 OSD-18 OSD-30 OSD-55 OSD-56 OSD-90 OSD-122 OSD-129 OSD-199 OSD-277 OSD-356 OSD-598 OSD-722 OSD-728 OSD-729 OSD-788 OSD-812 OSD-987
+Microgravity Simulation,uG by centrifugation,,1,10,OSD-689
+Microgravity Simulation,uG by clinostat,,2,13,OSD-45 OSD-331
+Microgravity Simulation,uG by magnetic levitator,,1,13,OSD-27
+Microgravity Simulation,uG by random positioning machine,,7,32,OSD-14 OSD-27 OSD-127 OSD-144 OSD-528 OSD-810 OSD-987
+Microgravity Simulation,uG by rotary cell culture system,,3,18,OSD-107 OSD-125 OSD-315
+Microgravity Simulation,uG by rotating wall vessel,,1,2,OSD-15
+Microgravity Simulation,uG with clinorotation,,1,4,OSD-43
+Partial Weight Bearing,20% of normal loading (PWB20),,2,75,OSD-477 OSD-608
+Partial Weight Bearing,40% of normal loading (PWB40),,3,86,OSD-418 OSD-477 OSD-608
+Partial Weight Bearing,70% of normal loading (PWB70),,2,83,OSD-477 OSD-608
+Partial Weight Bearing,normal loading with full harness (PWB100),,3,84,OSD-418 OSD-477 OSD-608
+Payload,VEG-01A,,1,5,OSD-745
+Payload,VEG-01B,,1,43,OSD-745
+Payload,VEG-03A,,1,12,OSD-745
+Payload,VEG-04A,,2,118,OSD-655 OSD-780
+Payload,VEG-04B,,2,126,OSD-655 OSD-780
+Simulated Microgravity,1G on Earth,,1,36,OSD-128
+Simulated Microgravity,uG by RWV,,1,36,OSD-128

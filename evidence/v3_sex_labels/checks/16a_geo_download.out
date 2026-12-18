@@ -1,0 +1,1 @@
+Terminated                 systemd-run --user --scope -q -p MemoryMax="$CAP" -p MemorySwapMax=0 "$ROOT/scripts/research_venv/bin/python" -I "$@"

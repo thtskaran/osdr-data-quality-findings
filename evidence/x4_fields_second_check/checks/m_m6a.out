@@ -1,0 +1,15 @@
+<project>/research_notes/NASA record verification/x4_fields_second_check/checks/m_m6a.py:21: RuntimeWarning: Mean of empty slice
+  a=np.nanmean(np.where(isn[None,:],X,np.nan),axis=1); b=np.nanmean(np.where(isd[None,:],X,np.nan),axis=1)
+{'sheet': 'FP1', 'comparison': '(R+1) vs (L-92, L-44, L-3)', 'n_rows_used': 16237, 'spearman': 0.496, 'n_strong': 770, 'sign_agree': 0.994}
+{'sheet': 'FP2', 'comparison': '(R+1, R+45, R+82) vs (L-92, L-44, L-3)', 'n_rows_used': 21022, 'spearman': 0.574, 'n_strong': 92, 'sign_agree': 1.0}
+{'sheet': 'FP3', 'comparison': '(R+1, R+45, R+82, R+194) vs (L-92, L-44, L-3)', 'n_rows_used': 21459, 'spearman': 0.549, 'n_strong': 73, 'sign_agree': 1.0}
+{'sheet': 'RP1', 'comparison': '(R+45) vs (R+1)', 'n_rows_used': 6575, 'spearman': -0.625, 'n_strong': 166, 'sign_agree': 0.006}
+{'sheet': 'RP2', 'comparison': '(R+82) vs (R+1)', 'n_rows_used': 4447, 'spearman': -0.675, 'n_strong': 129, 'sign_agree': 0.0}
+{'sheet': 'RP4', 'comparison': '(R+194) vs (R+1)', 'n_rows_used': 9257, 'spearman': -0.722, 'n_strong': 566, 'sign_agree': 0.0}
+{'sheet': 'RP5', 'comparison': '(R+82, R+194) vs (R+1)', 'n_rows_used': 9622, 'spearman': -0.577, 'n_strong': 331, 'sign_agree': 0.0}
+{'sheet': 'RP6', 'comparison': '(R+45, R+82, R+194) vs (R+1)', 'n_rows_used': 12320, 'spearman': -0.516, 'n_strong': 490, 'sign_agree': 0.002}
+{'sheet': 'LP1', 'comparison': '(R+45) vs (L-92, L-44, L-3)', 'n_rows_used': 6849, 'spearman': 0.57, 'n_strong': 92, 'sign_agree': 0.989}
+{'sheet': 'LP2', 'comparison': '(R+82) vs (L-92, L-44, L-3)', 'n_rows_used': 4515, 'spearman': 0.65, 'n_strong': 78, 'sign_agree': 1.0}
+{'sheet': 'LP4', 'comparison': '(R+194) vs (L-92, L-44, L-3)', 'n_rows_used': 9639, 'spearman': 0.551, 'n_strong': 446, 'sign_agree': 1.0}
+{'sheet': 'LP5', 'comparison': '(R+82, R+194) vs (L-92, L-44, L-3)', 'n_rows_used': 10080, 'spearman': 0.562, 'n_strong': 87, 'sign_agree': 1.0}
+{'sheet': 'LP6', 'comparison': '(R+45, R+82, R+194) vs (L-92, L-44, L-3)', 'n_rows_used': 13484, 'spearman': 0.55, 'n_strong': 38, 'sign_agree': 1.0}

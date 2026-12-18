@@ -1,0 +1,723 @@
+mission,animal_key,field,kind,n_distinct,values
+MHU1,MHU1_AG1,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [714] raw ['Jackson Laboratory'] || jacksonlaboratoryusa: studies [288, 289, 532] raw ['Jackson Laboratory (USA)']"
+MHU1,MHU1_AG2,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [714] raw ['Jackson Laboratory'] || jacksonlaboratoryusa: studies [288, 289, 532] raw ['Jackson Laboratory (USA)']"
+MHU1,MHU1_AG3,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [714] raw ['Jackson Laboratory'] || jacksonlaboratoryusa: studies [288, 289, 532] raw ['Jackson Laboratory (USA)']"
+MHU1,MHU1_GC1,animal_source,across_or_within_study,2,"charlesriverlaboratories: studies [714] raw ['Charles River Laboratories'] || charlesriverlaboratoriesjapan: studies [288, 289, 532] raw ['Charles River Laboratories (Japan)']"
+MHU1,MHU1_GC2,animal_source,across_or_within_study,2,"charlesriverlaboratories: studies [714] raw ['Charles River Laboratories'] || charlesriverlaboratoriesjapan: studies [288, 289, 532] raw ['Charles River Laboratories (Japan)']"
+MHU1,MHU1_GC3,animal_source,across_or_within_study,2,"charlesriverlaboratories: studies [714] raw ['Charles River Laboratories'] || charlesriverlaboratoriesjapan: studies [288, 289, 532] raw ['Charles River Laboratories (Japan)']"
+MHU1,MHU1_MG1,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [714] raw ['Jackson Laboratory'] || jacksonlaboratoryusa: studies [288, 289, 532] raw ['Jackson Laboratory (USA)']"
+MHU1,MHU1_MG2,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [714] raw ['Jackson Laboratory'] || jacksonlaboratoryusa: studies [288, 289, 532] raw ['Jackson Laboratory (USA)']"
+MHU1,MHU1_MG3,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [714] raw ['Jackson Laboratory'] || jacksonlaboratoryusa: studies [288, 289, 532] raw ['Jackson Laboratory (USA)']"
+MHU2,MHU2_F1,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [238, 239, 686] raw ['Jackson Laboratory'] || jacksonlaboratoryusa: studies [289] raw ['Jackson Laboratory (USA)']"
+MHU2,MHU2_F10,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [238, 239] raw ['Jackson Laboratory'] || jacksonlaboratoryusa: studies [289] raw ['Jackson Laboratory (USA)']"
+MHU2,MHU2_F2,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [238, 239, 686] raw ['Jackson Laboratory'] || jacksonlaboratoryusa: studies [289] raw ['Jackson Laboratory (USA)']"
+MHU2,MHU2_F4,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [238, 239] raw ['Jackson Laboratory'] || jacksonlaboratoryusa: studies [289] raw ['Jackson Laboratory (USA)']"
+MHU2,MHU2_F5,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [238, 239] raw ['Jackson Laboratory'] || jacksonlaboratoryusa: studies [289] raw ['Jackson Laboratory (USA)']"
+MHU2,MHU2_F7,carcass_weight,across_or_within_study,2,22.4: studies [238] raw ['22.4'] || 24.0: studies [239] raw ['24']
+MHU2,MHU2_G1,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [238, 239] raw ['Jackson Laboratory'] || jacksonlaboratoryusa: studies [289] raw ['Jackson Laboratory (USA)']"
+MHU2,MHU2_G2,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [238, 239] raw ['Jackson Laboratory'] || jacksonlaboratoryusa: studies [289] raw ['Jackson Laboratory (USA)']"
+MHU2,MHU2_G3,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [238, 239] raw ['Jackson Laboratory'] || jacksonlaboratoryusa: studies [289] raw ['Jackson Laboratory (USA)']"
+MHU3,MHU3_FL01,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_FL02,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_FL03,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_FL04,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_FL05,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_FL06,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_FL07,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_FL08,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_FL09,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_FL10,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_FL11,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_FL12,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_GC01,group,formatting_only,1,Ground Control: studies [690] || Ground control: studies [457]
+MHU3,MHU3_GC01,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_GC02,group,formatting_only,1,Ground Control: studies [690] || Ground control: studies [457]
+MHU3,MHU3_GC02,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_GC03,group,formatting_only,1,Ground Control: studies [690] || Ground control: studies [457]
+MHU3,MHU3_GC03,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_GC04,group,formatting_only,1,Ground Control: studies [690] || Ground control: studies [457]
+MHU3,MHU3_GC04,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_GC05,group,formatting_only,1,Ground Control: studies [690] || Ground control: studies [457]
+MHU3,MHU3_GC05,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_GC06,group,formatting_only,1,Ground Control: studies [690] || Ground control: studies [457]
+MHU3,MHU3_GC06,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_GC07,group,formatting_only,1,Ground Control: studies [690] || Ground control: studies [457]
+MHU3,MHU3_GC07,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_GC08,group,formatting_only,1,Ground Control: studies [690] || Ground control: studies [457]
+MHU3,MHU3_GC08,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_GC09,group,formatting_only,1,Ground Control: studies [690] || Ground control: studies [457]
+MHU3,MHU3_GC09,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_GC10,group,formatting_only,1,Ground Control: studies [690] || Ground control: studies [457]
+MHU3,MHU3_GC10,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_GC11,group,formatting_only,1,Ground Control: studies [690] || Ground control: studies [457]
+MHU3,MHU3_GC11,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU3,MHU3_GC12,group,formatting_only,1,Ground Control: studies [690] || Ground control: studies [457]
+MHU3,MHU3_GC12,strain,across_or_within_study,2,c57bl6j: studies [690] raw ['C57BL/6J'] || c57bl6ncrl: studies [457] raw ['C57BL/6NCrl']
+MHU8,MHU-8_FLT02,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT02,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT03,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT03,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT04,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT04,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT05,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT05,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT06,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT06,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT07,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT07,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT08,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT08,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT09,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT09,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT10,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT10,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT11,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT11,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT12,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT12,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT13,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT13,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT14,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT14,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT15,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT15,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT16,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT16,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT17,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT17,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT18,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT18,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT19,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT19,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT20,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT20,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT21,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT21,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT22,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT22,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT23,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT23,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_FLT24,age_euth,formatting_only,1,15 - 16: studies [758] || 15 -16: studies [759]
+MHU8,MHU-8_FLT24,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_HGC01,age_euth,formatting_only,1,16 - 17: studies [758] || 16 -17: studies [759]
+MHU8,MHU-8_HGC01,dissection_date,across_or_within_study,2,2023-04-16: studies [759] raw ['16-Apr-2023'] || 2023-04-19: studies [758] raw ['19-Apr-2023']
+MHU8,MHU-8_HGC01,euth_date,across_or_within_study,2,2023-04-16: studies [759] raw ['16-Apr-2023'] || 2023-04-19: studies [758] raw ['19-Apr-2023']
+MHU8,MHU-8_HGC02,age_euth,formatting_only,1,16 - 17: studies [758] || 16 -17: studies [759]
+MHU8,MHU-8_HGC02,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_HGC03,age_euth,formatting_only,1,16 - 17: studies [758] || 16 -17: studies [759]
+MHU8,MHU-8_HGC04,age_euth,formatting_only,1,16 - 17: studies [758] || 16 -17: studies [759]
+MHU8,MHU-8_HGC05,age_euth,formatting_only,1,16 - 17: studies [758] || 16 -17: studies [759]
+MHU8,MHU-8_HGC06,age_euth,formatting_only,1,16 - 17: studies [758] || 16 -17: studies [759]
+MHU8,MHU-8_HGC06,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_HGC07,age_euth,formatting_only,1,16 - 17: studies [758] || 16 -17: studies [759]
+MHU8,MHU-8_HGC07,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_HGC08,age_euth,formatting_only,1,16 - 17: studies [758] || 16 -17: studies [759]
+MHU8,MHU-8_HGC08,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_HGC09,age_euth,formatting_only,1,16 - 17: studies [758] || 16 -17: studies [759]
+MHU8,MHU-8_HGC09,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_HGC10,age_euth,formatting_only,1,16 - 17: studies [758] || 16 -17: studies [759]
+MHU8,MHU-8_HGC11,age_euth,formatting_only,1,16 - 17: studies [758] || 16 -17: studies [759]
+MHU8,MHU-8_HGC11,age_launch,across_or_within_study,2,"11: studies [1003] raw ['11'] || 11-12: studies [758, 759] raw ['11 - 12']"
+MHU8,MHU-8_HGC12,age_euth,formatting_only,1,16 - 17: studies [758] || 16 -17: studies [759]
+RR1,RR1_BA_CASIS_LVR_POOL,age_launch,across_or_within_study,2,16: studies [48] raw ['16'] || 8: studies [48] raw ['8']
+RR1,RR1_BA_CASIS_LVR_POOL,animal_source,across_or_within_study,2,jacksonlaboratory: studies [48] raw ['Jackson Laboratory'] || taconicbiosciences: studies [48] raw ['Taconic Biosciences']
+RR1,RR1_BSL_M1,age_euth,across_or_within_study,2,113: studies [804] raw ['113'] || 16: studies [804] raw ['16']
+RR1,RR-1_BSL_M1,age_launch,across_or_within_study,2,16: studies [489] raw ['16'] || 8: studies [47] raw ['8']
+RR1,RR-1_BSL_M1,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [489, 804] raw ['Jackson Laboratory'] || taconicbiosciences: studies [47] raw ['Taconic Biosciences']"
+RR1,RR-1_BSL_M1,sex,formatting_only,1,"Female: studies [47, 804] || female: studies [489]"
+RR1,RR-1_BSL_M1,strain,across_or_within_study,2,"c57bl6j: studies [489, 804] raw ['C57BL/6J'] || c57bl6ntac: studies [47] raw ['C57BL/6NTac']"
+RR1,RR1_BSL_M10,age_euth,across_or_within_study,2,113: studies [804] raw ['113'] || 16: studies [804] raw ['16']
+RR1,RR1_BSL_M10,sex,formatting_only,1,"Female: studies [48, 168, 738, 804] || female: studies [489, 751]"
+RR1,RR1_BSL_M2,age_euth,across_or_within_study,2,113: studies [804] raw ['113'] || 16: studies [804] raw ['16']
+RR1,RR-1_BSL_M2,age_launch,across_or_within_study,2,16: studies [489] raw ['16'] || 8: studies [47] raw ['8']
+RR1,RR-1_BSL_M2,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [489, 804] raw ['Jackson Laboratory'] || taconicbiosciences: studies [47] raw ['Taconic Biosciences']"
+RR1,RR-1_BSL_M2,sex,formatting_only,1,"Female: studies [47, 804] || female: studies [489]"
+RR1,RR-1_BSL_M2,strain,across_or_within_study,2,"c57bl6j: studies [489, 804] raw ['C57BL/6J'] || c57bl6ntac: studies [47] raw ['C57BL/6NTac']"
+RR1,RR1_BSL_M3,age_euth,across_or_within_study,2,113: studies [804] raw ['113'] || 16: studies [804] raw ['16']
+RR1,RR-1_BSL_M3,age_launch,across_or_within_study,2,16: studies [489] raw ['16'] || 8: studies [47] raw ['8']
+RR1,RR-1_BSL_M3,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [489, 804] raw ['Jackson Laboratory'] || taconicbiosciences: studies [47] raw ['Taconic Biosciences']"
+RR1,RR-1_BSL_M3,sex,formatting_only,1,"Female: studies [47, 804] || female: studies [489]"
+RR1,RR-1_BSL_M3,strain,across_or_within_study,2,"c57bl6j: studies [489, 804] raw ['C57BL/6J'] || c57bl6ntac: studies [47] raw ['C57BL/6NTac']"
+RR1,RR1_BSL_M4,age_euth,across_or_within_study,2,113: studies [804] raw ['113'] || 16: studies [804] raw ['16']
+RR1,RR1_BSL_M4,age_launch,across_or_within_study,2,"16: studies [48, 168, 489] raw ['16'] || 8: studies [47] raw ['8']"
+RR1,RR1_BSL_M4,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [48, 168, 489, 804] raw ['Jackson Laboratory'] || taconicbiosciences: studies [47] raw ['Taconic Biosciences']"
+RR1,RR1_BSL_M4,sex,formatting_only,1,"Female: studies [47, 48, 168, 804] || female: studies [489]"
+RR1,RR1_BSL_M4,strain,across_or_within_study,2,"c57bl6j: studies [48, 168, 489, 804] raw ['C57BL/6J'] || c57bl6ntac: studies [47] raw ['C57BL/6NTac']"
+RR1,RR1_BSL_M5,age_euth,across_or_within_study,2,113: studies [804] raw ['113'] || 16: studies [804] raw ['16']
+RR1,RR1_BSL_M5,age_launch,across_or_within_study,2,"16: studies [48, 168, 489] raw ['16'] || 8: studies [47] raw ['8']"
+RR1,RR1_BSL_M5,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [48, 168, 489, 804] raw ['Jackson Laboratory'] || taconicbiosciences: studies [47] raw ['Taconic Biosciences']"
+RR1,RR1_BSL_M5,sex,formatting_only,1,"Female: studies [47, 48, 168, 804] || female: studies [489]"
+RR1,RR1_BSL_M5,strain,across_or_within_study,2,"c57bl6j: studies [48, 168, 489, 804] raw ['C57BL/6J'] || c57bl6ntac: studies [47] raw ['C57BL/6NTac']"
+RR1,RR1_BSL_M6,age_euth,across_or_within_study,2,113: studies [804] raw ['113'] || 16: studies [804] raw ['16']
+RR1,RR1_BSL_M6,sex,formatting_only,1,"Female: studies [738, 804] || female: studies [489]"
+RR1,RR1_BSL_M7,age_euth,across_or_within_study,2,113: studies [804] raw ['113'] || 16: studies [804] raw ['16']
+RR1,RR1_BSL_M7,sex,formatting_only,1,"Female: studies [48, 168, 738, 804] || female: studies [489]"
+RR1,RR1_BSL_M8,age_euth,across_or_within_study,2,113: studies [804] raw ['113'] || 16: studies [804] raw ['16']
+RR1,RR1_BSL_M8,sex,formatting_only,1,"Female: studies [48, 168, 738, 804] || female: studies [489]"
+RR1,RR1_BSL_M9,age_euth,across_or_within_study,2,113: studies [804] raw ['113'] || 16: studies [804] raw ['16']
+RR1,RR1_BSL_M9,sex,formatting_only,1,"Female: studies [738, 804] || female: studies [489, 751]"
+RR1,RR1_FLT_M21,age_euth,across_or_within_study,2,149: studies [804] raw ['149'] || 16: studies [804] raw ['16']
+RR1,RR1_FLT_M21,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [48, 98, 397, 489, 804, 969] raw ['Jackson Laboratory'] || jacksonlabs: studies [488] raw ['Jackson Labs']"
+RR1,RR1_FLT_M21,sex,formatting_only,1,"Female: studies [48, 98, 397, 804, 969] || female: studies [488, 489]"
+RR1,RR1_FLT_M22,age_euth,across_or_within_study,2,149: studies [804] raw ['149'] || 16: studies [804] raw ['16']
+RR1,RR1_FLT_M22,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [48, 98, 99, 397, 489, 804, 969] raw ['Jackson Laboratory'] || jacksonlabs: studies [488] raw ['Jackson Labs']"
+RR1,RR1_FLT_M22,sex,formatting_only,1,"Female: studies [48, 98, 99, 397, 804, 969] || female: studies [488, 489]"
+RR1,RR1_FLT_M23,age_euth,across_or_within_study,2,149: studies [804] raw ['149'] || 16: studies [804] raw ['16']
+RR1,RR1_FLT_M23,sex,formatting_only,1,"Female: studies [98, 99, 100, 101, 102, 103, 104, 105, 397, 419, 804, 969, 970] || female: studies [489]"
+RR1,RR1_FLT_M24,age_euth,across_or_within_study,2,149: studies [804] raw ['149'] || 16: studies [804] raw ['16']
+RR1,RR1_FLT_M25,age_euth,across_or_within_study,2,149: studies [804] raw ['149'] || 16: studies [804] raw ['16']
+RR1,RR1_FLT_M25,sex,formatting_only,1,"Female: studies [48, 98, 99, 100, 101, 102, 103, 104, 105, 168, 397, 419, 804, 969, 970] || female: studies [489]"
+RR1,RR1_FLT_M26,age_euth,across_or_within_study,2,149: studies [804] raw ['149'] || 16: studies [804] raw ['16']
+RR1,RR1_FLT_M26,sex,formatting_only,1,"Female: studies [48, 98, 99, 100, 101, 102, 103, 104, 105, 168, 397, 419, 738, 804, 970] || female: studies [489]"
+RR1,RR1_FLT_M27,age_euth,across_or_within_study,2,149: studies [804] raw ['149'] || 16: studies [804] raw ['16']
+RR1,RR1_FLT_M27,sex,formatting_only,1,"Female: studies [48, 98, 99, 100, 101, 102, 103, 104, 105, 397, 738, 804, 969, 970] || female: studies [489]"
+RR1,RR1_FLT_M28,age_euth,across_or_within_study,2,149: studies [804] raw ['149'] || 16: studies [804] raw ['16']
+RR1,RR1_FLT_M29,age_euth,across_or_within_study,2,149: studies [804] raw ['149'] || 16: studies [804] raw ['16']
+RR1,RR1_FLT_M29,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [48, 98, 99, 168, 397, 489, 738, 751, 752, 804, 969, 970] raw ['Jackson Laboratory'] || jacksonlabs: studies [488] raw ['Jackson Labs']"
+RR1,RR1_FLT_M29,sex,formatting_only,1,"Female: studies [48, 98, 99, 168, 397, 738, 804, 969, 970] || female: studies [488, 489, 751]"
+RR1,RR1_FLT_M30,age_euth,across_or_within_study,2,149: studies [804] raw ['149'] || 16: studies [804] raw ['16']
+RR1,RR1_FLT_M30,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [48, 98, 99, 168, 397, 489, 738, 751, 752, 804, 969, 970] raw ['Jackson Laboratory'] || jacksonlabs: studies [488] raw ['Jackson Labs']"
+RR1,RR1_FLT_M30,sex,formatting_only,1,"Female: studies [48, 98, 99, 168, 397, 738, 804, 969, 970] || female: studies [488, 489, 751]"
+RR1,RR1_GC_M31,age_euth,across_or_within_study,2,153: studies [804] raw ['153'] || 16: studies [804] raw ['16']
+RR1,RR1_GC_M31,sex,formatting_only,1,"Female: studies [48, 98, 99, 397, 804, 969] || female: studies [489]"
+RR1,RR1_GC_M32,age_euth,across_or_within_study,2,153: studies [804] raw ['153'] || 16: studies [804] raw ['16']
+RR1,RR1_GC_M32,sex,formatting_only,1,"Female: studies [48, 99, 397, 804, 969] || female: studies [489]"
+RR1,RR1_GC_M33,age_euth,across_or_within_study,2,153: studies [804] raw ['153'] || 16: studies [804] raw ['16']
+RR1,RR1_GC_M33,sex,formatting_only,1,"Female: studies [98, 100, 101, 102, 103, 104, 105, 397, 419, 804, 970] || female: studies [489]"
+RR1,RR1_GC_M34,age_euth,across_or_within_study,2,153: studies [804] raw ['153'] || 16: studies [804] raw ['16']
+RR1,RR1_GC_M35,age_euth,across_or_within_study,2,153: studies [804] raw ['153'] || 16: studies [804] raw ['16']
+RR1,RR1_GC_M35,sex,formatting_only,1,"Female: studies [48, 98, 99, 100, 101, 102, 103, 104, 105, 397, 419, 804, 969, 970] || female: studies [489]"
+RR1,RR1_GC_M36,age_euth,across_or_within_study,2,153: studies [804] raw ['153'] || 16: studies [804] raw ['16']
+RR1,RR1_GC_M36,sex,formatting_only,1,"Female: studies [48, 98, 99, 100, 101, 102, 103, 104, 105, 168, 397, 419, 738, 804, 969, 970] || female: studies [489]"
+RR1,RR1_GC_M37,age_euth,across_or_within_study,2,153: studies [804] raw ['153'] || 16: studies [804] raw ['16']
+RR1,RR1_GC_M37,sex,formatting_only,1,"Female: studies [48, 98, 99, 100, 101, 102, 103, 104, 105, 168, 397, 419, 738, 804, 969, 970] || female: studies [489]"
+RR1,RR1_GC_M38,age_euth,across_or_within_study,2,153: studies [804] raw ['153'] || 16: studies [804] raw ['16']
+RR1,RR1_GC_M38,sex,formatting_only,1,"Female: studies [48, 98, 99, 100, 101, 102, 103, 104, 105, 168, 419, 738, 804, 969, 970] || female: studies [489]"
+RR1,RR1_GC_M39,age_euth,across_or_within_study,2,153: studies [804] raw ['153'] || 16: studies [804] raw ['16']
+RR1,RR1_GC_M39,sex,formatting_only,1,"Female: studies [48, 98, 99, 168, 397, 419, 738, 804, 969, 970] || female: studies [489, 751]"
+RR1,RR1_GC_M40,age_euth,across_or_within_study,2,153: studies [804] raw ['153'] || 16: studies [804] raw ['16']
+RR1,RR1_GC_M40,sex,formatting_only,1,"Female: studies [48, 98, 99, 168, 419, 738, 804, 970] || female: studies [489, 751]"
+RR1,RR1_VIV_M11,age_euth,across_or_within_study,2,152: studies [804] raw ['152'] || 16: studies [804] raw ['16']
+RR1,RR1_VIV_M11,sex,formatting_only,1,Female: studies [804] || female: studies [489]
+RR1,RR1_VIV_M12,age_euth,across_or_within_study,2,152: studies [804] raw ['152'] || 16: studies [804] raw ['16']
+RR1,RR1_VIV_M12,sex,formatting_only,1,Female: studies [804] || female: studies [489]
+RR1,RR1_VIV_M13,age_euth,across_or_within_study,2,152: studies [804] raw ['152'] || 16: studies [804] raw ['16']
+RR1,RR1_VIV_M13,sex,formatting_only,1,Female: studies [804] || female: studies [489]
+RR1,RR1_VIV_M14,age_euth,across_or_within_study,2,152: studies [804] raw ['152'] || 16: studies [804] raw ['16']
+RR1,RR1_VIV_M14,sex,formatting_only,1,Female: studies [804] || female: studies [489]
+RR1,RR1_VIV_M15,age_euth,across_or_within_study,2,152: studies [804] raw ['152'] || 16: studies [804] raw ['16']
+RR1,RR1_VIV_M15,sex,formatting_only,1,Female: studies [804] || female: studies [489]
+RR1,RR1_VIV_M16,age_euth,across_or_within_study,2,152: studies [804] raw ['152'] || 16: studies [804] raw ['16']
+RR1,RR1_VIV_M16,sex,formatting_only,1,"Female: studies [48, 168, 738, 804] || female: studies [489]"
+RR1,RR1_VIV_M17,age_euth,across_or_within_study,2,152: studies [804] raw ['152'] || 16: studies [804] raw ['16']
+RR1,RR1_VIV_M17,sex,formatting_only,1,"Female: studies [48, 168, 738, 804] || female: studies [489]"
+RR1,RR1_VIV_M18,age_euth,across_or_within_study,2,152: studies [804] raw ['152'] || 16: studies [804] raw ['16']
+RR1,RR1_VIV_M18,sex,formatting_only,1,"Female: studies [48, 168, 738, 804] || female: studies [489]"
+RR1,RR1_VIV_M19,age_euth,across_or_within_study,2,152: studies [804] raw ['152'] || 16: studies [804] raw ['16']
+RR1,RR1_VIV_M19,sex,formatting_only,1,"Female: studies [48, 168, 738, 804] || female: studies [489, 751]"
+RR1,RR1_VIV_M20,age_euth,across_or_within_study,2,152: studies [804] raw ['152'] || 16: studies [804] raw ['16']
+RR1,RR1_VIV_M20,sex,formatting_only,1,"Female: studies [48, 168, 738, 804] || female: studies [489, 751]"
+RR10,RR-10_BL-01,age_launch,formatting_only,1,"14 - 15: studies [462] || 14-15: studies [667, 899, 900]"
+RR10,RR-10_BL-03,age_launch,formatting_only,1,"14 - 15: studies [462] || 14-15: studies [667, 899, 900]"
+RR10,RR-10_BL-05,age_launch,formatting_only,1,"14 - 15: studies [462] || 14-15: studies [667, 899, 900]"
+RR10,RR-10_BL-07,age_launch,formatting_only,1,"14 - 15: studies [462] || 14-15: studies [667, 899, 900]"
+RR10,RR-10_BL-09,age_launch,formatting_only,1,"14 - 15: studies [462] || 14-15: studies [667, 899, 900]"
+RR10,RR-10_BL-11,age_launch,formatting_only,1,"14 - 15: studies [462] || 14-15: studies [899, 900]"
+RR10,RR-10_BL-13,age_launch,formatting_only,1,14 - 15: studies [462] || 14-15: studies [899]
+RR10,RR-10_BL-15,age_launch,formatting_only,1,14 - 15: studies [462] || 14-15: studies [899]
+RR10,RR-10_BL-17,age_launch,formatting_only,1,14 - 15: studies [462] || 14-15: studies [899]
+RR10,RR-10_BL-19,age_launch,formatting_only,1,14 - 15: studies [462] || 14-15: studies [899]
+RR10,RR-10_FL-01,age_euth,formatting_only,1,"18 - 19: studies [563, 564] || 18 -19: studies [612] || 18-19: studies [900]"
+RR10,RR-10_FL-01,age_launch,formatting_only,1,"14 - 15: studies [462, 563, 564, 612] || 14-15: studies [900]"
+RR10,RR-10_FL-01,euth_date,formatting_only,1,"02-Jan-2021: studies [563, 564, 612] || Jan-02-2021: studies [900]"
+RR10,RR-10_FL-03,age_euth,across_or_within_study,2,"15-16: studies [667] raw ['15-16'] || 18-19: studies [563, 564, 612, 899, 900] raw ['18 - 19', '18 -19', '18-19']"
+RR10,RR-10_FL-03,age_launch,formatting_only,1,"14 - 15: studies [462, 563, 564, 612] || 14-15: studies [667, 899, 900]"
+RR10,RR-10_FL-03,euth_date,formatting_only,1,"02-Jan-2021: studies [563, 564, 612, 667] || Jan-02-2021: studies [900]"
+RR10,RR-10_FL-04,age_euth,across_or_within_study,2,"15-16: studies [667] raw ['15-16'] || 18-19: studies [899, 900] raw ['18-19']"
+RR10,RR-10_FL-04,euth_date,formatting_only,1,02-Jan-2021: studies [667] || Jan-02-2021: studies [900]
+RR10,RR-10_FL-05,age_euth,formatting_only,1,"18 - 19: studies [563, 564] || 18 -19: studies [612] || 18-19: studies [900]"
+RR10,RR-10_FL-05,age_launch,formatting_only,1,"14 - 15: studies [462, 563, 564, 612] || 14-15: studies [900]"
+RR10,RR-10_FL-05,euth_date,formatting_only,1,"02-Jan-2021: studies [563, 564, 612] || Jan-02-2021: studies [900]"
+RR10,RR-10_FL-07,age_euth,across_or_within_study,2,"15-16: studies [667] raw ['15-16'] || 18-19: studies [563, 564, 612, 899, 900] raw ['18 - 19', '18 -19', '18-19']"
+RR10,RR-10_FL-07,age_launch,formatting_only,1,"14 - 15: studies [462, 563, 564, 612] || 14-15: studies [667, 899, 900]"
+RR10,RR-10_FL-07,euth_date,formatting_only,1,"02-Jan-2021: studies [563, 564, 612, 667] || Jan-02-2021: studies [900]"
+RR10,RR-10_FL-08,age_euth,across_or_within_study,2,"15-16: studies [667] raw ['15-16'] || 18-19: studies [899, 900] raw ['18-19']"
+RR10,RR-10_FL-08,euth_date,formatting_only,1,02-Jan-2021: studies [667] || Jan-02-2021: studies [900]
+RR10,RR-10_FL-09,age_euth,formatting_only,1,"18 - 19: studies [563, 564] || 18 -19: studies [612] || 18-19: studies [900]"
+RR10,RR-10_FL-09,age_launch,formatting_only,1,"14 - 15: studies [462, 563, 564, 612] || 14-15: studies [900]"
+RR10,RR-10_FL-09,euth_date,formatting_only,1,"02-Jan-2021: studies [563, 564, 612] || Jan-02-2021: studies [900]"
+RR10,RR-10_FL-11,age_euth,across_or_within_study,2,15-16: studies [667] raw ['15-16'] || 18-19: studies [899] raw ['18-19']
+RR10,RR-10_FL-12,age_euth,across_or_within_study,2,15-16: studies [667] raw ['15-16'] || 18-19: studies [899] raw ['18-19']
+RR10,RR-10_FL-12,age_launch,formatting_only,1,"14 - 15: studies [462] || 14-15: studies [667, 899]"
+RR10,RR-10_FL-15,age_euth,across_or_within_study,2,15-16: studies [667] raw ['15-16'] || 18-19: studies [899] raw ['18-19']
+RR10,RR-10_FL-16,age_euth,across_or_within_study,2,15-16: studies [667] raw ['15-16'] || 18-19: studies [899] raw ['18-19']
+RR10,RR-10_FL-16,age_launch,formatting_only,1,"14 - 15: studies [462] || 14-15: studies [667, 899]"
+RR10,RR-10_FL-19,age_euth,across_or_within_study,2,15-16: studies [667] raw ['15-16'] || 18-19: studies [899] raw ['18-19']
+RR10,RR-10_FL-20,age_launch,formatting_only,1,14 - 15: studies [462] || 14-15: studies [899]
+RR10,RR-10_GC-01,age_euth,across_or_within_study,2,"18-19: studies [563, 564, 612] raw ['18 - 19', '18 -19'] || 19-20: studies [900] raw ['19-20']"
+RR10,RR-10_GC-01,age_launch,formatting_only,1,"14 - 15: studies [462, 563, 564, 612] || 14-15: studies [900]"
+RR10,RR-10_GC-01,euth_date,formatting_only,1,"05-Jan-2021: studies [563, 564, 612] || Jan-05-2021: studies [900]"
+RR10,RR-10_GC-03,age_euth,across_or_within_study,3,"15-16: studies [667] raw ['15-16'] || 18-19: studies [563, 564, 612] raw ['18 - 19', '18 -19'] || 19-20: studies [899, 900] raw ['19-20']"
+RR10,RR-10_GC-03,age_launch,formatting_only,1,"14 - 15: studies [462, 563, 564, 612] || 14-15: studies [667, 899, 900]"
+RR10,RR-10_GC-03,euth_date,formatting_only,1,"05-Jan-2021: studies [563, 564, 612, 667, 899] || Jan-05-2021: studies [900]"
+RR10,RR-10_GC-04,age_euth,across_or_within_study,2,"15-16: studies [667] raw ['15-16'] || 19-20: studies [899, 900] raw ['19-20']"
+RR10,RR-10_GC-04,euth_date,formatting_only,1,"05-Jan-2021: studies [667, 899] || Jan-05-2021: studies [900]"
+RR10,RR-10_GC-05,age_euth,across_or_within_study,2,"18-19: studies [563, 564, 612] raw ['18 - 19', '18 -19'] || 19-20: studies [900] raw ['19-20']"
+RR10,RR-10_GC-05,age_launch,formatting_only,1,"14 - 15: studies [462, 563, 564, 612] || 14-15: studies [900]"
+RR10,RR-10_GC-05,euth_date,formatting_only,1,"05-Jan-2021: studies [563, 564, 612] || Jan-05-2021: studies [900]"
+RR10,RR-10_GC-07,age_euth,across_or_within_study,3,"15-16: studies [667] raw ['15-16'] || 18-19: studies [563, 564, 612] raw ['18 - 19', '18 -19'] || 19-20: studies [899, 900] raw ['19-20']"
+RR10,RR-10_GC-07,age_launch,formatting_only,1,"14 - 15: studies [462, 563, 564, 612] || 14-15: studies [667, 899, 900]"
+RR10,RR-10_GC-07,euth_date,formatting_only,1,"05-Jan-2021: studies [563, 564, 612, 667, 899] || Jan-05-2021: studies [900]"
+RR10,RR-10_GC-08,age_euth,across_or_within_study,2,"15-16: studies [667] raw ['15-16'] || 19-20: studies [899, 900] raw ['19-20']"
+RR10,RR-10_GC-08,euth_date,formatting_only,1,"05-Jan-2021: studies [667, 899] || Jan-05-2021: studies [900]"
+RR10,RR-10_GC-09,age_euth,across_or_within_study,2,"18-19: studies [563, 564, 612] raw ['18 - 19', '18 -19'] || 19-20: studies [900] raw ['19-20']"
+RR10,RR-10_GC-09,age_launch,formatting_only,1,"14 - 15: studies [462, 563, 564, 612] || 14-15: studies [900]"
+RR10,RR-10_GC-09,euth_date,formatting_only,1,"05-Jan-2021: studies [563, 564, 612] || Jan-05-2021: studies [900]"
+RR10,RR-10_GC-11,age_euth,across_or_within_study,2,15-16: studies [667] raw ['15-16'] || 19-20: studies [899] raw ['19-20']
+RR10,RR-10_GC-12,age_euth,across_or_within_study,2,15-16: studies [667] raw ['15-16'] || 19-20: studies [899] raw ['19-20']
+RR10,RR-10_GC-12,age_launch,formatting_only,1,"14 - 15: studies [462] || 14-15: studies [667, 899]"
+RR10,RR-10_GC-15,age_euth,across_or_within_study,2,15-16: studies [667] raw ['15-16'] || 19-20: studies [899] raw ['19-20']
+RR10,RR-10_GC-16,age_euth,across_or_within_study,2,15-16: studies [667] raw ['15-16'] || 19-20: studies [899] raw ['19-20']
+RR10,RR-10_GC-16,age_launch,formatting_only,1,"14 - 15: studies [462] || 14-15: studies [667, 899]"
+RR10,RR-10_GC-19,age_euth,across_or_within_study,2,15-16: studies [667] raw ['15-16'] || 19-20: studies [899] raw ['19-20']
+RR10,RR-10_GC-20,age_euth,across_or_within_study,2,15-16: studies [667] raw ['15-16'] || 19-20: studies [899] raw ['19-20']
+RR10,RR-10_GC-20,age_launch,formatting_only,1,"14 - 15: studies [462] || 14-15: studies [667, 899]"
+RR10,RR-10_VIV-01,age_euth,across_or_within_study,2,"15-16: studies [667] raw ['15-16'] || 19-20: studies [899, 900] raw ['19-20']"
+RR10,RR-10_VIV-01,age_launch,formatting_only,1,"14 - 15: studies [462] || 14-15: studies [667, 899, 900]"
+RR10,RR-10_VIV-01,euth_date,formatting_only,1,"05-Jan-2021: studies [667, 899] || Jan-05-2021: studies [900]"
+RR10,RR-10_VIV-02,age_euth,across_or_within_study,2,"15-16: studies [667] raw ['15-16'] || 19-20: studies [899, 900] raw ['19-20']"
+RR10,RR-10_VIV-02,age_launch,formatting_only,1,"14 - 15: studies [462] || 14-15: studies [667, 899, 900]"
+RR10,RR-10_VIV-02,euth_date,formatting_only,1,"05-Jan-2021: studies [667, 899] || Jan-05-2021: studies [900]"
+RR10,RR-10_VIV-03,age_euth,across_or_within_study,2,"15-16: studies [667] raw ['15-16'] || 19-20: studies [899, 900] raw ['19-20']"
+RR10,RR-10_VIV-03,age_launch,formatting_only,1,"14 - 15: studies [462] || 14-15: studies [667, 899, 900]"
+RR10,RR-10_VIV-03,euth_date,formatting_only,1,"05-Jan-2021: studies [667, 899] || Jan-05-2021: studies [900]"
+RR10,RR-10_VIV-04,age_euth,across_or_within_study,2,"15-16: studies [667] raw ['15-16'] || 19-20: studies [899, 900] raw ['19-20']"
+RR10,RR-10_VIV-04,age_launch,formatting_only,1,"14 - 15: studies [462] || 14-15: studies [667, 899, 900]"
+RR10,RR-10_VIV-04,euth_date,formatting_only,1,"05-Jan-2021: studies [667, 899] || Jan-05-2021: studies [900]"
+RR10,RR-10_VIV-05,age_euth,across_or_within_study,2,"15-16: studies [667] raw ['15-16'] || 19-20: studies [899, 900] raw ['19-20']"
+RR10,RR-10_VIV-05,age_launch,formatting_only,1,"14 - 15: studies [462] || 14-15: studies [667, 899, 900]"
+RR10,RR-10_VIV-05,euth_date,formatting_only,1,"05-Jan-2021: studies [667, 899] || Jan-05-2021: studies [900]"
+RR10,RR-10_VIV-06,age_launch,formatting_only,1,14 - 15: studies [462] || 14-15: studies [899]
+RR10,RR-10_VIV-07,age_launch,formatting_only,1,14 - 15: studies [462] || 14-15: studies [899]
+RR10,RR-10_VIV-08,age_launch,formatting_only,1,14 - 15: studies [462] || 14-15: studies [899]
+RR10,RR-10_VIV-09,age_launch,formatting_only,1,14 - 15: studies [462] || 14-15: studies [899]
+RR10,RR-10_VIV-10,age_launch,formatting_only,1,14 - 15: studies [462] || 14-15: studies [899]
+RR10,RR-10_VIV-11,age_launch,formatting_only,1,14 - 15: studies [462] || 14-15: studies [899]
+RR10,RR-10_VIV-12,age_launch,formatting_only,1,14 - 15: studies [462] || 14-15: studies [899]
+RR10,RR-10_VIV-13,age_euth,across_or_within_study,2,"15-16: studies [667] raw ['15-16'] || 19-20: studies [899, 900] raw ['19-20']"
+RR10,RR-10_VIV-13,euth_date,formatting_only,1,"06-Jan-2021: studies [667, 899] || Jan-06-2021: studies [900]"
+RR10,RR-10_VIV-14,age_euth,across_or_within_study,2,"15-16: studies [667] raw ['15-16'] || 19-20: studies [899, 900] raw ['19-20']"
+RR10,RR-10_VIV-14,euth_date,formatting_only,1,"06-Jan-2021: studies [667, 899] || Jan-06-2021: studies [900]"
+RR10,RR-10_VIV-15,age_euth,across_or_within_study,2,"15-16: studies [667] raw ['15-16'] || 19-20: studies [899, 900] raw ['19-20']"
+RR10,RR-10_VIV-15,euth_date,formatting_only,1,"06-Jan-2021: studies [667, 899] || Jan-06-2021: studies [900]"
+RR10,RR-10_VIV-16,age_euth,across_or_within_study,2,"15-16: studies [667] raw ['15-16'] || 19-20: studies [899, 900] raw ['19-20']"
+RR10,RR-10_VIV-16,euth_date,formatting_only,1,"06-Jan-2021: studies [667, 899] || Jan-06-2021: studies [900]"
+RR10,RR-10_VIV-17,age_euth,across_or_within_study,2,"15-16: studies [667] raw ['15-16'] || 19-20: studies [899, 900] raw ['19-20']"
+RR10,RR-10_VIV-17,euth_date,formatting_only,1,"06-Jan-2021: studies [667, 899] || Jan-06-2021: studies [900]"
+RR23,RR-23_F1,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_F1,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_F2,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_F2,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_F2,body_weight_euthanasia,across_or_within_study,2,"33.5: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['33.5'] || 35.9: studies [665] raw ['35.9']"
+RR23,RR-23_F2,tag,across_or_within_study,2,"4664: studies [665] raw ['4664'] || 4A2E: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['4A2E']"
+RR23,RR-23_F3,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_F3,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_F3,body_weight_euthanasia,across_or_within_study,2,"27.3: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['27.3'] || 33.5: studies [665] raw ['33.5']"
+RR23,RR-23_F3,tag,across_or_within_study,2,"4A2E: studies [665] raw ['4A2E'] || 5F2B: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['5F2B']"
+RR23,RR-23_F4,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_F4,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_F4,body_weight_euthanasia,across_or_within_study,2,"27.3: studies [665] raw ['27.3'] || 33.9: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['33.9']"
+RR23,RR-23_F4,tag,across_or_within_study,2,"274D: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['274D'] || 5F2B: studies [665] raw ['5F2B']"
+RR23,RR-23_F5,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_F5,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_F5,body_weight_euthanasia,across_or_within_study,2,"29.9: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['29.9'] || 33.9: studies [665] raw ['33.9']"
+RR23,RR-23_F5,tag,across_or_within_study,2,"274D: studies [665] raw ['274D'] || C08: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['0C08']"
+RR23,RR-23_F6,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_F6,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_F6,body_weight_euthanasia,across_or_within_study,2,"29.1: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['29.1'] || 29.9: studies [665] raw ['29.9']"
+RR23,RR-23_F6,tag,across_or_within_study,2,"7512: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['7512'] || C08: studies [665] raw ['0C08']"
+RR23,RR-23_F7,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_F7,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_F7,body_weight_euthanasia,across_or_within_study,2,"29.1: studies [665] raw ['29.1'] || 32.3: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['32.3']"
+RR23,RR-23_F7,tag,across_or_within_study,2,"5F76: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['5F76'] || 7512: studies [665] raw ['7512']"
+RR23,RR-23_F8,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_F8,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_F8,body_weight_euthanasia,across_or_within_study,2,"30.4: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['30.4'] || 32.3: studies [665] raw ['32.3']"
+RR23,RR-23_F8,tag,across_or_within_study,2,"2F72: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['2F72'] || 5F76: studies [665] raw ['5F76']"
+RR23,RR-23_F9,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_F9,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_F9,body_weight_euthanasia,across_or_within_study,2,"30.4: studies [665] raw ['30.4'] || 32.9: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['32.9']"
+RR23,RR-23_F9,tag,across_or_within_study,2,"2F72: studies [665] raw ['2F72'] || 4534: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['4534']"
+RR23,RR-23_GC1,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_GC1,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_GC1,body_weight_euthanasia,across_or_within_study,2,"32.7: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666, 770] raw ['32.7'] || 32.9: studies [665] raw ['32.9']"
+RR23,RR-23_GC1,euth_date,across_or_within_study,2,"2021-01-14: studies [576, 665] raw ['14-Jan-2021'] || 2021-01-17: studies [463, 464, 506, 512, 513, 515, 525, 665, 666, 770] raw ['17-Jan-2021']"
+RR23,RR-23_GC1,subject_id,across_or_within_study,2,"741: studies [665] raw ['741'] || 766: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666, 770] raw ['766']"
+RR23,RR-23_GC1,tag,across_or_within_study,2,"4534: studies [665] raw ['4534'] || 487E: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666, 770] raw ['487E']"
+RR23,RR-23_GC2,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_GC2,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_GC2,body_weight_euthanasia,across_or_within_study,2,"30.9: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['30.9'] || 32.7: studies [665] raw ['32.7']"
+RR23,RR-23_GC2,euth_date,across_or_within_study,2,"2021-01-14: studies [576] raw ['14-Jan-2021'] || 2021-01-17: studies [463, 464, 506, 512, 513, 515, 525, 665, 666, 770] raw ['17-Jan-2021']"
+RR23,RR-23_GC2,tag,across_or_within_study,2,"4024: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['4024'] || 487E: studies [665] raw ['487E']"
+RR23,RR-23_GC3,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_GC3,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_GC3,body_weight_euthanasia,across_or_within_study,2,"32.7: studies [665] raw ['32.7'] || 34.1: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['34.1']"
+RR23,RR-23_GC3,euth_date,across_or_within_study,2,"2021-01-14: studies [576] raw ['14-Jan-2021'] || 2021-01-17: studies [463, 464, 506, 512, 513, 515, 525, 665, 666, 770] raw ['17-Jan-2021']"
+RR23,RR-23_GC3,tag,across_or_within_study,2,"487E: studies [665] raw ['487E'] || 7F5B: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['7F5B']"
+RR23,RR-23_GC4,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_GC4,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_GC4,body_weight_euthanasia,across_or_within_study,2,"30.9: studies [665] raw ['30.9'] || 33.7: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['33.7']"
+RR23,RR-23_GC4,euth_date,across_or_within_study,2,"2021-01-14: studies [576] raw ['14-Jan-2021'] || 2021-01-17: studies [463, 464, 506, 512, 513, 515, 525, 665, 666, 770] raw ['17-Jan-2021']"
+RR23,RR-23_GC4,tag,across_or_within_study,2,"4024: studies [665] raw ['4024'] || 566F: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['566F']"
+RR23,RR-23_GC5,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_GC5,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_GC5,body_weight_euthanasia,across_or_within_study,2,"34.1: studies [665] raw ['34.1'] || 35.2: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['35.2']"
+RR23,RR-23_GC5,euth_date,across_or_within_study,2,"2021-01-14: studies [576] raw ['14-Jan-2021'] || 2021-01-17: studies [463, 464, 506, 512, 513, 515, 525, 665, 666, 770] raw ['17-Jan-2021']"
+RR23,RR-23_GC5,tag,across_or_within_study,2,"542A: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['542A'] || 7F5B: studies [665] raw ['7F5B']"
+RR23,RR-23_GC6,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_GC6,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_GC6,body_weight_euthanasia,across_or_within_study,2,"33.7: studies [665] raw ['33.7'] || 37.9: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['37.9']"
+RR23,RR-23_GC6,euth_date,across_or_within_study,2,"2021-01-14: studies [576] raw ['14-Jan-2021'] || 2021-01-17: studies [463, 464, 506, 512, 513, 515, 525, 665, 666, 770] raw ['17-Jan-2021']"
+RR23,RR-23_GC6,tag,across_or_within_study,2,"2077: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['2077'] || 566F: studies [665] raw ['566F']"
+RR23,RR-23_GC7,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_GC7,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_GC7,body_weight_euthanasia,across_or_within_study,2,"32.5: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['32.5'] || 35.2: studies [665] raw ['35.2']"
+RR23,RR-23_GC7,euth_date,across_or_within_study,2,"2021-01-14: studies [576] raw ['14-Jan-2021'] || 2021-01-17: studies [463, 464, 506, 512, 513, 515, 525, 665, 666, 770] raw ['17-Jan-2021']"
+RR23,RR-23_GC7,tag,across_or_within_study,2,"542A: studies [665] raw ['542A'] || 554D: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['554D']"
+RR23,RR-23_GC8,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_GC8,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_GC8,body_weight_euthanasia,across_or_within_study,2,"33.4: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['33.4'] || 37.9: studies [665] raw ['37.9']"
+RR23,RR-23_GC8,euth_date,across_or_within_study,2,"2021-01-14: studies [576] raw ['14-Jan-2021'] || 2021-01-17: studies [463, 464, 506, 512, 513, 515, 525, 665, 666, 770] raw ['17-Jan-2021']"
+RR23,RR-23_GC8,tag,across_or_within_study,2,"2077: studies [665] raw ['2077'] || 777: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['0777', '777']"
+RR23,RR-23_GC9,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_GC9,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_GC9,body_weight_euthanasia,across_or_within_study,2,"30.0: studies [463, 506, 512, 513, 515, 525, 576, 666, 770] raw ['30'] || 32.5: studies [665] raw ['32.5']"
+RR23,RR-23_GC9,euth_date,across_or_within_study,2,"2021-01-14: studies [576] raw ['14-Jan-2021'] || 2021-01-17: studies [463, 506, 512, 513, 515, 525, 665, 666, 770] raw ['17-Jan-2021']"
+RR23,RR-23_GC9,tag,across_or_within_study,2,"554D: studies [665] raw ['554D'] || 5F3A: studies [463, 506, 512, 513, 515, 525, 576, 666, 770] raw ['5F3A']"
+RR23,RR-23_V1,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_V1,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_V1,body_weight_euthanasia,across_or_within_study,3,"30.0: studies [665] raw ['30'] || 33.4: studies [665] raw ['33.4'] || 37.1: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['37.1']"
+RR23,RR-23_V1,dissection_date,across_or_within_study,2,"2021-01-17: studies [525] raw ['17-Jan-2021'] || 2021-01-20: studies [463, 464, 506, 512, 513, 515] raw ['20-Jan-2021']"
+RR23,RR-23_V1,euth_date,across_or_within_study,2,"2021-01-17: studies [525, 665] raw ['17-Jan-2021'] || 2021-01-20: studies [463, 464, 506, 512, 513, 515, 576, 666, 770] raw ['20-Jan-2021']"
+RR23,RR-23_V1,subject_id,across_or_within_study,2,"766: studies [665] raw ['766'] || 767: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['767']"
+RR23,RR-23_V1,tag,across_or_within_study,3,"162: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['0162', '162'] || 5F3A: studies [665] raw ['5F3A'] || 777: studies [665] raw ['0777']"
+RR23,RR-23_V2,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_V2,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_V2,body_weight_euthanasia,across_or_within_study,2,"37.1: studies [665] raw ['37.1'] || 41.8: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['41.8']"
+RR23,RR-23_V2,dissection_date,across_or_within_study,2,"2021-01-17: studies [525] raw ['17-Jan-2021'] || 2021-01-20: studies [463, 464, 506, 512, 513, 515] raw ['20-Jan-2021']"
+RR23,RR-23_V2,euth_date,across_or_within_study,2,"2021-01-17: studies [525] raw ['17-Jan-2021'] || 2021-01-20: studies [463, 464, 506, 512, 513, 515, 576, 665, 666, 770] raw ['20-Jan-2021']"
+RR23,RR-23_V2,tag,across_or_within_study,2,"162: studies [665] raw ['0162'] || 2D69: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['2D69']"
+RR23,RR-23_V3,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_V3,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_V3,body_weight_euthanasia,across_or_within_study,2,"35.7: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['35.7'] || 37.1: studies [665] raw ['37.1']"
+RR23,RR-23_V3,dissection_date,across_or_within_study,2,"2021-01-17: studies [525] raw ['17-Jan-2021'] || 2021-01-20: studies [463, 464, 506, 512, 513, 515] raw ['20-Jan-2021']"
+RR23,RR-23_V3,euth_date,across_or_within_study,2,"2021-01-17: studies [525] raw ['17-Jan-2021'] || 2021-01-20: studies [463, 464, 506, 512, 513, 515, 576, 665, 666, 770] raw ['20-Jan-2021']"
+RR23,RR-23_V3,tag,across_or_within_study,2,"162: studies [665] raw ['0162'] || 635B: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['635B']"
+RR23,RR-23_V4,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_V4,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 576, 665, 666]"
+RR23,RR-23_V4,body_weight_euthanasia,across_or_within_study,2,"37.1: studies [665] raw ['37.1'] || 41.6: studies [463, 464, 506, 512, 513, 515, 576, 666, 770] raw ['41.6']"
+RR23,RR-23_V4,tag,across_or_within_study,2,"162: studies [665] raw ['0162'] || 55E: studies [463, 464, 506, 512, 513, 515, 576, 666, 770] raw ['055E']"
+RR23,RR-23_V5,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_V5,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_V5,body_weight_euthanasia,across_or_within_study,2,"39.2: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['39.2'] || 41.8: studies [665] raw ['41.8']"
+RR23,RR-23_V5,dissection_date,across_or_within_study,2,"2021-01-17: studies [525] raw ['17-Jan-2021'] || 2021-01-20: studies [463, 464, 506, 512, 513, 515] raw ['20-Jan-2021']"
+RR23,RR-23_V5,euth_date,across_or_within_study,2,"2021-01-17: studies [525] raw ['17-Jan-2021'] || 2021-01-20: studies [463, 464, 506, 512, 513, 515, 576, 665, 666, 770] raw ['20-Jan-2021']"
+RR23,RR-23_V5,tag,across_or_within_study,2,"2741: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['2741'] || 2D69: studies [665] raw ['2D69']"
+RR23,RR-23_V6,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_V6,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_V6,body_weight_euthanasia,across_or_within_study,2,"35.7: studies [665] raw ['35.7'] || 37.1: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['37.1']"
+RR23,RR-23_V6,dissection_date,across_or_within_study,2,"2021-01-17: studies [525] raw ['17-Jan-2021'] || 2021-01-20: studies [463, 464, 506, 512, 513, 515] raw ['20-Jan-2021']"
+RR23,RR-23_V6,euth_date,across_or_within_study,2,"2021-01-17: studies [525] raw ['17-Jan-2021'] || 2021-01-20: studies [463, 464, 506, 512, 513, 515, 576, 665, 666, 770] raw ['20-Jan-2021']"
+RR23,RR-23_V6,tag,across_or_within_study,2,"210E: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['210E'] || 635B: studies [665] raw ['635B']"
+RR23,RR-23_V7,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_V7,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_V7,body_weight_euthanasia,across_or_within_study,2,"34.8: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['34.8'] || 41.6: studies [665] raw ['41.6']"
+RR23,RR-23_V7,dissection_date,across_or_within_study,2,"2021-01-17: studies [525] raw ['17-Jan-2021'] || 2021-01-20: studies [463, 464, 506, 512, 513, 515] raw ['20-Jan-2021']"
+RR23,RR-23_V7,euth_date,across_or_within_study,2,"2021-01-17: studies [525] raw ['17-Jan-2021'] || 2021-01-20: studies [463, 464, 506, 512, 513, 515, 576, 665, 666, 770] raw ['20-Jan-2021']"
+RR23,RR-23_V7,tag,across_or_within_study,2,"3205: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['3205'] || 55E: studies [665] raw ['055E']"
+RR23,RR-23_V8,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_V8,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_V8,body_weight_euthanasia,across_or_within_study,2,"39.2: studies [665] raw ['39.2'] || 43.0: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['43']"
+RR23,RR-23_V8,dissection_date,across_or_within_study,2,"2021-01-17: studies [525] raw ['17-Jan-2021'] || 2021-01-20: studies [463, 464, 506, 512, 513, 515] raw ['20-Jan-2021']"
+RR23,RR-23_V8,euth_date,across_or_within_study,2,"2021-01-17: studies [525] raw ['17-Jan-2021'] || 2021-01-20: studies [463, 464, 506, 512, 513, 515, 576, 665, 666, 770] raw ['20-Jan-2021']"
+RR23,RR-23_V8,tag,across_or_within_study,2,"2741: studies [665] raw ['2741'] || 4C29: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['4C29']"
+RR23,RR-23_V9,age_euth,formatting_only,1,"22 - 23: studies [770] || 22-23: studies [576, 665, 666]"
+RR23,RR-23_V9,age_launch,formatting_only,1,"16 - 17: studies [770] || 16-17: studies [463, 464, 506, 512, 513, 515, 525, 576, 665, 666]"
+RR23,RR-23_V9,body_weight_euthanasia,across_or_within_study,2,"33.8: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['33.8'] || 37.1: studies [665] raw ['37.1']"
+RR23,RR-23_V9,dissection_date,across_or_within_study,2,"2021-01-17: studies [525] raw ['17-Jan-2021'] || 2021-01-20: studies [463, 464, 506, 512, 513, 515] raw ['20-Jan-2021']"
+RR23,RR-23_V9,euth_date,across_or_within_study,2,"2021-01-17: studies [525] raw ['17-Jan-2021'] || 2021-01-20: studies [463, 464, 506, 512, 513, 515, 576, 665, 666, 770] raw ['20-Jan-2021']"
+RR23,RR-23_V9,tag,across_or_within_study,2,"210E: studies [665] raw ['210E'] || 6438: studies [463, 464, 506, 512, 513, 515, 525, 576, 666, 770] raw ['6438']"
+RR3,RR3_BSL_B2,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [168] raw ['Jackson Laboratory'] || taconicbiosciences: studies [137, 161, 162, 163] raw ['Taconic Biosciences']"
+RR3,RR3_BSL_B4,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [168] raw ['Jackson Laboratory'] || taconicbiosciences: studies [137, 161, 162, 163] raw ['Taconic Biosciences']"
+RR3,RR3_BSL_B6,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [168] raw ['Jackson Laboratory'] || taconicbiosciences: studies [137, 161, 162, 163] raw ['Taconic Biosciences']"
+RR3,RR3_BSL_B7,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [168] raw ['Jackson Laboratory'] || taconicbiosciences: studies [137, 161, 162, 194] raw ['Taconic Biosciences']"
+RR3,RR3_FLT_F1,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [168] raw ['Jackson Laboratory'] || taconicbiosciences: studies [137, 161, 162, 270, 352] raw ['Taconic Biosciences']"
+RR3,RR3_FLT_F1,subject_id,across_or_within_study,2,"549: studies [137, 161, 270, 352] raw ['549'] || 550: studies [162] raw ['550']"
+RR3,RR3_FLT_F2,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [168] raw ['Jackson Laboratory'] || taconicbiosciences: studies [137, 161, 162, 163, 270, 352] raw ['Taconic Biosciences']"
+RR3,RR3_FLT_F2,subject_id,across_or_within_study,2,"549: studies [137, 161, 163, 270, 352] raw ['549'] || 550: studies [162] raw ['550']"
+RR3,RR3_FLT_F3,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [168] raw ['Jackson Laboratory'] || taconicbiosciences: studies [137, 161, 162, 163] raw ['Taconic Biosciences']"
+RR3,RR3_FLT_F3,subject_id,across_or_within_study,2,"549: studies [137, 161, 163] raw ['549'] || 550: studies [162] raw ['550']"
+RR3,RR3_FLT_F4,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [168] raw ['Jackson Laboratory'] || taconicbiosciences: studies [137, 161, 162, 163] raw ['Taconic Biosciences']"
+RR3,RR3_FLT_F4,subject_id,across_or_within_study,2,"549: studies [137, 161, 163] raw ['549'] || 550: studies [162] raw ['550']"
+RR3,RR3_FLT_F5,subject_id,across_or_within_study,2,"549: studies [137, 161, 163] raw ['549'] || 550: studies [162] raw ['550']"
+RR3,RR3_FLT_F6,subject_id,across_or_within_study,2,"549: studies [137, 161, 163] raw ['549'] || 550: studies [162] raw ['550']"
+RR3,RR3_FLT_F9,dissection_date,across_or_within_study,2,"2016-09-13: studies [270] raw ['13-Sep-2016'] || 2016-09-16: studies [161, 270] raw ['16-Sep-2016']"
+RR3,RR3_GC_G1,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [168] raw ['Jackson Laboratory'] || taconicbiosciences: studies [137, 161, 162, 163] raw ['Taconic Biosciences']"
+RR3,RR3_GC_G2,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [168] raw ['Jackson Laboratory'] || taconicbiosciences: studies [137, 161, 162, 163] raw ['Taconic Biosciences']"
+RR3,RR3_GC_G2,subject_id,across_or_within_study,2,"549: studies [162] raw ['549'] || 550: studies [137, 161, 163] raw ['550']"
+RR3,RR3_GC_G3,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [168] raw ['Jackson Laboratory'] || taconicbiosciences: studies [137, 161, 162, 163] raw ['Taconic Biosciences']"
+RR3,RR3_GC_G3,subject_id,across_or_within_study,2,"549: studies [162] raw ['549'] || 550: studies [137, 161, 163] raw ['550']"
+RR3,RR3_GC_G4,subject_id,across_or_within_study,2,"549: studies [162] raw ['549'] || 550: studies [161, 163] raw ['550']"
+RR3,RR3_GC_G5,animal_source,across_or_within_study,2,"jacksonlaboratory: studies [168] raw ['Jackson Laboratory'] || taconicbiosciences: studies [137, 161, 162, 163] raw ['Taconic Biosciences']"
+RR3,RR3_GC_G5,subject_id,across_or_within_study,2,"549: studies [162] raw ['549'] || 550: studies [137, 161, 163] raw ['550']"
+RR3,RR3_GC_G6,subject_id,across_or_within_study,2,"549: studies [162] raw ['549'] || 550: studies [137, 161, 163] raw ['550']"
+RR3,RR3_GC_G7,carcass_weight,across_or_within_study,2,"20.1: studies [270, 352] raw ['20.1'] || 22.1: studies [137, 161, 162] raw ['22.1']"
+RR3,RR3_GC_G7,dissection_date,across_or_within_study,2,"2016-09-13: studies [270] raw ['13-Sep-2016'] || 2016-09-15: studies [137, 161, 162, 270] raw ['15-Sep-2016']"
+RR3,RR3_GC_G7,subject_id,across_or_within_study,2,"549: studies [162] raw ['549'] || 550: studies [137, 161, 270, 352] raw ['550']"
+RR3,RR3_GC_G8,carcass_weight,across_or_within_study,2,"18.8: studies [270, 352] raw ['18.8'] || 20.0: studies [161] raw ['20']"
+RR3,RR3_GC_G8,dissection_date,across_or_within_study,2,"2016-09-13: studies [270] raw ['13-Sep-2016'] || 2016-09-15: studies [161, 270] raw ['15-Sep-2016']"
+RR3,RR3_GC_G9,carcass_weight,across_or_within_study,2,"19.5: studies [270, 352] raw ['19.5'] || 23.2: studies [161] raw ['23.2']"
+RR3,RR3_GC_G9,dissection_date,across_or_within_study,2,2016-09-15: studies [270] raw ['15-Sep-2016'] || 2016-09-16: studies [161] raw ['16-Sep-2016']
+RR9,CC1,group,across_or_within_study,2,cohort control #2: studies [242] raw ['Cohort Control #2'] || cohort control 2: studies [583] raw ['Cohort Control 2']
+RR9,CC1,sex,formatting_only,1,Male: studies [242] || male: studies [583]
+RR9,CC15,animal_source,across_or_within_study,2,jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [583] raw ['Jackson Laboratory']
+RR9,CC15,sex,formatting_only,1,Male: studies [557] || male: studies [583]
+RR9,CC16,animal_source,across_or_within_study,2,jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [583] raw ['Jackson Laboratory']
+RR9,CC16,sex,formatting_only,1,Male: studies [557] || male: studies [583]
+RR9,CC17,animal_source,across_or_within_study,2,jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [583] raw ['Jackson Laboratory']
+RR9,CC17,sex,formatting_only,1,Male: studies [557] || male: studies [583]
+RR9,CC18,animal_source,across_or_within_study,2,jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [583] raw ['Jackson Laboratory']
+RR9,CC18,sex,formatting_only,1,Male: studies [557] || male: studies [583]
+RR9,CC2,group,across_or_within_study,2,cohort control #2: studies [242] raw ['Cohort Control #2'] || cohort control 2: studies [583] raw ['Cohort Control 2']
+RR9,CC2,sex,formatting_only,1,Male: studies [242] || male: studies [583]
+RR9,CC20,animal_source,across_or_within_study,2,jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [583] raw ['Jackson Laboratory']
+RR9,CC20,sex,formatting_only,1,Male: studies [557] || male: studies [583]
+RR9,CC3,group,across_or_within_study,2,cohort control #2: studies [242] raw ['Cohort Control #2'] || cohort control 2: studies [583] raw ['Cohort Control 2']
+RR9,CC3,sex,formatting_only,1,Male: studies [242] || male: studies [583]
+RR9,CC4,group,across_or_within_study,2,cohort control #2: studies [242] raw ['Cohort Control #2'] || cohort control 2: studies [583] raw ['Cohort Control 2']
+RR9,CC4,sex,formatting_only,1,Male: studies [242] || male: studies [583]
+RR9,F1,carcass_weight,across_or_within_study,2,"23.6: studies [420, 421] raw ['23.6'] || 23.9: studies [242] raw ['23.9']"
+RR9,F1,sex,formatting_only,1,"Male: studies [242, 343, 420, 421] || male: studies [478, 583]"
+RR9,F10,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [343, 420, 421, 478, 536, 583] raw ['Jackson Laboratory']"
+RR9,F10,euth_date,across_or_within_study,2,"2017-09-18: studies [420, 421] raw ['18-Sep-2017'] || 2017-09-22: studies [557] raw ['22-Sep-2017']"
+RR9,F10,sex,formatting_only,1,"Male: studies [343, 420, 421, 536, 557] || male: studies [478, 583]"
+RR9,F12,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [478, 536, 583] raw ['Jackson Laboratory']"
+RR9,F12,sex,formatting_only,1,"Male: studies [536, 557] || male: studies [478, 583]"
+RR9,F13,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [478, 536, 583] raw ['Jackson Laboratory']"
+RR9,F13,sex,formatting_only,1,"Male: studies [536, 557] || male: studies [478, 583]"
+RR9,F14,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [536, 583] raw ['Jackson Laboratory']"
+RR9,F14,sex,formatting_only,1,"Male: studies [536, 557] || male: studies [583]"
+RR9,F15,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [478, 568, 583] raw ['Jackson Laboratory']"
+RR9,F15,euth_date,across_or_within_study,2,2017-09-18: studies [568] raw ['18/09/2017'] || 2017-09-22: studies [557] raw ['22-Sep-2017']
+RR9,F15,sex,formatting_only,1,"Male: studies [557, 568] || male: studies [478, 583]"
+RR9,F16,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [478, 568, 583] raw ['Jackson Laboratory']"
+RR9,F16,euth_date,across_or_within_study,2,2017-09-18: studies [568] raw ['18/09/2017'] || 2017-09-22: studies [557] raw ['22-Sep-2017']
+RR9,F16,sex,formatting_only,1,"Male: studies [557, 568] || male: studies [478, 583]"
+RR9,F17,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [568, 583] raw ['Jackson Laboratory']"
+RR9,F17,euth_date,across_or_within_study,2,2017-09-18: studies [568] raw ['18/09/2017'] || 2017-09-22: studies [557] raw ['22-Sep-2017']
+RR9,F17,sex,formatting_only,1,"Male: studies [557, 568] || male: studies [583]"
+RR9,F18,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [478, 568, 583] raw ['Jackson Laboratory']"
+RR9,F18,euth_date,across_or_within_study,2,2017-09-18: studies [568] raw ['18/09/2017'] || 2017-09-22: studies [557] raw ['22-Sep-2017']
+RR9,F18,sex,formatting_only,1,"Male: studies [557, 568] || male: studies [478, 583]"
+RR9,F19,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [478, 568, 583] raw ['Jackson Laboratory']"
+RR9,F19,euth_date,across_or_within_study,2,2017-09-18: studies [568] raw ['18/09/2017'] || 2017-09-22: studies [557] raw ['22-Sep-2017']
+RR9,F19,sex,formatting_only,1,"Male: studies [557, 568] || male: studies [478, 583]"
+RR9,F2,sex,formatting_only,1,"Male: studies [242, 343, 420, 421] || male: studies [478, 583]"
+RR9,F20,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [478, 568, 583] raw ['Jackson Laboratory']"
+RR9,F20,euth_date,across_or_within_study,2,2017-09-18: studies [568] raw ['18/09/2017'] || 2017-09-22: studies [557] raw ['22-Sep-2017']
+RR9,F20,sex,formatting_only,1,"Male: studies [557, 568] || male: studies [478, 583]"
+RR9,F20,tag,formatting_only,1,0455: studies [583] || 455: studies [478]
+RR9,F3,sex,formatting_only,1,"Male: studies [242, 343, 420, 421] || male: studies [478, 583]"
+RR9,F4,sex,formatting_only,1,"Male: studies [242, 343, 420, 421] || male: studies [478, 583]"
+RR9,F4,tag,across_or_within_study,2,"2C38: studies [242, 478, 583] raw ['2C38'] || 2C39: studies [478] raw ['2C39']"
+RR9,F5,sex,formatting_only,1,"Male: studies [242, 343, 420, 421] || male: studies [478, 583]"
+RR9,F6,sex,formatting_only,1,"Male: studies [343, 420, 421] || male: studies [478, 583]"
+RR9,F7,sex,formatting_only,1,"Male: studies [343, 420, 421] || male: studies [478, 583]"
+RR9,F8,sex,formatting_only,1,"Male: studies [343, 420, 421, 536] || male: studies [478, 583]"
+RR9,F9,sex,formatting_only,1,"Male: studies [343, 420, 421, 536] || male: studies [583]"
+RR9,FViv1,group,across_or_within_study,2,cohort control #1: studies [242] raw ['Cohort Control #1'] || cohort control 1: studies [583] raw ['Cohort Control 1']
+RR9,FViv1,sex,formatting_only,1,Male: studies [242] || male: studies [583]
+RR9,FViv10,animal_source,across_or_within_study,2,jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [583] raw ['Jackson Laboratory']
+RR9,FViv10,sex,formatting_only,1,Male: studies [557] || male: studies [583]
+RR9,FViv12,animal_source,across_or_within_study,2,jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [583] raw ['Jackson Laboratory']
+RR9,FViv12,sex,formatting_only,1,Male: studies [557] || male: studies [583]
+RR9,FViv13,animal_source,across_or_within_study,2,jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [583] raw ['Jackson Laboratory']
+RR9,FViv13,sex,formatting_only,1,Male: studies [557] || male: studies [583]
+RR9,FViv14,animal_source,across_or_within_study,2,jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [583] raw ['Jackson Laboratory']
+RR9,FViv14,sex,formatting_only,1,Male: studies [557] || male: studies [583]
+RR9,FViv15,animal_source,across_or_within_study,2,jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [583] raw ['Jackson Laboratory']
+RR9,FViv15,sex,formatting_only,1,Male: studies [557] || male: studies [583]
+RR9,FViv16,animal_source,across_or_within_study,2,jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [583] raw ['Jackson Laboratory']
+RR9,FViv16,sex,formatting_only,1,Male: studies [557] || male: studies [583]
+RR9,FViv17,animal_source,across_or_within_study,2,jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [583] raw ['Jackson Laboratory']
+RR9,FViv17,sex,formatting_only,1,Male: studies [557] || male: studies [583]
+RR9,FViv18,animal_source,across_or_within_study,2,jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [583] raw ['Jackson Laboratory']
+RR9,FViv18,sex,formatting_only,1,Male: studies [557] || male: studies [583]
+RR9,FViv19,animal_source,across_or_within_study,2,jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [583] raw ['Jackson Laboratory']
+RR9,FViv19,sex,formatting_only,1,Male: studies [557] || male: studies [583]
+RR9,FViv2,group,across_or_within_study,2,cohort control #1: studies [242] raw ['Cohort Control #1'] || cohort control 1: studies [583] raw ['Cohort Control 1']
+RR9,FViv2,sex,formatting_only,1,Male: studies [242] || male: studies [583]
+RR9,FViv20,animal_source,across_or_within_study,2,jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [583] raw ['Jackson Laboratory']
+RR9,FViv20,sex,formatting_only,1,Male: studies [557] || male: studies [583]
+RR9,FViv3,group,across_or_within_study,2,cohort control #1: studies [242] raw ['Cohort Control #1'] || cohort control 1: studies [583] raw ['Cohort Control 1']
+RR9,FViv3,sex,formatting_only,1,Male: studies [242] || male: studies [583]
+RR9,FViv4,group,across_or_within_study,2,cohort control #1: studies [242] raw ['Cohort Control #1'] || cohort control 1: studies [583] raw ['Cohort Control 1']
+RR9,FViv4,sex,formatting_only,1,Male: studies [242] || male: studies [583]
+RR9,FViv5,group,across_or_within_study,2,cohort control #1: studies [242] raw ['Cohort Control #1'] || cohort control 1: studies [583] raw ['Cohort Control 1']
+RR9,FViv5,sex,formatting_only,1,Male: studies [242] || male: studies [583]
+RR9,GC1,carcass_weight,formatting_only,1,"33.58: studies [420, 421] || 33.6: studies [242]"
+RR9,GC1,sex,formatting_only,1,"Male: studies [242, 343, 420, 421] || male: studies [478, 583]"
+RR9,GC10,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [343, 420, 421, 478, 536, 583] raw ['Jackson Laboratory']"
+RR9,GC10,sex,formatting_only,1,"Male: studies [343, 420, 421, 536, 557] || male: studies [478, 583]"
+RR9,GC11,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [478, 583] raw ['Jackson Laboratory']"
+RR9,GC11,sex,formatting_only,1,"Male: studies [557] || male: studies [478, 583]"
+RR9,GC12,sex,formatting_only,1,"Male: studies [536] || male: studies [478, 583]"
+RR9,GC13,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [478, 536, 583] raw ['Jackson Laboratory']"
+RR9,GC13,sex,formatting_only,1,"Male: studies [536, 557] || male: studies [478, 583]"
+RR9,GC14,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [478, 536, 583] raw ['Jackson Laboratory']"
+RR9,GC14,sex,formatting_only,1,"Male: studies [536, 557] || male: studies [478, 583]"
+RR9,GC15,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [478, 568, 583] raw ['Jackson Laboratory']"
+RR9,GC15,euth_date,formatting_only,1,18-Jun-2018: studies [557] || 18/06/2018: studies [568]
+RR9,GC15,sex,formatting_only,1,"Male: studies [557, 568] || male: studies [478, 583]"
+RR9,GC16,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [478, 568, 583] raw ['Jackson Laboratory']"
+RR9,GC16,euth_date,formatting_only,1,18-Jun-2018: studies [557] || 18/06/2018: studies [568]
+RR9,GC16,sex,formatting_only,1,"Male: studies [557, 568] || male: studies [478, 583]"
+RR9,GC17,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [568, 583] raw ['Jackson Laboratory']"
+RR9,GC17,euth_date,formatting_only,1,18-Jun-2018: studies [557] || 18/06/2018: studies [568]
+RR9,GC17,sex,formatting_only,1,"Male: studies [557, 568] || male: studies [583]"
+RR9,GC18,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [478, 568, 583] raw ['Jackson Laboratory']"
+RR9,GC18,euth_date,formatting_only,1,18-Jun-2018: studies [557] || 18/06/2018: studies [568]
+RR9,GC18,sex,formatting_only,1,"Male: studies [557, 568] || male: studies [478, 583]"
+RR9,GC19,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [478, 568, 583] raw ['Jackson Laboratory']"
+RR9,GC19,euth_date,formatting_only,1,18-Jun-2018: studies [557] || 18/06/2018: studies [568]
+RR9,GC19,sex,formatting_only,1,"Male: studies [557, 568] || male: studies [478, 583]"
+RR9,GC2,group,across_or_within_study,2,"FLT: studies [343] raw ['Space Flight'] || GC: studies [343, 420, 421, 478, 583] raw ['Ground Control']"
+RR9,GC2,sex,formatting_only,1,"Male: studies [343, 420, 421] || male: studies [478, 583]"
+RR9,GC20,animal_source,across_or_within_study,2,"jacksonlaboratories: studies [557] raw ['Jackson Laboratories'] || jacksonlaboratory: studies [478, 568, 583] raw ['Jackson Laboratory']"
+RR9,GC20,euth_date,formatting_only,1,18-Jun-2018: studies [557] || 18/06/2018: studies [568]
+RR9,GC20,sex,formatting_only,1,"Male: studies [557, 568] || male: studies [478, 583]"
+RR9,GC3,carcass_weight,formatting_only,1,"30.77: studies [420, 421] || 30.8: studies [242]"
+RR9,GC3,sex,formatting_only,1,"Male: studies [242, 343, 420, 421] || male: studies [478, 583]"
+RR9,GC4,carcass_weight,formatting_only,1,"30.17: studies [420, 421] || 30.2: studies [242]"
+RR9,GC4,sex,formatting_only,1,"Male: studies [242, 343, 420, 421] || male: studies [478, 583]"
+RR9,GC5,carcass_weight,formatting_only,1,"31.79: studies [420, 421] || 31.8: studies [242]"
+RR9,GC5,sex,formatting_only,1,"Male: studies [242, 343, 420, 421] || male: studies [478, 583]"
+RR9,GC6,sex,formatting_only,1,"Male: studies [343, 420, 421] || male: studies [478, 583]"
+RR9,GC7,sex,formatting_only,1,"Male: studies [343, 420, 421] || male: studies [583]"
+RR9,GC8,sex,formatting_only,1,"Male: studies [343, 420, 421, 536] || male: studies [478, 583]"
+RR9,GC9,sex,formatting_only,1,"Male: studies [343, 420, 421, 536] || male: studies [478, 583]"
+RR9,Viv3,sex,formatting_only,1,"Male: studies [242] || male: studies [478, 583]"
+RRRM2,RRRM-2_BL_ISS_01,euth_date,formatting_only,1,23-Jul-2019: studies [771] || 23/07/2019: studies [580]
+RRRM2,RRRM-2_BL_ISS_03,euth_date,formatting_only,1,23-Jul-2019: studies [771] || 23/07/2019: studies [580]
+RRRM2,RRRM-2_BL_ISS_05,euth_date,formatting_only,1,23-Jul-2019: studies [771] || 23/07/2019: studies [580]
+RRRM2,RRRM-2_BL_ISS_07,euth_date,formatting_only,1,23-Jul-2019: studies [771] || 23/07/2019: studies [580]
+RRRM2,RRRM-2_BL_ISS_09,euth_date,formatting_only,1,23-Jul-2019: studies [771] || 23/07/2019: studies [580]
+RRRM2,RRRM-2_BL_ISS_11,euth_date,formatting_only,1,23-Jul-2019: studies [771] || 23/07/2019: studies [580]
+RRRM2,RRRM-2_BL_ISS_13,euth_date,formatting_only,1,23-Jul-2019: studies [771] || 23/07/2019: studies [580]
+RRRM2,RRRM-2_BL_ISS_15,euth_date,formatting_only,1,23-Jul-2019: studies [771] || 23/07/2019: studies [580]
+RRRM2,RRRM-2_BL_ISS_17,euth_date,formatting_only,1,23-Jul-2019: studies [771] || 23/07/2019: studies [580]
+RRRM2,RRRM-2_BL_ISS_19,euth_date,formatting_only,1,23-Jul-2019: studies [771] || 23/07/2019: studies [580]
+RRRM2,RRRM-2_BL_LAR_01,euth_date,formatting_only,1,22-Jul-2019: studies [771] || 22/07/2019: studies [580]
+RRRM2,RRRM-2_BL_LAR_03,euth_date,formatting_only,1,22-Jul-2019: studies [771] || 22/07/2019: studies [580]
+RRRM2,RRRM-2_BL_LAR_05,euth_date,formatting_only,1,22-Jul-2019: studies [771] || 22/07/2019: studies [580]
+RRRM2,RRRM-2_BL_LAR_07,euth_date,formatting_only,1,22-Jul-2019: studies [771] || 22/07/2019: studies [580]
+RRRM2,RRRM-2_BL_LAR_09,euth_date,formatting_only,1,22-Jul-2019: studies [771] || 22/07/2019: studies [580]
+RRRM2,RRRM-2_BL_LAR_11,euth_date,formatting_only,1,22-Jul-2019: studies [771] || 22/07/2019: studies [580]
+RRRM2,RRRM-2_BL_LAR_13,euth_date,formatting_only,1,22-Jul-2019: studies [771] || 22/07/2019: studies [580]
+RRRM2,RRRM-2_BL_LAR_15,euth_date,formatting_only,1,22-Jul-2019: studies [771] || 22/07/2019: studies [580]
+RRRM2,RRRM-2_BL_LAR_17,euth_date,formatting_only,1,22-Jul-2019: studies [771] || 22/07/2019: studies [580]
+RRRM2,RRRM-2_BL_LAR_19,euth_date,formatting_only,1,22-Jul-2019: studies [771] || 22/07/2019: studies [580]
+RRRM2,RRRM-2_FL_ISS_01,euth_date,formatting_only,1,16-Sep-2019: studies [771] || 16/09/2019: studies [580]
+RRRM2,RRRM-2_FL_ISS_03,euth_date,formatting_only,1,"16-Sep-2019: studies [561, 562, 771] || 16/09/2019: studies [580]"
+RRRM2,RRRM-2_FL_ISS_05,euth_date,formatting_only,1,"16-Sep-2019: studies [613, 771] || 16/09/2019: studies [580]"
+RRRM2,RRRM-2_FL_ISS_07,euth_date,formatting_only,1,"17-Sep-2019: studies [613, 771] || 17/09/2019: studies [580]"
+RRRM2,RRRM-2_FL_ISS_09,euth_date,formatting_only,1,"17-Sep-2019: studies [561, 562, 771] || 17/09/2019: studies [580]"
+RRRM2,RRRM-2_FL_ISS_11,euth_date,formatting_only,1,"18-Sep-2019: studies [561, 562, 771] || 18/09/2019: studies [580]"
+RRRM2,RRRM-2_FL_ISS_13,euth_date,formatting_only,1,"18-Sep-2019: studies [561, 562, 771] || 18/09/2019: studies [580]"
+RRRM2,RRRM-2_FL_ISS_15,euth_date,formatting_only,1,"18-Sep-2019: studies [561, 562, 771] || 18/09/2019: studies [580]"
+RRRM2,RRRM-2_FL_ISS_17,euth_date,formatting_only,1,"19-Sep-2019: studies [613, 771] || 19/09/2019: studies [580]"
+RRRM2,RRRM-2_FL_ISS_19,euth_date,formatting_only,1,"19-Sep-2019: studies [613, 771] || 19/09/2019: studies [580]"
+RRRM2,RRRM-2_FL_LAR_01,age_factor,across_or_within_study,2,"12: studies [771] raw ['12'] || 29: studies [402, 403, 580] raw ['29']"
+RRRM2,RRRM-2_FL_LAR_01,euth_date,formatting_only,1,"19-Sep-2019: studies [402, 403, 771] || 19/09/2019: studies [580]"
+RRRM2,RRRM-2_FL_LAR_03,euth_date,formatting_only,1,"19-Sep-2019: studies [561, 562, 771] || 19/09/2019: studies [580]"
+RRRM2,RRRM-2_FL_LAR_05,age_factor,across_or_within_study,2,"12: studies [771] raw ['12'] || 29: studies [561, 562, 580] raw ['29']"
+RRRM2,RRRM-2_FL_LAR_05,euth_date,formatting_only,1,"19-Sep-2019: studies [561, 562, 771] || 19/09/2019: studies [580]"
+RRRM2,RRRM-2_FL_LAR_06,age_factor,across_or_within_study,2,"12: studies [402, 403, 561, 562, 580] raw ['12'] || 29: studies [771] raw ['29']"
+RRRM2,RRRM-2_FL_LAR_06,euth_date,formatting_only,1,"19-Sep-2019: studies [402, 403, 561, 562, 771] || 19/09/2019: studies [580]"
+RRRM2,RRRM-2_FL_LAR_08,euth_date,formatting_only,1,19-Sep-2019: studies [771] || 19/09/2019: studies [580]
+RRRM2,RRRM-2_FL_LAR_10,age_factor,across_or_within_study,2,"12: studies [561, 562, 580] raw ['12'] || 29: studies [771] raw ['29']"
+RRRM2,RRRM-2_FL_LAR_10,euth_date,formatting_only,1,"19-Sep-2019: studies [561, 562, 771] || 19/09/2019: studies [580]"
+RRRM2,RRRM-2_FL_LAR_12,euth_date,formatting_only,1,19-Sep-2019: studies [771] || 19/09/2019: studies [580]
+RRRM2,RRRM-2_FL_LAR_14,age_factor,across_or_within_study,2,"12: studies [402, 403, 404, 405, 580] raw ['12'] || 29: studies [771] raw ['29']"
+RRRM2,RRRM-2_FL_LAR_14,euth_date,formatting_only,1,"19-Sep-2019: studies [402, 403, 404, 405, 771] || 19/09/2019: studies [580]"
+RRRM2,RRRM-2_FL_LAR_17,age_factor,across_or_within_study,2,12: studies [771] raw ['12'] || 29: studies [580] raw ['29']
+RRRM2,RRRM-2_FL_LAR_17,euth_date,formatting_only,1,19-Sep-2019: studies [771] || 19/09/2019: studies [580]
+RRRM2,RRRM-2_FL_LAR_19,euth_date,formatting_only,1,"19-Sep-2019: studies [402, 403, 404, 405, 771] || 19/09/2019: studies [580]"
+RRRM2,RRRM-2_HGC_ISS_01,euth_date,formatting_only,1,"18-Sep-2019: studies [613, 771] || 18/09/2019: studies [580]"
+RRRM2,RRRM-2_HGC_ISS_03,euth_date,formatting_only,1,18-Sep-2019: studies [771] || 18/09/2019: studies [580]
+RRRM2,RRRM-2_HGC_ISS_04,euth_date,formatting_only,1,"18-Sep-2019: studies [613, 771] || 18/09/2019: studies [580]"
+RRRM2,RRRM-2_HGC_ISS_05,euth_date,formatting_only,1,"18-Sep-2019: studies [561, 562, 771] || 18/09/2019: studies [580]"
+RRRM2,RRRM-2_HGC_ISS_08,euth_date,formatting_only,1,"19-Sep-2019: studies [561, 562, 771] || 19/09/2019: studies [580]"
+RRRM2,RRRM-2_HGC_ISS_12,euth_date,formatting_only,1,"19-Sep-2019: studies [562, 771] || 19/09/2019: studies [580]"
+RRRM2,RRRM-2_HGC_ISS_13,euth_date,formatting_only,1,"19-Sep-2019: studies [613, 771] || 19/09/2019: studies [580]"
+RRRM2,RRRM-2_HGC_ISS_14,euth_date,formatting_only,1,"19-Sep-2019: studies [561, 771] || 19/09/2019: studies [580]"
+RRRM2,RRRM-2_HGC_ISS_15,euth_date,formatting_only,1,"20-Sep-2019: studies [561, 562, 771] || 20/09/2019: studies [580]"
+RRRM2,RRRM-2_HGC_ISS_16,euth_date,formatting_only,1,"20-Sep-2019: studies [613, 771] || 20/09/2019: studies [580]"
+RRRM2,RRRM-2_HGC_LAR_01,age_factor,across_or_within_study,2,"12: studies [402, 403, 561, 562, 580] raw ['12'] || 29: studies [771] raw ['29']"
+RRRM2,RRRM-2_HGC_LAR_01,euth_date,formatting_only,1,"18-Sep-2019: studies [402, 403, 561, 562, 771] || 18/09/2019: studies [580]"
+RRRM2,RRRM-2_HGC_LAR_03,age_factor,across_or_within_study,2,12: studies [580] raw ['12'] || 29: studies [771] raw ['29']
+RRRM2,RRRM-2_HGC_LAR_03,euth_date,formatting_only,1,18-Sep-2019: studies [771] || 18/09/2019: studies [580]
+RRRM2,RRRM-2_HGC_LAR_05,age_factor,across_or_within_study,2,"12: studies [561, 562, 580] raw ['12'] || 29: studies [771] raw ['29']"
+RRRM2,RRRM-2_HGC_LAR_05,euth_date,formatting_only,1,"18-Sep-2019: studies [561, 562, 771] || 18/09/2019: studies [580]"
+RRRM2,RRRM-2_HGC_LAR_07,euth_date,formatting_only,1,18-Sep-2019: studies [771] || 18/09/2019: studies [580]
+RRRM2,RRRM-2_HGC_LAR_09,euth_date,formatting_only,1,"18-Sep-2019: studies [402, 403, 404, 405, 771] || 18/09/2019: studies [580]"
+RRRM2,RRRM-2_HGC_LAR_11,age_factor,across_or_within_study,2,"12: studies [771] raw ['12'] || 29: studies [402, 403, 580] raw ['29']"
+RRRM2,RRRM-2_HGC_LAR_11,euth_date,formatting_only,1,"18-Sep-2019: studies [402, 403, 771] || 18/09/2019: studies [580]"
+RRRM2,RRRM-2_HGC_LAR_13,age_factor,across_or_within_study,2,"12: studies [771] raw ['12'] || 29: studies [561, 562, 580] raw ['29']"
+RRRM2,RRRM-2_HGC_LAR_13,euth_date,formatting_only,1,"18-Sep-2019: studies [561, 562, 771] || 18/09/2019: studies [580]"
+RRRM2,RRRM-2_HGC_LAR_14,dissection_date,across_or_within_study,2,"2019-09-18: studies [402, 403, 405] raw ['18-Sep-2019'] || 2019-09-19: studies [404] raw ['19-Sep-2019']"
+RRRM2,RRRM-2_HGC_LAR_14,euth_date,across_or_within_study,2,"2019-09-18: studies [402, 403, 405] raw ['18-Sep-2019'] || 2019-09-19: studies [404] raw ['19-Sep-2019']"
+RRRM2,RRRM-2_HGC_LAR_15,age_factor,across_or_within_study,2,"12: studies [771] raw ['12'] || 29: studies [561, 562, 580] raw ['29']"
+RRRM2,RRRM-2_HGC_LAR_15,euth_date,formatting_only,1,"18-Sep-2019: studies [561, 562, 771] || 18/09/2019: studies [580]"
+RRRM2,RRRM-2_HGC_LAR_17,euth_date,formatting_only,1,18-Sep-2019: studies [771] || 18/09/2019: studies [580]
+RRRM2,RRRM-2_HGC_LAR_19,euth_date,formatting_only,1,"18-Sep-2019: studies [402, 403, 404, 405, 771] || 18/09/2019: studies [580]"
+RRRM2,RRRM-2_VGC_ISS_02,euth_date,formatting_only,1,18-Sep-2019: studies [771] || 18/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_ISS_02,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]
+RRRM2,RRRM-2_VGC_ISS_06,euth_date,formatting_only,1,18-Sep-2019: studies [771] || 18/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_ISS_06,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]
+RRRM2,RRRM-2_VGC_ISS_08,euth_date,formatting_only,1,19-Sep-2019: studies [771] || 19/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_ISS_08,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]
+RRRM2,RRRM-2_VGC_ISS_12,euth_date,formatting_only,1,19-Sep-2019: studies [771] || 19/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_ISS_12,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]
+RRRM2,RRRM-2_VGC_ISS_14,euth_date,formatting_only,1,19-Sep-2019: studies [771] || 19/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_ISS_14,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]
+RRRM2,RRRM-2_VGC_ISS_17,euth_date,formatting_only,1,20-Sep-2019: studies [771] || 20/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_ISS_17,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]
+RRRM2,RRRM-2_VGC_ISS_18,euth_date,formatting_only,1,20-Sep-2019: studies [771] || 20/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_ISS_18,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]
+RRRM2,RRRM-2_VGC_ISS_20,euth_date,formatting_only,1,20-Sep-2019: studies [771] || 20/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_ISS_20,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]
+RRRM2,RRRM-2_VGC_LAR_01,euth_date,formatting_only,1,20-Sep-2019: studies [771] || 20/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_LAR_01,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]
+RRRM2,RRRM-2_VGC_LAR_03,age_factor,across_or_within_study,2,12: studies [771] raw ['12'] || 29: studies [580] raw ['29']
+RRRM2,RRRM-2_VGC_LAR_03,euth_date,formatting_only,1,20-Sep-2019: studies [771] || 20/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_LAR_03,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]
+RRRM2,RRRM-2_VGC_LAR_05,euth_date,formatting_only,1,20-Sep-2019: studies [771] || 20/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_LAR_05,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]
+RRRM2,RRRM-2_VGC_LAR_07,age_factor,across_or_within_study,2,12: studies [771] raw ['12'] || 29: studies [580] raw ['29']
+RRRM2,RRRM-2_VGC_LAR_07,euth_date,formatting_only,1,20-Sep-2019: studies [771] || 20/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_LAR_07,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]
+RRRM2,RRRM-2_VGC_LAR_10,euth_date,formatting_only,1,20-Sep-2019: studies [771] || 20/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_LAR_10,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]
+RRRM2,RRRM-2_VGC_LAR_11,euth_date,formatting_only,1,20-Sep-2019: studies [771] || 20/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_LAR_11,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]
+RRRM2,RRRM-2_VGC_LAR_12,euth_date,formatting_only,1,20-Sep-2019: studies [771] || 20/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_LAR_12,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]
+RRRM2,RRRM-2_VGC_LAR_15,euth_date,formatting_only,1,20-Sep-2019: studies [771] || 20/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_LAR_15,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]
+RRRM2,RRRM-2_VGC_LAR_16,age_factor,across_or_within_study,2,12: studies [580] raw ['12'] || 29: studies [771] raw ['29']
+RRRM2,RRRM-2_VGC_LAR_16,euth_date,formatting_only,1,20-Sep-2019: studies [771] || 20/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_LAR_16,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]
+RRRM2,RRRM-2_VGC_LAR_19,age_factor,across_or_within_study,2,12: studies [580] raw ['12'] || 29: studies [771] raw ['29']
+RRRM2,RRRM-2_VGC_LAR_19,euth_date,formatting_only,1,20-Sep-2019: studies [771] || 20/09/2019: studies [580]
+RRRM2,RRRM-2_VGC_LAR_19,group,formatting_only,1,Vivarium Control: studies [771] || Vivarium control: studies [580]

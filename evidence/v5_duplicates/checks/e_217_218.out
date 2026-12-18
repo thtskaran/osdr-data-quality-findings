@@ -1,0 +1,17 @@
+['Atha_Ws_root_GC_Rep1' 'Atha_Ws_root_GC_Rep2' 'Atha_Ws_root_GC_Rep3'
+ 'Atha_Ws_root_FLT_Rep1' 'Atha_Ws_root_FLT_Rep2' 'Atha_Ws_root_FLT_Rep3'
+ 'Atha_Ws_leaf_GC_Rep1' 'Atha_Ws_leaf_GC_Rep2' 'Atha_Ws_leaf_GC_Rep3'
+ 'Atha_Ws_leaf_FLT_Rep1' 'Atha_Ws_leaf_FLT_Rep2' 'Atha_Ws_leaf_FLT_Rep3'] 12 2717 ['SAMN06465142' 'SAMN06465144' 'SAMN06465146'] 2717
+common panel genes 2717
+Atha_Ws_root_GC_Rep1 best 218 match SAMN06465194 0.8997 second 0.8981 | total reads 31326464 15732694
+Atha_Ws_root_GC_Rep2 best 218 match SAMN06465194 0.8986 second 0.8978 | total reads 30436612 15732694
+Atha_Ws_root_GC_Rep3 best 218 match SAMN06465194 0.8991 second 0.8971 | total reads 33959920 15732694
+Atha_Ws_root_FLT_Rep1 best 218 match SAMN06465194 0.7686 second 0.7635 | total reads 37296884 15732694
+Atha_Ws_root_FLT_Rep2 best 218 match SAMN06465194 0.7822 second 0.777 | total reads 34386508 15732694
+Atha_Ws_root_FLT_Rep3 best 218 match SAMN06465194 0.7808 second 0.7752 | total reads 36371472 15732694
+Atha_Ws_leaf_GC_Rep1 best 218 match SAMN06465194 0.9007 second 0.8995 | total reads 28860776 15732694
+Atha_Ws_leaf_GC_Rep2 best 218 match SAMN06465194 0.8978 second 0.8971 | total reads 30942642 15732694
+Atha_Ws_leaf_GC_Rep3 best 218 match SAMN06465144 0.9022 second 0.9018 | total reads 40433024 14990405
+Atha_Ws_leaf_FLT_Rep1 best 218 match SAMN06465194 0.793 second 0.7873 | total reads 30024558 15732694
+Atha_Ws_leaf_FLT_Rep2 best 218 match SAMN06465194 0.7812 second 0.7741 | total reads 38268668 15732694
+Atha_Ws_leaf_FLT_Rep3 best 218 match SAMN06465194 0.7809 second 0.7735 | total reads 31758284 15732694

@@ -1,0 +1,25 @@
+all excluded 0 time 64 s
+excl_F7F8F9 excluded 3 time 67 s
+excl_F7F8 excluded 2 time 69 s
+excl_5named excluded 5 time 59 s
+excl_blindT1T2 excluded 6 time 59 s
+excl_blindT1T2T3 excluded 8 time 57 s
+ osd         scenario  n_excluded contrast  n_num  n_den  sig_padj05  sig_padj10  sig_p05  sig_padj05_lfc1  n_tested
+ 515              all           0   F_vs_G      7      9        4123        6143     8030             2542     24664
+ 515              all           0   F_vs_V      7      9        1727        2789     5446              872     22927
+ 515              all           0   G_vs_V      9      9         154         309     3231               62     21189
+ 515      excl_F7F8F9           3   F_vs_G      4      9         368         575     2472              143     20224
+ 515      excl_F7F8F9           3   F_vs_V      4      9        2063        3129     5528              750     21359
+ 515      excl_F7F8F9           3   G_vs_V      9      9        1098        2149     5108              252     21359
+ 515        excl_F7F8           2   F_vs_G      5      9         563        1104     4121              281     21641
+ 515        excl_F7F8           2   F_vs_V      5      9        1265        1871     4012              587     21641
+ 515        excl_F7F8           2   G_vs_V      9      9         372         676     3791              117     19943
+ 515      excl_5named           5   F_vs_G      4      8         677         964     2820              183     19388
+ 515      excl_5named           5   F_vs_V      4      8        2219        3152     5198              724     21068
+ 515      excl_5named           5   G_vs_V      8      8        1209        2219     4988              208     19948
+ 515   excl_blindT1T2           6   F_vs_G      4      8         791        1112     2961              206     19794
+ 515   excl_blindT1T2           6   F_vs_V      4      7        1948        2708     4840              619     20907
+ 515   excl_blindT1T2           6   G_vs_V      8      7         699        1175     3911               83     18127
+ 515 excl_blindT1T2T3           8   F_vs_G      4      7         708         954     2821              193     18918
+ 515 excl_blindT1T2T3           8   F_vs_V      4      6        1576        2211     4324              570     21638
+ 515 excl_blindT1T2T3           8   G_vs_V      7      6         482         904     3540              105     20004

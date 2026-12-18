@@ -1,0 +1,20 @@
+    STAR_colsum  RSEM_colsum  QC_num_uniquely_aligned  QC_num_assigned  QC_total_reads  QC_total_count  QC_rrna_contamination  QC_gene_detected_gt10  QC_raw_total_sequences_f  QC_uniquely_mapped_percent
+10     10210866   18190467.9                 10335770              NaN             NaN             NaN                   13.4                  11452                26055298.0                        52.4
+11      9883248   18180505.9                 10302001              NaN             NaN             NaN                   17.3                  11715                26528617.0                        51.3
+12      8750575   13168174.1                  8335948              NaN             NaN             NaN                    8.8                  12905                25288154.0                        68.7
+15      6625528   14610761.1                  6559701              NaN             NaN             NaN                   32.6                  11676                32458366.0                        39.9
+16     11142302   16825981.2                 11019402              NaN             NaN             NaN                   61.4                  13025                26335397.0                        63.7
+17     19098693   22414284.0                 19694288              NaN             NaN             NaN                   23.4                   7185                40409724.0                        70.2
+18      8662332   15434437.9                  8453900              NaN             NaN             NaN                   11.4                  12631                24807915.0                        57.1
+19      9179196   14291681.0                  8874800              NaN             NaN             NaN                   82.2                  12467                25737865.0                        63.1
+20      9420137   14852546.0                  9245961              NaN             NaN             NaN                   13.4                  11861                23178413.0                        60.2
+22     18158073   22786813.8                 18892684              NaN             NaN             NaN                   22.7                  10687                37513029.0                        69.1
+23      9860617   17374189.7                 10411361              NaN             NaN             NaN                   13.0                  11848                28863643.0                        52.8
+24     10590773   18261879.0                 11265675              NaN             NaN             NaN                   13.6                  12217                29769577.0                        56.5
+
+rank correlation STAR column sum vs QC num_uniquely_aligned: 0.965
+rank correlation RSEM column sum vs QC num_assigned: nan
+genes >10 counts per STAR column vs QC gene_detected_gt10 (corr): 0.999
+             10     11     12     15     16    17     18     19     20     22     23     24
+genes>10  11531  11731  13229  11830  13114  7213  12793  12678  12002  10749  11961  12327
+QC        11452  11715  12905  11676  13025  7185  12631  12467  11861  10687  11848  12217

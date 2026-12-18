@@ -1,0 +1,83 @@
+<project>/research_notes/NASA record verification/v3_sex_labels/checks/07_array_markers.py:22: DtypeWarning: Columns (1: SYMBOL) have mixed types. Specify dtype option on import or set low_memory=False.
+  df=pd.read_csv(f,usecols=['SYMBOL']+sc+[c for c in ('ProbesetID','ProbeName') if c in hdr],dtype=dt)
+<project>/research_notes/NASA record verification/v3_sex_labels/checks/07_array_markers.py:22: DtypeWarning: Columns (1: SYMBOL) have mixed types. Specify dtype option on import or set low_memory=False.
+  df=pd.read_csv(f,usecols=['SYMBOL']+sc+[c for c in ('ProbesetID','ProbeName') if c in hdr],dtype=dt)
+<project>/research_notes/NASA record verification/v3_sex_labels/checks/07_array_markers.py:22: DtypeWarning: Columns (1: SYMBOL) have mixed types. Specify dtype option on import or set low_memory=False.
+  df=pd.read_csv(f,usecols=['SYMBOL']+sc+[c for c in ('ProbesetID','ProbeName') if c in hdr],dtype=dt)
+<project>/research_notes/NASA record verification/v3_sex_labels/checks/07_array_markers.py:22: DtypeWarning: Columns (1: SYMBOL) have mixed types. Specify dtype option on import or set low_memory=False.
+  df=pd.read_csv(f,usecols=['SYMBOL']+sc+[c for c in ('ProbesetID','ProbeName') if c in hdr],dtype=dt)
+<project>/research_notes/NASA record verification/v3_sex_labels/checks/07_array_markers.py:22: DtypeWarning: Columns (1: SYMBOL) have mixed types. Specify dtype option on import or set low_memory=False.
+  df=pd.read_csv(f,usecols=['SYMBOL']+sc+[c for c in ('ProbesetID','ProbeName') if c in hdr],dtype=dt)
+<project>/research_notes/NASA record verification/v3_sex_labels/checks/07_array_markers.py:22: DtypeWarning: Columns (1: SYMBOL) have mixed types. Specify dtype option on import or set low_memory=False.
+  df=pd.read_csv(f,usecols=['SYMBOL']+sc+[c for c in ('ProbesetID','ProbeName') if c in hdr],dtype=dt)
+<project>/research_notes/NASA record verification/v3_sex_labels/checks/07_array_markers.py:22: DtypeWarning: Columns (1: SYMBOL) have mixed types. Specify dtype option on import or set low_memory=False.
+  df=pd.read_csv(f,usecols=['SYMBOL']+sc+[c for c in ('ProbesetID','ProbeName') if c in hdr],dtype=dt)
+<project>/research_notes/NASA record verification/v3_sex_labels/checks/07_array_markers.py:22: DtypeWarning: Columns (1: SYMBOL) have mixed types. Specify dtype option on import or set low_memory=False.
+  df=pd.read_csv(f,usecols=['SYMBOL']+sc+[c for c in ('ProbesetID','ProbeName') if c in hdr],dtype=dt)
+<project>/research_notes/NASA record verification/v3_sex_labels/checks/07_array_markers.py:22: DtypeWarning: Columns (1: SYMBOL) have mixed types. Specify dtype option on import or set low_memory=False.
+  df=pd.read_csv(f,usecols=['SYMBOL']+sc+[c for c in ('ProbesetID','ProbeName') if c in hdr],dtype=dt)
+<project>/research_notes/NASA record verification/v3_sex_labels/checks/07_array_markers.py:22: DtypeWarning: Columns (1: SYMBOL) have mixed types. Specify dtype option on import or set low_memory=False.
+  df=pd.read_csv(f,usecols=['SYMBOL']+sc+[c for c in ('ProbesetID','ProbeName') if c in hdr],dtype=dt)
+<project>/research_notes/NASA record verification/v3_sex_labels/checks/07_array_markers.py:22: DtypeWarning: Columns (1: SYMBOL) have mixed types. Specify dtype option on import or set low_memory=False.
+  df=pd.read_csv(f,usecols=['SYMBOL']+sc+[c for c in ('ProbesetID','ProbeName') if c in hdr],dtype=dt)
+<project>/research_notes/NASA record verification/v3_sex_labels/checks/07_array_markers.py:22: DtypeWarning: Columns (1: SYMBOL) have mixed types. Specify dtype option on import or set low_memory=False.
+  df=pd.read_csv(f,usecols=['SYMBOL']+sc+[c for c in ('ProbesetID','ProbeName') if c in hdr],dtype=dt)
+<project>/research_notes/NASA record verification/v3_sex_labels/checks/07_array_markers.py:22: DtypeWarning: Columns (1: SYMBOL) have mixed types. Specify dtype option on import or set low_memory=False.
+  df=pd.read_csv(f,usecols=['SYMBOL']+sc+[c for c in ('ProbesetID','ProbeName') if c in hdr],dtype=dt)
+<project>/research_notes/NASA record verification/v3_sex_labels/checks/07_array_markers.py:22: DtypeWarning: Columns (1: SYMBOL) have mixed types. Specify dtype option on import or set low_memory=False.
+  df=pd.read_csv(f,usecols=['SYMBOL']+sc+[c for c in ('ProbesetID','ProbeName') if c in hdr],dtype=dt)
+<project>/research_notes/NASA record verification/v3_sex_labels/checks/07_array_markers.py:22: DtypeWarning: Columns (1: SYMBOL) have mixed types. Specify dtype option on import or set low_memory=False.
+  df=pd.read_csv(f,usecols=['SYMBOL']+sc+[c for c in ('ProbesetID','ProbeName') if c in hdr],dtype=dt)
+<project>/research_notes/NASA record verification/v3_sex_labels/checks/07_array_markers.py:22: DtypeWarning: Columns (1: SYMBOL) have mixed types. Specify dtype option on import or set low_memory=False.
+  df=pd.read_csv(f,usecols=['SYMBOL']+sc+[c for c in ('ProbesetID','ProbeName') if c in hdr],dtype=dt)
+('OSD-4', 'GLDS-4_array_normalized_expression_probeset.csv', (35556, 8), 13)
+('OSD-6', 'GLDS-6_array_normalized_expression_probeset_GLmicroarray.csv', (31099, 6), 8)
+('OSD-13', 'GLDS-13_array_normalized_expression_probeset_GLmicroarray.csv', (54675, 9), 42)
+('OSD-21', 'GLDS-21_array_normalized_expression_probeset_GLmicroarray.csv', (22690, 23), 24)
+('OSD-25', 'GLDS-25_array_normalized_expression_probeset_GLmicroarray.csv', (35556, 17), 13)
+('OSD-29', 'GLDS-29_array_normalized_expression_probeset_GLmicroarray.csv', (35556, 8), 13)
+('OSD-30', 'GLDS-30_array_normalized_expression_probeset_GLmicroarray.csv', (45101, 6), 31)
+('OSD-50', 'GLDS-50_array_normalized_expression_probeset_GLmicroarray.csv', (45101, 4), 31)
+('OSD-52', 'GLDS-52_array_normalized_expression_probeset_GLmicroarray.csv', (33297, 6), 16)
+('OSD-61', 'GLDS-61_array_normalized_expression_probeset_GLmicroarray.csv', (45101, 6), 31)
+('OSD-63', 'GLDS-63_array_normalized_expression_probeset_GLmicroarray.csv', (31099, 72), 8)
+('OSD-71', 'GLDS-71_array_normalized_expression_probeset_GLmicroarray.csv', (33297, 16), 16)
+('OSD-74', 'GLDS-74_array_normalized_expression_probeset_GLmicroarray.csv', (35556, 45), 13)
+('OSD-78', 'GLDS-78_array_normalized_expression_probeset_GLmicroarray.csv', (22277, 15), 27)
+('OSD-79', 'GLDS-79_array_normalized_expression_probeset_GLmicroarray.csv', (45101, 56), 31)
+('OSD-80', 'GLDS-80_array_normalized_expression_probeset_GLmicroarray.csv', (35556, 37), 13)
+('OSD-87', 'GLDS-87_array_normalized_expression_probeset_GLmicroarray.csv', (45101, 6), 31)
+('OSD-92', 'GLDS-92_array_normalized_expression_GLmicroarray.csv', (45015, 27), 26)
+('OSD-93', 'GLDS-93_array_normalized_expression_GLmicroarray.csv', (45018, 108), 19)
+('OSD-109', 'GLDS-109_array_normalized_expression_probeset_GLmicroarray.csv', (35556, 15), 13)
+('OSD-111', 'GLDS-111_array_normalized_expression_probeset_GLmicroarray.csv', (22690, 18), 24)
+('OSD-117', 'GLDS-117_array_normalized_expression_probeset_GLmicroarray.csv', (35556, 15), 13)
+('OSD-124', 'GLDS-124_array_normalized_expression_probeset_GLmicroarray.csv', (53617, 6), 17)
+('OSD-125', 'GLDS-125_array_normalized_expression_probeset_GLmicroarray.csv', (49395, 8), 72)
+('OSD-129', 'GLDS-129_array_normalized_expression_GLmicroarray.csv', (45015, 20), 26)
+('OSD-135', 'GLDS-135_array_normalized_expression_probeset_GLmicroarray.csv', (22690, 23), 24)
+('OSD-151', 'GLDS-151_array_normalized_expression_GLmicroarray.csv', (45015, 30), 26)
+('OSD-152', 'GLDS-152_array_normalized_expression_GLmicroarray.csv', (43931, 50), 26)
+('OSD-153', 'GLDS-153_array_normalized_expression_probeset_GLmicroarray.csv', (45101, 17), 31)
+('OSD-154', 'GLDS-154_array_normalized_expression_probeset_GLmicroarray.csv', (22283, 30), 27)
+('OSD-155', 'GLDS-155_array_normalized_expression_GLmicroarray.csv', (45015, 95), 26)
+('OSD-157', 'data/OSD-157/GLDS-157_array_normalized_expression_G4112A_GLmicroarray.csv', "ERR could not convert string to float: 'ENSEMBL'")
+('OSD-157', 'data/OSD-157/GLDS-157_array_normalized_expression_G4112F_GLmicroarray.csv', "ERR could not convert string to float: 'ENSEMBL'")
+('OSD-160', 'GLDS-160_array_normalized_expression_probeset_GLmicroarray.csv', (45101, 12), 31)
+('OSD-172', 'GLDS-172_array_normalized_expression_probeset_GLmicroarray.csv', (70523, 24), 24)
+('OSD-178', 'GLDS-178_array_normalized_expression_GLmicroarray.csv', (45015, 72), 26)
+('OSD-182', 'GLDS-182_array_normalized_expression_GLmicroarray.csv', (45015, 12), 26)
+('OSD-183', 'GLDS-183_array_normalized_expression_GLmicroarray.csv', (44495, 50), 35)
+('OSD-188', 'GLDS-188_array_normalized_expression_probeset_GLmicroarray.csv', (70523, 39), 24)
+('OSD-189', 'GLDS-189_array_normalized_expression_probeset_GLmicroarray.csv', (70523, 24), 24)
+('OSD-227', 'GLDS-227_array_normalized_expression.csv', (45018, 20), 19)
+('OSD-271', 'GLDS-271_array_normalized_expression.csv', (62976, 19), 7)
+('OSD-304', 'GLDS-304_array_normalized_expression_GLmicroarray.csv', (44397, 24), 13)
+('OSD-367', 'GLDS-367_array_normalized_expression_GLmicroarray.csv', (45015, 16), 26)
+('OSD-368', 'GLDS-368_array_normalized_expression.csv', (45015, 12), 26)
+('OSD-369', 'GLDS-369_array_normalized_expression_GLmicroarray.csv', (45015, 6), 26)
+('OSD-370', 'GLDS-370_array_normalized_expression_GLmicroarray.csv', (45015, 60), 26)
+('OSD-455', 'GLDS-455_array_normalized_expression_GLmicroarray.csv', (44397, 248), 13)
+('OSD-542', 'GLDS-542_array_normalized_expression.csv', (44495, 30), 35)
+('OSD-546', 'GLDS-546_array_normalized_expression_probeset.csv', (33297, 13), 16)
+('OSD-548', 'GLDS-548_array_normalized_expression.csv', (62976, 6), 18)

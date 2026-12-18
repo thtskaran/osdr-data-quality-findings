@@ -1,0 +1,44 @@
+<project>/scripts/research_venv/lib64/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<project>/scripts/research_venv/lib64/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<project>/scripts/research_venv/lib64/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<project>/scripts/research_venv/lib64/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<project>/scripts/research_venv/lib64/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+<project>/scripts/research_venv/lib64/python3.14/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+flagged 16 of 80
+CV accuracy of code from expression on 64 unflagged samples: 0.890625
+                          sample name_code age_factor  p_old_from_expression expression_says  agrees_with_name  agrees_with_factor
+0    RRRM2_R-KDN_FLT_LAR_OLD_FO1       OLD         12                  0.669             OLD              True               False
+1    RRRM2_R-KDN_FLT_LAR_OLD_FO5       OLD         12                  0.980             OLD              True               False
+2    RRRM2_R-KDN_FLT_LAR_YNG_FY6       YNG         29                  0.266             YNG              True               False
+3   RRRM2_R-KDN_FLT_LAR_YNG_FY10       YNG         29                  0.415             YNG              True               False
+4   RRRM2_R-KDN_FLT_LAR_YNG_FY14       YNG         29                  0.157             YNG              True               False
+5   RRRM2_R-KDN_FLT_LAR_OLD_FO17       OLD         12                  0.921             OLD              True               False
+6     RRRM2_R-KDN_GC_LAR_YNG_GY1       YNG         29                  0.394             YNG              True               False
+7     RRRM2_R-KDN_GC_LAR_YNG_GY3       YNG         29                  0.202             YNG              True               False
+8     RRRM2_R-KDN_GC_LAR_YNG_GY5       YNG         29                  0.937             OLD             False                True
+9    RRRM2_R-KDN_GC_LAR_OLD_GO11       OLD         12                  0.657             OLD              True               False
+10   RRRM2_R-KDN_GC_LAR_OLD_GO13       OLD         12                  0.965             OLD              True               False
+11   RRRM2_R-KDN_GC_LAR_OLD_GO15       OLD         12                  0.880             OLD              True               False
+12   RRRM2_R-KDN_VIV_LAR_OLD_VO3       OLD         12                  0.956             OLD              True               False
+13   RRRM2_R-KDN_VIV_LAR_OLD_VO7       OLD         12                  0.952             OLD              True               False
+14  RRRM2_R-KDN_VIV_LAR_YNG_VY16       YNG         29                  0.374             YNG              True               False
+15  RRRM2_R-KDN_VIV_LAR_YNG_VY19       YNG         29                  0.275             YNG              True               False
+agree name 15 agree factor 1
+code                                   OLD  YNG
+condition                                      
+Basal.Control...12.week...On.Earth       0   10
+Basal.Control...29.week...On.Earth      10    0
+Ground.Control...12.week...On.Earth      3    7
+Ground.Control...29.week...On.Earth      7    3
+Space.Flight...12.week...On.Earth        3    2
+Space.Flight...12.week...On.ISS          0    5
+Space.Flight...29.week...On.Earth        2    3
+Space.Flight...29.week...On.ISS          5    0
+Vivarium.Control...12.week...On.Earth    2    8
+Vivarium.Control...29.week...On.Earth    8    2

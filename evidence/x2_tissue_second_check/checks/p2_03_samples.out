@@ -1,0 +1,18 @@
+244 counts cols 57 sampletable 54 runsheet rows 57
+  in counts not in sampletable: ['TMS_GC_LAR_Rep7_G8', 'TMS_FLT_LAR_Rep1_F1', 'TMS_FLT_LAR_Rep8_F9']
+  in sampletable not in counts: []
+  groups: {'Basal.Control...1.day...On.Earth...Carcass': 9, 'Basal.Control...1.day...On.Earth...Upon.euthanasia': 10, 'Ground.Control....30.day...On.Earth...Upon.euthanasia': 8, 'Ground.Control....60.day...On.Earth...Carcass': 10, 'Space.Flight....30.day...On.Earth...Upon.euthanasia': 7, 'Space.Flight....60.day...On.ISS...Carcass': 10}
+  normalized cols 54
+  runsheet cols: ['Factor Value[Spaceflight]', 'Factor Value[Duration]', 'Factor Value[Euthanasia Location]', 'Factor Value[Dissection Condition]', 'Has Tech Reps', 'Original Sample Name']
+515 counts cols 30 sampletable 25 runsheet rows 30
+  in counts not in sampletable: ['RR23_TMS_FLT_F2', 'RR23_TMS_FLT_F6_techrep1', 'RR23_TMS_FLT_F6_techrep2', 'RR23_TMS_GC_G1_techrep2', 'RR23_TMS_VIV_V1_techrep2']
+  in sampletable not in counts: []
+  groups: {'Ground.Control': 9, 'Space.Flight': 7, 'Vivarium.Control': 9}
+  normalized cols 25
+  runsheet cols: ['Factor Value[Spaceflight]', 'Has Tech Reps', 'Original Sample Name']
+576 counts cols 27 sampletable 27 runsheet rows 27
+  in counts not in sampletable: []
+  in sampletable not in counts: []
+  groups: {'Ground.Control': 9, 'Space.Flight': 9, 'Vivarium.Control': 9}
+  normalized cols 27
+  runsheet cols: ['Factor Value[Spaceflight]', 'Has Tech Reps', 'Original Sample Name']

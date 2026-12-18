@@ -1,0 +1,55 @@
+
+===== 193 218
+raw fastq md5 listed: n 66 66  shared md5 values 0
+STAR count tables (32833, 32) (32833, 32) shared gene ids 32833
+columns with exactly identical STAR counts: 16
+columns of 193 whose best match in 218 has r>0.9999: 16  identical: 16 of 32
+             A             B    r  identical                       A_factors                       B_factors
+0   GSM2516735  SAMN06465201  1.0       True  Col-0 | Ground Control | 4 day  4 day | Ground Control | Col-0
+1   GSM2516736  SAMN06465179  1.0       True  Col-0 | Ground Control | 4 day  4 day | Ground Control | Col-0
+2   GSM2516737  SAMN06465197  1.0       True  Col-0 | Ground Control | 4 day  4 day | Ground Control | Col-0
+3   GSM2516738  SAMN06465194  1.0       True  Col-0 | Ground Control | 4 day  4 day | Ground Control | Col-0
+4   GSM2516739  SAMN06465190  1.0       True    Col-0 | Space Flight | 4 day    4 day | Space Flight | Col-0
+5   GSM2516740  SAMN06465187  1.0       True    Col-0 | Space Flight | 4 day    4 day | Space Flight | Col-0
+6   GSM2516741  SAMN06465183  1.0       True    Col-0 | Space Flight | 4 day    4 day | Space Flight | Col-0
+7   GSM2516742  SAMN06465181  1.0       True    Col-0 | Space Flight | 4 day    4 day | Space Flight | Col-0
+16  GSM2516751  SAMN06465157  1.0       True  Col-0 | Ground Control | 8 day  8 day | Ground Control | Col-0
+17  GSM2516752  SAMN06465155  1.0       True  Col-0 | Ground Control | 8 day  8 day | Ground Control | Col-0
+18  GSM2516753  SAMN06465152  1.0       True  Col-0 | Ground Control | 8 day  8 day | Ground Control | Col-0
+19  GSM2516754  SAMN06465150  1.0       True  Col-0 | Ground Control | 8 day  8 day | Ground Control | Col-0
+20  GSM2516755  SAMN06465148  1.0       True    Col-0 | Space Flight | 8 day    8 day | Space Flight | Col-0
+21  GSM2516756  SAMN06465146  1.0       True    Col-0 | Space Flight | 8 day    8 day | Space Flight | Col-0
+22  GSM2516757  SAMN06465144  1.0       True    Col-0 | Space Flight | 8 day    8 day | Space Flight | Col-0
+23  GSM2516758  SAMN06465142  1.0       True    Col-0 | Space Flight | 8 day    8 day | Space Flight | Col-0
+
+===== 218 281
+raw fastq md5 listed: n 66 66  shared md5 values 0
+STAR count tables (32833, 32) (32833, 32) shared gene ids 32833
+columns with exactly identical STAR counts: 14
+columns of 218 whose best match in 281 has r>0.9999: 16  identical: 14 of 32
+               A             B        r  identical                    A_factors                    B_factors
+8   SAMN06465160  SAMN06468829  1.00000       True    4 day | Space Flight | WS    WS | 4 day | Space Flight
+9   SAMN06465163  SAMN06468830  1.00000       True    4 day | Space Flight | WS    WS | 4 day | Space Flight
+10  SAMN06465165  SAMN06468832  1.00000       True    4 day | Space Flight | WS    WS | 4 day | Space Flight
+11  SAMN06465168  SAMN06468833  1.00000       True    4 day | Space Flight | WS    WS | 4 day | Space Flight
+12  SAMN06465170  SAMN06468835  1.00000       True  4 day | Ground Control | WS  WS | 4 day | Ground Control
+14  SAMN06465174  SAMN06468828  1.00000       True  4 day | Ground Control | WS  WS | 4 day | Ground Control
+15  SAMN06465177  SAMN06468838  1.00000       True  4 day | Ground Control | WS  WS | 4 day | Ground Control
+24  SAMN06465267  SAMN06468812  1.00000       True    8 day | Space Flight | WS    WS | 8 day | Space Flight
+30  SAMN06465275  SAMN06468821  1.00000       True  8 day | Ground Control | WS  WS | 8 day | Ground Control
+26  SAMN06465269  SAMN06468815  1.00000       True    8 day | Space Flight | WS    WS | 8 day | Space Flight
+27  SAMN06465270  SAMN06468814  1.00000       True    8 day | Space Flight | WS    WS | 8 day | Space Flight
+28  SAMN06465272  SAMN06468816  1.00000       True  8 day | Ground Control | WS  WS | 8 day | Ground Control
+31  SAMN06465276  SAMN06468818  1.00000       True  8 day | Ground Control | WS  WS | 8 day | Ground Control
+29  SAMN06465273  SAMN06468817  1.00000       True  8 day | Ground Control | WS  WS | 8 day | Ground Control
+25  SAMN06465268  SAMN06468813  0.99999      False    8 day | Space Flight | WS    WS | 8 day | Space Flight
+13  SAMN06465172  SAMN06468836  0.99993      False  4 day | Ground Control | WS  WS | 4 day | Ground Control
+
+===== 193 281
+raw fastq md5 listed: n 66 66  shared md5 values 0
+STAR count tables (32833, 32) (32833, 32) shared gene ids 32833
+columns with exactly identical STAR counts: 0
+columns of 193 whose best match in 281 has r>0.9999: 0  identical: 0 of 32
+Empty DataFrame
+Columns: [A, B, r, identical, A_factors, B_factors]
+Index: []

@@ -1,0 +1,159 @@
+== 137 s_OSD-137.txt 19
+Factor Value[Spaceflight]
+Basal Control                [551]
+Ground Control               [550]
+Not applicable    [Not applicable]
+Space Flight                 [549]
+   Source Name                   Sample Name Factor Value[Spaceflight] Comment[ALSDA Biospecimen Subject ID] Characteristics[Material Type]
+6    RR3_GC_G1   Mmus_BAL-TAL_LVR_GC_Rep1_G1            Ground Control                                   550                          Liver
+7    RR3_GC_G2   Mmus_BAL-TAL_LVR_GC_Rep2_G2            Ground Control                                   550                          Liver
+8    RR3_GC_G3   Mmus_BAL-TAL_LVR_GC_Rep3_G3            Ground Control                                   550                          Liver
+9    RR3_GC_G5   Mmus_BAL-TAL_LVR_GC_Rep4_G5            Ground Control                                   550                          Liver
+10   RR3_GC_G6   Mmus_BAL-TAL_LVR_GC_Rep5_G6            Ground Control                                   550                          Liver
+11   RR3_GC_G7   Mmus_BAL-TAL_LVR_GC_Rep6_G7            Ground Control                                   550                          Liver
+12  RR3_FLT_F1  Mmus_BAL-TAL_LVR_FLT_Rep1_F1              Space Flight                                   549                          Liver
+13  RR3_FLT_F2  Mmus_BAL-TAL_LVR_FLT_Rep2_F2              Space Flight                                   549                          Liver
+14  RR3_FLT_F3  Mmus_BAL-TAL_LVR_FLT_Rep3_F3              Space Flight                                   549                          Liver
+15  RR3_FLT_F4  Mmus_BAL-TAL_LVR_FLT_Rep4_F4              Space Flight                                   549                          Liver
+16  RR3_FLT_F5  Mmus_BAL-TAL_LVR_FLT_Rep5_F5              Space Flight                                   549                          Liver
+17  RR3_FLT_F6  Mmus_BAL-TAL_LVR_FLT_Rep6_F6              Space Flight                                   549                          Liver
+== 161 s_OSD-161.txt 33
+Factor Value[Spaceflight]
+Basal Control                [551]
+Ground Control               [550]
+Not Applicable    [Not applicable]
+Space Flight                 [549]
+    Source Name                     Sample Name Factor Value[Spaceflight] Comment[ALSDA Biospecimen Subject ID] Characteristics[Material Type]
+10    RR3_GC_G1     Mmus_BAL-TAL_ADR_GC_Rep1_G1            Ground Control                                   550                  Adrenal gland
+11    RR3_GC_G2     Mmus_BAL-TAL_ADR_GC_Rep6_G2            Ground Control                                   550                  Adrenal gland
+12    RR3_GC_G3     Mmus_BAL-TAL_ADR_GC_Rep2_G3            Ground Control                                   550                  Adrenal gland
+13    RR3_GC_G4     Mmus_BAL-TAL_ADR_GC_Rep3_G4            Ground Control                                   550                  Adrenal gland
+14    RR3_GC_G5     Mmus_BAL-TAL_ADR_GC_Rep7_G5            Ground Control                                   550                  Adrenal gland
+15    RR3_GC_G6     Mmus_BAL-TAL_ADR_GC_Rep8_G6            Ground Control                                   550                  Adrenal gland
+16    RR3_GC_G7     Mmus_BAL-TAL_ADR_GC_Rep4_G7            Ground Control                                   550                  Adrenal gland
+17    RR3_GC_G8     Mmus_BAL-TAL_ADR_GC_Rep5_G8            Ground Control                                   550                  Adrenal gland
+18    RR3_GC_G9     Mmus_BAL-TAL_ADR_GC_Rep9_G9            Ground Control                                   550                  Adrenal gland
+19   RR3_GC_G10   Mmus_BAL-TAL_ADR_GC_Rep10_G10            Ground Control                                   550                  Adrenal gland
+20   RR3_FLT_F1    Mmus_BAL-TAL_ADR_FLT_Rep1_F1              Space Flight                                   549                  Adrenal gland
+21   RR3_FLT_F2    Mmus_BAL-TAL_ADR_FLT_Rep6_F2              Space Flight                                   549                  Adrenal gland
+22   RR3_FLT_F3    Mmus_BAL-TAL_ADR_FLT_Rep2_F3              Space Flight                                   549                  Adrenal gland
+23   RR3_FLT_F4    Mmus_BAL-TAL_ADR_FLT_Rep3_F4              Space Flight                                   549                  Adrenal gland
+24   RR3_FLT_F5    Mmus_BAL-TAL_ADR_FLT_Rep7_F5              Space Flight                                   549                  Adrenal gland
+25   RR3_FLT_F6    Mmus_BAL-TAL_ADR_FLT_Rep8_F6              Space Flight                                   549                  Adrenal gland
+26   RR3_FLT_F7    Mmus_BAL-TAL_ADR_FLT_Rep4_F7              Space Flight                                   549                  Adrenal gland
+27   RR3_FLT_F8    Mmus_BAL-TAL_ADR_FLT_Rep5_F8              Space Flight                                   549                  Adrenal gland
+28   RR3_FLT_F9    Mmus_BAL-TAL_ADR_FLT_Rep9_F9              Space Flight                                   549                  Adrenal gland
+29  RR3_FLT_F10  Mmus_BAL-TAL_ADR_FLT_Rep10_F10              Space Flight                                   549                  Adrenal gland
+== 162 s_OSD-162.txt 21
+Factor Value[Spaceflight]
+Basal Control                [551]
+Ground Control          [549, 550]
+Not Applicable    [Not applicable]
+Space Flight                 [550]
+   Source Name                   Sample Name Factor Value[Spaceflight] Comment[ALSDA Biospecimen Subject ID] Characteristics[Material Type]
+7   RR3_FLT_F1  Mmus_BAL-TAL_EYE_FLT_Rep1_F1              Space Flight                                   550                            eye
+8   RR3_FLT_F2  Mmus_BAL-TAL_EYE_FLT_Rep2_F2              Space Flight                                   550                            eye
+9   RR3_FLT_F3  Mmus_BAL-TAL_EYE_FLT_Rep3_F3              Space Flight                                   550                            eye
+10  RR3_FLT_F4  Mmus_BAL-TAL_EYE_FLT_Rep4_F4              Space Flight                                   550                            eye
+11  RR3_FLT_F5  Mmus_BAL-TAL_EYE_FLT_Rep5_F5              Space Flight                                   550                            eye
+12  RR3_FLT_F6  Mmus_BAL-TAL_EYE_FLT_Rep6_F6              Space Flight                                   550                            eye
+13   RR3_GC_G1   Mmus_BAL-TAL_EYE_GC_Rep1_G1            Ground Control                                   550                            eye
+14   RR3_GC_G2   Mmus_BAL-TAL_EYE_GC_Rep2_G2            Ground Control                                   549                            eye
+15   RR3_GC_G3   Mmus_BAL-TAL_EYE_GC_Rep5_G3            Ground Control                                   549                            eye
+16   RR3_GC_G4   Mmus_BAL-TAL_EYE_GC_Rep3_G4            Ground Control                                   549                            eye
+17   RR3_GC_G5   Mmus_BAL-TAL_EYE_GC_Rep4_G5            Ground Control                                   549                            eye
+18   RR3_GC_G6   Mmus_BAL-TAL_EYE_GC_Rep6_G6            Ground Control                                   549                            eye
+19   RR3_GC_G7   Mmus_BAL-TAL_EYE_GC_Rep5_G7            Ground Control                                   549                            eye
+== 163 s_OSD-163.txt 19
+Factor Value[Spaceflight]
+Basal Control                [551]
+Ground Control               [550]
+Not Applicable    [Not applicable]
+Space Flight                 [549]
+   Source Name                   Sample Name Factor Value[Spaceflight] Comment[ALSDA Biospecimen Subject ID] Characteristics[Material Type]
+6    RR3_GC_G1   Mmus_BAL-TAL_KDN_GC_Rep1_G1            Ground Control                                   550                    Left kidney
+7    RR3_GC_G2   Mmus_BAL-TAL_KDN_GC_Rep2_G2            Ground Control                                   550                    Left kidney
+8    RR3_GC_G3   Mmus_BAL-TAL_KDN_GC_Rep3_G3            Ground Control                                   550                    Left kidney
+9    RR3_GC_G4   Mmus_BAL-TAL_KDN_GC_Rep4_G4            Ground Control                                   550                    Left kidney
+10   RR3_GC_G5   Mmus_BAL-TAL_KDN_GC_Rep5_G5            Ground Control                                   550                    Left kidney
+11   RR3_GC_G6   Mmus_BAL-TAL_KDN_GC_Rep6_G6            Ground Control                                   550                    Left kidney
+12  RR3_FLT_F2  Mmus_BAL-TAL_KDN_FLT_Rep1_F2              Space Flight                                   549                    Left kidney
+13  RR3_FLT_F3  Mmus_BAL-TAL_KDN_FLT_Rep2_F3              Space Flight                                   549                    Left kidney
+14  RR3_FLT_F4  Mmus_BAL-TAL_KDN_FLT_Rep3_F4              Space Flight                                   549                    Left kidney
+15  RR3_FLT_F5  Mmus_BAL-TAL_KDN_FLT_Rep4_F5              Space Flight                                   549                    Left kidney
+16  RR3_FLT_F6  Mmus_BAL-TAL_KDN_FLT_Rep5_F6              Space Flight                                   549                    Left kidney
+17  RR3_FLT_F7  Mmus_BAL-TAL_KDN_FLT_Rep6_F7              Space Flight                                   549                    Left kidney
+== 270 s_OSD-270.txt 46
+Factor Value[Spaceflight]
+Ground Control    [550]
+Space Flight      [549]
+   Source Name                             Sample Name Factor Value[Spaceflight] Comment[ALSDA Biospecimen Subject ID] Characteristics[Material Type]
+0    RR3_GC_G7   Lev1_GC_Rep1_TecRep1_V19L29_043_A1_G7            Ground Control                                   550                          Heart
+1    RR3_GC_G7   Lev2_GC_Rep1_TecRep1_V19L29_044_A1_G7            Ground Control                                   550                          Heart
+2    RR3_GC_G7   Lev2_GC_Rep1_TecRep2_V19L29_044_B1_G7            Ground Control                                   550                          Heart
+3    RR3_GC_G7   Lev3_GC_Rep1_TecRep1_V19L29_045_A1_G7            Ground Control                                   550                          Heart
+4    RR3_GC_G7   Lev3_GC_Rep1_TecRep2_V19L29_045_B1_G7            Ground Control                                   550                          Heart
+5    RR3_GC_G7   Lev4_GC_Rep1_TecRep1_V19L29_046_A1_G7            Ground Control                                   550                          Heart
+6    RR3_GC_G7   Lev4_GC_Rep1_TecRep2_V19L29_046_B1_G7            Ground Control                                   550                          Heart
+7    RR3_GC_G7   Lev5_GC_Rep1_TecRep1_V19L29_047_A1_G7            Ground Control                                   550                          Heart
+8    RR3_GC_G8   Lev1_GC_Rep2_TecRep1_V19T26_014_A1_G8            Ground Control                                   550                          Heart
+9    RR3_GC_G8   Lev1_GC_Rep2_TecRep2_V19T26_014_B1_G8            Ground Control                                   550                          Heart
+10   RR3_GC_G8   Lev2_GC_Rep2_TecRep1_V19T26_015_A1_G8            Ground Control                                   550                          Heart
+11   RR3_GC_G8   Lev2_GC_Rep2_TecRep2_V19T26_015_B1_G8            Ground Control                                   550                          Heart
+12   RR3_GC_G8   Lev3_GC_Rep2_TecRep1_V19T26_016_A1_G8            Ground Control                                   550                          Heart
+13   RR3_GC_G8   Lev3_GC_Rep2_TecRep2_V19T26_016_B1_G8            Ground Control                                   550                          Heart
+14   RR3_GC_G9   Lev1_GC_Rep3_TecRep1_V19T26_017_A1_G9            Ground Control                                   550                          Heart
+15   RR3_GC_G9   Lev1_GC_Rep3_TecRep2_V19T26_017_B1_G9            Ground Control                                   550                          Heart
+16   RR3_GC_G9   Lev2_GC_Rep3_TecRep1_V19T26_107_A1_G9            Ground Control                                   550                          Heart
+17   RR3_GC_G9   Lev2_GC_Rep3_TecRep2_V19T26_107_B1_G9            Ground Control                                   550                          Heart
+18   RR3_GC_G9   Lev3_GC_Rep3_TecRep1_V19T26_108_A1_G9            Ground Control                                   550                          Heart
+19   RR3_GC_G9   Lev3_GC_Rep3_TecRep2_V19T26_108_B1_G9            Ground Control                                   550                          Heart
+20  RR3_FLT_F1  Lev1_FLT_Rep1_TecRep1_V19L29_043_C1_F1              Space Flight                                   549                          Heart
+21  RR3_FLT_F1  Lev1_FLT_Rep1_TecRep2_V19L29_043_D1_F1              Space Flight                                   549                          Heart
+22  RR3_FLT_F1  Lev3_FLT_Rep1_TecRep1_V19L29_045_C1_F1              Space Flight                                   549                          Heart
+23  RR3_FLT_F1  Lev3_FLT_Rep1_TecRep2_V19L29_045_D1_F1              Space Flight                                   549                          Heart
+24  RR3_FLT_F1  Lev4_FLT_Rep1_TecRep1_V19L29_046_C1_F1              Space Flight                                   549                          Heart
+25  RR3_FLT_F1  Lev4_FLT_Rep1_TecRep2_V19L29_046_D1_F1              Space Flight                                   549                          Heart
+26  RR3_FLT_F1  Lev5_FLT_Rep1_TecRep1_V19L29_047_B1_F1              Space Flight                                   549                          Heart
+27  RR3_FLT_F1  Lev5_FLT_Rep1_TecRep2_V19L29_047_C1_F1              Space Flight                                   549                          Heart
+28  RR3_FLT_F1  Lev5_FLT_Rep1_TecRep3_V19L29_047_D1_F1              Space Flight                                   549                          Heart
+29  RR3_FLT_F2  Lev1_FLT_Rep2_TecRep1_V19T26_014_C1_F2              Space Flight                                   549                          Heart
+30  RR3_FLT_F2  Lev1_FLT_Rep2_TecRep2_V19T26_014_D1_F2              Space Flight                                   549                          Heart
+31  RR3_FLT_F2  Lev2_FLT_Rep1_TecRep1_V19T26_015_C1_F2              Space Flight                                   549                          Heart
+32  RR3_FLT_F2  Lev2_FLT_Rep1_TecRep2_V19T26_015_D1_F2              Space Flight                                   549                          Heart
+33  RR3_FLT_F2  Lev3_FLT_Rep2_TecRep1_V19T26_016_C1_F2              Space Flight                                   549                          Heart
+34  RR3_FLT_F2  Lev3_FLT_Rep2_TecRep2_V19T26_016_D1_F2              Space Flight                                   549                          Heart
+35  RR3_FLT_F9  Lev1_FLT_Rep3_TecRep1_V19T26_017_C1_F9              Space Flight                                   549                          Heart
+36  RR3_FLT_F9  Lev1_FLT_Rep3_TecRep2_V19T26_017_D1_F9              Space Flight                                   549                          Heart
+37  RR3_FLT_F9  Lev2_FLT_Rep2_TecRep1_V19T26_107_C1_F9              Space Flight                                   549                          Heart
+38  RR3_FLT_F9  Lev2_FLT_Rep2_TecRep2_V19T26_107_D1_F9              Space Flight                                   549                          Heart
+39  RR3_FLT_F9  Lev3_FLT_Rep3_TecRep1_V19T26_108_C1_F9              Space Flight                                   549                          Heart
+40  RR3_FLT_F9  Lev3_FLT_Rep3_TecRep2_V19T26_108_D1_F9              Space Flight                                   549                          Heart
+41  RR3_FLT_F1                          RR3_HRT_FLT_F1              Space Flight                                   549                          Heart
+42  RR3_FLT_F2                          RR3_HRT_FLT_F2              Space Flight                                   549                          Heart
+43  RR3_FLT_F9                          RR3_HRT_FLT_F9              Space Flight                                   549                          Heart
+44   RR3_GC_G7                           RR3_HRT_GC_G7            Ground Control                                   550                          Heart
+45   RR3_GC_G8                           RR3_HRT_GC_G8            Ground Control                                   550                          Heart
+== 352 s_OSD-352.txt 18
+Factor Value[Spaceflight]
+Ground Control    [550]
+Space Flight      [549]
+   Source Name                      Sample Name Factor Value[Spaceflight] Comment[ALSDA Biospecimen Subject ID] Characteristics[Material Type]
+0    RR3_GC_G7   GC_Rep1_tRep1_V10A13_159_A1_G7            Ground Control                                   550                          Brain
+1    RR3_GC_G7   GC_Rep1_tRep2_V10A13_159_B1_G7            Ground Control                                   550                          Brain
+2   RR3_FLT_F1  FLT_Rep1_tRep1_V10A13_159_C1_F1              Space Flight                                   549                          Brain
+3   RR3_FLT_F1  FLT_Rep1_tRep2_V10A13_159_D1_F1              Space Flight                                   549                          Brain
+4   RR3_FLT_F2  FLT_Rep2_tRep1_V10A13_158_A1_F2              Space Flight                                   549                          Brain
+5   RR3_FLT_F2  FLT_Rep2_tRep2_V10A13_158_B1_F2              Space Flight                                   549                          Brain
+6   RR3_FLT_F7  FLT_Rep3_tRep1_V10A13_158_C1_F7              Space Flight                                   549                          Brain
+7   RR3_FLT_F7  FLT_Rep3_tRep2_V10A13_158_D1_F7              Space Flight                                   549                          Brain
+8    RR3_GC_G7                    RR3_BRN_GC_G7            Ground Control                                   550                          Brain
+9    RR3_GC_G8                    RR3_BRN_GC_G8            Ground Control                                   550                          Brain
+10   RR3_GC_G9                    RR3_BRN_GC_G9            Ground Control                                   550                          Brain
+11  RR3_FLT_F1                   RR3_BRN_FLT_F1              Space Flight                                   549                          Brain
+12  RR3_FLT_F2                   RR3_BRN_FLT_F2              Space Flight                                   549                          Brain
+13  RR3_FLT_F7                   RR3_BRN_FLT_F7              Space Flight                                   549                          Brain
+14   RR3_GC_G8   GC_Rep2_tRep1_V10T03_304_C1_G8            Ground Control                                   550                          Brain
+15   RR3_GC_G8   GC_Rep2_tRep2_V10T03_304_D1_G8            Ground Control                                   550                          Brain
+16   RR3_GC_G9   GC_Rep3_tRep1_V10T03_304_A1_G9            Ground Control                                   550                          Brain
+17   RR3_GC_G9   GC_Rep3_tRep2_V10T03_304_B1_G9            Ground Control                                   550                          Brain

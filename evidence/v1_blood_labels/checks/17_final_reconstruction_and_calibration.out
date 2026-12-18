@@ -1,0 +1,59 @@
+OSD-155 calibration (true donor groups, leave-group-out dose profiles): overall accuracy 0.979
+                      size  mean
+bin                             
+[8.0, 16.0)              2   0.0
+[16.0, 1000000000.0)    93   1.0
+{0.0: 0.958, 0.1: 0.958, 0.5: 1.0, 2.0: 1.0}
+OSD-152 sex-call gaps: Y-score gap 1.93 XIST gap 3.62 ; ambiguous 0
+assignment by full-fit vs leave-group-out agree: 32 of 50
+          sex_label sex_by_genes  time_label  dose_label  expr_donor  dose_inferred  dose_llr
+GSM225984      male       female           6         0.0           3            0.0    202.66
+GSM225985      male       female           6         0.5           3            0.5     88.99
+GSM225986      male       female           6         2.0           3            2.0     88.60
+GSM225987      male       female           6         5.0           3            8.0     21.98
+GSM225988      male       female           6         8.0           3            5.0     21.98
+GSM225989    female         male           6         0.0           9            0.0    186.18
+GSM225990    female         male           6         0.5           9            8.0     13.88
+GSM225991    female         male           6         2.0           9            2.0     54.38
+GSM225992    female         male           6         5.0           9            0.5     99.62
+GSM225993    female         male           6         8.0           9            5.0     13.88
+GSM225994      male       female           6         0.0           4            0.0    121.89
+GSM225995      male       female           6         0.5           4            0.5     48.86
+GSM225996      male       female           6         2.0           4            2.0     48.86
+GSM225997      male       female           6         5.0           4            5.0     39.25
+GSM225998      male       female           6         8.0           4            8.0     39.25
+GSM225999    female         male           6         0.0           6            0.0    255.87
+GSM226000    female         male           6         0.5           6            0.5     99.02
+GSM226001    female         male           6         2.0           6            2.0     78.11
+GSM226002    female         male           6         5.0           6            5.0     15.40
+GSM226003    female         male           6         8.0           6            8.0     15.40
+GSM226004    female         male           6         0.0           8            0.5     65.97
+GSM226005    female         male           6         0.5           8            8.0      1.59
+GSM226006    female       female           6         2.0           2            0.0    184.32
+GSM226007    female       female           6         5.0           2            0.5    184.32
+GSM226008    female       female           6         8.0           2            2.0     89.28
+GSM226009      male       female          24         0.0           2            8.0      3.30
+GSM226010      male       female          24         0.5           2            5.0      3.30
+GSM226011      male       female          24         2.0           0            0.5    147.84
+GSM226012      male       female          24         5.0           0            0.0    149.36
+GSM226013      male       female          24         8.0           0            5.0      9.27
+GSM226014      male       female          24         0.0           0            2.0     39.55
+GSM226015      male       female          24         0.5           1            0.0    251.47
+GSM226016      male       female          24         2.0           1            0.5    161.47
+GSM226017      male       female          24         5.0           1            2.0    112.71
+GSM226018      male       female          24         8.0           1            5.0     36.33
+GSM226019      male         male          24         0.0           7            0.0    186.37
+GSM226020      male         male          24         0.5           7            0.5    162.88
+GSM226021      male         male          24         2.0           7            2.0    157.04
+GSM226022      male         male          24         5.0           7            8.0     37.53
+GSM226023      male         male          24         8.0           7            5.0     37.53
+GSM226024    female       female          24         0.0           1            8.0     36.33
+GSM226025    female       female          24         0.5           0            8.0      9.27
+GSM226026    female         male          24         2.0           8            0.0    171.43
+GSM226027    female         male          24         5.0           8            2.0     65.97
+GSM226028    female         male          24         8.0           8            5.0      1.59
+GSM226029    female         male          24         0.0           5            0.0     57.78
+GSM226030    female         male          24         0.5           5            0.5     57.78
+GSM226031    female         male          24         2.0           5            2.0    154.46
+GSM226032    female         male          24         5.0           5            5.0     25.60
+GSM226033    female         male          24         8.0           5            8.0     25.60

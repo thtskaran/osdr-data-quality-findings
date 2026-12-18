@@ -1,0 +1,35 @@
+XO-candidate samples (n=18, animals=9)
+Kdm6a_ratio_vs_XX      0.54
+Kdm5c_ratio_vs_XX      0.74
+Eif2s3x_ratio_vs_XX    0.64
+Ddx3x_ratio_vs_XX      0.84
+      Kdm6a_ratio_vs_XX  Kdm5c_ratio_vs_XX  Eif2s3x_ratio_vs_XX  Ddx3x_ratio_vs_XX
+0.25               0.44               0.57                 0.59               0.76
+0.75               0.61               0.84                 0.78               1.04
+per animal median across tissues:
+            Kdm6a_ratio_vs_XX  Kdm5c_ratio_vs_XX  Eif2s3x_ratio_vs_XX  Ddx3x_ratio_vs_XX
+source                                                                                  
+57                       0.70               0.83                 0.84               0.99
+BL_ISS_17                0.74               1.17                 0.85               1.08
+GC1-LAR                  0.58               1.00                 0.76               0.96
+GCRerun_19               0.36               0.75                 0.58               0.75
+GCRerun_36               0.23               0.57                 0.45               0.43
+LAR GC 9                 0.51               0.66                 0.64               0.94
+LAR GC 9                 0.61               0.73                 0.62               1.11
+M46                      0.46               0.58                 0.64               0.79
+M54                      0.50               0.72                 0.60               0.81
+
+OSD-419 (n=12): Xist CPM median 10.9 range 4.9-13.5; Y genes max 0.06
+other gastrocnemius females n=36 Xist median 326.6 (min 199.7); males n=9 Xist median 0.09 (max 0.23)
+Kdm6a OSD-419 / other-female ratio 0.27 ; male/female 0.36
+Kdm5c OSD-419 / other-female ratio 0.20 ; male/female 0.58
+Eif2s3x OSD-419 / other-female ratio 0.08 ; male/female 0.76
+Ddx3x OSD-419 / other-female ratio 0.24 ; male/female 0.66
+libsize median OSD-419 20.5M, others 27.4M
+<StringArray>
+['C57BL/6J']
+Length: 1, dtype: str <StringArray>
+['C57BL/6J', 'BALB/c', 'C57BL/6J and C57BL/6N']
+Length: 3, dtype: str <StringArray>
+['OSD-101', 'OSD-401', 'OSD-876', 'OSD-880']
+Length: 4, dtype: str

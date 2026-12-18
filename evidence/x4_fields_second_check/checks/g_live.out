@@ -1,0 +1,16 @@
+<project>/research_notes/NASA record verification/x4_fields_second_check/checks/g_live.py:13: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  print('    ISA zip date_updated:',[datetime.datetime.utcfromtimestamp(x['date_updated']).isoformat() for x in iso])
+OSD-26 live: submission='01-Dec-2012' release='01-Dec-2012' | mission={'Mission End': '02/11/2015', 'Mission Link': '', 'Mission Name': 'SpaceX-5', 'Mission Start': '01/10/2015'}
+    ISA zip date_updated: ['2026-03-11T06:43:08.979000']
+OSD-193 live: submission='01-Aug-2012' release='01-Mar-2018' | mission={'Mission End': '02/11/2015', 'Mission Link': 'https://osdr.nasa.gov/bio/repo/data/missions/SpaceX-5', 'Mission Name': 'SpaceX-5', 'Mission Start': '01/10/2015'}
+    ISA zip date_updated: ['2026-02-20T05:54:41.548000']
+OSD-195 live: submission='16-Oct-20717' release='17-Oct-2018' | mission={'Mission End': '', 'Mission Link': '', 'Mission Name': '', 'Mission Start': ''}
+    ISA zip date_updated: ['2025-03-20T07:36:38.720000']
+OSD-263 live: submission='19-Jan-2018' release='20-Dec-2017' | mission={'Mission End': '', 'Mission Link': '', 'Mission Name': '', 'Mission Start': ''}
+    ISA zip date_updated: ['2025-04-04T07:04:36.367000']
+OSD-296 live: submission='12-Apr-2023' release='30-Nov-2009' | mission={'Mission End': '', 'Mission Link': '', 'Mission Name': '', 'Mission Start': ''}
+    ISA zip date_updated: ['2024-08-01T01:35:29.613000']
+OSD-542 live: submission='02-Nov-2022' release='08-Oct-2022' | mission={'Mission End': '', 'Mission Link': '', 'Mission Name': '', 'Mission Start': ''}
+    ISA zip date_updated: ['2024-05-22T07:55:07.272000']
+OSD-751 live: submission='08-Apr-2025' release='10-Mar-2025' | mission={'Mission End': '10/25/2014', 'Mission Link': 'https://osdr.nasa.gov/bio/repo/data/missions/SpaceX-4', 'Mission Name': 'SpaceX-4', 'Mission Start': '09/21/2014'}
+    ISA zip date_updated: ['2025-04-10T06:41:40.062000']

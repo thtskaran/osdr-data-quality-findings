@@ -1,0 +1,29 @@
+OSD-248 CPM (and raw counts):
+        LNG_FLT_ISS-T_Rep3_F3  LNG_GC_ISS-T_Rep4_G4  LNG_GC_ISS-T_Rep6_G6  study_median_cpm  LNG_FLT_ISS-T_Rep3_F3_raw  LNG_GC_ISS-T_Rep4_G4_raw  LNG_GC_ISS-T_Rep6_G6_raw
+gene                                                                                                                                                                      
+Sftpc                  5168.7                   4.7                1274.8            6050.6                   337135.0                     342.0                   84387.0
+Sftpb                   631.7                   1.0                 269.9            1207.2                    41203.0                      73.0                   17865.0
+Sftpa1                 1161.5                   2.7                 483.4            2376.8                    75762.0                     199.0                   31997.0
+Ager                    455.1                   0.7                 181.3             710.1                    29684.0                      54.0                   12000.0
+Napsa                   112.1                  40.4                  92.7             194.0                     7313.0                    2930.0                    6136.0
+Alb                   29094.4               15786.2                9766.1              26.4                  1897717.0                 1145503.0                  646495.0
+Apoa1                   462.1                 214.3                 397.5               0.5                    30140.0                   15553.0                   26314.0
+Ttr                    1222.7                 566.6                 531.7               0.8                    79755.0                   41112.0                   35197.0
+Fgb                    1095.1                 745.0                 494.2               1.3                    71429.0                   54063.0                   32716.0
+Adipoq                    8.9                1310.8                1036.2              14.4                      578.0                   95119.0                   68592.0
+Plin1                     4.5                 565.1                 541.0               4.6                      296.0                   41004.0                   35812.0
+Igkc                    206.8                1807.7                2266.8             185.5                    13488.0                  131171.0                  150058.0
+Ighm                    353.8                3252.2                4481.5             256.3                    23077.0                  235990.0                  296663.0
+Cd79a                    10.1                  59.2                 105.2              16.1                      656.0                    4296.9                    6964.9
+Hba-a1                 1206.3                2400.1                6240.3             950.3                    78681.3                  174158.0                  413094.2
+
+OSD-274: Spearman of sample profile vs median of the others: median 0.987, min 0.933, max 0.993
+   SLS_WCar_DI_CTRLSet_Rep1_M34: 0.985  (rank from lowest 13 of 41)
+   SLS_WCar_CryoC_FirstSet_Rep3_M63: 0.936  (rank from lowest 2 of 41)
+   SLS_WCar_CryoC_ThirdSet_Rep2_M41: 0.933  (rank from lowest 1 of 41)
+
+OSD-580: Spearman of sample profile vs median of the others: median 0.973, min 0.720, max 0.987
+   RRRM2_HRT_FLT_ISS-T_YNG_FY7: 0.795  (rank from lowest 2 of 78)
+
+OSD-236: Spearman of sample profile vs median of the others: median 0.980, min 0.938, max 0.991
+   Quad_Euth_I_RNAlat_Rep2_M2: 0.938  (rank from lowest 1 of 63)

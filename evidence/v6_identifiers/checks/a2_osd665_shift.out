@@ -1,0 +1,92 @@
+Consensus (10 studies) per animal; ntag/nwt=number of distinct values among the 10 studies (after stripping leading zeros)
+            tag ntag nstudies    wt nwt alsda          eud             group     sex      strain
+RR-23_F1   4664    1       10  35.9   1   741  14-Jan-2021      Space Flight  [Male]  [C57BL/6J]
+RR-23_F2   4A2E    1       10  33.5   1   741  14-Jan-2021      Space Flight  [Male]  [C57BL/6J]
+RR-23_F3   5F2B    1       10  27.3   1   741  14-Jan-2021      Space Flight  [Male]  [C57BL/6J]
+RR-23_F4   274D    1       10  33.9   1   741  14-Jan-2021      Space Flight  [Male]  [C57BL/6J]
+RR-23_F5    C08    1       10  29.9   1   741  14-Jan-2021      Space Flight  [Male]  [C57BL/6J]
+RR-23_F6   7512    1       10  29.1   1   741  14-Jan-2021      Space Flight  [Male]  [C57BL/6J]
+RR-23_F7   5F76    1       10  32.3   1   741  14-Jan-2021      Space Flight  [Male]  [C57BL/6J]
+RR-23_F8   2F72    1       10  30.4   1   741  14-Jan-2021      Space Flight  [Male]  [C57BL/6J]
+RR-23_F9   4534    1       10  32.9   1   741  14-Jan-2021      Space Flight  [Male]  [C57BL/6J]
+RR-23_GC1  487E    1       10  32.7   1   766  17-Jan-2021    Ground Control  [Male]  [C57BL/6J]
+RR-23_GC2  4024    1       10  30.9   1   766  17-Jan-2021    Ground Control  [Male]  [C57BL/6J]
+RR-23_GC3  7F5B    1       10  34.1   1   766  17-Jan-2021    Ground Control  [Male]  [C57BL/6J]
+RR-23_GC4  566F    1       10  33.7   1   766  17-Jan-2021    Ground Control  [Male]  [C57BL/6J]
+RR-23_GC5  542A    1       10  35.2   1   766  17-Jan-2021    Ground Control  [Male]  [C57BL/6J]
+RR-23_GC6  2077    1       10  37.9   1   766  17-Jan-2021    Ground Control  [Male]  [C57BL/6J]
+RR-23_GC7  554D    1       10  32.5   1   766  17-Jan-2021    Ground Control  [Male]  [C57BL/6J]
+RR-23_GC8   777    1       10  33.4   1   766  17-Jan-2021    Ground Control  [Male]  [C57BL/6J]
+RR-23_GC9  5F3A    1        9  30.0   1   766  17-Jan-2021    Ground Control  [Male]  [C57BL/6J]
+RR-23_V1    162    1       10  37.1   1   767  20-Jan-2021  Vivarium Control  [Male]  [C57BL/6J]
+RR-23_V2   2D69    1       10  41.8   1   767  20-Jan-2021  Vivarium Control  [Male]  [C57BL/6J]
+RR-23_V3   635B    1       10  35.7   1   767  20-Jan-2021  Vivarium Control  [Male]  [C57BL/6J]
+RR-23_V4    55E    1        9  41.6   1   767  20-Jan-2021  Vivarium Control  [Male]  [C57BL/6J]
+RR-23_V5   2741    1       10  39.2   1   767  20-Jan-2021  Vivarium Control  [Male]  [C57BL/6J]
+RR-23_V6   210E    1       10  37.1   1   767  20-Jan-2021  Vivarium Control  [Male]  [C57BL/6J]
+RR-23_V7   3205    1       10  34.8   1   767  20-Jan-2021  Vivarium Control  [Male]  [C57BL/6J]
+RR-23_V8   4C29    1       10  43.0   1   767  20-Jan-2021  Vivarium Control  [Male]  [C57BL/6J]
+RR-23_V9   6438    1       10  33.8   1   767  20-Jan-2021  Vivarium Control  [Male]  [C57BL/6J]
+                        sample     animal             group tag665 tag_consensus  tag_ok tag665_belongs_to wt665  wt_consensus  wt_ok      wt665_belongs_to alsda665 alsda_cons  alsda_ok       eud665     eud_cons  eud_ok  sex_ok  strain_ok  group_ok
+0   RR23_R-EDL_FLT_F1_techrep1   RR-23_F1      Space Flight   4664          4664    True          RR-23_F1  35.9          35.9   True            [RR-23_F1]      741        741      True  14-Jan-2021  14-Jan-2021    True    True       True      True
+1   RR23_R-EDL_FLT_F1_techrep2   RR-23_F1      Space Flight   4664          4664    True          RR-23_F1  35.9          35.9   True            [RR-23_F1]      741        741      True  14-Jan-2021  14-Jan-2021    True    True       True      True
+2            RR23_R-EDL_FLT_F2   RR-23_F2      Space Flight   4664          4A2E   False          RR-23_F1  35.9          33.5  False            [RR-23_F1]      741        741      True  14-Jan-2021  14-Jan-2021    True    True       True      True
+3            RR23_R-EDL_FLT_F3   RR-23_F3      Space Flight   4A2E          5F2B   False          RR-23_F2  33.5          27.3  False            [RR-23_F2]      741        741      True  14-Jan-2021  14-Jan-2021    True    True       True      True
+4            RR23_R-EDL_FLT_F4   RR-23_F4      Space Flight   5F2B          274D   False          RR-23_F3  27.3          33.9  False            [RR-23_F3]      741        741      True  14-Jan-2021  14-Jan-2021    True    True       True      True
+5            RR23_R-EDL_FLT_F5   RR-23_F5      Space Flight   274D           C08   False          RR-23_F4  33.9          29.9  False            [RR-23_F4]      741        741      True  14-Jan-2021  14-Jan-2021    True    True       True      True
+6            RR23_R-EDL_FLT_F6   RR-23_F6      Space Flight   0C08          7512   False          RR-23_F5  29.9          29.1  False            [RR-23_F5]      741        741      True  14-Jan-2021  14-Jan-2021    True    True       True      True
+7            RR23_R-EDL_FLT_F7   RR-23_F7      Space Flight   7512          5F76   False          RR-23_F6  29.1          32.3  False            [RR-23_F6]      741        741      True  14-Jan-2021  14-Jan-2021    True    True       True      True
+8            RR23_R-EDL_FLT_F8   RR-23_F8      Space Flight   5F76          2F72   False          RR-23_F7  32.3          30.4  False            [RR-23_F7]      741        741      True  14-Jan-2021  14-Jan-2021    True    True       True      True
+9            RR23_R-EDL_FLT_F9   RR-23_F9      Space Flight   2F72          4534   False          RR-23_F8  30.4          32.9  False            [RR-23_F8]      741        741      True  14-Jan-2021  14-Jan-2021    True    True       True      True
+10   RR23_R-EDL_GC_G1_techrep1  RR-23_GC1    Ground Control   4534          487E   False          RR-23_F9  32.9          32.7  False            [RR-23_F9]      741        766     False  14-Jan-2021  17-Jan-2021   False    True       True      True
+11   RR23_R-EDL_GC_G1_techrep2  RR-23_GC1    Ground Control   487E          487E    True         RR-23_GC1  32.7          32.7   True           [RR-23_GC1]      766        766      True  17-Jan-2021  17-Jan-2021    True    True       True      True
+12            RR23_R-EDL_GC_G2  RR-23_GC2    Ground Control   487E          4024   False         RR-23_GC1  32.7          30.9  False           [RR-23_GC1]      766        766      True  17-Jan-2021  17-Jan-2021    True    True       True      True
+13            RR23_R-EDL_GC_G3  RR-23_GC3    Ground Control   487E          7F5B   False         RR-23_GC1  32.7          34.1  False           [RR-23_GC1]      766        766      True  17-Jan-2021  17-Jan-2021    True    True       True      True
+14            RR23_R-EDL_GC_G4  RR-23_GC4    Ground Control   4024          566F   False         RR-23_GC2  30.9          33.7  False           [RR-23_GC2]      766        766      True  17-Jan-2021  17-Jan-2021    True    True       True      True
+15            RR23_R-EDL_GC_G5  RR-23_GC5    Ground Control   7F5B          542A   False         RR-23_GC3  34.1          35.2  False           [RR-23_GC3]      766        766      True  17-Jan-2021  17-Jan-2021    True    True       True      True
+16            RR23_R-EDL_GC_G6  RR-23_GC6    Ground Control   566F          2077   False         RR-23_GC4  33.7          37.9  False           [RR-23_GC4]      766        766      True  17-Jan-2021  17-Jan-2021    True    True       True      True
+17            RR23_R-EDL_GC_G7  RR-23_GC7    Ground Control   542A          554D   False         RR-23_GC5  35.2          32.5  False           [RR-23_GC5]      766        766      True  17-Jan-2021  17-Jan-2021    True    True       True      True
+18            RR23_R-EDL_GC_G8  RR-23_GC8    Ground Control   2077           777   False         RR-23_GC6  37.9          33.4  False           [RR-23_GC6]      766        766      True  17-Jan-2021  17-Jan-2021    True    True       True      True
+19            RR23_R-EDL_GC_G9  RR-23_GC9    Ground Control   554D          5F3A   False         RR-23_GC7  32.5          30.0  False           [RR-23_GC7]      766        766      True  17-Jan-2021  17-Jan-2021    True    True       True      True
+20  RR23_R-EDL_VIV_V1_techrep1   RR-23_V1  Vivarium Control   0777           162   False         RR-23_GC8  33.4          37.1  False           [RR-23_GC8]      766        767     False  17-Jan-2021  20-Jan-2021   False    True       True      True
+21  RR23_R-EDL_VIV_V1_techrep2   RR-23_V1  Vivarium Control   5F3A           162   False         RR-23_GC9    30          37.1  False           [RR-23_GC9]      766        767     False  17-Jan-2021  20-Jan-2021   False    True       True      True
+22           RR23_R-EDL_VIV_V2   RR-23_V2  Vivarium Control   0162          2D69   False          RR-23_V1  37.1          41.8  False  [RR-23_V1, RR-23_V6]      767        767      True  20-Jan-2021  20-Jan-2021    True    True       True      True
+23           RR23_R-EDL_VIV_V3   RR-23_V3  Vivarium Control   0162          635B   False          RR-23_V1  37.1          35.7  False  [RR-23_V1, RR-23_V6]      767        767      True  20-Jan-2021  20-Jan-2021    True    True       True      True
+24           RR23_R-EDL_VIV_V4   RR-23_V4  Vivarium Control   0162           55E   False          RR-23_V1  37.1          41.6  False  [RR-23_V1, RR-23_V6]      767        767      True  20-Jan-2021  20-Jan-2021    True    True       True      True
+25           RR23_R-EDL_VIV_V5   RR-23_V5  Vivarium Control   2D69          2741   False          RR-23_V2  41.8          39.2  False            [RR-23_V2]      767        767      True  20-Jan-2021  20-Jan-2021    True    True       True      True
+26           RR23_R-EDL_VIV_V6   RR-23_V6  Vivarium Control   635B          210E   False          RR-23_V3  35.7          37.1  False            [RR-23_V3]      767        767      True  20-Jan-2021  20-Jan-2021    True    True       True      True
+27           RR23_R-EDL_VIV_V7   RR-23_V7  Vivarium Control   055E          3205   False          RR-23_V4  41.6          34.8  False            [RR-23_V4]      767        767      True  20-Jan-2021  20-Jan-2021    True    True       True      True
+28           RR23_R-EDL_VIV_V8   RR-23_V8  Vivarium Control   2741          4C29   False          RR-23_V5  39.2          43.0  False            [RR-23_V5]      767        767      True  20-Jan-2021  20-Jan-2021    True    True       True      True
+29           RR23_R-EDL_VIV_V9   RR-23_V9  Vivarium Control   210E          6438   False          RR-23_V6  37.1          33.8  False  [RR-23_V1, RR-23_V6]      767        767      True  20-Jan-2021  20-Jan-2021    True    True       True      True
+
+rows (30): tag ok 3 wt ok 3 alsda ok 27 eud ok 27 sex ok 30 strain ok 30 group ok 30
+           n_rows  tag_any  tag_all  wt_any  wt_all
+animal                                             
+RR-23_F1        2     True     True    True    True
+RR-23_F2        1    False    False   False   False
+RR-23_F3        1    False    False   False   False
+RR-23_F4        1    False    False   False   False
+RR-23_F5        1    False    False   False   False
+RR-23_F6        1    False    False   False   False
+RR-23_F7        1    False    False   False   False
+RR-23_F8        1    False    False   False   False
+RR-23_F9        1    False    False   False   False
+RR-23_GC1       2     True    False    True   False
+RR-23_GC2       1    False    False   False   False
+RR-23_GC3       1    False    False   False   False
+RR-23_GC4       1    False    False   False   False
+RR-23_GC5       1    False    False   False   False
+RR-23_GC6       1    False    False   False   False
+RR-23_GC7       1    False    False   False   False
+RR-23_GC8       1    False    False   False   False
+RR-23_GC9       1    False    False   False   False
+RR-23_V1        2    False    False   False   False
+RR-23_V2        1    False    False   False   False
+RR-23_V3        1    False    False   False   False
+RR-23_V4        1    False    False   False   False
+RR-23_V5        1    False    False   False   False
+RR-23_V6        1    False    False   False   False
+RR-23_V7        1    False    False   False   False
+RR-23_V8        1    False    False   False   False
+RR-23_V9        1    False    False   False   False
+animals: 27 tag any ok 2 tag all ok 1 wt any ok 2 wt all ok 1

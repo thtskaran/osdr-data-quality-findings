@@ -1,0 +1,17 @@
+True
+geno                  Nrf2KO  Wild Type
+tissue                                 
+Cerebrum                 0.4        0.3
+Kidney                   0.6        0.5
+Liver                    0.6        0.8
+Mandibular bone          0.2        0.1
+Spleen                   0.2        0.2
+Temporal Bone            0.2        0.2
+brown adipose tissue     0.0        0.1
+thymus                   7.8        6.8
+white adipose tissue     0.2        0.1
+                 cpm  tissue       geno     reads
+GSM4614066  0.396797  Kidney  Wild Type  12600910
+GSM4614067  0.492502  Kidney  Wild Type  12182694
+GSM4614068  0.477447  Kidney  Wild Type  12566831
+['GSM4614065', 'GSM4614066', 'GSM4614067', 'GSM4614068', 'GSM4614069', 'GSM4614070']

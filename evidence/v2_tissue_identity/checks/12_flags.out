@@ -1,0 +1,32 @@
+samples 3487 flagged 126 near misses 13
+grade
+A: wrong tissue (home <20%)                                          43
+B: major admixture (home fraction >=30 points below study median)    30
+C: moderate admixture (10-30 points)                                 53
+dtype: int64
+study    cls        
+OSD-236  muscle          1
+OSD-238  skin            3
+OSD-239  skin            6
+OSD-240  skin            1
+OSD-241  skin            3
+OSD-243  skin           10
+OSD-244  thymus         20
+OSD-245  liver           1
+OSD-248  lung            9
+OSD-254  skin           10
+OSD-273  liver           1
+OSD-274  soleus          3
+OSD-318  tumor           3
+OSD-379  liver           4
+OSD-457  bone           18
+OSD-467  bone            1
+OSD-511  mammary         2
+OSD-512  adrenal         8
+OSD-515  thymus          6
+OSD-576  muscle          1
+OSD-580  heart           1
+OSD-690  bone_marrow     1
+OSD-719  blood           2
+OSD-759  optic_nerve    10
+OSD-949  soleus          1

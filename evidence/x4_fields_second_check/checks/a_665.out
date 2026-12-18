@@ -1,0 +1,27 @@
+665 3
+                   Sample Name Factor Value[Spaceflight] Comment[Euthanasia Date] Characteristics[Age at Launch] Parameter Value[Age at Euthanasia]
+10   RR23_R-EDL_GC_G1_techrep1            Ground Control              14-Jan-2021                          16-17                              22-23
+20  RR23_R-EDL_VIV_V1_techrep1          Vivarium Control              17-Jan-2021                          16-17                              22-23
+21  RR23_R-EDL_VIV_V1_techrep2          Vivarium Control              17-Jan-2021                          16-17                              22-23
+525 9
+                Sample Name Factor Value[Spaceflight] Comment[Euthanasia Date] Characteristics[Age at Launch] Comment[BSP Dissection Date]
+20           RR23_Cb_VIV_V1          Vivarium Control              17-Jan-2021                          16-17                  17-Jan-2021
+21           RR23_Cb_VIV_V2          Vivarium Control              17-Jan-2021                          16-17                  17-Jan-2021
+22           RR23_Cb_VIV_V3          Vivarium Control              17-Jan-2021                          16-17                  17-Jan-2021
+23  RR23_Cb_VIV_V5_techrep1          Vivarium Control              17-Jan-2021                          16-17                  17-Jan-2021
+24  RR23_Cb_VIV_V5_techrep2          Vivarium Control              17-Jan-2021                          16-17                  17-Jan-2021
+25           RR23_Cb_VIV_V6          Vivarium Control              17-Jan-2021                          16-17                  17-Jan-2021
+26           RR23_Cb_VIV_V7          Vivarium Control              17-Jan-2021                          16-17                  17-Jan-2021
+27           RR23_Cb_VIV_V8          Vivarium Control              17-Jan-2021                          16-17                  17-Jan-2021
+28           RR23_Cb_VIV_V9          Vivarium Control              17-Jan-2021                          16-17                  17-Jan-2021
+576 9
+        Sample Name Factor Value[Spaceflight] Parameter Value[Euthanasia Date] Characteristics[Age at Launch] Parameter Value[Age at euthanasia]
+9   RR23_R-TA_GC_G1            Ground Control                      14-Jan-2021                          16-17                              22-23
+10  RR23_R-TA_GC_G2            Ground Control                      14-Jan-2021                          16-17                              22-23
+11  RR23_R-TA_GC_G3            Ground Control                      14-Jan-2021                          16-17                              22-23
+12  RR23_R-TA_GC_G4            Ground Control                      14-Jan-2021                          16-17                              22-23
+13  RR23_R-TA_GC_G5            Ground Control                      14-Jan-2021                          16-17                              22-23
+14  RR23_R-TA_GC_G6            Ground Control                      14-Jan-2021                          16-17                              22-23
+15  RR23_R-TA_GC_G7            Ground Control                      14-Jan-2021                          16-17                              22-23
+16  RR23_R-TA_GC_G8            Ground Control                      14-Jan-2021                          16-17                              22-23
+17  RR23_R-TA_GC_G9            Ground Control                      14-Jan-2021                          16-17                              22-23

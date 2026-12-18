@@ -1,0 +1,9 @@
+file <scratch>/F8_part.gz reads parsed 9383274
+top barcodes overall [('ACCTAAGG+CAGGAGAT', 9112859), ('ACCTAAGG+CCGGAGAT', 139732), ('ACCTAAGG+CAGGAGTT', 11321), ('ACCTAAGG+TAGGAGAT', 8150)] distinct 457
+Ddx3y reads 1717 per million 183.0
+Eif2s3y reads 1224 per million 130.4
+Kdm5d reads 21379 per million 2278.4
+Uty reads 27606 per million 2942.0
+Zfy1 reads 8 per million 0.9
+Xist reads 7439 per million 792.8
+barcodes of Y-specific reads: [('ACCTAAGG+CAGGAGAT', 50522), ('ACCTAAGG+CCGGAGAT', 696), ('ACCTAAGG+CAGGAGTT', 64), ('ACCTAAGG+TAGGAGAT', 56), ('ACCTACGG+CAGGAGAT', 48), ('NCCTAAGG+CAGGAGAT', 44), ('ACCTAAGG+CAGGAGAA', 43), ('ACATAAGG+CAGGAGAT', 40)]

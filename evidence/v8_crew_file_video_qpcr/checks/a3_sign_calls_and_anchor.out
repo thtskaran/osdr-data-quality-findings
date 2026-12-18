@@ -1,0 +1,45 @@
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+  result = getattr(ufunc, method)(*inputs, **kwargs)
+     sheet                              stated_comparison  n_well_expressed  edgeR_sign_agree_|mine|>0.0  n_edgeR_|mine|>0.0  DESeq2_sign_agree_|mine|>0.0  n_DESeq2_nonzero_|mine|>0.0  edgeR_sign_agree_|mine|>0.5  n_edgeR_|mine|>0.5  DESeq2_sign_agree_|mine|>0.5  n_DESeq2_nonzero_|mine|>0.5
+0   I4-FP1                     (R+1) vs (L-92, L-44, L-3)              2226                        0.908                2199                         1.000                          293                        0.962                 372                         1.000                          191
+1   I4-FP2         (R+1, R+45, R+82) vs (L-92, L-44, L-3)              1906                        0.773                1885                         1.000                          172                        0.952                  42                         1.000                           17
+2   I4-FP3  (R+1, R+45, R+82, R+194) vs (L-92, L-44, L-3)              1785                        0.762                1764                         1.000                          187                        0.933                  30                         1.000                           12
+3   I4-LP1                    (R+45) vs (L-92, L-44, L-3)              2046                        0.856                2023                         0.960                         2002                        0.968                 376                         1.000                          390
+4   I4-LP2                    (R+82) vs (L-92, L-44, L-3)              1711                        0.867                1688                         0.896                         1702                        0.971                 484                         0.998                          490
+5   I4-LP4                   (R+194) vs (L-92, L-44, L-3)              1814                        0.822                1789                         1.000                          166                        0.931                 216                         1.000                           82
+6   I4-LP5             (R+82, R+194) vs (L-92, L-44, L-3)              1578                        0.828                1554                         0.912                         1537                        0.969                 161                         0.994                          161
+7   I4-LP6       (R+45, R+82, R+194) vs (L-92, L-44, L-3)              1643                        0.831                1620                         1.000                          432                        0.989                  88                         1.000                           67
+8   I4-RP1                                (R+45) vs (R+1)              2279                        0.148                2246                         0.029                         2176                        0.034                 704                         0.000                          726
+9   I4-RP2                                (R+82) vs (R+1)              1636                        0.076                1604                         0.042                         1630                        0.016                 705                         0.000                          727
+10  I4-RP4                               (R+194) vs (R+1)              1834                        0.072                1801                         0.000                          887                        0.005                 406                         0.000                          400
+11  I4-RP5                         (R+82, R+194) vs (R+1)              1465                        0.074                1434                         0.064                         1463                        0.013                 392                         0.000                          406
+12  I4-RP6                   (R+45, R+82, R+194) vs (R+1)              1589                        0.087                1560                         0.052                         1578                        0.027                 377                         0.000                          385
+sheet   I4-FP1  I4-LP1  I4-RP1  I4-RP2  I4-RP4
+gene                                          
+AHSP     -1.94    0.03    2.00    2.73    1.24
+ALAS2    -1.32    0.60    1.95    1.77    1.92
+HBA1     -0.86    0.83    1.72    1.64    1.25
+HBA2     -0.76    0.83    1.62    1.60    1.09
+HBB      -0.72    0.58    1.34    1.86    0.69
+HBD      -1.84   -0.08    1.80    2.35    1.43
+SLC4A1   -1.40    1.02    2.45    1.46    1.23
+sheet   I4-FP1  I4-LP1  I4-RP1  I4-RP2  I4-RP4
+gene                                          
+AHSP     -1.93   -0.14   -1.77   -2.58   -1.07
+ALAS2    -1.45    0.42   -2.04   -1.62   -1.62
+HBA1     -1.10    0.66   -1.79   -1.47   -0.79
+HBA2     -1.02    0.79   -1.96   -1.57   -1.17
+HBB      -0.96    0.48   -1.49   -1.91   -0.66
+HBD      -1.97   -0.08   -1.93   -2.42   -1.43
+SLC4A1   -1.62    0.98   -2.58   -1.24   -1.17

@@ -1,0 +1,46 @@
+files (runsheet sample -> file):
+           file       n    gc  dup_in_chunk  est_reads
+sample                                                
+10       D32_S9  231683  54.7          59.4   25469895
+11      D36_S10  231195  55.5          60.6   25944451
+12       D48_S6  215367  50.2          35.8   24765228
+15       D42_S2  250425  59.3          61.5   31659304
+16       D56_S3  215455  51.2          71.0   37022978
+17       D60_S4  222957  54.0          57.0   28357203
+18      D29_S11  216378  52.1          46.3   25802408
+19       D33_S7  220432  53.3          81.2   39976489
+20       D45_S8  226270  54.3          48.3   24309555
+22      D57_S12  221226  54.2          56.8   29266615
+23       D65_S5  223168  51.7          46.4   25100782
+24       D73_S1  220899  52.8          51.2   22699268
+
+NASA QC per pipeline column:
+        col_gc  col_dup   col_reads
+sample                             
+16        52.0     72.4  26335397.0
+12        50.0     64.1  25288154.0
+10        55.0     81.4  26055298.0
+18        54.0     72.3  24807915.0
+15        60.0     83.0  32458366.0
+17        53.0     95.1  40409724.0
+20        53.0     74.1  23178413.0
+23        54.0     78.7  28863643.0
+22        51.0     88.6  37513029.0
+19        52.0     70.2  25737865.0
+11        55.0     82.3  26528617.0
+24        54.0     78.3  29769577.0
+
+best one-to-one assignment (file of runsheet sample -> pipeline column), cost:
+  file listed for sample  10 -> column  11   cost 0.88   (own-column cost 0.62)
+  file listed for sample  11 -> column  10   cost 0.53   (own-column cost 0.79)
+  file listed for sample  12 -> column  12   cost 0.48   (own-column cost 0.48)
+  file listed for sample  15 -> column  15   cost 1.04   (own-column cost 1.04)
+  file listed for sample  16 -> column  22   cost 0.34   (own-column cost 5.72)
+  file listed for sample  17 -> column  23   cost 0.29   (own-column cost 6.02)
+  file listed for sample  18 -> column  16   cost 0.36   (own-column cost 2.50)
+  file listed for sample  19 -> column  17   cost 0.43   (own-column cost 7.56)
+  file listed for sample  20 -> column  18   cost 0.55   (own-column cost 1.94)
+  file listed for sample  22 -> column  24   cost 0.46   (own-column cost 6.77)
+  file listed for sample  23 -> column  19   cost 0.69   (own-column cost 4.33)
+  file listed for sample  24 -> column  20   cost 0.51   (own-column cost 5.08)
+total cost best 6.6  identity assignment 42.8

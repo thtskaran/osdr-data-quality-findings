@@ -1,0 +1,5 @@
+signature symbols 59 found as probes: 88 distinct symbols 55
+deposit labels | 5-class LOO accuracy 0.38 | 4-class (0,0.5,2,5-8) accuracy 0.48
+reconstructed doses | 5-class LOO accuracy 0.66 | 4-class (0,0.5,2,5-8) accuracy 0.92
+random label permutation 5-class accuracy: mean 0.204 max 0.36
+paper reports: 5-class 78% (39/50 correct; errors only 5<->8 and one 2->5), 4-class 98% (49/50)

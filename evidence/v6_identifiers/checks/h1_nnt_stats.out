@@ -1,0 +1,31 @@
+           sample                                    group   reads  del  flank
+   457_GSM4613959       MHU-3 OSD-457 WT liver (low depth)  442420    4      8
+        463_F1_R1                 6J control (RR-23 liver) 1133432    0     25
+        463_F2_R1                 6J control (RR-23 liver) 1143861    3     22
+690_GSM7706822_R1 MHU-3 OSD-690 WT bone marrow (low depth)  399328    3      3
+   771_kdn_BY1_R1        6N control (RRRM-2 kidney, 6NTac) 1514935   63    187
+     244thy_B1_R1       6N control (OSD-244 thymus, 6NTac) 3868959   26     61
+     421thy_F1_R1                 6J control (RR-9 thymus) 5413362    5      5
+457thy_GSM4614031                  MHU-3 OSD-457 WT thymus 4115727   21     62
+457thy_GSM4614033                  MHU-3 OSD-457 WT thymus 4111112   27     49
+457thy_GSM4614034                  MHU-3 OSD-457 WT thymus 4116278   21     55
+ 515thy_FLT_F1_R1                6J control (RR-23 thymus)  633749    1      4
+  515thy_GC_G2_R1                6J control (RR-23 thymus)  391157    6      9
+ 515thy_VIV_V2_R1                6J control (RR-23 thymus)  281819    2      6
+                                             reads  del  flank  del_fraction
+group                                                                       
+6J control (RR-23 liver)                   2277293    3     47      0.060000
+6J control (RR-23 thymus)                  1306725    9     19      0.321429
+6J control (RR-9 thymus)                   5413362    5      5      0.500000
+6N control (OSD-244 thymus, 6NTac)         3868959   26     61      0.298851
+6N control (RRRM-2 kidney, 6NTac)          1514935   63    187      0.252000
+MHU-3 OSD-457 WT liver (low depth)          442420    4      8      0.333333
+MHU-3 OSD-457 WT thymus                   12343117   69    166      0.293617
+MHU-3 OSD-690 WT bone marrow (low depth)    399328    3      3      0.500000
+
+pooled 6J controls del/flank [17, 71] fraction 0.193
+pooled 6N controls [89, 248] fraction 0.264
+OSD-457 WT thymus [69.0, 166.0] fraction 0.294
+Fisher 457 vs 6J: odds ratio 1.74, p=0.089
+Fisher 457 vs 6N: odds ratio 1.16, p=0.45
+Fisher 6N vs 6J: odds ratio 1.50, p=0.21

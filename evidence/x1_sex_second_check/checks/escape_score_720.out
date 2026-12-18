@@ -1,0 +1,8 @@
+scale: 0 = female mean, 1 = male mean (z vs F if no males)
+     count  mean   std   min   25%   50%   75%   max
+rec                                                 
+F     30.0  0.02  0.41 -0.39 -0.23 -0.18  0.07  1.41
+M     30.0  1.00  0.30  0.45  0.76  1.00  1.20  1.71
+            score rec
+GSM8394999   0.68   F
+GSM8394999 percentile among other recorded females: 93.1 % below/above; n= 29

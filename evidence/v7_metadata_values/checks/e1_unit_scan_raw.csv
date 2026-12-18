@@ -1,0 +1,899 @@
+study,file,kind,column,flags,units,n_rows,n_numeric,n_numeric_blank_unit,n_embedded,examples
+OSD-1,s_OSD-1.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:9 | Not Applicable:9,18,9,0,0, | 2.84
+OSD-1,s_OSD-1.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:9 | Not Applicable:9,18,9,0,0, | 0.22
+OSD-1,s_OSD-1.txt,Parameter Value,exposure duration,MIXED_UNITS,day:9 | Not Applicable:9,18,9,0,0, | 12.79
+OSD-1000,s_OSD-1000.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:9 | centigray:9,18,9,0,0, | 50
+OSD-1005,s_OSD-1005.txt,Parameter Value,Duration in Space,MIXED_UNITS,Not Applicable:16 | hour:7,23,7,0,0, | 159
+OSD-101,s_OSD-101.txt,Characteristics,Age at Launch,MIXED_UNITS,week:15 | Not Applicable:1,16,15,0,0, | 16
+OSD-101,s_OSD-101.txt,Parameter Value,duration,MIXED_UNITS,day:15 | Not Applicable:1,16,15,0,0, | 37
+OSD-101,s_OSD-101.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:15 | Not Applicable:1,16,15,0,0, | -80
+OSD-1010,s_OSD-1010.txt,Parameter Value,flow rate,MIXED_UNITS,microliters per minute:18 | Not Applicable:3,21,18,0,0, | 67
+OSD-1010,s_OSD-1010.txt,Parameter Value,linear energy transfer,MIXED_UNITS,kiloelectronvolt per micron:12 | Not Applicable:9,21,12,0,0, | 147.04 | 50.26
+OSD-1010,s_OSD-1010.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,megaelectronvolt per nucleon:12 | Not Applicable:9,21,12,0,0, | 1000 | 600
+OSD-1010,s_OSD-1010.txt,Parameter Value,inoculum concentration,MIXED_UNITS,Not Applicable:12 | cells per milliliter:9,21,9,0,0, | 50000000
+OSD-1012,s_OSD-1012.txt,Factor Value,Absorbed Radiation Dose,EMBEDDED_UNIT_IN_VALUE,gray:92,92,52,0,40,0 | 0.1 | 0.12 (0.1 Gy neutrons + 0.021 Gy gammas) | 0.26 (0.25 Gy neutrons + 0.05 Gy gammas) | 0.3 | 0.36 (0.3 Gy neutrons + 0.06 Gy gammas) | 0.5 | 0.61 (0.5 Gy neutrons + 0.11 Gy gammas)
+OSD-1012,s_OSD-1012.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS;EMBEDDED_UNIT_IN_VALUE,gray per minute:41 | gray per hour:40 | Not Applicable:11,92,41,0,40, | 1.23 | 1.88 (1.55 Gy/hr neutrons + 0.33 Gy/hr gammas)
+OSD-1012,s_OSD-1012.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:81 | Not Applicable:11,92,81,0,0, | 0.08 | 0.24 | 0.41 | 0.81 | 1.63 | 10 | 12
+OSD-1014,s_OSD-1014.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:20 | Not Applicable:20,40,20,0,0, | 1
+OSD-1014,s_OSD-1014.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:20 | Not Applicable:20,40,20,0,0, | 0.662 | 100
+OSD-1014,s_OSD-1014.txt,Parameter Value,linear energy transfer,MIXED_UNITS,Not Applicable:30 | kiloelectronvolt per micron:10,40,10,0,0, | 1.1
+OSD-1015,s_OSD-1015.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,kilovolt:9 | Not Applicable:3,12,9,0,0, | 28
+OSD-1018,a_OSD-1018_behavior_balance-beam_custom.txt,Parameter Value,Assay Start Time Relative To Light Transition,EMBEDDED_UNIT_IN_VALUE,,80,0,0,80,start of the fifth hour of lights on (4 hours after lights on)
+OSD-1018,a_OSD-1018_behavior_balance-beam_custom.txt,Parameter Value,Number Of Testing Days,NUMERIC_NO_UNIT,,80,80,80,0,7
+OSD-1018,a_OSD-1018_behavior_balance-beam_custom.txt,Parameter Value,Number Of Trials Per Testing Day,NUMERIC_NO_UNIT,,80,80,80,0,5
+OSD-1018,s_OSD-1018.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:50 | centigray:30,80,30,0,0, | 15
+OSD-102,s_OSD-102.txt,Characteristics,Age at Launch,MIXED_UNITS,week:12 | Not Applicable:4,16,12,0,0, | 16
+OSD-102,s_OSD-102.txt,Parameter Value,Duration,MIXED_UNITS,day:12 | Not Applicable:4,16,12,0,0, | 37
+OSD-102,s_OSD-102.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:12 | Not Applicable:4,16,12,0,0, | -80
+OSD-102,s_OSD-102.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:10 | milligray:6,16,6,0,0, | 7.752
+OSD-102,s_OSD-102.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:10 | milligray per day:6,16,6,0,0, | 0.204
+OSD-102,s_OSD-102.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:10 | day:6,16,6,0,0, | 38
+OSD-103,s_OSD-103.txt,Characteristics,Age at Launch,MIXED_UNITS,week:15 | Not Applicable:1,16,15,0,0, | 16
+OSD-103,s_OSD-103.txt,Parameter Value,Duration,MIXED_UNITS,day:12 | Not Applicable:4,16,12,0,0, | 37
+OSD-103,s_OSD-103.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:15 | Not Applicable:1,16,15,0,0, | -80
+OSD-104,s_OSD-104.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:6 | day:6,12,6,0,0, | 38
+OSD-104,s_OSD-104.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:6 | milligray:6,12,6,0,0, | 7.752
+OSD-104,s_OSD-104.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:6 | milligray per day:6,12,6,0,0, | 0.204
+OSD-1042,s_OSD-1042.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:768 | megaelectronvolt per nucleon:768 | Megaelectronvolt:768,2304,1536,0,0, | 0.662 | 600
+OSD-1042,s_OSD-1042.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:1536 | Not Applicable:768,2304,1536,0,0, | 1
+OSD-105,s_OSD-105.txt,Characteristics,Age at Launch,MIXED_UNITS,week:15 | Not Applicable:1,16,15,0,0, | 16
+OSD-105,s_OSD-105.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:15 | Not Applicable:1,16,15,0,0, | -80
+OSD-105,s_OSD-105.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:10 | day:6,16,6,0,0, | 38
+OSD-105,s_OSD-105.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:10 | milligray:6,16,6,0,0, | 7.752
+OSD-105,s_OSD-105.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:10 | milligray per day:6,16,6,0,0, | 0.204
+OSD-107,s_OSD-107.txt,Characteristics,age,EMBEDDED_UNIT_IN_VALUE,,16,0,0,16,embryo (1 day pre-birth)
+OSD-107,s_OSD-107.txt,Parameter Value,Treatment Duration,MIXED_UNITS,Not Applicable:8 | hour per day:8,16,8,0,0, | 2
+OSD-109,s_OSD-109.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,gigaelectronvolt per nucleon:12 | Not Applicable:3,15,12,0,0, | 1
+OSD-109,s_OSD-109.txt,Parameter Value,linear energy transfer,MIXED_UNITS,kiloelectronvolt per micron:12 | Not Applicable:3,15,12,0,0, | ~151
+OSD-109,s_OSD-109.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:12 | Not Applicable:3,15,12,0,0, | 0.05
+OSD-109,s_OSD-109.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:12 | Not Applicable:3,15,12,0,0, | 3
+OSD-114,s_OSD-114.txt,Parameter Value,Treatment Duration,MIXED_UNITS,Not Applicable:8 | hour:7,15,7,0,0, | 3
+OSD-115,s_OSD-115.txt,Factor Value,Time of Sample Collection After Treatment,MIXED_UNITS,hour:6 | Not Applicable:3,9,6,0,0, | 2 | 24
+OSD-115,s_OSD-115.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:6 | Not Applicable:3,9,6,0,0, | 0.625
+OSD-115,s_OSD-115.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,kilovolt:6 | Not Applicable:3,9,6,0,0, | 250
+OSD-115,s_OSD-115.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:6 | Not Applicable:3,9,6,0,0, | 3.2
+OSD-117,s_OSD-117.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,gigaelectronvolt:12 | Not Applicable:3,15,12,0,0, | 1
+OSD-117,s_OSD-117.txt,Parameter Value,linear energy transfer,MIXED_UNITS,kiloelectronvolt per micron:12 | Not Applicable:3,15,12,0,0, | ~0.22
+OSD-117,s_OSD-117.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,centigray:12 | gray:3,15,15,0,0,0 | 90
+OSD-117,s_OSD-117.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:12 | Not Applicable:3,15,12,0,0, | 0.17
+OSD-117,s_OSD-117.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:12 | Not Applicable:3,15,12,0,0, | ~5.29
+OSD-121,a_OSD-121_glycomic-profile_elisa_thermo fisher scientific.txt,Parameter Value,Secondary: Concentration,EMBEDDED_UNIT_IN_VALUE,,6,0,0,6,20 μg/mL
+OSD-121,s_OSD-121.txt,Parameter Value,pH,NUMERIC_NO_UNIT,,6,6,6,0,5.5
+OSD-121,s_OSD-121.txt,Parameter Value,Maximum Total Absorbed Dose,MIXED_UNITS,milligray:3 | Not Applicable:3,6,3,0,0, | 4.42
+OSD-121,s_OSD-121.txt,Parameter Value,Minimum Total Absorbed Dose,MIXED_UNITS,milligray:3 | Not Applicable:3,6,3,0,0, | 2.62
+OSD-121,s_OSD-121.txt,Parameter Value,exposure duration,MIXED_UNITS,day:3 | Not Applicable:3,6,3,0,0, | 12.88
+OSD-121,s_OSD-121.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:3 | Not Applicable:3,6,3,0,0, | 3.22
+OSD-121,s_OSD-121.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:3 | Not Applicable:3,6,3,0,0, | 0.25
+OSD-122,s_OSD-122.txt,Factor Value,Time,MIXED_UNITS,hour:21 | pool:4,25,20,0,0, | 0 | 0 - pilot | 12 | 120 | 48
+OSD-123,s_OSD-123.txt,Characteristics,age,EMBEDDED_UNIT_IN_VALUE,,16,0,0,16,5 days post fertilization
+OSD-127,s_OSD-127.txt,Characteristics,developmental stage,EMBEDDED_UNIT_IN_VALUE,,6,0,0,6,Day 8 differentiated cells
+OSD-128,s_OSD-128.txt,Factor Value,Time,MIXED_UNITS,hour:48 | Not Applicable:24,72,48,0,0, | 24 | 4
+OSD-128,s_OSD-128.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,megaelectronvolt:48 | Not Applicable:24,72,48,0,0, | 0.662
+OSD-128,s_OSD-128.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:48 | Not Applicable:24,72,48,0,0, | 2.8
+OSD-129,s_OSD-129.txt,Characteristics,Time,MIXED_UNITS,hour:10 | Not Applicable:10,20,10,0,0, | 24.0
+OSD-129,s_OSD-129.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,megaelectronvolt:10 | Not Applicable:10,20,10,0,0, | 0.662
+OSD-129,s_OSD-129.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:10 | Not Applicable:10,20,10,0,0, | 2.8
+OSD-129,s_OSD-129.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:10 | Not Applicable:10,20,10,0,0, | 0.71
+OSD-130,s_OSD-130.txt,Parameter Value,linear energy transfer,MIXED_UNITS,kiloelectronvolt per micron:8 | Not Applicable:4,12,8,0,0, | 150
+OSD-130,s_OSD-130.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,gigaelectronvolt per nucleon:8 | Not Applicable:4,12,8,0,0, | 1
+OSD-130,s_OSD-130.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,centigray per minute:8 | Not Applicable:4,12,0,0,0, | 50-200
+OSD-130,s_OSD-130.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:8 | Not Applicable:4,12,0,0,0, | 0.5-2
+OSD-134,s_OSD-134.txt,Parameter Value,pH of Growth Medium,NUMERIC_NO_UNIT,,33,33,33,0,5.75
+OSD-137,s_OSD-137.txt,Parameter Value,Duration,MIXED_UNITS,day:18 | Not applicable:1,19,18,0,0, | 0 | 39 | 40 | 41
+OSD-137,s_OSD-137.txt,Parameter Value,Carcass Weight,MIXED_UNITS,gram:18 | Not applicable:1,19,18,0,0, | 18.8 | 19.2 | 19.4 | 19.5 | 20 | 20.1 | 20.3
+OSD-137,s_OSD-137.txt,Parameter Value,Source Storage Temperature,MIXED_UNITS,degree Celsius:18 | Not applicable:1,19,18,0,0, | -80
+OSD-137,s_OSD-137.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:18 | Not applicable:1,19,18,0,0, | -80
+OSD-137,s_OSD-137.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not applicable:13 | milligray:6,19,6,0,0, | 8.97 | 9.2 | 9.471
+OSD-137,s_OSD-137.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not applicable:13 | milligray per day:6,19,6,0,0, | 0.231
+OSD-137,s_OSD-137.txt,Parameter Value,exposure duration,MIXED_UNITS,Not applicable:13 | day:6,19,6,0,0, | 39 | 40 | 41
+OSD-138,s_OSD-138.txt,Parameter Value,Growth time,MIXED_UNITS,hour:32 | Not Applicable:1,33,32,0,0, | 36
+OSD-138,s_OSD-138.txt,Parameter Value,Growth Temperature,MIXED_UNITS,degree Celsius:32 | Not Applicable:1,33,14,0,0, | 20-30  | ~22.5
+OSD-138,s_OSD-138.txt,Parameter Value,Total CFU Count,MIXED_UNITS,colony forming unit:31 | Not Available:1 | Not Applicable:1,33,31,0,0, | 1.01E+08 | 1.11E+09 | 1.15E+09 | 1.17E+09 | 1.21E+08 | 1.26E+09 | 1.27E+08
+OSD-138,s_OSD-138.txt,Parameter Value,Sample Storage Method,MIXED_UNITS,degree Celsius:25 | Not Applicable:8,33,25,0,0, | -80
+OSD-139,s_OSD-139.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:108 | Not Available:34,142,108,0,0, | 0 | 30.07
+OSD-139,s_OSD-139.txt,Parameter Value,Average Absorbed Dose (SPDs only),MIXED_UNITS,milligray:108 | Pooled sample:34,142,108,0,0, | 0 | 30.01
+OSD-139,s_OSD-139.txt,Parameter Value,Abs. Dose (IRB/SAA) RD3-B3,MIXED_UNITS,milligray:108 | Pooled sample:34,142,108,0,0, | 0 | 27.1
+OSD-139,s_OSD-139.txt,Parameter Value,Low LET Average Abs,MIXED_UNITS,milligray:108 | Pooled sample:34,142,108,0,0, | 0 | 26.54
+OSD-139,s_OSD-139.txt,Parameter Value,High LET Average Abs,MIXED_UNITS,milligray:108 | Pooled sample:34,142,108,0,0, | 0 | 3.53
+OSD-139,s_OSD-139.txt,Parameter Value,Low LET Min Abs,MIXED_UNITS,milligray:108 | Pooled sample:34,142,108,0,0, | 0 | 16.3
+OSD-139,s_OSD-139.txt,Parameter Value,Low LET Max Abs,MIXED_UNITS,milligray:108 | Pooled sample:34,142,108,0,0, | 0 | 37.82
+OSD-139,s_OSD-139.txt,Parameter Value,High LET Min Abs,MIXED_UNITS,milligray:108 | Pooled sample:34,142,108,0,0, | 0 | 2.51
+OSD-139,s_OSD-139.txt,Parameter Value,High LET Max Abs,MIXED_UNITS,milligray:108 | Pooled sample:34,142,108,0,0, | 0 | 4.51
+OSD-141,a_OSD-141_transcription-profiling_rna-sequencing-(rna-seq)_Illumina MiSeq.txt,Parameter Value,Extract Storage Method,EMBEDDED_UNIT_IN_VALUE,,5,0,0,1,-80C | 9 months at -80 C 
+OSD-146,s_OSD-146.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,megaelectronvolt per nucleon:60 | Not Applicable:20,80,60,0,0, | 600
+OSD-146,s_OSD-146.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:60 | Not Applicable:20,80,0,0,0, | 0.21-0.28
+OSD-146,s_OSD-146.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:60 | Not Applicable:20,80,0,0,0, | 0.36-0.48 | 0.89-1.19 | 3.57-4.76
+OSD-148,s_OSD-148.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:29 | Not Applicable:13,42,29,0,0, | 0.2
+OSD-148,s_OSD-148.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:29 | Not Applicable:13,42,29,0,0, | 5
+OSD-148,s_OSD-148.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Available:29 | Not Applicable:13,42,0,0,0,
+OSD-15,s_OSD-15.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,Not Available:6 | degree Celsius:2,8,2,0,0, | -20
+OSD-151,s_OSD-151.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:15 | Not Available:15,30,0,0,0,
+OSD-151,s_OSD-151.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:15 | Not Available:15,30,0,0,0,
+OSD-152,s_OSD-152.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:40 | Not Applicable:10,50,40,0,0, | 0.662
+OSD-152,s_OSD-152.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:40 | Not Applicable:10,50,40,0,0, | 0.82
+OSD-153,s_OSD-153.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,centigray:11 | gray:6,17,17,0,0,0 | 10
+OSD-153,s_OSD-153.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,centigray per minute:11 | Not Applicable:6,17,11,0,0, | 23
+OSD-153,s_OSD-153.txt,Parameter Value,exposure duration,MIXED_UNITS,second:11 | Not Applicable:6,17,11,0,0, | 26.08
+OSD-155,s_OSD-155.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,megaelectronvolt (MeV):71 | Not Applicable:24,95,71,0,0, | 0.662
+OSD-155,s_OSD-155.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:71 | Not Applicable:24,95,71,0,0, | 0.82
+OSD-155,s_OSD-155.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:71 | Not Applicable:24,95,71,0,0, | 0.12 | 0.61 | 2.44
+OSD-157,s_OSD-157.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:60 | Not Applicable:15,75,60,0,0, | 0.82
+OSD-157,s_OSD-157.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:60 | Not Applicable:15,75,60,0,0, | 0.662
+OSD-160,s_OSD-160.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:6 | megaelectronvolt (MeV):6,12,0,0,0, | 1.173:1.332
+OSD-160,s_OSD-160.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:6 | gray per day:6,12,6,0,0, | 6
+OSD-160,s_OSD-160.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:6 | day:6,12,6,0,0, | 5
+OSD-161,s_OSD-161.txt,Characteristics,Age at Launch,MIXED_UNITS,week:31 | Not applicable:2,33,31,0,0, | 12
+OSD-161,s_OSD-161.txt,Parameter Value,Duration,MIXED_UNITS,day:30 | Not applicable:3,33,30,0,0, | 0 | 39 | 40 | 41 | 42
+OSD-161,s_OSD-161.txt,Parameter Value,Carcass Weight,MIXED_UNITS,gram:30 | Not applicable:3,33,30,0,0, | 17.9 | 18.8 | 19.2 | 19.4 | 19.5 | 20 | 20.1
+OSD-161,s_OSD-161.txt,Parameter Value,Source Storage Temperature,MIXED_UNITS,degree Celsius:30 | Not applicable:3,33,30,0,0, | -80
+OSD-161,s_OSD-161.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:30 | Not applicable:3,33,30,0,0, | -80
+OSD-161,s_OSD-161.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not applicable:23 | milligray:10,33,10,0,0, | 8.97 | 9.2 | 9.471 | 9.702
+OSD-161,s_OSD-161.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not applicable:23 | milligray per day:10,33,10,0,0, | 0.231
+OSD-161,s_OSD-161.txt,Parameter Value,exposure duration,MIXED_UNITS,Not applicable:23 | day:10,33,10,0,0, | 39 | 40 | 41 | 42
+OSD-162,s_OSD-162.txt,Parameter Value,Duration,MIXED_UNITS,day:20 | Not applicable:1,21,20,0,0, | 0 | 39 | 40 | 41 | 42 | 43 | 44
+OSD-162,s_OSD-162.txt,Parameter Value,Carcass Weight,MIXED_UNITS,gram:20 | Not applicable:1,21,20,0,0, | 17.9 | 18.8 | 19.2 | 19.4 | 19.5 | 20 | 20.1
+OSD-162,s_OSD-162.txt,Parameter Value,Source Storage Temperature,MIXED_UNITS,degree Celsius:20 | Not applicable:1,21,20,0,0, | -80
+OSD-162,s_OSD-162.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:20 | Not applicable:1,21,20,0,0, | -80
+OSD-162,s_OSD-162.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not applicable:15 | milligray:6,21,6,0,0, | 8.97 | 9.2 | 9.471
+OSD-162,s_OSD-162.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not applicable:15 | milligray per day:6,21,6,0,0, | 0.231
+OSD-162,s_OSD-162.txt,Parameter Value,exposure duration,MIXED_UNITS,Not applicable:15 | day:6,21,6,0,0, | 0.231
+OSD-163,s_OSD-163.txt,Parameter Value,Duration,MIXED_UNITS,day:18 | Not applicable:1,19,18,0,0, | 1 | 39 | 40 | 41
+OSD-163,s_OSD-163.txt,Parameter Value,Carcass weight,MIXED_UNITS,gram:18 | Not applicable:1,19,18,0,0, | 17.9 | 18.8 | 19.2 | 19.4 | 19.5 | 20 | 20.1
+OSD-163,s_OSD-163.txt,Parameter Value,Source Storage Temperature,MIXED_UNITS,degree Celsius:18 | Not applicable:1,19,18,0,0, | -80
+OSD-163,s_OSD-163.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:18 | Not applicable:1,19,18,0,0, | -80
+OSD-163,s_OSD-163.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not applicable:13 | milligray:6,19,6,0,0, | 8.97 | 9.2 | 9.471
+OSD-163,s_OSD-163.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not applicable:13 | milligray per day:6,19,6,0,0, | 0.231
+OSD-163,s_OSD-163.txt,Parameter Value,exposure duration,MIXED_UNITS,Not applicable:13 | day:6,19,6,0,0, | 39 | 40 | 41
+OSD-168,s_OSD-168.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not applicable:38 | milligray:14,52,14,0,0, | 7.752 | 8.97 | 9.2
+OSD-168,s_OSD-168.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not applicable:38 | milligray per day:14,52,14,0,0, | 0.204 | 0.231
+OSD-168,s_OSD-168.txt,Parameter Value,exposure duration,MIXED_UNITS,Not applicable:38 | day:14,52,14,0,0, | 38 | 39 | 40
+OSD-172,s_OSD-172.txt,Parameter Value,duration,MIXED_UNITS,minute:12 | second:12,24,24,0,0,0 | 20 | 5
+OSD-173,s_OSD-173.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:4 | milligray:2,6,2,0,0, | 4.66
+OSD-173,s_OSD-173.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:4 | milligray per day:2,6,2,0,0, | 0.37
+OSD-173,s_OSD-173.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:4 | day:2,6,2,0,0, | 12.76
+OSD-175,s_OSD-175.txt,Parameter Value,linear energy transfer,MIXED_UNITS,Not Applicable:8 | kiloelectronvolt per micron:4,12,4,0,0, | 125
+OSD-175,s_OSD-175.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:8 | Not Available:4,12,0,0,0,
+OSD-175,s_OSD-175.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:8 | Not Available:4,12,0,0,0,
+OSD-176,s_OSD-176.txt,Parameter Value,linear energy transfer,MIXED_UNITS,kiloelectronvolt per micron:8 | Not Applicable:4,12,8,0,0, | 125
+OSD-177,a_OSD-177_genome-sequencing_nucleotide-sequencing_Illumina.txt,Parameter Value,Minimum contig length,NUMERIC_NO_UNIT,,2,2,2,0,200
+OSD-178,s_OSD-178.txt,Parameter Value,linear energy transfer,MIXED_UNITS,kiloelectronvolt per micron:48 | Not Applicable:24,72,48,0,0, | 125
+OSD-178,s_OSD-178.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Available:48 | Not Applicable:24,72,0,0,0,
+OSD-178,s_OSD-178.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Available:48 | Not Applicable:24,72,0,0,0,
+OSD-182,s_OSD-182.txt,Parameter Value,linear energy transfer,MIXED_UNITS,kiloelectronvolt per micron:6 | Not Applicable:6,12,6,0,0, | 120
+OSD-182,s_OSD-182.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Available:6 | Not Applicable:6,12,0,0,0,
+OSD-183,s_OSD-183.txt,Factor Value,Micronucleus Index,MIXED_UNITS,percent:40 | Not Applicable:10,50,0,0,0, | greater than 20 | less than 3
+OSD-183,s_OSD-183.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:30 | Megaelectronvolt:20,50,20,0,0, | 4
+OSD-183,s_OSD-183.txt,Parameter Value,linear energy transfer,MIXED_UNITS,Not Applicable:30 | kiloelectronvolt per micron:20,50,0,0,0, | 120–125
+OSD-189,s_OSD-189.txt,Parameter Value,duration,MIXED_UNITS,minute:17 | Not Applicable:7,24,17,0,0, | 5
+OSD-191,s_OSD-191.txt,Factor Value,Time,EMBEDDED_UNIT_IN_VALUE,,159,0,0,159,1 day | 120 days | 14 days | 150 days | 180 days | 21 days | 210 days | 240 days
+OSD-194,s_OSD-194.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not applicable:8 | milligray:5,13,5,0,0, | 9.471 | 9.702
+OSD-194,s_OSD-194.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not applicable:8 | milligray per day:5,13,5,0,0, | 0.231
+OSD-194,s_OSD-194.txt,Parameter Value,exposure duration,MIXED_UNITS,Not applicable:8 | day:5,13,5,0,0, | 41 | 42
+OSD-2,s_OSD-2.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:6 | megaelectronvolt per nucleon:3 | Megaelectronvolt:3,12,6,0,0, | 0.662 | 1000
+OSD-2,s_OSD-2.txt,Parameter Value,linear energy transfer,MIXED_UNITS,Not Applicable:9 | kiloelectronvolt per micron:3,12,3,0,0, | 150
+OSD-2,s_OSD-2.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:9 | Not Applicable:3,12,9,0,0, | 0 | 1.1
+OSD-2,s_OSD-2.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:9 | minute:3,12,3,0,0, | 2.27
+OSD-20,s_OSD-20.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:8 | day:8,16,8,0,0, | 1.04
+OSD-20,s_OSD-20.txt,Parameter Value,Maximum Total Absorbed Dose,MIXED_UNITS,Not Applicable:8 | milligray:8,16,8,0,0, | 0.24
+OSD-20,s_OSD-20.txt,Parameter Value,Minimum Total Absorbed Dose,MIXED_UNITS,Not Applicable:8 | milligray:8,16,8,0,0, | 0.16
+OSD-20,s_OSD-20.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:8 | milligray:8,16,8,0,0, | 0.19
+OSD-200,s_OSD-200.txt,Factor Value,Sieve Size,MIXED_UNITS,micrometer:8 | Not Applicable:7,15,0,0,0, | 106 to 150 | 150 to 250 | 250 to 500 | 75 to 106
+OSD-202,a_OSD-202_transcription-profiling_dna-microarray_Illumina.txt,Parameter Value,QA Score,MIXED_UNITS,RNA Integrity Number:45 | Not Available:3,48,45,0,0, | 5.7 | 5.8 | 8 | 8.1 | 8.2 | 8.3 | 8.4
+OSD-202,a_OSD-202_transcription-profiling_rna-sequencing-(rna-seq)_Illumina.txt,Parameter Value,QA Score,MIXED_UNITS,RNA Integrity Number:26 | Not Available:14,40,26,0,0, | 7 | 7.7 | 7.8 | 7.9 | 8 | 8.1 | 8.2
+OSD-202,s_OSD-202.txt,Factor Value,Time of Sample Collection After Treatment,MIXED_UNITS,month:62 | day:22,84,84,0,0,1 | 4 | 7 | 9
+OSD-202,s_OSD-202.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,see protocol:44 | Not Applicable:40,84,0,0,0,
+OSD-202,s_OSD-202.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,centigray per hour:44 | Not Applicable:40,84,44,0,0, | 0.01
+OSD-202,s_OSD-202.txt,Parameter Value,exposure duration,MIXED_UNITS,day:44 | Not Applicable:40,84,44,0,0, | 21
+OSD-203,a_OSD-203_transcription-profiling_rna-sequencing-(rna-seq)_Illumina.txt,Parameter Value,QA Score,MIXED_UNITS,Not Available:42 | RNA Integrity Number:17,59,17,0,0, | 7.5 | 7.6 | 8.1 | 8.3 | 8.4 | 8.5 | 8.6
+OSD-203,s_OSD-203.txt,Factor Value,Time of Sample Collection After Treatment,MIXED_UNITS,month:38 | day:21,59,59,0,0,1 | 4 | 7
+OSD-203,s_OSD-203.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,see protocol:30 | Not Applicable:29,59,0,0,0,
+OSD-203,s_OSD-203.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,centigray per hour:30 | Not Applicable:29,59,30,0,0, | 0.01
+OSD-203,s_OSD-203.txt,Parameter Value,exposure duration,MIXED_UNITS,day:30 | Not Applicable:29,59,30,0,0, | 21
+OSD-208,s_OSD-208.txt,Parameter Value,pH,NUMERIC_NO_UNIT,,6,6,6,0,5.72
+OSD-21,s_OSD-21.txt,Factor Value,Time,EMBEDDED_UNIT_IN_VALUE,,23,0,0,23,11 days 19hr | 12 days | 12 days plus reloading for 3.5hr
+OSD-21,s_OSD-21.txt,Parameter Value,Exposure Duration,MIXED_UNITS,Not Applicable:15 | day:8,23,8,0,0, | 0 | 11.83
+OSD-21,s_OSD-21.txt,Parameter Value,Absorbed Radiation Dose,MIXED_UNITS,Not Applicable:15 | milligray:8,23,8,0,0, | 0 | 2.19
+OSD-21,s_OSD-21.txt,Parameter Value,Maximum Total Absorbed Dose,MIXED_UNITS,Not Applicable:15 | milligray:8,23,8,0,0, | 0 | 2.58
+OSD-21,s_OSD-21.txt,Parameter Value,Minimum Total Absorbed Dose,MIXED_UNITS,Not Applicable:15 | milligray:8,23,8,0,0, | 0 | 1.74
+OSD-210,s_OSD-210.txt,Characteristics,Altitude,MIXED_UNITS,kilometer:3 | Not Applicable:2,5,0,0,0, | 36-40
+OSD-210,s_OSD-210.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Available:3 | see protocol:2,5,0,0,0,
+OSD-210,s_OSD-210.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Available:3 | see protocol:2,5,0,0,0,
+OSD-210,s_OSD-210.txt,Parameter Value,exposure duration,MIXED_UNITS,day:3 | Not Available:2,5,3,0,0, | 30
+OSD-211,s_OSD-211.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:12 | Not Applicable:9,21,12,0,0, | 0.04
+OSD-211,s_OSD-211.txt,Parameter Value,exposure duration,MIXED_UNITS,day:12 | Not Applicable:9,21,12,0,0, | 21
+OSD-22,s_OSD-22.txt,Parameter Value,duration,MIXED_UNITS,minute:16 | Not Applicable:4,20,16,0,0, | 180 | 45 | 90
+OSD-228,s_OSD-228.txt,Factor Value,Hindlimb Reloading Duration,MIXED_UNITS,day:17 | Not Applicable:6,23,17,0,0, | 0 | 1 | 7
+OSD-237,s_OSD-237.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:12 | Not Applicable:9,21,12,0,0, | 0.04
+OSD-237,s_OSD-237.txt,Parameter Value,exposure duration,MIXED_UNITS,day:12 | Not Applicable:9,21,12,0,0, | 21
+OSD-237,s_OSD-237.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,centigray per hour:12 | Not Applicable:9,21,12,0,0, | 0.01
+OSD-238,s_OSD-238.txt,Parameter Value,Sample Weight,MIXED_UNITS,milligram:22 | Not Available:2,24,22,0,0, | 51.2 | 51.6 | 51.7 | 53.1 | 54.5 | 57.6 | 61.3
+OSD-239,s_OSD-239.txt,Parameter Value,Sample Weight,MIXED_UNITS,milligram:21 | Not Available:2,23,21,0,0, | 105.6 | 119.1 | 46.6 | 52.1 | 52.3 | 52.4 | 52.6
+OSD-243,s_OSD-243.txt,Parameter Value,Carcass Preservation Method,MIXED_UNITS,Not Available:28 | degree Celsius:25,53,25,0,0, | -80
+OSD-244,s_OSD-244.txt,Parameter Value,Carcass Preservation Method,MIXED_UNITS,degree Celsius:29 | Not Available:28,57,29,0,0, | -80
+OSD-245,s_OSD-245.txt,Parameter Value,Carcass Preservation Method,MIXED_UNITS,degree Celsius:30 | Not Available:29,59,30,0,0, | -80
+OSD-246,s_OSD-246.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:29 | milligray:15,44,15,0,0, | 15.424 | 8.49
+OSD-246,s_OSD-246.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:29 | milligray per day:15,44,15,0,0, | 0.283
+OSD-246,s_OSD-246.txt,Parameter Value,Exposure Duration,MIXED_UNITS,Not Applicable:29 | day:15,44,15,0,0, | 30 | ~60
+OSD-246,s_OSD-246.txt,Parameter Value,Carcass Preservation Method,MIXED_UNITS,Not Applicable:27 | degree Celsius:17,44,17,0,0, | -80
+OSD-247,s_OSD-247.txt,Parameter Value,Carcass Preservation Method,MIXED_UNITS,Not Available:27 | degree Celsius:27,54,27,0,0, | -80
+OSD-248,s_OSD-248.txt,Parameter Value,Carcass Preservation Method,MIXED_UNITS,No Available:29 | degree Celsius:29,58,29,0,0, | -80
+OSD-249,s_OSD-249.txt,Parameter Value,Carcass Preservation Method,MIXED_UNITS,degree Celsius:25 | Not Applicable:23,48,25,0,0, | -80
+OSD-249,s_OSD-249.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:32 | gray:16,48,9,0,0, | 15.257-16.105 | 8.221
+OSD-249,s_OSD-249.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:32 | day:16,48,9,0,0, | 29 | 54-57
+OSD-249,s_OSD-249.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:32 | milligray per day:16,48,16,0,0, | 0.283
+OSD-255,s_OSD-255.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:8 | day:8,16,8,0,0, | 35
+OSD-255,s_OSD-255.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:8 | milligray:8,16,8,0,0, | 8.295
+OSD-255,s_OSD-255.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:8 | milligray per day:8,16,8,0,0, | 0.237
+OSD-256,s_OSD-256.txt,Factor Value,Altitude,MIXED_UNITS,foot:23 | Not Applicable:6,29,7,0,0," | 0 | 10,000 | 20,000 | 30,000 | 40,000"
+OSD-258,s_OSD-258.txt,Factor Value,Time,EMBEDDED_UNIT_IN_VALUE,,18,0,0,18,"4.5 weeks microgravity exposure | 5.5 weeks microgravity exposure, followed by 10 days normal gravity | 5.5 weeks plus 10 days"
+OSD-263,a_OSD-263_genome-sequencing_nucleotide-sequencing_Illumina.txt,Parameter Value,Minimum contig length,NUMERIC_NO_UNIT,,4,3,3,0,"1,399 | 357 | 822 | 972"
+OSD-264,a_OSD-264_genome-sequencing_nucleotide-sequencing_Illumina.txt,Parameter Value,Minimum contig length,NUMERIC_NO_UNIT,,2,2,2,0,200
+OSD-266,s_OSD-266.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,megaelectronvolt per nucleon:34 | Not Applicable:9,43,34,0,0, | 0.662 | 350
+OSD-266,s_OSD-266.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Available:34 | Not Applicable:9,43,0,0,0,
+OSD-266,s_OSD-266.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Available:34 | Not Applicable:9,43,0,0,0,
+OSD-269,s_OSD-269.txt,Parameter Value,exposure duration,MIXED_UNITS,day:8 | Not Applicable:7,15,8,0,0, | 64
+OSD-269,s_OSD-269.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:8 | Not Applicable:7,15,8,0,0, | 18.829
+OSD-269,s_OSD-269.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:8 | Not Applicable:7,15,8,0,0, | 0.294
+OSD-27,s_OSD-27.txt,Factor Value,Duration,MIXED_UNITS,day:27 | hour:27,54,54,0,0,22 | 26 | 5
+OSD-270,s_OSD-270.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:24 | Not Applicable:22,46,24,0,0, | 8.97 | 8.970 | 9.702
+OSD-270,s_OSD-270.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:24 | Not Applicable:22,46,24,0,0, | 0.231
+OSD-270,s_OSD-270.txt,Parameter Value,exposure duration,MIXED_UNITS,day:24 | Not Applicable:22,46,24,0,0, | 39 | 42
+OSD-271,s_OSD-271.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:13 | Not applicable:6,19,13,0,0, | 0.662
+OSD-271,s_OSD-271.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:13 | Not applicable:6,19,13,0,0, | 4
+OSD-271,s_OSD-271.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:13 | Not applicable:6,19,13,0,0, | 0.5
+OSD-271,s_OSD-271.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:13 | Not applicable:6,19,13,0,0, | 8
+OSD-275,s_OSD-275.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:16 | Not applicable:4,20,16,0,0, | 0.662
+OSD-275,s_OSD-275.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:16 | Not applicable:4,20,16,0,0, | 4
+OSD-275,s_OSD-275.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:16 | Not applicable:4,20,16,0,0, | 0.5
+OSD-275,s_OSD-275.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:16 | Not applicable:4,20,16,0,0, | 8
+OSD-277,a_OSD-277_transcription-profiling_rna-sequencing-(rna-seq)_Illumina NexSeq.txt,Parameter Value,QA Score,MIXED_UNITS,RNA Integrity Number:60 | Not Applicable:12,72,60,0,0, | > 9
+OSD-277,s_OSD-277.txt,Factor Value,Time,MIXED_UNITS,hour:48 | Not Applicable:12 | minute:12,72,60,0,0, | 24 | 3 | 30
+OSD-277,s_OSD-277.txt,Parameter Value,Host Growth Time,MIXED_UNITS,day:60 | Not Applicable:12,72,0,0,0, | 13 -14
+OSD-277,s_OSD-277.txt,Parameter Value,CO2 Level,MIXED_UNITS,percent:60 | Not Applicable:12,72,60,0,0, | 10
+OSD-280,s_OSD-280.txt,Parameter Value,Sample Collection Timepoint,EMBEDDED_UNIT_IN_VALUE,,91,0,0,81,1 day after return | 1 day before return | 10 days on ISS | 120 days before launch | 14 days before return | 150 days before launch | 18 days after return | 180 days after return
+OSD-282,s_OSD-282.txt,Parameter Value,anoxia treatment duration,MIXED_UNITS,hour:6 | Not Applicable:2,8,6,0,0, | 0 | 6
+OSD-282,s_OSD-282.txt,Parameter Value,heat treatment duration,MIXED_UNITS,minute:6 | Not Applicable:2,8,6,0,0, | 0 | 90
+OSD-283,s_OSD-283.txt,Parameter Value,duration,MIXED_UNITS,second:14 | minute:14,28,28,0,0,20 | 5
+OSD-285,s_OSD-285.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,centigray per minute:16 | Not Applicable:8 | microgray per minute:8,32,16,0,0, | 0.48 | 16.2-17.8
+OSD-285,s_OSD-285.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,megaelectronvolt per nucleon:16 | Not Applicable:8 | Not Available:8,32,16,0,0, | 0.662
+OSD-285,s_OSD-285.txt,Parameter Value,exposure duration,MIXED_UNITS,hour:16 | Not Applicable:8 | minute:8,32,24,0,0, | 20.83 | 24 | 6.94
+OSD-288,s_OSD-288.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:6 | Not Applicable:3,9,6,0,0, | 8.97
+OSD-288,s_OSD-288.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:6 | Not Applicable:3,9,6,0,0, | 0.23
+OSD-288,s_OSD-288.txt,Parameter Value,exposure duration,MIXED_UNITS,day:6 | Not Applicable:3,9,6,0,0, | 39
+OSD-289,s_OSD-289.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:12 | Not Applicable:6,18,12,0,0, | 8.84 | 8.97
+OSD-289,s_OSD-289.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:12 | Not Applicable:6,18,12,0,0, | 0.23 | 0.26
+OSD-289,s_OSD-289.txt,Parameter Value,exposure duration,MIXED_UNITS,day:12 | Not Applicable:6,18,12,0,0, | 34 | 39
+OSD-293,a_OSD-293_genome-sequencing_nucleotide-sequencing_Illumina NovaSeq 6000.txt,Parameter Value,Total length,NUMERIC_NO_UNIT,,32,32,32,0,20019167 | 20022934 | 20072089 | 20072549 | 20072716 | 20072790 | 20072971 | 20073142
+OSD-293,a_OSD-293_genome-sequencing_nucleotide-sequencing_Illumina NovaSeq 6000.txt,Parameter Value,Maximum contig length,NUMERIC_NO_UNIT,,32,32,32,0,1009686 | 1009715 | 1044026 | 1077562 | 1077786 | 1111913 | 1113099 | 1142756
+OSD-293,a_OSD-293_genome-sequencing_nucleotide-sequencing_Illumina NovaSeq 6000.txt,Parameter Value,Minimum contig length,NUMERIC_NO_UNIT,,32,32,32,0,200 | 202
+OSD-294,s_OSD-294.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:15 | megaelectronvolt per nucleon:15,30,15,0,0, | 600
+OSD-294,s_OSD-294.txt,Parameter Value,linear energy transfer,MIXED_UNITS,Not Applicable:15 | kiloelectronvolt per micron:15,30,15,0,0, | ~ 175
+OSD-294,s_OSD-294.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:15 | gray:15,30,15,0,0, | 0.2
+OSD-295,s_OSD-295.txt,Factor Value,Hindlimb Reloading Duration,MIXED_UNITS,Not Applicable:28 | day:8,36,8,0,0, | 3
+OSD-295,s_OSD-295.txt,Parameter Value,Hindlimb Unloading Duration,MIXED_UNITS,Not Applicable:18 | day:18,36,18,0,0, | 10
+OSD-296,s_OSD-296.txt,Factor Value,Treatment,MIXED_UNITS,nanometer:18 | Not Applicable:18,36,18,0,0, | 305
+OSD-296,s_OSD-296.txt,Factor Value,Time,MIXED_UNITS,hour:18 | Not Applicable:18,36,18,0,0, | 1 | 6
+OSD-296,s_OSD-296.txt,Parameter Value,duration,MIXED_UNITS,minute:18 | Not Applicable:18,36,18,0,0, | 15
+OSD-299,a_OSD-299_metagenomic-sequencing_whole-genome-shotgun-sequencing_Illumina.txt,Parameter Value,Minimum contig length,NUMERIC_NO_UNIT,,1,1,1,0,411
+OSD-302,a_OSD-302_genome-sequencing_nucleotide-sequencing_Illumina NovaSeq 6000.txt,Parameter Value,Total length,NUMERIC_NO_UNIT,,19,19,19,0,4893888 | 4893901 | 4893950 | 4894505 | 4894675 | 5028395 | 5028470 | 5028526
+OSD-302,a_OSD-302_genome-sequencing_nucleotide-sequencing_Illumina NovaSeq 6000.txt,Parameter Value,Maximum contig length,NUMERIC_NO_UNIT,,19,19,19,0,1499956 | 1524808 | 1567586 | 1801920 | 1802211 | 2197088 | 2197211 | 454789
+OSD-302,a_OSD-302_genome-sequencing_nucleotide-sequencing_Illumina NovaSeq 6000.txt,Parameter Value,Minimum contig length,NUMERIC_NO_UNIT,,19,19,19,0,201 | 203 | 204
+OSD-303,a_OSD-303_genome-sequencing_nucleotide-sequencing_Illumina NovaSeq 6000.txt,Parameter Value,Total length,NUMERIC_NO_UNIT,,30,30,30,0,3911361 | 3911494 | 3911592 | 3911623 | 3911884 | 3912313 | 3913266 | 3913332
+OSD-303,a_OSD-303_genome-sequencing_nucleotide-sequencing_Illumina NovaSeq 6000.txt,Parameter Value,Maximum contig length,NUMERIC_NO_UNIT,,30,30,30,0,1077616 | 1269060 | 1282411 | 1327654 | 1496161 | 1634041 | 1634074 | 1634332
+OSD-303,a_OSD-303_genome-sequencing_nucleotide-sequencing_Illumina NovaSeq 6000.txt,Parameter Value,Minimum contig length,NUMERIC_NO_UNIT,,30,30,30,0,200 | 203 | 204 | 205 | 209
+OSD-304,s_OSD-304.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:14 | Not Applicable:10,24,14,0,0, | 0.662
+OSD-304,s_OSD-304.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:14 | Not Applicable:10,24,14,0,0, | 1.67
+OSD-309,a_OSD-309_genome-sequencing_nucleotide-sequencing_Illumina NovaSeq 6000.txt,Parameter Value,Minimum contig length,NUMERIC_NO_UNIT,,5,5,5,0,300 | 301 | 306 | 307
+OSD-31,s_OSD-31.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:16 | see protocol description:4,20,0,0,0,
+OSD-31,s_OSD-31.txt,Parameter Value,linear energy transfer,MIXED_UNITS,Not Applicable:16 | see protocol description:4,20,0,0,0,
+OSD-31,s_OSD-31.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:16 | milligray:4,20,4,0,0, | 1.8
+OSD-31,s_OSD-31.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:16 | milligray per day:4,20,4,0,0, | 0.18
+OSD-31,s_OSD-31.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:16 | day:4,20,4,0,0, | 10
+OSD-31,s_OSD-31.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,Not Available:14 | degree Celsius:6,20,6,0,0, | 4
+OSD-311,a_OSD-311_genome-sequencing_nucleotide-sequencing_Illumina NovaSeq 6000.txt,Parameter Value,Minimum contig length,NUMERIC_NO_UNIT,,12,9,9,0,"1,003 | 1,715 | 31,528 | 550 | 653 | 708 | 806 | 927"
+OSD-315,s_OSD-315.txt,Factor Value,Time,MIXED_UNITS,hour:12 | Not Applicable:1,13,12,0,0, | 48 | 72
+OSD-315,s_OSD-315.txt,Parameter Value,Growth Temprature,MIXED_UNITS,degree Celsius:12 | Not Applicable:1,13,12,0,0, | 37
+OSD-315,s_OSD-315.txt,Parameter Value,Growth Temperature,MIXED_UNITS,degree Celsius:12 | Not Applicable:1,13,12,0,0, | 37
+OSD-315,s_OSD-315.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:12 | Not Applicable:1,13,12,0,0, | -80
+OSD-316,s_OSD-316.txt,Factor Value,Time,MIXED_UNITS,day:29 | month:4,33,0,0,0,Inflight L+129 | Inflight L+64 | Postflight R+1 | Postflight R+30 | Postflight R+7 | Preflight L-25 | T+0 | T+8
+OSD-317,s_OSD-317.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,megaelectronvolt per nucleon:56 | kilovolt:12,102,68,0,0,300 | 320 | 600 | Not Applicable
+OSD-317,s_OSD-317.txt,Parameter Value,absorbed radiation dose rate,NUMERIC_NO_UNIT,gray per minute:65,102,68,3,0,0.1 | 0.28 | 0.3 | 0.63 | 1 | Not Applicable
+OSD-318,s_OSD-318.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:13 | Not Applicable:10,23,13,0,0, | 0.662
+OSD-32,s_OSD-32.txt,Characteristics,age,EMBEDDED_UNIT_IN_VALUE,,8,0,0,8,5-6 months
+OSD-320,s_OSD-320.txt,Factor Value,Time of sample collection after treatment,MIXED_UNITS,hour:36 | Not Applicable:8,44,36,0,0, | 1.5 | 12 | 24 | 3 | 6
+OSD-320,s_OSD-320.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:36 | non-irradiated:8,44,36,0,0, | 100 | 30
+OSD-320,s_OSD-320.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:36 | Not Applicable:8,44,36,0,0, | 2.5 | 7
+OSD-320,s_OSD-320.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:18 | gigaelectronvolt per nucleon:18 | Not Applicable:8,44,36,0,0, | 0.662 | 1
+OSD-320,s_OSD-320.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:36 | Not Applicable:8,44,36,0,0, | 12 | 15
+OSD-321,s_OSD-321.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:22 | Not Applicable:22,44,22,0,0, | 3.007
+OSD-321,s_OSD-321.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:22 | Not Applicable:22,44,22,0,0, | 0.231
+OSD-321,s_OSD-321.txt,Parameter Value,exposure duration,MIXED_UNITS,day:22 | Not Applicable:22,44,22,0,0, | 13
+OSD-322,s_OSD-322.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,megaelectronvolt per nucleon:30 | gigaelectronvolt per nucleon:15,60,45,0,0,1 | 350 | 600 | Not Applicable
+OSD-326,s_OSD-326.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:4 | milligray:4,8,0,0,0, | 5.082 to 5.808
+OSD-326,s_OSD-326.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:4 | milligray per day:4,8,4,0,0, | 0.242
+OSD-326,s_OSD-326.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:4 | day:4,8,0,0,0, | 21 to 24
+OSD-329,s_OSD-329.txt,Factor Value,Time of Sample Collection After Treatment,MIXED_UNITS,Not Applicable:39 | hour:33 | minute:8,80,41,0,0, | 1 | 3 | 45 | 5 | 90
+OSD-329,s_OSD-329.txt,Parameter Value,exposure duration,MIXED_UNITS,hour:41 | Not Applicable:39,80,41,0,0, | 1
+OSD-329,s_OSD-329.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:41 | Not Applicable:39,80,41,0,0, | 100
+OSD-329,s_OSD-329.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:41 | Not Applicable:39,80,41,0,0, | 0.33 | 0.56 | 1.11 | 1.67 | 2.22
+OSD-329,s_OSD-329.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:41 | Not Applicable:39,80,0,0,0, | 1.173:1.332
+OSD-334,s_OSD-334.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,see protocol:40 | Megaelectronvolt:20 | Not Applicable:19,79,20,0,0, | 0.662
+OSD-334,s_OSD-334.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,see protocol:40 | centigray per minute:39,79,39,0,0, | 0 | 138.36
+OSD-334,s_OSD-334.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:60 | Not Applicable:19,79,40,0,0, | 18-19 | 25 | 3.61
+OSD-335,s_OSD-335.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,see protocol:40 | Not Applicable:20 | Megaelectronvolt:20,80,20,0,0, | 0.662
+OSD-335,s_OSD-335.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,see protocol:40 | centigray per minute:40,80,40,0,0, | 0 | 138.36
+OSD-335,s_OSD-335.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:60 | Not Applicable:20,80,40,0,0, | 18-19 | 25 | 3.61
+OSD-336,s_OSD-336.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,see protocol:39 | Not Applicable:20 | Megaelectronvolt:20,79,20,0,0, | 0.662
+OSD-336,s_OSD-336.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,centigray per minute:40 | see protocol:39,79,40,0,0, | 0 | 138.36
+OSD-336,s_OSD-336.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:59 | Not Applicable:20,79,39,0,0, | 18-19 | 25 | 3.61
+OSD-337,s_OSD-337.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,see protocol:39 | Megaelectronvolt:20 | Not Applicable:19,78,20,0,0, | 0.662
+OSD-337,s_OSD-337.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,see protocol:39 | centigray per minute:39,78,39,0,0, | 0 | 138.36
+OSD-337,s_OSD-337.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:59 | Not Applicable:19,78,40,0,0, | 18-19 | 25 | 3.61
+OSD-340,s_OSD-340.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:36 | Not Available:16,52,36,0,0, | 0 | 2
+OSD-342,s_OSD-342.txt,Factor Value,Dissection Timeline,EMBEDDED_UNIT_IN_VALUE,,10,0,0,10,14 days after completion | 14 days after landing | 7 days after completion | 8 hours after completion | 8 hours after landing
+OSD-347,s_OSD-347.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:7 | Not Applicable:6,13,7,0,0, | 10.31
+OSD-347,s_OSD-347.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:7 | Not Applicable:6,13,7,0,0, | 0.333
+OSD-347,s_OSD-347.txt,Parameter Value,exposure duration,MIXED_UNITS,day:7 | Not Applicable:6,13,7,0,0, | 30
+OSD-350,a_OSD-350_genome-sequencing_nucleotide-sequencing_Illumina.txt,Parameter Value,Minimum contig length,NUMERIC_NO_UNIT,,30,30,30,0,500 | 642
+OSD-351,a_OSD-351_bone-microstructure_micro-computed-tomography_scanco mct40 scanner.txt,Parameter Value,Volume Of Interest Size,MIXED_UNITS,micrometer:78 | millimeter:24,102,0,0,0,1.2 x 2.4 rectangle | 240 length | 3808 length | 984 length
+OSD-351,a_OSD-351_bone-microstructure_micro-computed-tomography_scanco mct40 scanner.txt,Parameter Value,Volume of Interest Size 2,MIXED_UNITS,micrometer:54 | Not Applicable:48,102,0,0,0, | 780 length | 888 length
+OSD-351,a_OSD-351_bone-microstructure_micro-computed-tomography_scanco mct40 scanner.txt,Parameter Value,VOI Size 3,MIXED_UNITS,Not Applicable:72 | micrometer:30,102,30,0,0, | 768
+OSD-352,s_OSD-352.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:9 | milligray:9,18,9,0,0, | 8.97
+OSD-352,s_OSD-352.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:9 | milligray per day:9,18,9,0,0, | 0.231
+OSD-352,s_OSD-352.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:9 | day:9,18,9,0,0, | 39 | 41
+OSD-354,s_OSD-354.txt,Parameter Value,time,EMBEDDED_UNIT_IN_VALUE,,230,0,0,230,day 0 | day 56 | day 70
+OSD-358,s_GLDS-358.txt,Parameter Value,Light Intensity,MIXED_UNITS,micromole per square meter per second:4 | Not Applicable:3,7,4,0,0, | 200
+OSD-358,s_GLDS-358.txt,Parameter Value,light cycle,MIXED_UNITS,hour:4 | Not Applicable:3,7,0,0,0, | 10:14 light:dark
+OSD-358,s_GLDS-358.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:4 | Not Applicable:3,7,4,0,0, | -80
+OSD-358,s_GLDS-358.txt,Parameter Value,Age at time of sample harvest,MIXED_UNITS,day:4 | Not Available:3,7,4,0,0, | 36 | 53
+OSD-358,s_GLDS-358.txt,Parameter Value,exposure duration,MIXED_UNITS,day:4 | Not Applicable:3,7,4,0,0, | 36 | 53
+OSD-358,s_GLDS-358.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:4 | Not Applicable:3,7,4,0,0, | 13.006 | 19.552
+OSD-358,s_GLDS-358.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:4 | Not Applicable:3,7,4,0,0, | 4.642 | 6.784
+OSD-359,s_OSD-359.txt,Factor Value,Time,MIXED_UNITS,day:10 | month:5,15,0,0,0,Landing plus 0 | Landing plus 7 | Launch minus 1
+OSD-360,s_OSD-360.txt,Factor Value,Absorbed Radiation Dose,MIXED_UNITS,gray:116 | Not Applicable:19 | Not Appplicable:1,136,116,0,0, | 0 | 0.2 | 1
+OSD-360,s_OSD-360.txt,Factor Value,Time of Sample Collection After Treatment,MIXED_UNITS,month:116 | Not Applicable:19 | Not applicable:1,136,116,0,0, | 1 | 2 | 4
+OSD-360,s_OSD-360.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:46 | megaelectronvolt per nucleon:30 | gigaelectronvolt per nucleon:30 | MeV:25 | Mev:5,136,90,0,0, | 0.6617 | 1 | 600
+OSD-360,s_OSD-360.txt,Parameter Value,linear energy transfer,MIXED_UNITS,Not Applicable:76 | kiloelectronvolt per micron:60,136,60,0,0, | 14 | 174
+OSD-361,a_OSD-361_genome-sequencing_nucleotide-sequencing_Illumina.txt,Parameter Value,Total length,NUMERIC_NO_UNIT,,96,96,96,0,2211951 | 2325956 | 2435899 | 2437588 | 2451586 | 2458603 | 2461417 | 2474746
+OSD-361,a_OSD-361_genome-sequencing_nucleotide-sequencing_Illumina.txt,Parameter Value,Maximum contig length,NUMERIC_NO_UNIT,,96,96,96,0,1246034 | 1282189 | 1289580 | 129661 | 1311083 | 132273 | 1361305 | 158628
+OSD-361,a_OSD-361_genome-sequencing_nucleotide-sequencing_Illumina.txt,Parameter Value,Minimum contig length,NUMERIC_NO_UNIT,,96,96,96,0,1027 | 1189 | 1448 | 500 | 503 | 505 | 512 | 514
+OSD-366,s_OSD-366.txt,Factor Value,Time of Sample Collection After Treatment,MIXED_UNITS,hour:6507 | Not Applicable:15,6522,6507,0,0, | 24 | 4 | 48 | 8
+OSD-366,s_OSD-366.txt,Factor Value,Absorbed Radiation Dose,MIXED_UNITS,gray:6507 | Not Applicable:15,6522,6507,0,0, | 0 | 0.1 | 0.11 | 0.18 | 0.3 | 0.41 | 0.5
+OSD-366,s_OSD-366.txt,Parameter Value,Growth Temperature,MIXED_UNITS,degree Celsius:6507 | Not Applicable:15,6522,6507,0,0, | 37
+OSD-366,s_OSD-366.txt,Parameter Value,Passage Number,NUMERIC_NO_UNIT,,6522,6507,6507,0,4 | Not Applicable
+OSD-366,s_OSD-366.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,megaelectronvolt per nucleon:3421 | Not Applicable:1855 | Kilovolt Peak:1246,6522,3421,0,0, | 350 | 600
+OSD-366,s_OSD-366.txt,Parameter Value,linear energy transfer,MIXED_UNITS,kiloelectronvolt per micron:3421 | Not Applicable:3101,6522,3421,0,0, | 104 | 170 | 63
+OSD-366,s_OSD-366.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:6507 | Not Applicable:15,6522,6507,0,0, | 0 | 1
+OSD-367,s_OSD-367.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:8 | megaelectronvolt per nucleon:8,16,8,0,0, | 0.7
+OSD-367,s_OSD-367.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:8 | gray:8,16,8,0,0, | 0.5
+OSD-367,s_OSD-367.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:8 | milligray per second:8,16,8,0,0, | 17
+OSD-367,s_OSD-367.txt,Parameter Value,linear energy transfer,MIXED_UNITS,Not Applicable:8 | kiloelectronvolt per micron:8,16,8,0,0, | 125
+OSD-368,s_OSD-368.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:6 | megaelectronvolt per nucleon:6,12,6,0,0, | 0.7
+OSD-368,s_OSD-368.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:6 | milligray per second:6,12,6,0,0, | 17
+OSD-368,s_OSD-368.txt,Parameter Value,linear energy transfer,MIXED_UNITS,Not Applicable:6 | kiloelectronvolt per micron:6,12,6,0,0, | 125
+OSD-369,s_OSD-369.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:3 | megaelectronvolt per nucleon:3,6,3,0,0, | 0.7
+OSD-369,s_OSD-369.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:3 | milligray per second:3,6,3,0,0, | 17
+OSD-369,s_OSD-369.txt,Parameter Value,linear energy transfer,MIXED_UNITS,Not Applicable:3 | kiloelectronvolt per micron:3,6,3,0,0, | 125
+OSD-370,s_OSD-370.txt,Factor Value,Time,EMBEDDED_UNIT_IN_VALUE,,60,0,0,60,2 to 4 weeks before Bed Rest | 4 weeks after Bed Rest stop | 9 days into Bed Rest
+OSD-374,s_OSD-374.txt,Parameter Value,Absorbed Radiation Dose Rate,MIXED_UNITS,Not Applicable:8 | Not available:8,16,0,0,0,
+OSD-374,s_OSD-374.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:8 | Megaelectronvolt:8,16,8,0,0, | 150
+OSD-374,s_OSD-374.txt,Parameter Value,linear energy transfer,MIXED_UNITS,Not Applicable:8 | kiloelectronvolt per micron:8,16,8,0,0, | 0.5
+OSD-375,a_GLDS-375_transcription-profiling_rna-sequencing-(rna-seq)_illumina.txt,Parameter Value,Fragment Size,MIXED_UNITS,base pair:32 | Not Available:16,48,32,0,0, | 311 | 329 | 332 | 333 | 334 | 336 | 338
+OSD-375,s_GLDS-375.txt,Parameter Value,exposure duration,MIXED_UNITS,day:24 | Not Applicable:24,48,24,0,0, | 4
+OSD-375,s_GLDS-375.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:24 | Not Applicable:24,48,24,0,0, | 1.397
+OSD-375,s_GLDS-375.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:24 | Not Applicable:24,48,24,0,0, | 0.349
+OSD-379,s_OSD-379.txt,Parameter Value,Carcass Preservation Method,MIXED_UNITS,degree Celsius:76 | Not Applicable:65,141,76,0,0, | -80
+OSD-396,s_OSD-396.txt,Characteristics,Age at Launch,MIXED_UNITS,week:15 | Not Applicable:15,30,15,0,0, | 9
+OSD-396,s_OSD-396.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:15 | Not Applicable:15,30,15,0,0, | -80
+OSD-4,s_OSD-4.txt,Parameter Value,exposure duration,MIXED_UNITS,day:4 | Not Applicable:4,8,4,0,0, | 12.76
+OSD-4,s_OSD-4.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:4 | Not Applicable:4,8,4,0,0, | 3.15
+OSD-4,s_OSD-4.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:4 | Not Applicable:4,8,4,0,0, | 0.25
+OSD-400,a_OSD-400_genome-sequencing_nucleotide-sequencing_Illumina.txt,Parameter Value,Total length,NUMERIC_NO_UNIT,,94,94,94,0,19991553 | 19994438 | 19994621 | 19995004 | 19998413 | 19998495 | 19998636 | 19998942
+OSD-400,a_OSD-400_genome-sequencing_nucleotide-sequencing_Illumina.txt,Parameter Value,Maximum contig length,NUMERIC_NO_UNIT,,94,94,94,0,1017942 | 1076436 | 1077553 | 1077685 | 1077883 | 1077967 | 1090970 | 1112553
+OSD-400,a_OSD-400_genome-sequencing_nucleotide-sequencing_Illumina.txt,Parameter Value,Minimum contig length,NUMERIC_NO_UNIT,,94,94,94,0,500 | 501 | 502 | 503 | 505 | 506 | 509 | 510
+OSD-402,s_OSD-402.txt,Parameter Value,exposure duration,MIXED_UNITS,day:8 | Not Applicable:8,16,8,0,0, | 33
+OSD-402,s_OSD-402.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:8 | Not Applicable:8,16,8,0,0, | 10.428
+OSD-402,s_OSD-402.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:8 | Not Applicable:8,16,8,0,0, | 0.316
+OSD-403,s_OSD-403.txt,Parameter Value,exposure duration,MIXED_UNITS,day:8 | Not Applicable:8,16,8,0,0, | 33
+OSD-403,s_OSD-403.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:8 | Not Applicable:8,16,8,0,0, | 10.428
+OSD-403,s_OSD-403.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:8 | Not Applicable:8,16,8,0,0, | 0.316
+OSD-404,s_OSD-404.txt,Parameter Value,exposure duration,MIXED_UNITS,day:8 | Not Applicable:8,16,8,0,0, | 33
+OSD-404,s_OSD-404.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:8 | Not Applicable:8,16,8,0,0, | 10.428
+OSD-404,s_OSD-404.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:8 | Not Applicable:8,16,8,0,0, | 0.316
+OSD-405,s_OSD-405.txt,Parameter Value,exposure duration,MIXED_UNITS,day:8 | Not Applicable:8,16,8,0,0, | 33
+OSD-405,s_OSD-405.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:8 | Not Applicable:8,16,8,0,0, | 10.428
+OSD-405,s_OSD-405.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:8 | Not Applicable:8,16,8,0,0, | 0.316
+OSD-416,s_OSD-416.txt,Parameter Value,Average Percent Humidity,NUMERIC_NO_UNIT,,48,48,48,0,34.92 | 46.73
+OSD-417,s_OSD-417.txt,Parameter Value,Mouse Cage ID,NUMERIC_NO_UNIT,,260,260,260,0,204 | 213 | 214 | 215 | 216 | 217
+OSD-427,s_OSD-427.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:24 | Not Applicable:24,48,24,0,0, | 3.304
+OSD-427,s_OSD-427.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:24 | Not Applicable:24,48,24,0,0, | 0.3
+OSD-427,s_OSD-427.txt,Parameter Value,exposure duration,MIXED_UNITS,day:24 | Not Applicable:24,48,24,0,0, | 11
+OSD-435,s_OSD-435.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,"Megaelectronvolt:416 | Not Applicable:268 | megaelectronvolt per nucleon:266 | Megaelectronvolt, Megaelectronvolt per nucleon:256",1206,682,0,0,"0.662 | 150 | 150, 600 | 600 | Not Applicable"
+OSD-436,s_OSD-436.txt,Factor Value,Time,EMBEDDED_UNIT_IN_VALUE,,21,0,0,3,"Fixed at the end of the first parabola | Fixed at the end of the tenth parabola | Fixed at the end of the third parabola | Fixed at the peak of the first parabola, at the transition from hyper-g to ug, by member A of the flight crew | Fixed at the peak of the first parabola, at the transition from h"
+OSD-457,s_OSD-457.txt,Parameter Value,exposure duration,MIXED_UNITS,day:96 | Not Applicable:96,192,96,0,0, | 31
+OSD-457,s_OSD-457.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:96 | Not Applicable:96,192,96,0,0, | 8.99
+OSD-457,s_OSD-457.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:96 | Not Applicable:96,192,96,0,0, | 0.29
+OSD-46,s_OSD-46.txt,Characteristics,sampling time,EMBEDDED_UNIT_IN_VALUE,,44,0,0,36,1.09 am on Day #2 | 1.09 pm on Day #2 | 10.10 am on Day #1 | 11.40 am on Day #1 | 2.39 pm on Day #1 | 2.55 pm on Day #1 | 4.09 pm on Day #1 | 7.24 pm on Day #1
+OSD-46,s_OSD-46.txt,Factor Value,Exposure Duration,MIXED_UNITS,minute:36 | Not Applicable:8,44,18,0,0, | 15 | approx. 12
+OSD-46,s_OSD-46.txt,Factor Value,Time of Sample Collection After Treatment,MIXED_UNITS,hour:36 | Not Applicable:8,44,36,0,0, | 1.5 | 12 | 24 | 3 | 6
+OSD-46,s_OSD-46.txt,Characteristics,age,EMBEDDED_UNIT_IN_VALUE,,44,0,0,44,5 days old | 6 days old
+OSD-46,s_OSD-46.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Available:18 | gigaelectronvolt per nucleon:18 | Not Applicable:8,44,18,0,0, | 1
+OSD-46,s_OSD-46.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:36 | Not Applicable:8,44,36,0,0, | 7
+OSD-462,s_OSD-462.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:40 | milligray:18,58,18,0,0, | 10.024 | 10.382
+OSD-462,s_OSD-462.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:40 | milligray per day:18,58,18,0,0, | 0.358
+OSD-462,s_OSD-462.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:40 | day:18,58,18,0,0, | 28 | 29
+OSD-463,s_OSD-463.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:19 | milligray:12,31,12,0,0, | 14.2
+OSD-463,s_OSD-463.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:19 | milligray per day:12,31,12,0,0, | 0.355
+OSD-463,s_OSD-463.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:19 | day:12,31,12,0,0, | 38
+OSD-464,s_OSD-464.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:18 | milligray:10,28,10,0,0, | 14.2
+OSD-464,s_OSD-464.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:18 | milligray per day:10,28,10,0,0, | 0.355
+OSD-464,s_OSD-464.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:18 | day:10,28,10,0,0, | 38
+OSD-466,a_OSD-466_metagenomic-sequencing_whole-genome-shotgun-sequencing_Illumina.txt,Parameter Value,QA Score,MIXED_UNITS,DNA Integrity Number:33 | Not available:29,62,33,0,0, | 5.4 | 6 | 6.1 | 6.2 | 6.3 | 6.4 | 6.5
+OSD-47,s_OSD-47.txt,Parameter Value,duration,MIXED_UNITS,day:15 | Not Applicable:1,16,15,0,0, | 0 | 21 | 22
+OSD-47,s_OSD-47.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:11 | day:5,16,5,0,0, | 22 | 23
+OSD-47,s_OSD-47.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:11 | milligray:5,16,5,0,0, | 4.576 | 4.784
+OSD-47,s_OSD-47.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:11 | milligray per day:5,16,5,0,0, | 0.208
+OSD-476,s_OSD-476.txt,Parameter Value,Number of Leaves at Time of Sample Collection,NUMERIC_NO_UNIT,,20,16,16,0,0 | 10 | 2 | 4 | 5 | 6 | 8 | 9
+OSD-479,a_OSD-479_behavior_elevated-plus-maze_ethovisionxt_12.txt,Parameter Value,Number Of Times EPM Assay Run,NUMERIC_NO_UNIT,,350,350,350,0,1
+OSD-479,a_OSD-479_behavior_elevated-plus-maze_ethovisionxt_12.txt,Parameter Value,Time Acclimating To Testing Room,EMBEDDED_UNIT_IN_VALUE,,350,0,0,350,1 week
+OSD-479,a_OSD-479_behavior_rawm_ethovisionxt_12.txt,Parameter Value,Subject Handling Frequency,EMBEDDED_UNIT_IN_VALUE,,356,0,0,356,once per day for 1 week prior to behavior start
+OSD-479,s_OSD-479.txt,Parameter Value,Number of Cagemates,NUMERIC_NO_UNIT,,1649,1649,1649,0,0 | 1 | 2 | 3 | 4
+OSD-479,s_OSD-479.txt,Parameter Value,linear energy transfer,NUMERIC_NO_UNIT,,1649,933,933,0,50 | Not Applicable
+OSD-48,s_OSD-48.txt,Characteristics,Age at Launch,MIXED_UNITS,week:28 | 16 weeks and 8 months:2 | month:2,32,30,0,0, | 16 | 8
+OSD-48,s_OSD-48.txt,Parameter Value,duration,MIXED_UNITS,day:26 | Not Applicable:6,32,26,0,0, | 0 | 37
+OSD-48,s_OSD-48.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:26 | Not Applicable:6,32,26,0,0, | -80
+OSD-48,s_OSD-48.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:24 | milligray:8,32,8,0,0, | 7.752
+OSD-48,s_OSD-48.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:24 | milligray per day:8,32,8,0,0, | 0.204
+OSD-48,s_OSD-48.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:24 | day:8,32,8,0,0, | 38
+OSD-485,s_OSD-485.txt,Factor Value,Time,EMBEDDED_UNIT_IN_VALUE,,32,0,0,32,Day 1 | Day 2 | Day 3 | Day 4
+OSD-485,s_OSD-485.txt,Parameter Value,duration,MIXED_UNITS,second:24 | Not Available:8,32,24,0,0, | 20.0 | 22.0
+OSD-486,s_OSD-486.txt,Parameter Value,exposure duration,MIXED_UNITS,day:1 | Not Applicable:1,2,1,0,0, | 12
+OSD-486,s_OSD-486.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:1 | Not Applicable:1,2,1,0,0, | 3.15
+OSD-486,s_OSD-486.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:1 | Not Applicable:1,2,1,0,0, | 0.263
+OSD-487,s_OSD-487.txt,Characteristics,age,MIXED_UNITS,year:39 | Not applicable:3,42,39,0,0, | 52 | 57 | 61 | 62 | 63 | 64 | 65
+OSD-487,s_OSD-487.txt,Parameter Value,duration,MIXED_UNITS,Not applicable:30 | day:12,42,12,0,0, | 30
+OSD-487,s_OSD-487.txt,Parameter Value,Growth Temperature,MIXED_UNITS,Not applicable:30 | degree Celsius:12,42,12,0,0, | 30
+OSD-487,s_OSD-487.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,Not applicable:30 | degree Celsius:12,42,0,0,0, | 15 - 18
+OSD-489,s_OSD-489.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:29 | day:8,37,8,0,0, | 38
+OSD-489,s_OSD-489.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:29 | milligray:8,37,8,0,0, | 7.752
+OSD-489,s_OSD-489.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:29 | milligray per day:8,37,8,0,0, | 0.204
+OSD-49,s_OSD-49.txt,Factor Value,Time of Sample Collection After Euthanasia,MIXED_UNITS,minute:9 | Not Applicable:1,10,3,0,0, | 25 | within 5
+OSD-490,a_OSD-490_behavior_elevated-plus-maze_kinder scientific.txt,Parameter Value,Number Of Times EPM Assay Run,NUMERIC_NO_UNIT,,135,135,135,0,1
+OSD-490,s_OSD-490.txt,Factor Value,absorbed radiation dose,MIXED_UNITS,centigray:97 | Not Applicable:38,135,97,0,0, | 150 | 200 | 25 | 50
+OSD-490,s_OSD-490.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,megaelectronvolt per nucleon:97 | Not Applicable:38,135,97,0,0, | 1000
+OSD-490,s_OSD-490.txt,Parameter Value,linear energy transfer,MIXED_UNITS,kiloelectronvolt per micron:97 | Not Applicable:38,135,97,0,0, | 150
+OSD-490,s_OSD-490.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,centigray per minute:97 | Not Applicable:38,135,0,0,0, | 50-100
+OSD-490,s_OSD-490.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:97 | Not Applicable:38,135,0,0,0, | 2-4
+OSD-497,a_OSD-497_genome-sequencing_nucleotide-sequencing_Illumina.txt,Parameter Value,Total length,NUMERIC_NO_UNIT,,51,51,51,0,18802921 | 20994657 | 22093618 | 24008368 | 24900694 | 25639012 | 25674978 | 26285240
+OSD-497,a_OSD-497_genome-sequencing_nucleotide-sequencing_Illumina.txt,Parameter Value,Maximum contig length,NUMERIC_NO_UNIT,,51,51,51,0,1000601 | 1079602 | 1079693 | 1102430 | 1135790 | 1208581 | 1234006 | 1334322
+OSD-497,a_OSD-497_genome-sequencing_nucleotide-sequencing_Illumina.txt,Parameter Value,Minimum contig length,NUMERIC_NO_UNIT,,51,51,51,0,1000 | 1001 | 1002 | 1003 | 1004 | 1005 | 1007 | 1008
+OSD-498,s_OSD-498.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:8 | Not Applicable:8,16,8,0,0, | 100
+OSD-498,s_OSD-498.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:8 | Not Applicable:8,16,8,0,0, | 10
+OSD-498,s_OSD-498.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:8 | Not Applicable:8,16,8,0,0, | 10
+OSD-498,s_OSD-498.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:8 | Not Applicable:8,16,0,0,0, | 1.173:1.332
+OSD-502,s_OSD-502.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:4 | gray:4,8,4,0,0, | 100
+OSD-502,s_OSD-502.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:4 | gray per minute:4,8,4,0,0, | 12.8
+OSD-502,s_OSD-502.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:4 | Megaelectronvolt:4,8,0,0,0, | 1.173:1.332
+OSD-502,s_OSD-502.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:4 | minute:4,8,4,0,0, | 7.8125
+OSD-506,s_OSD-506.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:19 | milligray:9,28,9,0,0, | 14.20
+OSD-506,s_OSD-506.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:19 | milligray per day:9,28,9,0,0, | 0.355
+OSD-506,s_OSD-506.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:19 | day:9,28,9,0,0, | 38
+OSD-508,s_OSD-508.txt,Factor Value,Time of Sample Collection After Treatment,MIXED_UNITS,minute:32 | Not Applicable:4,36,32,0,0, | 10 | 1440 | 180 | 20 | 360 | 45 | 720
+OSD-508,s_OSD-508.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:32 | Not Applicable:4,36,32,0,0, | 100
+OSD-508,s_OSD-508.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:32 | Not Applicable:4,36,32,0,0, | 10
+OSD-508,s_OSD-508.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:32 | Not Applicable:4,36,0,0,0, | 1.173:1.332
+OSD-508,s_OSD-508.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:32 | Not Applicable:4,36,32,0,0, | 10
+OSD-510,s_OSD-510.txt,Factor Value,Time of Sample Collection After Treatment,MIXED_UNITS,minute:24 | Not Applicable:24,48,24,0,0, | 1440 | 180 | 20 | 360 | 720 | 90
+OSD-510,s_OSD-510.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:24 | Not Applicable:24,48,24,0,0, | 100
+OSD-510,s_OSD-510.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:24 | Not Applicable:24,48,24,0,0, | 10
+OSD-510,s_OSD-510.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:25 | Not Applicable:23,48,0,0,0, | 1.173:1.332
+OSD-510,s_OSD-510.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:24 | Not Applicable:24,48,24,0,0, | 10
+OSD-511,a_OSD-511_transcription-profiling_rna-sequencing-(rna-seq)_illumina.txt,Parameter Value,QA Score,MIXED_UNITS,RINe:38 | Not Available:5,43,38,0,0, | 3.8 | 5.3 | 5.9 | 6.1 | 6.5 | 6.8 | 6.9
+OSD-511,s_OSD-511.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:33 | day:10,43,10,0,0, | 39
+OSD-511,s_OSD-511.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:33 | milligray:10,43,10,0,0, | 11.282
+OSD-511,s_OSD-511.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:33 | milligray per day:10,43,10,0,0, | 0.286
+OSD-512,s_OSD-512.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:20 | milligray:10,30,10,0,0, | 14.2
+OSD-512,s_OSD-512.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:20 | milligray per day:10,30,10,0,0, | 0.355
+OSD-512,s_OSD-512.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:20 | day:10,30,10,0,0, | 38
+OSD-513,s_OSD-513.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:20 | milligray:10,30,10,0,0, | 13.135
+OSD-513,s_OSD-513.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:20 | milligray per day:10,30,10,0,0, | 0.355
+OSD-513,s_OSD-513.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:20 | day:10,30,10,0,0, | 37
+OSD-515,s_OSD-515.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:20 | milligray:10,30,10,0,0, | 13.135
+OSD-515,s_OSD-515.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:20 | milligray per day:10,30,10,0,0, | 0.355
+OSD-515,s_OSD-515.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:20 | day:10,30,10,0,0, | 37
+OSD-518,s_OSD-518.txt,Parameter Value,Time of Sample Collection After Treatment,MIXED_UNITS,minute:12 | Not Applicable:9,21,12,0,0, | 45
+OSD-519,s_OSD-519.txt,Factor Value,Time,MIXED_UNITS,hour:30 | Not Applicable:6,36,30,0,0, | 12 | 18 | 24 | 30 | 36
+OSD-519,s_OSD-519.txt,Parameter Value,duration,MIXED_UNITS,hour:30 | Not Applicable:6,36,30,0,0, | 12 | 18 | 24 | 30 | 36
+OSD-520,s_OSD-520.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:30 | Not Applicable:15,45,30,0,0, | 29 | 7
+OSD-520,s_OSD-520.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per hour:30 | Not Applicable:15,45,30,0,0, | 110 | 30
+OSD-520,s_OSD-520.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:30 | Not Applicable:15,45,30,0,0, | 0.662
+OSD-520,s_OSD-520.txt,Parameter Value,exposure duration,MIXED_UNITS,day:30 | Not Applicable:15,45,30,0,0, | 14
+OSD-524,s_OSD-524.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:23 | Megaelectronvolt:18,41,0,0,0, | 1.173:1.332
+OSD-524,s_OSD-524.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:23 | day:18,41,18,0,0, | 27
+OSD-524,s_OSD-524.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:23 | gray:18,41,18,0,0, | 5.2
+OSD-524,s_OSD-524.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:23 | milligray per hour:18,41,18,0,0, | 8.7
+OSD-524,s_OSD-524.txt,Parameter Value,Age at time of sample collection,MIXED_UNITS,hours post-fertilization:36 | days post-fertilization:5,41,41,0,0,5.5 | 6
+OSD-525,s_OSD-525.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:19 | milligray:10,29,10,0,0, | 13.135
+OSD-525,s_OSD-525.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:19 | milligray per day:10,29,10,0,0, | 0.355
+OSD-525,s_OSD-525.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:19 | day:10,29,10,0,0, | 37
+OSD-53,s_OSD-53.txt,Parameter Value,duration,MIXED_UNITS,day:7 | Not Available:6,13,7,0,0, | 0
+OSD-532,s_OSD-532.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:12 | Not Applicable:5,17,12,0,0, | 8.97
+OSD-532,s_OSD-532.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:12 | Not Applicable:5,17,12,0,0, | 0.23
+OSD-532,s_OSD-532.txt,Parameter Value,exposure duration,MIXED_UNITS,day:12 | Not Applicable:5,17,12,0,0, | 39
+OSD-536,s_OSD-536.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:6 | Not Applicable:6,12,6,0,0, | 8.295
+OSD-536,s_OSD-536.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:6 | Not Applicable:6,12,6,0,0, | 0.237
+OSD-536,s_OSD-536.txt,Parameter Value,exposure duration,MIXED_UNITS,day:6 | Not Applicable:6,12,6,0,0, | 35
+OSD-539,s_OSD-539.txt,Parameter Value,duration,MIXED_UNITS,Not Applicable:12 | second:6,18,6,0,0, | 140
+OSD-54,s_OSD-54.txt,Factor Value,Time,MIXED_UNITS,Not Applicable:16 | hour:8,24,8,0,0, | 4 | 8
+OSD-54,s_OSD-54.txt,Parameter Value,Exposure Duration,MIXED_UNITS,day:12 | Not Applicable:12,24,12,0,0, | 11
+OSD-542,s_OSD-542.txt,Factor Value,Time,EMBEDDED_UNIT_IN_VALUE,,30,0,0,15,post-confinement for 14 days | pre-confinement
+OSD-546,s_OSD-546.txt,Parameter Value,exposure duration,MIXED_UNITS,day:7 | Not Applicable:6,13,7,0,0, | 14
+OSD-546,s_OSD-546.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:7 | Not Applicable:6,13,7,0,0, | 3.70746
+OSD-546,s_OSD-546.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:7 | Not Applicable:6,13,7,0,0, | 0.264817
+OSD-554,a_OSD-554_transcription-profiling_rna-sequencing-(rna-seq)_illumina.txt,Parameter Value,QA Score,MIXED_UNITS,Not Available:47 | RNA Integrity Number:19,66,19,0,0, | 6.4 | 7 | 7.5 | 7.6 | 7.8 | 8 | 8.1
+OSD-557,s_OSD-557.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:25 | day:10,35,10,0,0, | 35
+OSD-557,s_OSD-557.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:25 | milligray:10,35,10,0,0, | 8.295
+OSD-557,s_OSD-557.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:25 | milligray per day:10,35,10,0,0, | 0.237
+OSD-561,s_OSD-561.txt,Parameter Value,Recovery Duration on Earth,MIXED_UNITS,Not Applicable:16 | day:12,28,12,0,0, | 24
+OSD-561,s_OSD-561.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:16 | Not Applicable:12,28,16,0,0, | 10.428 | 17.013 | 17.334 | 17.655 | 18.032
+OSD-561,s_OSD-561.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:16 | Not Applicable:12,28,16,0,0, | 0.316 | 0.321
+OSD-561,s_OSD-561.txt,Parameter Value,exposure duration,MIXED_UNITS,day:16 | Not Applicable:12,28,16,0,0, | 33 | 53 | 54 | 55 | 56
+OSD-562,s_OSD-562.txt,Parameter Value,Recovery Duration on Earth,MIXED_UNITS,Not Applicable:16 | day:12,28,12,0,0, | 24
+OSD-562,s_OSD-562.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:16 | Not Applicable:12,28,16,0,0, | 10.428 | 17.013 | 17.334 | 17.655 | 18.032
+OSD-562,s_OSD-562.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:16 | Not Applicable:12,28,16,0,0, | 0.316 | 0.321
+OSD-562,s_OSD-562.txt,Parameter Value,exposure duration,MIXED_UNITS,day:16 | Not Applicable:12,28,16,0,0, | 33 | 53 | 54 | 55 | 56
+OSD-563,s_OSD-563.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:5 | Not Applicable:5,10,5,0,0, | 9.666
+OSD-563,s_OSD-563.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:5 | Not Applicable:5,10,5,0,0, | 0.358
+OSD-563,s_OSD-563.txt,Parameter Value,exposure duration,MIXED_UNITS,day:5 | Not Applicable:5,10,5,0,0, | 27
+OSD-564,s_OSD-564.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:5 | Not Applicable:5,10,5,0,0, | 9.666
+OSD-564,s_OSD-564.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:5 | Not Applicable:5,10,5,0,0, | 0.358
+OSD-564,s_OSD-564.txt,Parameter Value,exposure duration,MIXED_UNITS,day:5 | Not Applicable:5,10,5,0,0, | 27
+OSD-566,s_OSD-566.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:6 | Not Applicable:6,12,6,0,0, | 36.3 | 37.4 | 37.7 | 42.5
+OSD-572,s_OSD-572.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:331 | Not Available:1,332,251,0,0, | 4 | In-flight: RT; On-Earth: 4
+OSD-576,s_OSD-576.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:18 | day:9,27,9,0,0, | 37
+OSD-576,s_OSD-576.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:18 | milligray:9,27,9,0,0, | 13.135
+OSD-576,s_OSD-576.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:18 | milligray per day:9,27,9,0,0, | 0.355
+OSD-577,s_OSD-577.txt,Parameter Value,Growth Time,EMBEDDED_UNIT_IN_VALUE,,37,0,0,37,"48 hours incubation during transfection and 48 hours post transfection | 6 days before IR, then 24 hours after IR | 6 days before IR, then 6 days after IR"
+OSD-577,s_OSD-577.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:29 | Not Applicable:8,37,29,0,0, | 0.0 | 0.5
+OSD-577,s_OSD-577.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS;EMBEDDED_UNIT_IN_VALUE,centigray per minute:29 | Not Applicable:8,37,10,0,19," | 0 | Different dose rate for each ion: Proton (1000 MeV): 4.23 cGy/min, 28Si (600 MeV/n): 0.76 cGy/min, 4He (250 MeV/n): 0.56 cGy/min, 16O (350 MeV/n): 1.07 cGy/min, 56Fe (600 MeV/n): 0.64 cGy/min, Proton (250 MeV): 7.97 cGy/min"
+OSD-577,s_OSD-577.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:29 | Not Applicable:8,37,29,0,0, | 0.0 | 27.45
+OSD-580,s_OSD-580.txt,Parameter Value,Recovery Duration on Earth,MIXED_UNITS,Not Applicable:48 | day:30,78,30,0,0, | 24
+OSD-580,s_OSD-580.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:58 | day:20,78,20,0,0, | 33 | 53 | 54 | 55 | 56
+OSD-580,s_OSD-580.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:58 | milligray:20,78,20,0,0, | 10.428 | 17.013 | 17.334 | 17.655 | 18.032
+OSD-580,s_OSD-580.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:58 | milligray per day:20,78,20,0,0, | 0.316 | 0.321 | 0.322
+OSD-591,s_OSD-591.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,"Megaelectronvolt:173 | Megaelectronvolt, Megaelectronvolt Per Nucleon:110 | megaelectronvolt per nucleon:100",487,273,0,0,"0.662 | 150 | 150, 600 | 600 | Not Applicable"
+OSD-594,s_OSD-594.txt,Parameter Value,Mean Growth Temperature,MIXED_UNITS,degree Celsius:8 | Not Applicable:1,9,8,0,0, | 22 | 24
+OSD-594,s_OSD-594.txt,Parameter Value,Growth Time,MIXED_UNITS,day:8 | Not Applicable:1,9,8,0,0, | 21
+OSD-594,s_OSD-594.txt,Parameter Value,Treatment Mean Growth Temperature,MIXED_UNITS,degree Celsius:8 | Not Applicable:1,9,8,0,0, | 22 | 24
+OSD-594,s_OSD-594.txt,Parameter Value,Light Quality,MIXED_UNITS,nanometer:8 | Not Applicable:1,9,0,0,0, | 400-700
+OSD-594,s_OSD-594.txt,Parameter Value,Treatment Light Color,MIXED_UNITS,nanometer:8 | Not Applicable:1,9,0,0,0, | red:green:blue:white 150:40:20:125
+OSD-594,s_OSD-594.txt,Parameter Value,duration,MIXED_UNITS,day:8 | Not Applicable:1,9,8,0,0, | 21 | 7
+OSD-594,s_OSD-594.txt,Parameter Value,Treatment Light Intensity,MIXED_UNITS,micromole per square meter per second:8 | Not Applicable:1,9,8,0,0, | 275
+OSD-594,s_OSD-594.txt,Parameter Value,Age at sample harvest,MIXED_UNITS,day:8 | Not Applicable:1,9,8,0,0, | 28 | 42
+OSD-596,a_OSD-596_behavior_locomotory-behavior_manual counting-1.txt,Parameter Value,Number Of Replicates Per Timepoint,NUMERIC_NO_UNIT,,83,83,83,0,3
+OSD-60,s_OSD-60.txt,Characteristics,age,EMBEDDED_UNIT_IN_VALUE,,24,0,0,24,6 days post fertilization
+OSD-60,s_OSD-60.txt,Parameter Value,Time at 3G,MIXED_UNITS,day:20 | Not Applicable:4,24,20,0,0, | 5 | 6
+OSD-60,s_OSD-60.txt,Parameter Value,Time at 1G,MIXED_UNITS,day:12 | Not Applicable:12,24,12,0,0, | 1 | 6
+OSD-611,s_OSD-611.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:9 | Not Applicable:4,13,9,0,0, | 600
+OSD-611,s_OSD-611.txt,Parameter Value,linear energy transfer,MIXED_UNITS,kiloelectronvolt per micron:9 | Not Applicable:4,13,9,0,0, | 51
+OSD-611,s_OSD-611.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,centigray per minute:9 | Not Applicable:4,13,0,0,0, | 40.34 +/- 1.67
+OSD-611,s_OSD-611.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:9 | Not Applicable:4,13,0,0,0, | 0.99 +/-0.08 | 1.53 +/-0.08
+OSD-612,s_OSD-612.txt,Parameter Value,Body Weight at Euthanasia,MIXED_UNITS,Not Available:5 | gram:5,10,5,0,0, | 21.28 | 22.81 | 23.66 | 23.68 | 25.61
+OSD-615,a_OSD-615_glycomic-profile_elisa_thermo fisher scientific.txt,Parameter Value,Secondary: Concentration,EMBEDDED_UNIT_IN_VALUE,,12,0,0,12,20 μg/mL
+OSD-615,s_OSD-615.txt,Parameter Value,pH,NUMERIC_NO_UNIT,,12,12,12,0,5.7
+OSD-617,a_OSD-617_estrous-cycle_cytology_standard white light microscope.txt,Parameter Value,How Many People Imaged And Scored?,NUMERIC_NO_UNIT,,300,300,300,0,1
+OSD-618,a_OSD-618_behavior_elevated-plus-maze_elevated plus maze.txt,Parameter Value,Number Of Times EPM Assay Run,NUMERIC_NO_UNIT,,118,118,118,0,1
+OSD-618,s_OSD-618.txt,Parameter Value,Number of Cagemates,NUMERIC_NO_UNIT,,590,590,590,0,0 | 2 | 3
+OSD-622,s_OSD-622.txt,Factor Value,Age at sample harvest,MIXED_UNITS,day:9 | Not Available:2,11,9,0,0, | 14 | 20 | 21 | 23 | 24
+OSD-622,s_OSD-622.txt,Factor Value,duration,MIXED_UNITS,day:9 | Not Applicable:2,11,9,0,0, | 11 | 14 | 16 | 18 | 21 | 23 | 24
+OSD-627,a_OSD-627_molecular-cellular-imaging_confocal_nikon sim a1 laser scanning confocal microscope-inverted.txt,Parameter Value,Number Of Z Sections Per Image,NUMERIC_NO_UNIT,,476,476,476,0,19 | 25 | 26 | 27 | 30 | 31 | 32 | 33
+OSD-627,a_OSD-627_molecular-cellular-imaging_confocal_nikon sim a1 laser scanning confocal microscope-inverted.txt,Parameter Value,Number Of T Timepoints Per Image,NUMERIC_NO_UNIT,,476,476,476,0,1
+OSD-627,a_OSD-627_molecular-cellular-imaging_confocal_nikon sim a1 laser scanning confocal microscope-inverted.txt,Parameter Value,Dye Concentration,EMBEDDED_UNIT_IN_VALUE,,476,0,0,476,"Green Biofilm - 10 ug/mL, Propidium iodide - 15 uM"
+OSD-628,a_OSD-628_molecular-cellular-imaging_confocal_nikon sim a1 laser scanning confocal microscope.txt,Parameter Value,Number Of Z Sections Per Image,NUMERIC_NO_UNIT,,211,211,211,0,20 | 30 | 35 | 40 | 45
+OSD-628,a_OSD-628_molecular-cellular-imaging_confocal_nikon sim a1 laser scanning confocal microscope.txt,Parameter Value,Number Of T Timepoints Per Image,NUMERIC_NO_UNIT,,211,211,211,0,1
+OSD-63,s_OSD-63.txt,Parameter Value,Exposure Duration,MIXED_UNITS,Not Applicable:60 | day:12,72,12,0,0, | 0 | 8.93
+OSD-63,s_OSD-63.txt,Parameter Value,Absorbed Radiation Dose,MIXED_UNITS,Not Applicable:60 | milligray:12,72,12,0,0, | 0 | 1.04
+OSD-63,s_OSD-63.txt,Parameter Value,Maximum Total Absorbed Dose,MIXED_UNITS,Not Applicable:60 | milligray:12,72,12,0,0, | 0 | 1.23
+OSD-63,s_OSD-63.txt,Parameter Value,Minimum Total Absorbed Dose,MIXED_UNITS,Not Applicable:60 | milligray:12,72,12,0,0, | 0 | 0.09
+OSD-640,s_OSD-640.txt,Parameter Value,Number of Cagemates,NUMERIC_NO_UNIT,,232,232,232,0,0 | 2 | 3
+OSD-654,s_OSD-654.txt,Characteristics,Age at Experiment Start,MIXED_UNITS,week:25 | month:10,35,25,0,0,10 | 4-6
+OSD-656,a_OSD-656_immunoassay_multiplex_alamar biosciences.txt,Parameter Value,Number Of Times Tissue Was Frozen,NUMERIC_NO_UNIT,,22,22,22,0,1
+OSD-658,s_OSD-658.txt,Factor Value,Absorbed Radiation Dose,MIXED_UNITS,centigray:8 | Not Applicable:6,14,8,0,0, | 40 | 80
+OSD-658,s_OSD-658.txt,Parameter Value,time between exposures,EMBEDDED_UNIT_IN_VALUE,,14,0,0,8,Exposures were done sequentially and completed in approximately 20 minutes. | Not Applicable
+OSD-658,s_OSD-658.txt,Parameter Value,ionizing radiation energy (in order of administration),MIXED_UNITS,megaelectronvolt per nucleon:8 | Not Applicable:6,14,0,0,0," | 1000, 250, 250, 350, 600, 600 | 1001, 250, 250, 350, 600, 600 | 1002, 250, 250, 350, 600, 600 | 1003, 250, 250, 350, 600, 600"
+OSD-658,s_OSD-658.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:8 | Not Applicable:6,14,8,0,0, | 20
+OSD-660,a_OSD-660_protein-quantification_western-blot_BioRad ChemiDoc.txt,Parameter Value,Voltage,NUMERIC_NO_UNIT,,40,40,40,0,240
+OSD-662,a_OSD-662_muscle-contraction_contractility_Aurora Scientific.txt,Parameter Value,Muscle Bath pH,NUMERIC_NO_UNIT,,18,18,18,0,7.3
+OSD-662,a_OSD-662_protein-quantification_western-blot_BioRad ChemiDoc.txt,Parameter Value,Voltage,NUMERIC_NO_UNIT,,101,101,101,0,240
+OSD-662,s_OSD-662.txt,Characteristics,Age at Experiment Start,MIXED_UNITS,week:83 | month:18,101,72,0,0,10 | 16 | 19 to 20 | 4 to 6
+OSD-663,a_OSD-663_protein-quantification_western-blot_BioRad ChemiDoc.txt,Parameter Value,Voltage,NUMERIC_NO_UNIT,,18,18,18,0,240
+OSD-663,s_OSD-663.txt,Characteristics,Age at Experiment Start,MIXED_UNITS,week:29 | month:10,39,29,0,0,10 | 4-6
+OSD-664,a_OSD-664_protein-quantification_western-blot_biorad chemidoc.txt,Parameter Value,Voltage,NUMERIC_NO_UNIT,,14,14,14,0,240
+OSD-670,s_OSD-670.txt,Parameter Value,pH,NUMERIC_NO_UNIT,,83,83,83,0,4.7 | 5.4 | 6.2 | 7 | 7.7 | 7.9 | 8 | 8.1
+OSD-678,s_OSD-678.txt,Parameter Value,Light Intensity,MIXED_UNITS,Not Applicable:18 | micromole per square meter per second:18,36,0,0,0, | 4–6
+OSD-681,a_OSD-681_body-temperature_biotelemetry_data sciences.txt,Parameter Value,Frequency Of Measurements,EMBEDDED_UNIT_IN_VALUE,,33,0,0,33,"5-6 days at baseline, and every subsequent 30 days"
+OSD-681,a_OSD-681_intracranial-pressure_biotelemetry_data sciences.txt,Parameter Value,Frequency Of Measurements,EMBEDDED_UNIT_IN_VALUE,,33,0,0,33,"5-6 days at baseline, and every subsequent 30 days"
+OSD-691,a_OSD-691_atpase-activity_spectrophotometry_molecular devices spectramax m2.txt,Parameter Value,Tissue Amount Homogenized,EMBEDDED_UNIT_IN_VALUE,,960,0,0,960,8 mg
+OSD-691,a_OSD-691_protein-quantification_western-blot_biorad chemidoc-1.txt,Parameter Value,Voltage,NUMERIC_NO_UNIT,,30,30,30,0,240
+OSD-691,a_OSD-691_protein-quantification_western-blot_biorad chemidoc-2.txt,Parameter Value,Voltage,NUMERIC_NO_UNIT,,30,30,30,0,240
+OSD-691,a_OSD-691_protein-quantification_western-blot_biorad chemidoc-3.txt,Parameter Value,Voltage,NUMERIC_NO_UNIT,,30,30,30,0,240
+OSD-691,a_OSD-691_protein-quantification_western-blot_biorad chemidoc-4.txt,Parameter Value,Voltage,NUMERIC_NO_UNIT,,30,30,30,0,240
+OSD-691,a_OSD-691_protein-quantification_western-blot_biorad chemidoc-5.txt,Parameter Value,Voltage,NUMERIC_NO_UNIT,,30,30,30,0,240
+OSD-691,a_OSD-691_protein-quantification_western-blot_biorad chemidoc-6.txt,Parameter Value,Voltage,NUMERIC_NO_UNIT,,30,30,30,0,120
+OSD-691,a_OSD-691_protein-quantification_western-blot_biorad chemidoc-7.txt,Parameter Value,Voltage,NUMERIC_NO_UNIT,,30,30,30,0,120
+OSD-691,a_OSD-691_protein-quantification_western-blot_biorad chemidoc-8.txt,Parameter Value,Voltage,NUMERIC_NO_UNIT,,30,30,30,0,120
+OSD-691,a_OSD-691_protein-quantification_western-blot_biorad chemidoc.txt,Parameter Value,Voltage,NUMERIC_NO_UNIT,,30,30,30,0,240
+OSD-694,s_OSD-694.txt,Factor Value,Relative Humidity,MIXED_UNITS,percent:319 | No Relative Humidity Exposure:40,359,319,0,0, | 100 | 50 | 60 | 70 | 80 | 85 | 90
+OSD-694,s_OSD-694.txt,Parameter Value,time,MIXED_UNITS,Not Applicable:184 | day:175,359,175,0,0, | 10 | 14 | 21 | 5
+OSD-694,s_OSD-694.txt,Parameter Value,Time-of-wetness,MIXED_UNITS,Not Applicable:184 | Hour per Day:175,359,175,0,0, | 12 | 18 | 24 | 6
+OSD-7,s_OSD-7.txt,Characteristics,developmental stage,EMBEDDED_UNIT_IN_VALUE,,36,0,0,36,12 day old seedling hypocotyl | 12 day old seedling roots | 12 day old seedling shoots | 12 day old whole plants
+OSD-702,a_OSD-702_mechanical-tests_atomic-force-microscopy_JPK NanoWizard 4a NanoScience Atomic Force Microscope (Bruker).txt,Parameter Value,Amount Of Images Taken,NUMERIC_NO_UNIT,,38,38,38,0,38
+OSD-71,s_OSD-71.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,megaelectronvolt (MeV):12 | Not Applicable:4,16,12,0,0, | 0.662
+OSD-71,s_OSD-71.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per second:12 | Not Applicable:4,16,12,0,0, | ~0.1
+OSD-71,s_OSD-71.txt,Parameter Value,exposure duration,MIXED_UNITS,second:12 | Not Applicable:4,16,12,0,0, | 16 | 3 | 32
+OSD-714,s_OSD-714.txt,Parameter Value,Rotational Speed,MIXED_UNITS,Not Applicable:12 | Revolutions Per Minute (RPM):9,21,9,0,0, | 21 | 31 | 77
+OSD-714,s_OSD-714.txt,Parameter Value,Centrifuge Radius,MIXED_UNITS,Not Applicable:12 | centimeter:9,21,9,0,0, | 15 | 35
+OSD-714,s_OSD-714.txt,Parameter Value,Average Temperature (Launch),MIXED_UNITS,degree Celsius:15 | Not Available:6,21,15,0,0, | 24 | 25.1 | 25.8 | 27.2
+OSD-714,s_OSD-714.txt,Parameter Value,Average Temperature (On-Orbit),MIXED_UNITS,degree Celsius:15 | Not Available:6,21,15,0,0, | 22.6 | 22.7 | 23.1 | 23.5 | 24
+OSD-714,s_OSD-714.txt,Parameter Value,Average Temperature (Return),MIXED_UNITS,degree Celsius:15 | Not Available:6,21,15,0,0, | 24 | 24.0 | 26.1 | 28.4
+OSD-714,s_OSD-714.txt,Parameter Value,Average Humidity (Launch),MIXED_UNITS,percent:15 | Not Available:6,21,12,0,0, | 27.7 | 30.2 | 36.1 | 40-65
+OSD-714,s_OSD-714.txt,Parameter Value,Average Humidity (On-Orbit),MIXED_UNITS,percent:15 | Not Available:6,21,12,0,0, | 39.7 | 40-65 | 44.7 | 47.4 | 47.5
+OSD-714,s_OSD-714.txt,Parameter Value,Average Humidity (Return),MIXED_UNITS,percent:15 | Not Available:6,21,12,0,0, | 30.0 | 35.1 | 40-65 | 41.7
+OSD-714,s_OSD-714.txt,Parameter Value,Carbon dioxide concentration (On-Orbit),MIXED_UNITS,percent:12 | Not Available:9,21,12,0,0, | 0.19 | 0.31 | 0.32 | 0.36
+OSD-714,s_OSD-714.txt,Parameter Value,Ammonia concentration (On-Orbit),MIXED_UNITS,parts per million:12 | Not Available:9,21,12,0,0, | 0.14 | 0.18 | 0.25 | 0.36
+OSD-718,a_OSD-718_mechanical-tests_atomic-force-microscopy_JPK NanoWizard 4a NanoScience Atomic Force Microscope (Bruker).txt,Parameter Value,Amount Of Images Taken,NUMERIC_NO_UNIT,,17,17,17,0,17
+OSD-719,s_OSD-719.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:6 | Not Applicable:6,12,6,0,0, | 36.3 | 37.4 | 37.7 | 42.5
+OSD-72,s_OSD-72.txt,Factor Value,Age at Start of Experiment,MIXED_UNITS,week:36 | day:14,50,50,0,0,15 | 18 | 63
+OSD-72,s_OSD-72.txt,Parameter Value,duration,MIXED_UNITS,Not Applicable:36 | day:14,50,14,0,0, | 13
+OSD-72,s_OSD-72.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:25 | megaelectronvolt per nucleon:18 | Not Available:7,50,18,0,0, | 0.662 | 300
+OSD-72,s_OSD-72.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:43 | Not Available:7,50,43,0,0, | 0 | 0.05 | 3
+OSD-72,s_OSD-72.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:25 | gray per minute:18 | Not Available:7,50,18,0,0, | 0.04 | 0.25
+OSD-72,s_OSD-72.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:25 | day:23 | minute:2,50,25,0,0, | 0.2 | 13 | 16
+OSD-72,s_OSD-72.txt,Parameter Value,Minimum Total Absorbed Dose,MIXED_UNITS,Not Applicable:43 | milligray:7,50,7,0,0, | 3.26
+OSD-72,s_OSD-72.txt,Parameter Value,Maximum Total Absorbed Dose,MIXED_UNITS,Not Applicable:43 | milligray:7,50,7,0,0, | 5.46
+OSD-72,s_OSD-72.txt,Parameter Value,Absorbed Radiation Dose,MIXED_UNITS,Not Applicable:43 | milligray:7,50,7,0,0, | 4.66
+OSD-72,s_OSD-72.txt,Parameter Value,Exposure Duration,MIXED_UNITS,Not Applicable:36 | day:14,50,14,0,0, | 12.76
+OSD-720,s_OSD-720.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,see protocol:20 | Not Applicable:20 | Megaelectronvolt:20,60,20,0,0, | 0.662
+OSD-720,s_OSD-720.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,see protocol:20 | Not Applicable:20 | Not Available:20,60,0,0,0,
+OSD-720,s_OSD-720.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:40 | Not Applicable:20,60,40,0,0, | 1 | 50
+OSD-728,s_OSD-728.txt,Factor Value,Time,MIXED_UNITS,day:76 | hour:64,140,140,0,0,0 | 14 | 21 | 24 | 28 | 4.5 | 6.5 | 7
+OSD-729,s_OSD-729.txt,Parameter Value,Rotation Speed,MIXED_UNITS,revolution per minute (RPM):36 | Not Applicable:3,39,36,0,0, | 0 | 20
+OSD-74,s_OSD-74.txt,Factor Value,Absorbed Radiation Dose,MIXED_UNITS,centigray:27 | gray:18,45,45,0,0,0 | 10 | 30 | 80
+OSD-74,s_OSD-74.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,megaelectronvolt per nucleon:27 | Not Applicable:18,45,27,0,0, | 350
+OSD-74,s_OSD-74.txt,Parameter Value,linear energy transfer,MIXED_UNITS,kiloelectronvolt per micron:27 | Not Applicable:18,45,27,0,0, | 64
+OSD-750,a_OSD-750_germination-and-growth-assesment_plant-material-biomass_PlantEye600.txt,Parameter Value,Total Wet Biomass,MIXED_UNITS,Not Available:30 | gram:27,57,27,0,0, | 10.9 | 13.7 | 14.7 | 15.6 | 18.9 | 20.6 | 20.9
+OSD-750,a_OSD-750_germination-and-growth-assesment_plant-material-biomass_PlantEye600.txt,Parameter Value,Root Wet Biomass,MIXED_UNITS,Not Available:30 | gram:27,57,24,0,0, | 0.3 | 0.4 | 0.5 | 0.6 | 0.7 | 0.8 | 0.9
+OSD-750,a_OSD-750_germination-and-growth-assesment_plant-material-biomass_PlantEye600.txt,Parameter Value,Harvest Index,MIXED_UNITS,Not Available:30 | percent:27,57,27,0,0, | 14.2857 | 15.2778 | 21.4008 | 24.8062 | 25.2033 | 27.3585 | 28.2609
+OSD-750,a_OSD-750_germination-and-growth-assesment_plant-material-biomass_PlantEye600.txt,Parameter Value,Aboveground Wet Biomass,MIXED_UNITS,Not Available:30 | gram:27,57,27,0,0, | 1.8 | 10.8 | 11 | 11.1 | 11.7 | 12.2 | 12.7
+OSD-750,s_OSD-750.txt,Parameter Value,Pre-growth Soil pH,NUMERIC_NO_UNIT,,173,107,107,0,7.06 | 7.37 | 7.39 | 7.5 | 7.61 | 7.72 | 7.9 | Not Available
+OSD-750,s_OSD-750.txt,Parameter Value,Pre-growth Soil Electrical Conductivity,MIXED_UNITS,decisiemens per meter:107 | Not Available:66,173,107,0,0, | 0.4258 | 0.5381 | 0.6015 | 0.6121 | 0.73 | 1.24 | 2.03
+OSD-750,s_OSD-750.txt,Parameter Value,Pre-growth Soil CO2 Respiration 24hr,MIXED_UNITS,microgram CO2-C per gram dry soil per day:107 | Not Available:66,173,107,0,0, | 11.447361 | 16 | 2 | 25 | 4.438991 | 6.839732 | 9.818812
+OSD-750,s_OSD-750.txt,Parameter Value,Pre-growth Soil CO2 Respiration 96hr,MIXED_UNITS,microgram CO2-C per gram dry soil per day:107 | Not Available:66,173,107,0,0, | 1 | 14 | 2.355353 | 3.344998 | 4.708157 | 5.039239 | 8
+OSD-750,s_OSD-750.txt,Parameter Value,Post-growth Soil pH,NUMERIC_NO_UNIT,,173,111,111,0,5.18 | 5.22 | 6.11 | 6.16 | 6.2 | 6.27 | 6.39 | 6.41
+OSD-750,s_OSD-750.txt,Parameter Value,Post-growth Soil Electrical Conductivity,MIXED_UNITS,decisiemens per meter:111 | Not Available:62,173,111,0,0, | 0.3087 | 0.3719 | 0.4839 | 0.5076 | 0.5795 | 0.6198 | 0.6556
+OSD-750,s_OSD-750.txt,Parameter Value,Post-growth Soil CO2 Respiration 24hr,MIXED_UNITS,microgram CO2-C per gram dry soil per day:111 | Not Available:62,173,111,0,0, | 10 | 4 | 4.709107 | 4.793371 | 5.076212 | 5.216758 | 5.327969
+OSD-750,s_OSD-750.txt,Parameter Value,Post-growth Soil CO2 Respiration 96hr,MIXED_UNITS,microgram CO2-C per gram dry soil per day:111 | Not Available:62,173,111,0,0, | 1.667188 | 2 | 2.070233 | 2.142022 | 2.250332 | 2.253285 | 2.287811
+OSD-759,a_OSD-759_transcription-profiling_rna-sequencing-(rna-seq)_Illumina.txt,Parameter Value,QA Score,MIXED_UNITS,RINe:34 | Not Available (Out of Range):1,35,34,0,0, | 4.1 | 4.4 | 5.7 | 5.8 | 6.2 | 6.3 | 6.7
+OSD-767,s_OSD-767.txt,Parameter Value,Treatment CO2,MIXED_UNITS,parts per million:21 | Not Available:15,36,19,0,0, | 1946.7 | 2002.3
+OSD-771,s_OSD-771.txt,Parameter Value,Recovery Duration on Earth,MIXED_UNITS,Not Applicable:50 | day:30,80,30,0,0, | 24
+OSD-773,s_OSD-773.txt,Parameter Value,Age at sample harvest,MIXED_UNITS,day:108 | Not Applicable:48,156,108,0,0, | 40 | 84
+OSD-776,s_OSD-776.txt,Parameter Value,Number of Cagemates,NUMERIC_NO_UNIT,,154,154,154,0,0 | 1 | 2 | 3
+OSD-776,s_OSD-776.txt,Parameter Value,linear energy transfer,NUMERIC_NO_UNIT,,154,81,81,0,50 | Not Applicable
+OSD-777,s_OSD-777.txt,Parameter Value,Number of Cagemates,NUMERIC_NO_UNIT,,50,50,50,0,0 | 1 | 2 | 3 | 4
+OSD-777,s_OSD-777.txt,Parameter Value,Linear Energy Transfer,NUMERIC_NO_UNIT,,50,26,26,0,50 | Not Applicable
+OSD-778,s_OSD-778.txt,Parameter Value,Number of Cagemates,NUMERIC_NO_UNIT,,20,20,20,0,0 | 2 | 3 | 4
+OSD-778,s_OSD-778.txt,Parameter Value,linear energy transfer,NUMERIC_NO_UNIT,,20,12,12,0,50 | Not Applicable
+OSD-78,s_OSD-78.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,kilovolt:8 | Not Applicable:7,15,8,0,0, | 160
+OSD-78,s_OSD-78.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Available:8 | Not Applicable:7,15,0,0,0,
+OSD-78,s_OSD-78.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Available:8 | Not Applicable:7,15,0,0,0,
+OSD-782,s_OSD-782.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:24 | Not Applicable:12,36,24,0,0, | 0.662
+OSD-782,s_OSD-782.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,centigray per second:24 | Not Applicable:12,36,24,0,0, | 1.4
+OSD-782,s_OSD-782.txt,Parameter Value,exposure duration,MIXED_UNITS,second:24 | Not Applicable:12,36,24,0,0, | 7 | 71
+OSD-79,s_OSD-79.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,megaelectronvolt:41 | Not Applicable:15,56,0,0,0, | 1.173:1.332
+OSD-79,s_OSD-79.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,centigray:41 | Not Applicable:15,56,41,0,0, | 10
+OSD-79,s_OSD-79.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,centigray per minute:41 | Not Applicable:15,56,41,0,0, | 23
+OSD-79,s_OSD-79.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:41 | Not Applicable:15,56,41,0,0, | 0.43
+OSD-792,s_OSD-792.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:6 | Not Applicable:6,12,6,0,0, | 1
+OSD-792,s_OSD-792.txt,Parameter Value,linear energy transfer,MIXED_UNITS,kiloelectronvolt per micron:6 | Not Applicable:6,12,6,0,0, | 0.7
+OSD-792,s_OSD-792.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:6 | Not Applicable:6,12,6,0,0, | 100
+OSD-793,s_OSD-793.txt,Parameter Value,Time between landing to euthanasia,MIXED_UNITS,Not Applicable:8 | day:8,16,8,0,0, | 2
+OSD-8,s_OSD-8.txt,Factor Value,Magnetic Field,MIXED_UNITS,tesla:28 | Not Applicable:12,40,28,0,0, | 0 | 10.1 | 14.7 | 16.5
+OSD-80,s_OSD-80.txt,Parameter Value,linear energy transfer,MIXED_UNITS,megaelectronvolt per nucleon:18 | Not Applicable:10 | Not Available:9,37,18,0,0, | 350
+OSD-80,s_OSD-80.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Available:27 | Not Applicable:10,37,0,0,0,
+OSD-80,s_OSD-80.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Available:27 | Not Applicable:10,37,0,0,0,
+OSD-810,s_OSD-810.txt,Parameter Value,Rotation Rate,MIXED_UNITS,degree per second:3 | Not Applicable:3,6,3,0,0, | 60
+OSD-813,s_OSD-813.txt,Characteristics,time,EMBEDDED_UNIT_IN_VALUE,,30,0,0,30,embryonic day 18.5
+OSD-813,s_OSD-813.txt,Parameter Value,linear energy transfer,MIXED_UNITS,kiloelectronvolt per micron:15 | Not Applicable:15,30,15,0,0, | 68
+OSD-813,s_OSD-813.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,milligray:15 | Not Applicable:15,30,15,0,0, | 18
+OSD-813,s_OSD-813.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:15 | Not Applicable:15,30,15,0,0, | 1
+OSD-813,s_OSD-813.txt,Parameter Value,exposure duration,MIXED_UNITS,day:15 | Not Applicable:15,30,15,0,0, | 18
+OSD-815,s_OSD-815.txt,Factor Value,Treatment Pressure (ICP:IOP),EMBEDDED_UNIT_IN_VALUE,millimetres of mercury:42,44,0,0,4,"12:16 | 12:21 for 7 days, then 12:16 for 7 days | 15:16 | 21:16 | Not Available"
+OSD-816,s_OSD-816.txt,Factor Value,Treatment Pressure (ICP:IOP),MIXED_UNITS;EMBEDDED_UNIT_IN_VALUE,millimetres of mercury:24 | Not Applicable:1,25,0,0,4," | 12:16 | 12:21_for 7 days, then 12:16 for 7 days | 15:16 | 21:16"
+OSD-816,s_OSD-816.txt,Factor Value,Optic Nerve Tilt,MIXED_UNITS,degree:24 | Not Applicable:1,25,24,0,0, | 0 | 10 | 6
+OSD-816,s_OSD-816.txt,Parameter Value,Days on System,MIXED_UNITS,day:24 | Not Applicable:1,25,24,0,0, | 12 | 13 | 14
+OSD-817,s_OSD-817.txt,Factor Value,Treatment Pressure (ICP:IOP),EMBEDDED_UNIT_IN_VALUE,millimetres of mercury:36,36,0,0,6,"12:16 | 12:21_for 7 days, then 12:16 for 7 days | 15:16 | 21:16"
+OSD-818,a_OSD-818_protein-quantification_western-blot_ChemiDoc MP.txt,Parameter Value,Primary: Concentration,EMBEDDED_UNIT_IN_VALUE,,48,0,0,48,0.5–1 ug/ml
+OSD-818,s_OSD-818.txt,Factor Value,Treatment Pressure (ICP:IOP),EMBEDDED_UNIT_IN_VALUE,millimetres of mercury:48,48,0,0,8,"12:16 | 12:21_for 7 days, then 12:16 for 7 days | 15:16 | 21:16"
+OSD-832,a_OSD-832_metabolite-profiling_mass-spectrometry_TripleTOF 5600(AB Sciex).txt,Parameter Value,Processed Amount,MIXED_UNITS,microliter:46 | Not Available:21,67,46,0,0, | 100
+OSD-832,s_OSD-832.txt,Characteristics,Age at Irradiation,MIXED_UNITS,month:54 | Not Applicable:13,67,54,0,0, | 9
+OSD-832,s_OSD-832.txt,Parameter Value,Hindlimb Unloading Duration,MIXED_UNITS,Not Applicable:44 | day:23,67,23,0,0, | 30
+OSD-832,s_OSD-832.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:46 | Not Applicable:21,67,46,0,0, | 0 | 1.5
+OSD-832,s_OSD-832.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:54 | Not Applicable:13,67,54,0,0, | -80
+OSD-833,s_OSD-833.txt,Characteristics,Age at Irradiation,MIXED_UNITS,month:68 | Not Applicable:14,82,68,0,0, | 9
+OSD-833,s_OSD-833.txt,Parameter Value,Hindlimb Unloading Duration,MIXED_UNITS,Not Applicable:58 | day:24,82,24,0,0, | 30
+OSD-833,s_OSD-833.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:47 | Not Applicable:35,82,47,0,0, | 0 | 1.5
+OSD-833,s_OSD-833.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:68 | Not Applicable:14,82,68,0,0, | -80
+OSD-834,s_OSD-834.txt,Characteristics,Age at Irradiation,MIXED_UNITS,month:68 | Not Applicable:14,82,68,0,0, | 9
+OSD-834,s_OSD-834.txt,Parameter Value,Hindlimb Unloading Duration,MIXED_UNITS,Not Applicable:59 | day:23,82,23,0,0, | 30
+OSD-834,s_OSD-834.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:47 | Not Applicable:35,82,47,0,0, | 0 | 1.5
+OSD-834,s_OSD-834.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:68 | Not Applicable:14,82,68,0,0, | -80
+OSD-836,a_OSD-836_behavior_anhedonia_ Candy Test.txt,Parameter Value,Number Of Testing Days,NUMERIC_NO_UNIT,,97,97,97,0,3
+OSD-836,a_OSD-836_behavior_anhedonia_ Candy Test.txt,Parameter Value,Number Of Trials Per Testing Day,NUMERIC_NO_UNIT,,97,97,97,0,1
+OSD-836,a_OSD-836_behavior_elevated-plus-maze_AnyMaze.txt,Parameter Value,Number of times EPM Assay Run,NUMERIC_NO_UNIT,,97,97,97,0,1
+OSD-876,s_OSD-876.txt,Parameter Value,Hindlimb Unloading Duration,MIXED_UNITS,day:5 | Not Applicable:4,9,5,0,0, | 10
+OSD-876,s_OSD-876.txt,Parameter Value,Hindlimb Reloading Duration,MIXED_UNITS,Not Applicable:6 | day:3,9,3,0,0, | 1
+OSD-877,a_OSD-877_spectrochemical-analysis_atomic-absorption-spectroscopy_unknown.txt,Parameter Value,Barium,MIXED_UNITS,micrograms of element per gram dry weight:28 | Not Available:2,30,28,0,0, | 1.3 | 1.8 | 11 | 12 | 13 | 14 | 15
+OSD-877,a_OSD-877_spectrochemical-analysis_atomic-absorption-spectroscopy_unknown.txt,Parameter Value,Cobalt,MIXED_UNITS,micrograms of element per gram dry weight:13 | Not Detected:13 | Not Available:4,30,13,0,0, | 0.34 | 0.51 | 0.71 | 0.96 | 1.2 | 1.4 | 16
+OSD-877,a_OSD-877_spectrochemical-analysis_atomic-absorption-spectroscopy_unknown.txt,Parameter Value,Molybdenum,MIXED_UNITS,Not Detected:17 | micrograms of element per gram dry weight:13,30,13,0,0, | 0.18 | 0.38 | 0.39 | 0.41 | 0.42 | 0.46 | 0.47
+OSD-877,a_OSD-877_spectrochemical-analysis_atomic-absorption-spectroscopy_unknown.txt,Parameter Value,Nickel,MIXED_UNITS,micrograms of element per gram dry weight:16 | Not Available:14,30,16,0,0, | 0.083 | 0.13 | 0.14 | 0.63 | 11 | 12 | 13
+OSD-877,a_OSD-877_spectrochemical-analysis_atomic-absorption-spectroscopy_unknown.txt,Parameter Value,Silicon,MIXED_UNITS,micrograms of element per gram dry weight:27 | Not Detected:3,30,27,0,0, | 0.22 | 0.36 | 0.45 | 0.6 | 1.1 | 1000 | 1200
+OSD-877,a_OSD-877_spectrochemical-analysis_atomic-absorption-spectroscopy_unknown.txt,Parameter Value,Vanadium,MIXED_UNITS,micrograms of element per gram dry weight:12 | Not Detected:10 | Not Available:8,30,12,0,0, | 10 | 13 | 2.6 | 200 | 220 | 260 | 28
+OSD-877,a_OSD-877_spectrochemical-analysis_atomic-absorption-spectroscopy_unknown.txt,Parameter Value,Yttrium,MIXED_UNITS,Not Available:29 | micrograms of element per gram dry weight:1,30,8,0,0, | 0.54 | 0.9 | 1.4 | 1.9 | 2.4 | 2.8 | 3.4
+OSD-877,a_OSD-877_spectrochemical-analysis_atomic-absorption-spectroscopy_unknown.txt,Parameter Value,Zinc,MIXED_UNITS,micrograms of element per gram dry weight:23 | Not Available:4 | Not Detected:3,30,23,0,0, | 1.7 | 10 | 11 | 13 | 150 | 19 | 22
+OSD-877,a_OSD-877_spectrochemical-analysis_atomic-absorption-spectroscopy_unknown.txt,Parameter Value,Zirconium,MIXED_UNITS,Not Detected:12 | micrograms of element per gram dry weight:10 | Not Available:8,30,10,0,0, | 1.6 | 12 | 190 | 2 | 2.3 | 2.7 | 29
+OSD-877,a_OSD-877_spectrochemical-analysis_atomic-absorption-spectroscopy_unknown.txt,Parameter Value,Scandium,MIXED_UNITS,Not Available:16 | Not Detected:9 | micrograms of element per gram dry weight:5,30,5,0,0, | 0.21 | 16 | 4.3 | 5.4 | 9.2
+OSD-877,s_OSD-877.txt,Parameter Value,relative humidity,MIXED_UNITS,percent:22 | Not Available:8,30,0,0,0, | 50-90
+OSD-877,s_OSD-877.txt,Parameter Value,light cycle,MIXED_UNITS,hour:22 | Not Available:8,30,0,0,0, | 16:8 light:dark
+OSD-877,s_OSD-877.txt,Parameter Value,Mean Growth Temperature,MIXED_UNITS,degree Celsius:22 | Not Available:8,30,22,0,0, | 22.5
+OSD-877,s_OSD-877.txt,Parameter Value,Quantity of treatment substrate,MIXED_UNITS,grams per replicate:15 | Not Applicable:9 | Not Available:6,30,15,0,0, | 0.22
+OSD-88,s_OSD-88.txt,Factor Value,Age,MIXED_UNITS,day:30 | Not Applicable:6,36,30,0,0, | 143 | 551
+OSD-88,s_OSD-88.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,gigaelectronvolt per nucleon:30 | Not Applicable:6,36,22,0,0, | 0 | 1
+OSD-88,s_OSD-88.txt,Parameter Value,linear energy transfer,MIXED_UNITS,Not Applicable:23 | kiloelectronvolt per micron:13,36,13,0,0, | 151
+OSD-88,s_OSD-88.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:30 | Not Applicable:6,36,30,0,0, | 0 | 1
+OSD-88,s_OSD-88.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Gray in less than 1 min:30 | Not Applicable:6,36,30,0,0, | 0 | 0.2
+OSD-88,s_OSD-88.txt,Parameter Value,exposure duration,MIXED_UNITS,day:30 | Not Applicable:6,36,30,0,0, | 0 | 5
+OSD-880,s_OSD-880.txt,Parameter Value,Hindlimb Unloading Duration,MIXED_UNITS,day:12 | Not Applicable:6,18,12,0,0, | 10
+OSD-880,s_OSD-880.txt,Parameter Value,Hindlimb Reloading Duration,MIXED_UNITS,Not Applicable:12 | day:6,18,6,0,0, | 3
+OSD-881,s_OSD-881.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:39 | Megaelectronvolt:19 | see protocol:18,76,19,0,0, | 0.662
+OSD-881,s_OSD-881.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:39 | minute:37,76,37,0,0, | 1 | 50
+OSD-883,a_OSD-883_spectrochemical-analysis_atomic-absorption-spectroscopy_lunar receiving laboratory.txt,Parameter Value,Calcium,MIXED_UNITS,parts per million:20 | Not Available:4,24,20,0,0, | 1400 | 1600 | 2000 | 850 | 950
+OSD-883,a_OSD-883_spectrochemical-analysis_atomic-absorption-spectroscopy_lunar receiving laboratory.txt,Parameter Value,Iron,MIXED_UNITS,parts per million:23 | Not Available:1,24,23,0,0, | 100 | 20 | 200 | 30 | 300 | 40 | 400
+OSD-883,a_OSD-883_spectrochemical-analysis_atomic-absorption-spectroscopy_lunar receiving laboratory.txt,Parameter Value,Potassium,MIXED_UNITS,parts per million:20 | Not Available:4,24,20,0,0, | 1100 | 1400 | 1800 | 3200
+OSD-883,a_OSD-883_spectrochemical-analysis_atomic-absorption-spectroscopy_lunar receiving laboratory.txt,Parameter Value,Magnesium,MIXED_UNITS,parts per million:20 | Not Available:4,24,20,0,0, | 1700 | 500 | 700 | 800
+OSD-883,a_OSD-883_spectrochemical-analysis_atomic-absorption-spectroscopy_lunar receiving laboratory.txt,Parameter Value,Manganese,MIXED_UNITS,parts per million:20 | Not Available:4,24,20,0,0, | 15 | 70 | 8 | 90
+OSD-883,a_OSD-883_spectrochemical-analysis_atomic-absorption-spectroscopy_lunar receiving laboratory.txt,Parameter Value,Molybdenum,MIXED_UNITS,parts per million:16 | Not Detected:8,24,16,0,0, | 0.2 | 0.3 | 0.6 | 1
+OSD-883,a_OSD-883_spectrochemical-analysis_atomic-absorption-spectroscopy_lunar receiving laboratory.txt,Parameter Value,Sodium,MIXED_UNITS,parts per million:20 | Not Available:4,24,20,0,0, | 1100 | 400 | 780 | 900
+OSD-883,s_OSD-883.txt,Parameter Value,Quantity of treatment medium,MIXED_UNITS,gram:18 | Not Applicable:6,24,18,0,0, | 0.22
+OSD-883,s_OSD-883.txt,Parameter Value,Growth Medium Al,MIXED_UNITS,parts per million:18 | Not Applicable:6,24,18,0,0, | 61000 | 94900 | 95400
+OSD-883,s_OSD-883.txt,Parameter Value,Growth Medium Ca,MIXED_UNITS,parts per million:18 | Not Applicable:6,24,18,0,0, | 71400 | 78300 | 80000
+OSD-883,s_OSD-883.txt,Parameter Value,Growth Medium Co,MIXED_UNITS,parts per million:18 | Not Applicable:6,24,18,0,0, | 40 | 46
+OSD-883,s_OSD-883.txt,Parameter Value,Growth Medium Cu,MIXED_UNITS,parts per million:18 | Not Applicable:6,24,18,0,0, | 11 | 130 | 15
+OSD-883,s_OSD-883.txt,Parameter Value,Growth Medium Fe,MIXED_UNITS,parts per million:18 | Not Applicable:6,24,18,0,0, | 120000 | 85000 | 86200
+OSD-883,s_OSD-883.txt,Parameter Value,Growth Medium K,MIXED_UNITS,parts per million:18 | Not Applicable:6,24,18,0,0, | 3800 | 4500 | 4600
+OSD-883,s_OSD-883.txt,Parameter Value,Growth Medium Mn,MIXED_UNITS,parts per million:18 | Not Applicable:6,24,18,0,0, | 1300 | 4600
+OSD-883,s_OSD-883.txt,Parameter Value,Growth Medium Mg,MIXED_UNITS,parts per million:18 | Not Applicable:6,24,18,0,0, | 38000 | 53000 | 53400
+OSD-883,s_OSD-883.txt,Parameter Value,Growth Medium Na,MIXED_UNITS,parts per million:18 | Not Applicable:6,24,18,0,0, | 16000 | 4400 | 5200
+OSD-883,s_OSD-883.txt,Parameter Value,Growth Medium Ni,MIXED_UNITS,parts per million:18 | Not Applicable:6,24,18,0,0, | 100 | 310 | 360
+OSD-883,s_OSD-883.txt,Parameter Value,Growth Medium Ti,MIXED_UNITS,parts per million:18 | Not Applicable:6,24,18,0,0, | 10800 | 11300 | 55000
+OSD-89,s_OSD-89.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,gigaelectronvolt:20 | Not Applicable:18,38,20,0,0, | 1
+OSD-89,s_OSD-89.txt,Parameter Value,linear energy transfer,MIXED_UNITS,kiloelectronvolt per micron:20 | Not Applicable:18,38,20,0,0, | 0.24
+OSD-89,s_OSD-89.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray per minute:20 | Not Applicable:18,38,20,0,0, | 0.5
+OSD-89,s_OSD-89.txt,Parameter Value,exposure duration,MIXED_UNITS,day:20 | Not Applicable:18,38,20,0,0, | 3
+OSD-890,s_OSD-890.txt,Factor Value,Lambda Spike-In,MIXED_UNITS,Not Applicable:27 | nanogram:12,39,12,0,0, | 0 | 0.1
+OSD-895,a_OSD-895_germination-and-growth-assesment_plant-material-biomass_ECSO.txt,Parameter Value,Container Size,MIXED_UNITS,centimeter:15 | Not Available:4,19,0,0,0, | 2 x 2 x 4
+OSD-895,a_OSD-895_germination-and-growth-assesment_plant-material-biomass_ECSO.txt,Parameter Value,Aboveground Dry Biomass,MIXED_UNITS,Not Applicable:11 | gram per square meter:8,19,4,0,0, | 1033.5 | 113.4 | 179.3-252.1 | 198.4-253.3 | 20.8 | 75.6 | 81.4-94.4
+OSD-895,a_OSD-895_germination-and-growth-assesment_plant-material-biomass_ECSO.txt,Parameter Value,Belowground Dry Biomass,MIXED_UNITS,gram per square meter:16 | Not Applicable:3,19,4,0,0, | 11.3-22.9 | 1153-1567 | 1411-1713 | 146.3 | 20.5-37.9 | 21.1-38.5 | 21.3-58.8
+OSD-895,a_OSD-895_germination-and-growth-assesment_plant-material-biomass_ECSO.txt,Parameter Value,Edible Freshweight Range,MIXED_UNITS,kilogram per square meter:16 | Not Applicable:3,19,0,0,0, | 0.98-2.46 | 1.07-1.68 | 1.10-3.21 | 1.39-2.65 | 1.42-4.36 | 1.50-3.50 | 1.87-4.34
+OSD-895,a_OSD-895_germination-and-growth-assesment_plant-material-biomass_ECSO.txt,Parameter Value,Edible Biomass Dry Weight Ratio,MIXED_UNITS,percent:18 | Not Applicable:1,19,18,0,0, | 10.93 | 12.66 | 13.36 | 4.43 | 5.79 | 6.04 | 6.09
+OSD-895,a_OSD-895_germination-and-growth-assesment_plant-material-biomass_ECSO.txt,Parameter Value,Inedible Belowground Biomass Dry Weight Ratio,MIXED_UNITS,percent:17 | Not Applicable:2,19,17,0,0, | 0.59 | 10.08 | 10.21 | 2.69 | 3.18 | 3.2 | 3.78
+OSD-895,a_OSD-895_germination-and-growth-assesment_plant-material-biomass_ECSO.txt,Parameter Value,Inedible Aboveground Biomass Dry Weight Ratio,MIXED_UNITS,Not Applicable:10 | percent:9,19,8,0,0, | 16.51 | 25.43 | 28.35 | 5.53 | 6.02 | 6.26 | 6.43
+OSD-895,a_OSD-895_germination-and-growth-assesment_plant-material-biomass_ECSO.txt,Parameter Value,Average Number of Fruit per tray per cycle,NUMERIC_NO_UNIT,,19,3,3,0,1372 | 208 | 994 | Not Applicable
+OSD-895,s_OSD-895.txt,Parameter Value,Height of Light Source,MIXED_UNITS,centimeter:18 | top of canopy:1,19,18,0,0, | 16
+OSD-896,a_OSD-896_protein-quantification_western-blot_ChemiDoc_AKTpAKT.txt,Parameter Value,Primary: Wash Duration,EMBEDDED_UNIT_IN_VALUE,,37,0,0,37,3 x 10 minutes
+OSD-896,a_OSD-896_protein-quantification_western-blot_ChemiDoc_DAT.txt,Parameter Value,Primary: Wash Duration,EMBEDDED_UNIT_IN_VALUE,,37,0,0,37,3 x 10 minutes
+OSD-896,a_OSD-896_protein-quantification_western-blot_ChemiDoc_TH.txt,Parameter Value,Primary: Wash Duration,EMBEDDED_UNIT_IN_VALUE,,37,0,0,37,3 x 10 minutes
+OSD-896,a_OSD-896_protein-quantification_western-blot_ChemiDoc_pCREB.txt,Parameter Value,Primary: Wash Duration,EMBEDDED_UNIT_IN_VALUE,,37,0,0,37,3 x 10 minutes
+OSD-897,a_OSD-897_protein-quantification_western-blot_ChemiDoc_AKTpAKT.txt,Parameter Value,Primary: Wash Duration,EMBEDDED_UNIT_IN_VALUE,,37,0,0,37,3 x 10 minutes
+OSD-897,a_OSD-897_protein-quantification_western-blot_ChemiDoc_TH.txt,Parameter Value,Primary: Wash Duration,EMBEDDED_UNIT_IN_VALUE,,37,0,0,37,3 x 10 minutes
+OSD-9,s_OSD-9.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:3 | megaelectronvolt per nucleon:3,6,3,0,0, | 1000
+OSD-9,s_OSD-9.txt,Parameter Value,linear energy transfer,MIXED_UNITS,Not Applicable:3 | kiloelectronvolt per micron:3,6,3,0,0, | 148
+OSD-90,s_OSD-90.txt,Parameter Value,Growth Time,EMBEDDED_UNIT_IN_VALUE,,15,0,0,6,39.5 hrs | 4 days + 35 hrs | 4 days + 36 hrs | 4 days + 37.5 hrs | 40 hrs | 40.5 hrs
+OSD-904,s_OSD-904.txt,Parameter Value,Time between landing to euthanasia,MIXED_UNITS,day:37 | Not Applicable:29,66,0,0,0, | 2 - 4
+OSD-905,s_OSD-905.txt,Parameter Value,Time between landing to euthanasia,MIXED_UNITS,day:37 | Not Applicable:29,66,0,0,0, | 2 - 4
+OSD-906,s_OSD-906.txt,Parameter Value,Time between landing to euthanasia,MIXED_UNITS,day:38 | Not Applicable:30,68,0,0,0, | 2 - 4
+OSD-907,s_OSD-907.txt,Parameter Value,Time between landing to euthanasia,MIXED_UNITS,day:30 | Not Applicable:28,58,0,0,0, | 2 - 4
+OSD-908,s_OSD-908.txt,Parameter Value,Time between landing to euthanasia,MIXED_UNITS,Not Applicable:28 | day:22,50,0,0,0, | 2 - 4
+OSD-909,s_OSD-909.txt,Parameter Value,Time between landing to euthanasia,MIXED_UNITS,day:36 | Not Applicable:11,47,0,0,0, | 2 - 4
+OSD-910,s_OSD-910.txt,Parameter Value,Time between landing to euthanasia,MIXED_UNITS,Not Applicable:26 | day:21,47,0,0,0, | 2 - 4
+OSD-911,s_OSD-911.txt,Parameter Value,Time between landing to euthanasia,MIXED_UNITS,day:38 | Not Applicable:30,68,0,0,0, | 2 - 4
+OSD-912,s_OSD-912.txt,Parameter Value,Time between landing to euthanasia,MIXED_UNITS,day:36 | Not Applicable:29,65,0,0,0, | 2 to 4
+OSD-913,s_OSD-913.txt,Parameter Value,Time between landing to euthanasia,MIXED_UNITS,day:29 | Not Applicable:28,57,0,0,0, | 2 to 4
+OSD-914,s_OSD-914.txt,Parameter Value,Time between landing to euthanasia,MIXED_UNITS,day:38 | Not Applicable:29,67,0,0,0, | 2 to 4
+OSD-915,s_OSD-915.txt,Parameter Value,Time between landing to euthanasia,MIXED_UNITS,day:37 | Not Applicable:28,65,0,0,0, | 2 to 4
+OSD-916,s_OSD-916.txt,Parameter Value,Time between landing to euthanasia,MIXED_UNITS,Not Applicable:13 | day:12,25,0,0,0, | 2 to 4
+OSD-92,s_OSD-92.txt,Factor Value,absorbed radiation dose,MIXED_UNITS,gray:18 | centigray:9,27,27,0,0,0 | 10 | 2.5
+OSD-92,s_OSD-92.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,megaelectronvolt:18 | Not Applicable:9,27,18,0,0, | 4.5
+OSD-92,s_OSD-92.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Available:18 | Not Applicable:9,27,0,0,0,
+OSD-92,s_OSD-92.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Available:18 | Not Applicable:9,27,0,0,0,
+OSD-93,s_OSD-93.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:54 | megaelectronvolt:27 | megaelectronvolt per nucleon:27,108,54,0,0, | 0.662 | 290
+OSD-93,s_OSD-93.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:54 | Not Available:54,108,0,0,0,
+OSD-93,s_OSD-93.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:54 | Not Available:54,108,0,0,0,
+OSD-93,s_OSD-93.txt,Parameter Value,Time of Sample Collection After Treatment,MIXED_UNITS,Not Applicable:54 | hour:54,108,54,0,0, | 6
+OSD-935,s_OSD-935.txt,Parameter Value,treatment duration,MIXED_UNITS,Not Applicable:10 | day:10,20,10,0,0, | 14
+OSD-935,s_OSD-935.txt,Parameter Value,hindlimb unloading duration,MIXED_UNITS,Not Applicable:10 | day:10,20,10,0,0, | 14
+OSD-935,s_OSD-935.txt,Parameter Value,Corticosterone dose,MIXED_UNITS,Not Applicable:10 | milligram per kilogram per day:10,20,10,0,0, | 5
+OSD-935,s_OSD-935.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:10 | gray:10,20,0,0,0, | 1.000 plus or minus 0.033
+OSD-935,s_OSD-935.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:10 | minute:10,20,10,0,0, | 7.53
+OSD-935,s_OSD-935.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:10 | centigray per minute:10,20,10,0,0, | 13.275
+OSD-935,s_OSD-935.txt,Parameter Value,radiation distance,MIXED_UNITS,Not Applicable:10 | centimeter:10,20,10,0,0, | 94.5
+OSD-936,a_OSD-936_translation-profiling_ribo-seq-(ribosome-profiling)_Illumina HiSeq X.txt,Parameter Value,Adapter Ligation Strategy,EMBEDDED_UNIT_IN_VALUE,,8,0,0,8,Sequential linker ligation (T7 promoter-based IVT followed by second linker ligation)
+OSD-939,a_OSD-939_behavior_psychomotor-vigilance-test_medpc.txt,Parameter Value,Number Of Behavior Assay Sessions Per Day,NUMERIC_NO_UNIT,,899,899,899,0,1
+OSD-939,a_OSD-939_behavior_psychomotor-vigilance-test_medpc.txt,Parameter Value,Criteria For Training Completion,EMBEDDED_UNIT_IN_VALUE,,899,0,0,899,at least 75% response accuracy and less than a 25% false alarm rate for four out of the five daily test sessions for 2 weeks
+OSD-944,a_OSD-944_metagenomic-sequencing_short-read-low-biomass-dna-sequencing_Illumina.txt,Parameter Value,QA Score,MIXED_UNITS,nanogram per microliter:24 | Not Applicable:8,32,24,0,0, | 0.72 | 1.09 | 1.12 | 1.41 | 10.6 | 12.6 | 13.6
+OSD-949,s_OSD-949.txt,Parameter Value,Hindlimb Unloading Duration,MIXED_UNITS,Not Applicable:15 | day:15,30,15,0,0, | 14
+OSD-955,a_OSD-955_translation-profiling_ribo-seq-(ribosome-profiling)_Illumina.txt,Parameter Value,Adapter Ligation Strategy,EMBEDDED_UNIT_IN_VALUE,,13,0,0,13,Sequential linker ligation (T7 promoter–based IVT followed by second linker ligation)
+OSD-956,a_OSD-956_translation-profiling_ribo-seq-(ribosome-profiling)_Illumina.txt,Parameter Value,Adapter Ligation Strategy,EMBEDDED_UNIT_IN_VALUE,,4,0,0,4,Sequential linker ligation (T7 promoter–based IVT followed by second linker ligation)
+OSD-96,s_OSD-96.txt,Factor Value,Time of Sample Collection After Treatment,EMBEDDED_UNIT_IN_VALUE,,10,0,0,10,1.5 hours after end of the experiment | 1.5 hours after the satellite landed | 1.5 hours after the spacecraft landed | 12 hours after the end of the experiment | 12 hours after the satellite landed | 24 hours after the end of the experiment | 24 hours after the satellite landed
+OSD-964,a_OSD-964_cell-viability_alamarblue_GSE Reader.txt,Parameter Value,Number Of Cells Per Well Or Concentration,NUMERIC_NO_UNIT,,96,96,96,0,100000
+OSD-964,a_OSD-964_cell-viability_alamarblue_GSE Reader.txt,Parameter Value,Frequency Of Measurements,EMBEDDED_UNIT_IN_VALUE,,96,0,0,96,every 2 minutes
+OSD-964,a_OSD-964_cell-viability_alamarblue_GSE Reader.txt,Parameter Value,Total Timepoints Per Sample,NUMERIC_NO_UNIT,,96,96,96,0,1330
+OSD-964,a_OSD-964_cell-viability_alamarblue_SpectraMax.txt,Parameter Value,Number Of Cells Per Well Or Concentration,NUMERIC_NO_UNIT,,816,816,816,0,100000
+OSD-964,a_OSD-964_cell-viability_alamarblue_SpectraMax.txt,Parameter Value,Total Timepoints Per Sample,NUMERIC_NO_UNIT,,816,816,816,0,48
+OSD-964,s_OSD-964.txt,Factor Value,Absorbed Radiation Dose,MIXED_UNITS,gray:744 | Not Applicable:168,912,744,0,0, | 0.01 | 0.05 | 0.1 | 0.25 | 0.35 | 0.5 | 1
+OSD-964,s_OSD-964.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,megaelectronvolt per nucleon:596 | Not Applicable:172 | see protocol:144,912,596,0,0, | 0.662 | 1000 | 300
+OSD-964,s_OSD-964.txt,Parameter Value,linear energy transfer,MIXED_UNITS,kiloelectronvolt per micron:596 | Not Applicable:172 | see protocol:144,912,596,0,0, | 0.2 | 0.8 | 150
+OSD-972,s_OSD-972.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,gray perminute:36 | Not Applicable:12,48,36,0,0, | 1.05
+OSD-972,s_OSD-972.txt,Parameter Value,exposure duration,MIXED_UNITS,minute:36 | Not Applicable:12,48,36,0,0, | 0.952 | 1.905 | 11.429 | 3.810 | 7.619
+OSD-973,s_OSD-973.txt,Factor Value,Absorbed Radiation Dose,MIXED_UNITS,milligray:9 | Not Applicable:3,12,9,0,0, | 21 | 420 | 8000
+OSD-973,s_OSD-973.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:9 | Not Applicable:3,12,9,0,0, | 0.662
+OSD-973,s_OSD-973.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:9 | Not Applicable:3,12,9,0,0, | 0.046 | 0.936 | 18.72
+OSD-973,s_OSD-973.txt,Parameter Value,exposure duration,MIXED_UNITS,day:9 | Not Applicable:3,12,9,0,0, | 485
+OSD-974,s_OSD-974.txt,Factor Value,Absorbed Radiation Dose,MIXED_UNITS,milligray:9 | Not Applicable:3,12,9,0,0, | 21 | 420 | 8000
+OSD-974,s_OSD-974.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Megaelectronvolt:9 | Not Applicable:3,12,9,0,0, | 0.662
+OSD-974,s_OSD-974.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per day:9 | Not Applicable:3,12,9,0,0, | 0.046 | 0.936 | 18.72
+OSD-974,s_OSD-974.txt,Parameter Value,exposure duration,MIXED_UNITS,day:9 | Not Applicable:3,12,9,0,0, | 485
+OSD-977,s_OSD-977.txt,Parameter Value,Housing Temperature,MIXED_UNITS,degree Celsius:96 | Not Applicable:24,120,96,0,0, | 22
+OSD-977,s_OSD-977.txt,Parameter Value,duration,MIXED_UNITS,day:96 | Not Applicable:24,120,96,0,0, | 10 | 14
+OSD-979,s_OSD-979.txt,Parameter Value,Body Mass Week 0,MIXED_UNITS,gram:190 | Not Applicable:50,240,180,0,0, | 16.2 | 16.6 | 16.8 | 16.9 | 17.0 | 17.5 | 17.6
+OSD-979,s_OSD-979.txt,Parameter Value,Body Mass Week 1,MIXED_UNITS,gram:190 | Not Applicable:50,240,180,0,0, | 16.2 | 16.9 | 17.2 | 17.4 | 17.5 | 17.6 | 17.7
+OSD-979,s_OSD-979.txt,Parameter Value,Body Mass Week 2,MIXED_UNITS,gram:190 | Not Applicable:50,240,180,0,0, | 17.4 | 17.5 | 17.6 | 18.0 | 18.1 | 18.2 | 18.5
+OSD-979,s_OSD-979.txt,Parameter Value,Body Mass Week 3,MIXED_UNITS,gram:190 | Not Applicable:50,240,180,0,0, | 17.1 | 17.5 | 18.0 | 18.2 | 18.3 | 18.5 | 18.6
+OSD-979,s_OSD-979.txt,Parameter Value,Body Mass Week 4,MIXED_UNITS,gram:190 | Not Applicable:50,240,180,0,0, | 17.6 | 18.4 | 18.7 | 18.8 | 18.9 | 19.0 | 19.3
+OSD-979,s_OSD-979.txt,Parameter Value,Body Mass Week 5,MIXED_UNITS,gram:190 | Not Applicable:50,240,180,0,0, | 17.9 | 18.2 | 18.6 | 18.8 | 19.0 | 19.5 | 19.6
+OSD-979,s_OSD-979.txt,Parameter Value,Body Mass Week 6,MIXED_UNITS,gram:190 | Not Applicable:50,240,180,0,0, | 17.8 | 18.6 | 19.3 | 19.7 | 19.9 | 20.1 | 20.2
+OSD-979,s_OSD-979.txt,Parameter Value,Body Mass Week 7,MIXED_UNITS,gram:190 | Not Applicable:50,240,180,0,0, | 18.6 | 19.4 | 19.8 | 20.1 | 20.2 | 20.3 | 20.4
+OSD-979,s_OSD-979.txt,Parameter Value,Body Mass Week 8,MIXED_UNITS,gram:190 | Not Applicable:50,240,180,0,0, | 18.5 | 19.6 | 20.2 | 20.3 | 20.4 | 20.5 | 20.6
+OSD-979,s_OSD-979.txt,Parameter Value,Body Mass Week 9,MIXED_UNITS,gram:190 | Not Applicable:50,240,180,0,0, | 18.9 | 19.5 | 19.6 | 20.2 | 20.3 | 20.6 | 21.1
+OSD-979,s_OSD-979.txt,Parameter Value,Body Mass Week 10,MIXED_UNITS,gram:190 | Not Applicable:50,240,180,0,0, | 18.7 | 19.9 | 20.3 | 20.6 | 20.7 | 20.9 | 21.0
+OSD-979,s_OSD-979.txt,Parameter Value,Body Mass Week 11,MIXED_UNITS,gram:190 | Not Applicable:50,240,180,0,0, | 19.4 | 19.6 | 20.7 | 21.0 | 21.2 | 21.4 | 21.5
+OSD-979,s_OSD-979.txt,Parameter Value,Body Mass Week 12,MIXED_UNITS,gram:190 | Not Applicable:50,240,180,0,0, | 18.9 | 20.1 | 20.3 | 20.6 | 20.8 | 20.9 | 21.0
+OSD-979,s_OSD-979.txt,Parameter Value,Body Mass Week 13,MIXED_UNITS,gram:190 | Not Applicable:50,240,180,0,0, | 19.5 | 20.1 | 20.5 | 20.7 | 20.9 | 21.1 | 21.3
+OSD-98,s_OSD-98.txt,Characteristics,Age at Launch,MIXED_UNITS,week:19 | Not Applicable:2,21,19,0,0, | 16
+OSD-98,s_OSD-98.txt,Parameter Value,Duration,MIXED_UNITS,day:19 | Not Applicable:2,21,19,0,0, | 37
+OSD-98,s_OSD-98.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:19 | Not Applicable:2,21,19,0,0, | -80
+OSD-98,s_OSD-98.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:11 | milligray:10,21,10,0,0, | 7.752
+OSD-98,s_OSD-98.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:11 | milligray per day:10,21,10,0,0, | 0.204
+OSD-98,s_OSD-98.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:11 | day:10,21,10,0,0, | 38
+OSD-981,s_OSD-981.txt,Parameter Value,Total Number of Radiotherapy Dose Fractions Received,NUMERIC_NO_UNIT,,140,140,140,0,2
+OSD-981,s_OSD-981.txt,Parameter Value,Calcein Injection Mass,MIXED_UNITS,Not Applicable:70 | milligram per kilogram:70,140,70,0,0, | 15
+OSD-984,a_OSD-984_protein-expression-profiling_mass-spectrometry_Orbitrap Exploris 480 (Thermo Fisher).txt,Parameter Value,Sample Weight Sent for Analysis,MIXED_UNITS,milligram:25 | Not Applicable:3,28,25,0,0, | 20.15 | 20.3 | 20.7 | 21.06 | 21.51 | 21.6 | 21.68
+OSD-984,s_OSD-984.txt,Factor Value,Absorbed Radiation Dose,MIXED_UNITS,gray:25 | Not Applicable:3,28,25,0,0, | 0 | 0.5 | 1.5
+OSD-984,s_OSD-984.txt,Parameter Value,exposure duration,MIXED_UNITS,hour:25 | Not Applicable:3,28,25,0,0, | 0 | 23.85 | 7.95
+OSD-984,s_OSD-984.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,milligray per minute:25 | Not Applicable:3,28,25,0,0, | 0 | 1.048
+OSD-984,s_OSD-984.txt,Parameter Value,Animal Weight at Euthanasia,MIXED_UNITS,gram:25 | Not Applicable:3,28,25,0,0, | 24 | 26 | 29 | 31 | 32 | 34 | 36
+OSD-984,s_OSD-984.txt,Parameter Value,Sample Wet Weight at Collection,MIXED_UNITS,gram:25 | Not Applicable:3,28,25,0,0, | 0.1291 | 0.1342 | 0.1377 | 0.1387 | 0.1397 | 0.1399 | 0.1404
+OSD-989,s_OSD-989.txt,Parameter Value,Growth Temperature,MIXED_UNITS,degree Celsius:18 | Not Applicable:10,28,18,0,0, | 32
+OSD-989,s_OSD-989.txt,Parameter Value,Sample Storage Temperature,MIXED_UNITS,degree Celsius:18 | Not Applicable:10,28,18,0,0, | -80
+OSD-99,s_OSD-99.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:9 | milligray:9,18,9,0,0, | 7.752
+OSD-99,s_OSD-99.txt,Parameter Value,absorbed radiation dose rate,MIXED_UNITS,Not Applicable:9 | milligray per day:9,18,9,0,0, | 0.204
+OSD-99,s_OSD-99.txt,Parameter Value,exposure duration,MIXED_UNITS,Not Applicable:9 | day:9,18,9,0,0, | 38
+OSD-990,s_OSD-990.txt,Factor Value,Hypergravity Duration,MIXED_UNITS,minute:36 | Not Applicable:12 | second:12,60,48,0,0, | 15 | 20 | 3 | 5 | 60 | 7 | 75
+OSD-992,s_OSD-992.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:4 | Not Applicable:2,6,4,0,0, | 4
+OSD-992,s_OSD-992.txt,Parameter Value,linear energy transfer,MIXED_UNITS,Not Applicable:3 | kiloelectronvolt per micron:3,6,3,0,0, | 0.5 | 174 | 79
+OSD-992,s_OSD-992.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,megaelectronvolt per nucleon:3 | Not Applicable:2 | Megaelectronvolt:1,6,4,0,0, | 0.662 | 150 | 238 | 600
+OSD-993,s_OSD-993.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,gray:12 | Not Applicable:9,21,12,0,0, | 4
+OSD-993,s_OSD-993.txt,Parameter Value,ionizing radiation energy,MIXED_UNITS,Not Applicable:9 | megaelectronvolt per nucleon:9 | Megaelectronvolt:3,21,12,0,0, | 0.662 | 150 | 238 | 600
+OSD-993,s_OSD-993.txt,Parameter Value,linear energy transfer,MIXED_UNITS,Not Applicable:12 | kiloelectronvolt per micron:9,21,9,0,0, | 0.5 | 174 | 79
+OSD-998,s_OSD-998.txt,Factor Value,Time of Sample Collection After Treatment,MIXED_UNITS,minute:12 | Not Applicable:8,20,12,0,0, | 1 | 15 | 4
+OSD-998,s_OSD-998.txt,Parameter Value,Treatment Duration,MIXED_UNITS,minute:16 | Not Applicable:4,20,16,0,0, | 5
+OSD-999,s_OSD-999.txt,Parameter Value,absorbed radiation dose,MIXED_UNITS,Not Applicable:24 | centigray:24,48,24,0,0, | 50

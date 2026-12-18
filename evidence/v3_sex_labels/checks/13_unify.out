@@ -1,0 +1,5 @@
+unmatched after mapping: {}
+datatype
+RNA-seq       4085
+microarray    1489
+Name: count, dtype: int64 187

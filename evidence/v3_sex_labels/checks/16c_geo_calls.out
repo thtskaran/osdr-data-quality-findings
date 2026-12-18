@@ -1,0 +1,29 @@
+platform flags {'GPL10333': 'Y_unvalidated', 'GPL10558': 'Y_unvalidated', 'GPL10787': 'validated', 'GPL1211': 'Y_unvalidated', 'GPL13376': 'Y_unvalidated', 'GPL13497': 'Y_unvalidated', 'GPL13912': 'Y_unvalidated', 'GPL16570': 'Y_unvalidated', 'GPL16699': 'Y_unvalidated', 'GPL1698': 'Y_unvalidated', 'GPL17692': 'Y_unvalidated', 'GPL21163': 'Y_unvalidated', 'GPL21185': 'Y_unvalidated', 'GPL4234': 'Y_unvalidated', 'GPL6398': 'Y_unvalidated', 'GPL6480': 'validated', 'GPL6884': 'Y_unvalidated', 'GPL6885': 'Y_unvalidated', 'GPL6887': 'validated', 'GPL7202': 'Y_unvalidated', 'GPL96': 'Y_unvalidated'}
+unmapped GSM: 32 of 1057
+OSD-972 nan nan female>ambiguous:28 female>male:6 female>male?:14
+OSD-195 GPL17692 Y_unvalidated male>male:24
+OSD-32 GPL1698 Y_unvalidated male>ambiguous:8
+OSD-175 nan nan none>female:12
+OSD-115 GPL1211 Y_unvalidated none>ambiguous:9
+OSD-266 GPL16570 Y_unvalidated none>female:43
+OSD-973 GPL4234 Y_unvalidated male>ambiguous:11 male>male:1
+OSD-974 GPL4234 Y_unvalidated male>ambiguous:5 male>male:7
+OSD-51 GPL6398 Y_unvalidated female>ambiguous:274
+OSD-396 GPL13912 Y_unvalidated male>ambiguous:1 male>male:14 none>ambiguous:1 none>male:14
+OSD-18 GPL7202 Y_unvalidated none>male:2
+OSD-942 GPL21185 Y_unvalidated male>ambiguous:37 male>male:7
+OSD-149 GPL6884 Y_unvalidated none>ambiguous:3 none>mixed:3
+OSD-156 GPL7202 Y_unvalidated male>ambiguous:1 male>male:17
+OSD-5 GPL96 Y_unvalidated none>ambiguous:1 none>female:5
+OSD-148 GPL6887 validated female>ambiguous:1 female>female:17 female>male:1 male>ambiguous:1 male>male:21
+OSD-73 GPL13376 Y_unvalidated none>ambiguous:89 none>mixed:45
+OSD-159 GPL10333 Y_unvalidated none>ambiguous:41 none>male:2
+OSD-54 GPL6480 validated none>ambiguous:16 none>female:2 none>no_signal:6
+OSD-56 GPL6480 validated none>ambiguous:10
+OSD-89 GPL6887 validated male>ambiguous:4 male>male:34
+OSD-432 GPL10787 validated none>female:20 none>male:20
+OSD-1015 GPL16699 Y_unvalidated female>ambiguous:12
+OSD-107 GPL6885 Y_unvalidated none>ambiguous:7 none>male:9
+OSD-1012 GPL13497 Y_unvalidated none>ambiguous:92
+OSD-114 GPL21185 Y_unvalidated male>ambiguous:3 male>male:12
+OSD-130 GPL10558 Y_unvalidated none>ambiguous:12

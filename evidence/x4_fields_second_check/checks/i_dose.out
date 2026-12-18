@@ -1,0 +1,35 @@
+===== 92 s_OSD-92.txt 27
+19 Factor Value[absorbed radiation dose] | next: Unit.1
+Factor Value[absorbed radiation dose]  Unit.1   
+2.5                                    gray         9
+10                                     centigray    9
+0                                      gray         9
+28 Parameter Value[absorbed radiation dose rate] | next: Unit.3
+Parameter Value[absorbed radiation dose rate]  Unit.3        
+                                               Not Available     18
+                                               Not Applicable     9
+===== 74 s_OSD-74.txt 45
+16 Factor Value[Absorbed Radiation Dose] | next: Unit.1
+Factor Value[Absorbed Radiation Dose]  Unit.1   
+0                                      gray         18
+30                                     centigray    10
+10                                     centigray     9
+80                                     centigray     8
+===== 117 s_OSD-117.txt 15
+38 Parameter Value[absorbed radiation dose] | next: Unit.4
+Parameter Value[absorbed radiation dose]  Unit.4   
+90                                        centigray    12
+0                                         gray          3
+42 Parameter Value[absorbed radiation dose rate] | next: Unit.5
+Parameter Value[absorbed radiation dose rate]  Unit.5         
+0.17                                           gray per minute    12
+                                               Not Applicable      3
+===== 153 s_OSD-153.txt 17
+37 Parameter Value[absorbed radiation dose] | next: Unit.2
+Parameter Value[absorbed radiation dose]  Unit.2   
+10                                        centigray    11
+0                                         gray          6
+41 Parameter Value[absorbed radiation dose rate] | next: Unit.3
+Parameter Value[absorbed radiation dose rate]  Unit.3              
+23                                             centigray per minute    11
+                                               Not Applicable           6

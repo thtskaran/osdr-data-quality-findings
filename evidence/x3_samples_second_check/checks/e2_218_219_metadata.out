@@ -1,0 +1,39 @@
+Study Title | SAME 
+   218: ['Plant development on ISS differs from the development on the ground and is influenced by the genetic background'] 
+   219: ['Plant development on ISS differs from the development on the ground and is influenced by the genetic background']
+Study Description | SAME 
+   218: ['The development of Col-0 and WS plants on orbit differs from that on the ground as demonstrated by the comparison of the gene expression profiles between 4 da 
+   219: ['The development of Col-0 and WS plants on orbit differs from that on the ground as demonstrated by the comparison of the gene expression profiles between 4 da
+Study Public Release Date | SAME 
+   218: ['24-Feb-2018'] 
+   219: ['24-Feb-2018']
+Study Submission Date | DIFFERENT 
+   218: ['24-Feb-2017'] 
+   219: ['']
+Comment[Data Source Accession] | SAME 
+   218: ['GSE95373'] 
+   219: ['GSE95373']
+Study Factor Name | DIFFERENT 
+   218: ['Age', 'Spaceflight', 'Cultivar'] 
+   219: ['Cultivar', 'Age', 'Spaceflight']
+Study Publication Title | DIFFERENT 
+   218: [] 
+   219: ['']
+Comment[Study Grant Number] | SAME 
+   218: [''] 
+   219: ['']
+Study Person Last Name | DIFFERENT 
+   218: ['Ferl', 'Zupanska', 'Paul'] 
+   219: ['Ferl']
+Study Assay Technology Platform | SAME 
+   218: ['Illumina'] 
+   219: ['Illumina']
+Study Identifier | DIFFERENT 
+   218: ['OSD-218'] 
+   219: ['GSE95373']
+
+sample tables: 218 32 rows, cols 55 ; 219 32 rows, cols 37
+218 header: ['Source Name', 'Sample Name', 'Characteristics[Organism]', 'Characteristics[Genotype]', 'Factor Value[Age]', 'Unit', 'Factor Value[Spaceflight]', 'Factor Value[Cultivar]', 'Characteristics[organism part]', 'Characteristics[Seed Source]', 'Characteristics[developmental stage]', 'Protocol REF', 'Parameter Value[light source]', 'Parameter Value[Hardware]']
+219 header: ['Source Name', 'Sample Name', 'Protocol REF', 'Protocol REF', 'Characteristics[Organism]', 'Factor Value[Cultivar]', 'Characteristics[Genotype]', 'Factor Value[Spaceflight]', 'Parameter Value[Environment,http://purl.bioontology.org/ontology/MESH/D004777,MESH]', 'Parameter Value[Hardware]', 'Parameter Value[Light Amount]', 'Factor Value[Age]', 'Unit', 'Material Type']
+Sample Name sets equal: True 32
+218 Source names sample: ['GSM2509415', 'GSM2509416', 'GSM2509417']  219: ['GSM2509415', 'GSM2509416', 'GSM2509417']

@@ -1,0 +1,82 @@
+== OSD-20: live samples=16 sources=16 local rows=16
+   live characteristic categories: ['Material Type', 'organism']
+   live sample-level counts: {'organism': 16, 'Material Type': 16} | source-level counts: {}
+   local column 'Characteristics[organism]'                   spaced=False nonblank_local= 16 in_live_categories=True  live_values=16
+   local column 'Characteristics [strain]'                    spaced=True  nonblank_local= 16 in_live_categories=False live_values=0
+   local column 'Characteristics[Material Type]'              spaced=False nonblank_local= 16 in_live_categories=True  live_values=16
+== OSD-36: live samples=21 sources=21 local rows=21
+   live characteristic categories: ['developmental stage', 'genotype', 'organism', 'strain']
+   live sample-level counts: {'organism': 21, 'strain': 21, 'developmental stage': 21, 'genotype': 21} | source-level counts: {}
+   local column 'Characteristics[organism]'                   spaced=False nonblank_local= 21 in_live_categories=True  live_values=21
+   local column 'Characteristics[strain]'                     spaced=False nonblank_local= 21 in_live_categories=True  live_values=21
+   local column 'Characteristics[developmental stage]'        spaced=False nonblank_local= 21 in_live_categories=True  live_values=21
+   local column 'Characteristics[genotype]'                   spaced=False nonblank_local= 21 in_live_categories=True  live_values=21
+   local column 'Characteristics [BioSourceType]'             spaced=True  nonblank_local= 21 in_live_categories=False live_values=0
+== OSD-46: live samples=44 sources=44 local rows=44
+   live characteristic categories: ['organism', 'organism part', 'sampling time']
+   live sample-level counts: {'organism': 44, 'sampling time': 44, 'organism part': 44} | source-level counts: {}
+   local column 'Characteristics[organism]'                   spaced=False nonblank_local= 44 in_live_categories=True  live_values=44
+   local column 'Characteristics[sampling time]'              spaced=False nonblank_local= 44 in_live_categories=True  live_values=44
+   local column 'Characteristics [age]'                       spaced=True  nonblank_local= 44 in_live_categories=False live_values=0
+   local column 'Characteristics[organism part]'              spaced=False nonblank_local= 44 in_live_categories=True  live_values=44
+== OSD-55: live samples=24 sources=24 local rows=24
+   live characteristic categories: ['Material Type', 'Study Subject', 'organism']
+   live sample-level counts: {'organism': 24, 'Material Type': 24, 'Study Subject': 24} | source-level counts: {}
+   local column 'Characteristics[organism]'                   spaced=False nonblank_local= 24 in_live_categories=True  live_values=24
+   local column 'Characteristics[Material Type]'              spaced=False nonblank_local= 24 in_live_categories=True  live_values=24
+   local column 'Characteristics [cell type]'                 spaced=True  nonblank_local= 24 in_live_categories=False live_values=0
+   local column 'Characteristics[Study Subject]'              spaced=False nonblank_local= 24 in_live_categories=True  live_values=24
+== OSD-56: live samples=10 sources=10 local rows=10
+   live characteristic categories: ['Study Subject', 'organism']
+   live sample-level counts: {'organism': 10, 'Study Subject': 10} | source-level counts: {}
+   local column 'Characteristics[organism]'                   spaced=False nonblank_local= 10 in_live_categories=True  live_values=10
+   local column 'Characteristics[Study Subject]'              spaced=False nonblank_local= 10 in_live_categories=True  live_values=10
+   local column 'Characteristics [cell type]'                 spaced=True  nonblank_local= 10 in_live_categories=False live_values=0
+== OSD-107: live samples=16 sources=16 local rows=16
+   live characteristic categories: ['Material Type', 'cell type', 'organism']
+   live sample-level counts: {'organism': 16, 'Material Type': 16, 'cell type': 16} | source-level counts: {}
+   local column 'Characteristics[organism]'                   spaced=False nonblank_local= 16 in_live_categories=True  live_values=16
+   local column 'Characteristics [age]'                       spaced=True  nonblank_local= 16 in_live_categories=False live_values=0
+   local column 'Characteristics [organism part]'             spaced=True  nonblank_local= 16 in_live_categories=False live_values=0
+   local column 'Characteristics [strain]'                    spaced=True  nonblank_local= 16 in_live_categories=False live_values=0
+   local column 'Characteristics[Material Type]'              spaced=False nonblank_local= 16 in_live_categories=True  live_values=16
+   local column 'Characteristics[cell type]'                  spaced=False nonblank_local= 16 in_live_categories=True  live_values=16
+== OSD-124: live samples=6 sources=6 local rows=6
+   live characteristic categories: ['organism']
+   live sample-level counts: {'organism': 6} | source-level counts: {}
+   local column 'Characteristics[organism]'                   spaced=False nonblank_local=  6 in_live_categories=True  live_values=6
+   local column 'Characteristics [cell type]'                 spaced=True  nonblank_local=  6 in_live_categories=False live_values=0
+   local column 'Characteristics [passage]'                   spaced=True  nonblank_local=  6 in_live_categories=False live_values=0
+== OSD-127: live samples=6 sources=6 local rows=6
+   live characteristic categories: ['organism']
+   live sample-level counts: {'organism': 6} | source-level counts: {}
+   local column 'Characteristics[organism]'                   spaced=False nonblank_local=  6 in_live_categories=True  live_values=6
+   local column 'Characteristics [cell type]'                 spaced=True  nonblank_local=  6 in_live_categories=False live_values=0
+   local column 'Characteristics [developmental stage]'       spaced=True  nonblank_local=  6 in_live_categories=False live_values=0
+== OSD-140: live samples=36 sources=36 local rows=36
+   live characteristic categories: ['Material Type', 'Sex', 'organism']
+   live sample-level counts: {'organism': 36, 'Sex': 36, 'Material Type': 36} | source-level counts: {}
+   local column 'Characteristics[organism]'                   spaced=False nonblank_local= 36 in_live_categories=True  live_values=36
+   local column 'Characteristics [individual identifier]'     spaced=True  nonblank_local= 36 in_live_categories=False live_values=0
+   local column 'Characteristics[Sex]'                        spaced=False nonblank_local= 36 in_live_categories=True  live_values=36
+   local column 'Characteristics[Material Type]'              spaced=False nonblank_local= 36 in_live_categories=True  live_values=36
+== OSD-157: live samples=75 sources=75 local rows=75
+   live characteristic categories: ['Age', 'Organism']
+   live sample-level counts: {'Organism': 75, 'Age': 75} | source-level counts: {}
+   local column 'Characteristics[Organism]'                   spaced=False nonblank_local= 75 in_live_categories=True  live_values=75
+   local column 'Characteristics[Age]'                        spaced=False nonblank_local= 75 in_live_categories=True  live_values=75
+   local column 'Characteristics [Material Type]'             spaced=True  nonblank_local= 75 in_live_categories=False live_values=0
+== OSD-159: live samples=48 sources=48 local rows=48
+   live characteristic categories: ['organism']
+   live sample-level counts: {'organism': 48} | source-level counts: {}
+   local column 'Characteristics[organism]'                   spaced=False nonblank_local= 48 in_live_categories=True  live_values=48
+   local column 'Characteristics [organism part]'             spaced=True  nonblank_local= 48 in_live_categories=False live_values=0
+   local column 'Characteristics [sex]'                       spaced=True  nonblank_local= 48 in_live_categories=False live_values=0
+   local column 'Characteristics [strain]'                    spaced=True  nonblank_local= 48 in_live_categories=False live_values=0
+== OSD-190: live samples=18 sources=18 local rows=18
+   live characteristic categories: []
+   live sample-level counts: {} | source-level counts: {}
+   local column 'Characteristics [culture]'                   spaced=True  nonblank_local= 18 in_live_categories=False live_values=0
+   local column 'Characteristics [organism]'                  spaced=True  nonblank_local= 18 in_live_categories=False live_values=0
+39 no live meta [Errno 2] No such file or directory: '<project>/external/verification/x4_fields_second_check/meta/39.json'
+94 no live meta [Errno 2] No such file or directory: '<project>/external/verification/x4_fields_second_check/meta/94.json'

@@ -1,0 +1,158 @@
+frames (198,) [('frame_id', '<u8'), ('video', '<u4'), ('frame_idx', '<u8'), ('instance_id_start', '<u8'), ('instance_id_end', '<u8')] {} None
+instances (333,) [('instance_id', '<i8'), ('instance_type', 'u1'), ('frame_id', '<u8'), ('skeleton', '<u4'), ('track', '<i4'), ('from_predicted', '<i8'), ('score', '<f4'), ('point_id_start', '<u8'), ('point_id_end', '<u8'), ('tracking_score', '<f4')] {} None
+points (999,) [('x', '<f8'), ('y', '<f8'), ('visible', '?'), ('complete', '?')] {} None
+pred_points (0,) [('x', '<f8'), ('y', '<f8'), ('visible', '?'), ('complete', '?'), ('score', '<f8')] {} None
+sessions_json (0,) float64 {} None
+suggestions_json (2452,) |S42 {} None
+tracks_json (0,) float64 {} None
+video0/frame_numbers (14,) int64 {} None
+video0/video (14, 356661) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(103), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video1/frame_numbers (10,) int64 {} None
+video1/video (10, 346752) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(96), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video10/frame_numbers (7,) int64 {} None
+video10/video (7, 311388) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(70), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video11/frame_numbers (8,) int64 {} None
+video11/video (8, 350291) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(89), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video12/frame_numbers (1,) int64 {} None
+video12/video (1, 316847) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(24), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video13/frame_numbers (21,) int64 {} None
+video13/video (21, 348150) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(222), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video14/frame_numbers (2,) int64 {} None
+video14/video (2, 360895) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(8), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video15/frame_numbers (13,) int64 {} None
+video15/video (13, 349737) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(111), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video16/frame_numbers (5,) int64 {} None
+video16/video (5, 319618) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(47), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video17/frame_numbers (8,) int64 {} None
+video17/video (8, 371388) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(100), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video18/frame_numbers (1,) int64 {} None
+video18/video (1, 345260) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(16), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video19/frame_numbers (1,) int64 {} None
+video19/video (1, 313126) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(29), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video2/frame_numbers (12,) int64 {} None
+video2/video (12, 340769) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(91), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video20/frame_numbers (3,) int64 {} None
+video20/video (3, 373796) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(42), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video21/frame_numbers (1,) int64 {} None
+video21/video (1, 371774) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(27), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video22/frame_numbers (1,) int64 {} None
+video22/video (1, 338853) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(7), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video23/frame_numbers (1,) int64 {} None
+video23/video (1, 303907) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(14), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video3/frame_numbers (10,) int64 {} None
+video3/video (10, 125061) int8 {'channel_order': 'BGR', 'channels': np.int64(1), 'format': 'png', 'frames': np.int64(76), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video4/frame_numbers (26,) int64 {} None
+video4/video (26, 349052) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(210), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video5/frame_numbers (11,) int64 {} None
+video5/video (11, 357623) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(104), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video6/frame_numbers (12,) int64 {} None
+video6/video (12, 388522) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(99), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video7/frame_numbers (13,) int64 {} None
+video7/video (13, 347574) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(131), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video8/frame_numbers (7,) int64 {} None
+video8/video (7, 350471) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(75), 'height': np.int64(480), 'width': np.int64(640)} gzip
+video9/frame_numbers (10,) int64 {} None
+video9/video (10, 332172) int8 {'channel_order': 'BGR', 'channels': np.int64(3), 'format': 'png', 'frames': np.int64(98), 'height': np.int64(480), 'width': np.int64(640)} gzip
+videos_json (24,) |S1005 {} None
+['frames', 'instances', 'metadata', 'points', 'pred_points', 'sessions_json', 'suggestions_json', 'tracks_json', 'video0', 'video1', 'video10', 'video11', 'video12', 'video13', 'video14', 'video15', 'video16', 'video17', 'video18', 'video19', 'video2', 'video20', 'video21', 'video22', 'video23', 'video3', 'video4', 'video5', 'video6', 'video7', 'video8', 'video9', 'videos_json']
+video0 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (14, 356661) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '103', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[103,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vi'} []
+video1 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (10, 346752) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '96', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[96,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vid'} []
+video10 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (7, 311388) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '70', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[70,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vid'} []
+video11 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (8, 350291) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '89', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[89,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vid'} []
+video12 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (1, 316847) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '24', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[24,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vid'} []
+video13 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (21, 348150) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '222', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[222,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vi'} []
+video14 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (2, 360895) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '8', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[8,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vide'} []
+video15 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (13, 349737) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '111', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[111,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vi'} []
+video16 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (5, 319618) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '47', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[47,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vid'} []
+video17 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (8, 371388) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '100', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[100,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vi'} []
+video18 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (1, 345260) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '16', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[16,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vid'} []
+video19 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (1, 313126) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '29', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[29,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vid'} []
+video2 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (12, 340769) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '91', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[91,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vid'} []
+video20 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (3, 373796) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '42', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[42,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vid'} []
+video21 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (1, 371774) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '27', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[27,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vid'} []
+video22 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (1, 338853) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '7', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[7,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vide'} []
+video23 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (1, 303907) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '14', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[14,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vid'} []
+video3 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (10, 125061) int8 {'channel_order': 'BGR', 'channels': '1', 'format': 'png', 'frames': '76', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[76,480,640,1],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vid'} []
+video4 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (26, 349052) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '210', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[210,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vi'} []
+video5 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (11, 357623) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '104', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[104,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vi'} []
+video6 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (12, 388522) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '99', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[99,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vid'} []
+video7 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (13, 347574) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '131', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[131,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vi'} []
+video8 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (7, 350471) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '75', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[75,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vid'} []
+video9 ['frame_numbers', 'original_video', 'source_video', 'video'] {}
+ dataset (10, 332172) int8 {'channel_order': 'BGR', 'channels': '3', 'format': 'png', 'frames': '98', 'height': '480', 'width': '640'}
+ first bytes b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR'
+ source_video {'json': '{"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","backend":{"type":"HDF5Video","shape":[98,480,640,3],"filename":"/content/drive/MyDrive/nasa/NASA Project/3-Body Point/2025-12-18.clean-labels/undistorted.v002.pkg.slp","dataset":"vid'} []
+Traceback (most recent call last):
+  File "<project>/research_notes/NASA record verification/v8_crew_file_video_qpcr/checks/c6_explore_slp.py", line 12, in <module>
+    print(k,list(g.keys()),{a:str(g.attrs[a])[:200] for a in g.attrs})
+                 ^^^^^^
+AttributeError: 'Dataset' object has no attribute 'keys'

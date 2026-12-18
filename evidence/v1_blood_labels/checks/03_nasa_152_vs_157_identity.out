@@ -1,0 +1,55 @@
+probe order identical? False same set True
+unique common probes 40925
+       gsm152                                           label152      gsm157                                                    label157      1-r_best  1-r_second
+0   GSM225984                (sham-irradiated & 0 gray & 6 hour)  GSM1080590                   (Male & non-irradiated & 0 gray & 6 hour)  0.000000e+00    0.070701
+1   GSM225985   (Cesium-137 gamma radiation & 0.5 gray & 6 hour)  GSM1080589     (Male & cesium-137 gamma radiation & 0.5 gray & 6 hour)  2.220446e-16    0.027859
+2   GSM225986     (Cesium-137 gamma radiation & 2 gray & 6 hour)  GSM1080591       (Male & cesium-137 gamma radiation & 2 gray & 6 hour)  0.000000e+00    0.027859
+3   GSM225987     (Cesium-137 gamma radiation & 5 gray & 6 hour)  GSM1080592       (Male & cesium-137 gamma radiation & 5 gray & 6 hour)  2.220446e-16    0.029747
+4   GSM225988     (Cesium-137 gamma radiation & 8 gray & 6 hour)  GSM1080593       (Male & cesium-137 gamma radiation & 8 gray & 6 hour)  2.220446e-16    0.055885
+5   GSM225989                (sham-irradiated & 0 gray & 6 hour)  GSM1080595                 (Female & non-irradiated & 0 gray & 6 hour)  0.000000e+00    0.037039
+6   GSM225990   (Cesium-137 gamma radiation & 0.5 gray & 6 hour)  GSM1080594   (Female & cesium-137 gamma radiation & 0.5 gray & 6 hour)  0.000000e+00    0.027407
+7   GSM225991     (Cesium-137 gamma radiation & 2 gray & 6 hour)  GSM1080596     (Female & cesium-137 gamma radiation & 2 gray & 6 hour)  2.220446e-16    0.032903
+8   GSM225992     (Cesium-137 gamma radiation & 5 gray & 6 hour)  GSM1080597     (Female & cesium-137 gamma radiation & 5 gray & 6 hour)  0.000000e+00    0.028911
+9   GSM225993     (Cesium-137 gamma radiation & 8 gray & 6 hour)  GSM1080598     (Female & cesium-137 gamma radiation & 8 gray & 6 hour)  0.000000e+00    0.027407
+10  GSM225994                (sham-irradiated & 0 gray & 6 hour)  GSM1080600                   (Male & non-irradiated & 0 gray & 6 hour)  0.000000e+00    0.029134
+11  GSM225995   (Cesium-137 gamma radiation & 0.5 gray & 6 hour)  GSM1080599     (Male & cesium-137 gamma radiation & 0.5 gray & 6 hour)  0.000000e+00    0.039435
+12  GSM225996     (Cesium-137 gamma radiation & 2 gray & 6 hour)  GSM1080601       (Male & cesium-137 gamma radiation & 2 gray & 6 hour)  0.000000e+00    0.109085
+13  GSM225997     (Cesium-137 gamma radiation & 5 gray & 6 hour)  GSM1080602       (Male & cesium-137 gamma radiation & 5 gray & 6 hour)  0.000000e+00    0.029134
+14  GSM225998     (Cesium-137 gamma radiation & 8 gray & 6 hour)  GSM1080603       (Male & cesium-137 gamma radiation & 8 gray & 6 hour)  0.000000e+00    0.093519
+15  GSM225999                (sham-irradiated & 0 gray & 6 hour)  GSM1080605                 (Female & non-irradiated & 0 gray & 6 hour)  0.000000e+00    0.034800
+16  GSM226000   (Cesium-137 gamma radiation & 0.5 gray & 6 hour)  GSM1080604   (Female & cesium-137 gamma radiation & 0.5 gray & 6 hour)  2.220446e-16    0.021461
+17  GSM226001     (Cesium-137 gamma radiation & 2 gray & 6 hour)  GSM1080606     (Female & cesium-137 gamma radiation & 2 gray & 6 hour)  0.000000e+00    0.019736
+18  GSM226002     (Cesium-137 gamma radiation & 5 gray & 6 hour)  GSM1080607     (Female & cesium-137 gamma radiation & 5 gray & 6 hour)  0.000000e+00    0.057582
+19  GSM226003     (Cesium-137 gamma radiation & 8 gray & 6 hour)  GSM1080608     (Female & cesium-137 gamma radiation & 8 gray & 6 hour)  2.220446e-16    0.019736
+20  GSM226004                (sham-irradiated & 0 gray & 6 hour)  GSM1080610                 (Female & non-irradiated & 0 gray & 6 hour)  0.000000e+00    0.036666
+21  GSM226005   (Cesium-137 gamma radiation & 0.5 gray & 6 hour)  GSM1080609   (Female & cesium-137 gamma radiation & 0.5 gray & 6 hour)  2.220446e-16    0.036666
+22  GSM226006     (Cesium-137 gamma radiation & 2 gray & 6 hour)  GSM1080611     (Female & cesium-137 gamma radiation & 2 gray & 6 hour)  0.000000e+00    0.078358
+23  GSM226007     (Cesium-137 gamma radiation & 5 gray & 6 hour)  GSM1080612     (Female & cesium-137 gamma radiation & 5 gray & 6 hour)  0.000000e+00    0.084793
+24  GSM226008     (Cesium-137 gamma radiation & 8 gray & 6 hour)  GSM1080613     (Female & cesium-137 gamma radiation & 8 gray & 6 hour)  2.220446e-16    0.043098
+25  GSM226009               (sham-irradiated & 0 gray & 24 hour)  GSM1080624                  (Male & non-irradiated & 0 gray & 24 hour)  2.220446e-16    0.036975
+26  GSM226010  (Cesium-137 gamma radiation & 0.5 gray & 24 hour)  GSM1080626    (Male & cesium-137 gamma radiation & 0.5 gray & 24 hour)  2.220446e-16    0.034852
+27  GSM226011    (Cesium-137 gamma radiation & 2 gray & 24 hour)  GSM1080625      (Male & cesium-137 gamma radiation & 2 gray & 24 hour)  2.220446e-16    0.040838
+28  GSM226012    (Cesium-137 gamma radiation & 5 gray & 24 hour)  GSM1080627      (Male & cesium-137 gamma radiation & 5 gray & 24 hour)  0.000000e+00    0.073869
+29  GSM226013    (Cesium-137 gamma radiation & 8 gray & 24 hour)  GSM1080628      (Male & cesium-137 gamma radiation & 8 gray & 24 hour)  0.000000e+00    0.026902
+30  GSM226014               (sham-irradiated & 0 gray & 24 hour)  GSM1080629                  (Male & non-irradiated & 0 gray & 24 hour)  0.000000e+00    0.026902
+31  GSM226015  (Cesium-137 gamma radiation & 0.5 gray & 24 hour)  GSM1080631    (Male & cesium-137 gamma radiation & 0.5 gray & 24 hour)  0.000000e+00    0.026900
+32  GSM226016    (Cesium-137 gamma radiation & 2 gray & 24 hour)  GSM1080630      (Male & cesium-137 gamma radiation & 2 gray & 24 hour)  0.000000e+00    0.040220
+33  GSM226017    (Cesium-137 gamma radiation & 5 gray & 24 hour)  GSM1080632      (Male & cesium-137 gamma radiation & 5 gray & 24 hour)  0.000000e+00    0.025430
+34  GSM226018    (Cesium-137 gamma radiation & 8 gray & 24 hour)  GSM1080633      (Male & cesium-137 gamma radiation & 8 gray & 24 hour)  0.000000e+00    0.025430
+35  GSM226019               (sham-irradiated & 0 gray & 24 hour)  GSM1080634                  (Male & non-irradiated & 0 gray & 24 hour)  2.220446e-16    0.056709
+36  GSM226020  (Cesium-137 gamma radiation & 0.5 gray & 24 hour)  GSM1080636    (Male & cesium-137 gamma radiation & 0.5 gray & 24 hour)  2.220446e-16    0.038770
+37  GSM226021    (Cesium-137 gamma radiation & 2 gray & 24 hour)  GSM1080635      (Male & cesium-137 gamma radiation & 2 gray & 24 hour)  2.220446e-16    0.058517
+38  GSM226022    (Cesium-137 gamma radiation & 5 gray & 24 hour)  GSM1080637      (Male & cesium-137 gamma radiation & 5 gray & 24 hour)  0.000000e+00    0.110991
+39  GSM226023    (Cesium-137 gamma radiation & 8 gray & 24 hour)  GSM1080638      (Male & cesium-137 gamma radiation & 8 gray & 24 hour)  0.000000e+00    0.042465
+40  GSM226024               (sham-irradiated & 0 gray & 24 hour)  GSM1080639                (Female & non-irradiated & 0 gray & 24 hour)  0.000000e+00    0.054214
+41  GSM226025  (Cesium-137 gamma radiation & 0.5 gray & 24 hour)  GSM1080641  (Female & cesium-137 gamma radiation & 0.5 gray & 24 hour)  0.000000e+00    0.043932
+42  GSM226026    (Cesium-137 gamma radiation & 2 gray & 24 hour)  GSM1080640    (Female & cesium-137 gamma radiation & 2 gray & 24 hour)  2.220446e-16    0.026623
+43  GSM226027    (Cesium-137 gamma radiation & 5 gray & 24 hour)  GSM1080642    (Female & cesium-137 gamma radiation & 5 gray & 24 hour)  2.220446e-16    0.026623
+44  GSM226028    (Cesium-137 gamma radiation & 8 gray & 24 hour)  GSM1080643    (Female & cesium-137 gamma radiation & 8 gray & 24 hour)  2.220446e-16    0.030400
+45  GSM226029               (sham-irradiated & 0 gray & 24 hour)  GSM1080644                (Female & non-irradiated & 0 gray & 24 hour)  0.000000e+00    0.037504
+46  GSM226030  (Cesium-137 gamma radiation & 0.5 gray & 24 hour)  GSM1080646  (Female & cesium-137 gamma radiation & 0.5 gray & 24 hour)  2.220446e-16    0.026900
+47  GSM226031    (Cesium-137 gamma radiation & 2 gray & 24 hour)  GSM1080645    (Female & cesium-137 gamma radiation & 2 gray & 24 hour)  0.000000e+00    0.042894
+48  GSM226032    (Cesium-137 gamma radiation & 5 gray & 24 hour)  GSM1080647    (Female & cesium-137 gamma radiation & 5 gray & 24 hour)  0.000000e+00    0.035563
+49  GSM226033    (Cesium-137 gamma radiation & 8 gray & 24 hour)  GSM1080648    (Female & cesium-137 gamma radiation & 8 gray & 24 hour)  0.000000e+00    0.034852
+n exact matches (1-r<1e-3): 50 of 50
+unique 157 targets 50

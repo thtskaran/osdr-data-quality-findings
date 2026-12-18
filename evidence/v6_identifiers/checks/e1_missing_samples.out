@@ -1,0 +1,144 @@
+
+######## OSD-207
+runsheet GLDS-207_rna_seq_bulkRNASeq_v2_runsheet.csv 32 samples; has_ERCC/paired: [ True]
+  GLDS-207_rna_seq_Normalized_Counts_GLbulkRNAseq.csv: 31 cols; runsheet samples missing: ['KCNQ97_Female_Space_Flown-24']; extra: []
+  GLDS-207_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: 32 cols; runsheet samples missing: []; extra: []
+  GLDS-207_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv: 32 cols; runsheet samples missing: []; extra: []
+  GLDS-207_rna_seq_VST_Counts_GLbulkRNAseq.csv: 31 cols; runsheet samples missing: ['KCNQ97_Female_Space_Flown-24']; extra: []
+  GLDS-207_rna_seq_SampleTable_GLbulkRNAseq.csv: 31 cols; runsheet samples missing: ['KCNQ97_Female_Space_Flown-24']; extra: []
+  file of interest: GLDS-207_rna_seq_qc_metrics_GLbulkRNAseq.csv
+
+######## OSD-235
+runsheet GLDS-235_rna_seq_bulkRNASeq_v2_runsheet.csv 75 samples; has_ERCC/paired: [ True]
+  GLDS-235_rna_seq_Normalized_Counts_GLbulkRNAseq.csv: 74 cols; runsheet samples missing: ['Mmus_C57-6J_LVR_CO2_C_DI_ext1_Rep1_M31']; extra: []
+  GLDS-235_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: 75 cols; runsheet samples missing: []; extra: []
+  GLDS-235_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv: 75 cols; runsheet samples missing: []; extra: []
+  GLDS-235_rna_seq_VST_Counts_GLbulkRNAseq.csv: 74 cols; runsheet samples missing: ['Mmus_C57-6J_LVR_CO2_C_DI_ext1_Rep1_M31']; extra: []
+  GLDS-235_rna_seq_SampleTable_GLbulkRNAseq.csv: 74 cols; runsheet samples missing: ['Mmus_C57-6J_LVR_CO2_C_DI_ext1_Rep1_M31']; extra: []
+  file of interest: GLDS-235_rna_seq_qc_metrics_GLbulkRNAseq.csv
+
+######## OSD-244
+runsheet GLDS-244_rna_seq_bulkRNASeq_v2_runsheet.csv 57 samples; has_ERCC/paired: [ True]
+  GLDS-244_rna_seq_Normalized_Counts_GLbulkRNAseq.csv: 54 cols; runsheet samples missing: ['Mmus_C57-6T_TMS_GC_LAR_Rep7_G8', 'Mmus_C57-6T_TMS_FLT_LAR_Rep1_F1', 'Mmus_C57-6T_TMS_FLT_LAR_Rep8_F9']; extra: []
+  GLDS-244_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: 57 cols; runsheet samples missing: []; extra: []
+  GLDS-244_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv: 57 cols; runsheet samples missing: []; extra: []
+  GLDS-244_rna_seq_VST_Counts_GLbulkRNAseq.csv: 54 cols; runsheet samples missing: ['Mmus_C57-6T_TMS_GC_LAR_Rep7_G8', 'Mmus_C57-6T_TMS_FLT_LAR_Rep1_F1', 'Mmus_C57-6T_TMS_FLT_LAR_Rep8_F9']; extra: []
+  GLDS-244_rna_seq_SampleTable_GLbulkRNAseq.csv: 54 cols; runsheet samples missing: ['Mmus_C57-6T_TMS_GC_LAR_Rep7_G8', 'Mmus_C57-6T_TMS_FLT_LAR_Rep1_F1', 'Mmus_C57-6T_TMS_FLT_LAR_Rep8_F9']; extra: []
+  file of interest: GLDS-244_rna_seq_qc_metrics_GLbulkRNAseq.csv
+
+######## OSD-246
+runsheet GLDS-246_rna_seq_bulkRNASeq_v2_runsheet.csv 44 samples; has_ERCC/paired: [ True]
+  GLDS-246_rna_seq_Normalized_Counts_GLbulkRNAseq.csv: 43 cols; runsheet samples missing: ['Mmus_C57-6T_SPL_FLT_LAR_Rep5_F7']; extra: []
+  GLDS-246_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: 44 cols; runsheet samples missing: []; extra: []
+  GLDS-246_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv: 44 cols; runsheet samples missing: []; extra: []
+  GLDS-246_rna_seq_VST_Counts_GLbulkRNAseq.csv: 43 cols; runsheet samples missing: ['Mmus_C57-6T_SPL_FLT_LAR_Rep5_F7']; extra: []
+  GLDS-246_rna_seq_SampleTable_GLbulkRNAseq.csv: 43 cols; runsheet samples missing: ['Mmus_C57-6T_SPL_FLT_LAR_Rep5_F7']; extra: []
+  file of interest: GLDS-246_rna_seq_qc_metrics_GLbulkRNAseq.csv
+
+######## OSD-323
+runsheet GLDS-323_rna_seq_bulkRNASeq_v2_runsheet.csv 8 samples; has_ERCC/paired: [ True]
+  GLDS-323_rna_seq_Normalized_Counts_GLbulkRNAseq.csv: 7 cols; runsheet samples missing: ['Flight_Infected_1-2']; extra: []
+  GLDS-323_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: 8 cols; runsheet samples missing: []; extra: []
+  GLDS-323_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv: 8 cols; runsheet samples missing: []; extra: []
+  GLDS-323_rna_seq_VST_Counts_GLbulkRNAseq.csv: 7 cols; runsheet samples missing: ['Flight_Infected_1-2']; extra: []
+  GLDS-323_rna_seq_SampleTable_GLbulkRNAseq.csv: 7 cols; runsheet samples missing: ['Flight_Infected_1-2']; extra: []
+  file of interest: GLDS-323_rna_seq_qc_metrics_GLbulkRNAseq.csv
+
+######## OSD-506
+runsheet GLDS-506_rna_seq_OSD-506_bulkRNASeq_v2_runsheet.csv 28 samples; has_ERCC/paired: [ True]
+  GLDS-506_rna_seq_Normalized_Counts_GLbulkRNAseq.csv: 24 cols; runsheet samples missing: ['RR23_SPL_GC_G5', 'RR23_SPL_GC_G6_techrep2', 'RR23_SPL_VIV_V1', 'RR23_SPL_VIV_V9']; extra: []
+  GLDS-506_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: 28 cols; runsheet samples missing: []; extra: []
+  GLDS-506_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv: 28 cols; runsheet samples missing: []; extra: []
+  GLDS-506_rna_seq_VST_Counts_GLbulkRNAseq.csv: 24 cols; runsheet samples missing: ['RR23_SPL_GC_G5', 'RR23_SPL_GC_G6_techrep2', 'RR23_SPL_VIV_V1', 'RR23_SPL_VIV_V9']; extra: []
+  GLDS-506_rna_seq_SampleTable_GLbulkRNAseq.csv: 24 cols; runsheet samples missing: ['RR23_SPL_GC_G5', 'RR23_SPL_GC_G6_techrep2', 'RR23_SPL_VIV_V1', 'RR23_SPL_VIV_V9']; extra: []
+  file of interest: GLDS-506_rna_seq_qc_metrics_GLbulkRNAseq.csv
+
+######## OSD-515
+runsheet GLDS-515_rna_seq_bulkRNASeq_v2_runsheet.csv 30 samples; has_ERCC/paired: [ True]
+  GLDS-515_rna_seq_Normalized_Counts_GLbulkRNAseq.csv: 25 cols; runsheet samples missing: ['RR23_TMS_FLT_F2', 'RR23_TMS_FLT_F6_techrep1', 'RR23_TMS_FLT_F6_techrep2', 'RR23_TMS_GC_G1_techrep2', 'RR23_TMS_VIV_V1_techrep2']; extra: []
+  GLDS-515_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: 30 cols; runsheet samples missing: []; extra: []
+  GLDS-515_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv: 30 cols; runsheet samples missing: []; extra: []
+  GLDS-515_rna_seq_VST_Counts_GLbulkRNAseq.csv: 25 cols; runsheet samples missing: ['RR23_TMS_FLT_F2', 'RR23_TMS_FLT_F6_techrep1', 'RR23_TMS_FLT_F6_techrep2', 'RR23_TMS_GC_G1_techrep2', 'RR23_TMS_VIV_V1_techrep2']; extra: []
+  GLDS-515_rna_seq_SampleTable_GLbulkRNAseq.csv: 25 cols; runsheet samples missing: ['RR23_TMS_FLT_F2', 'RR23_TMS_FLT_F6_techrep1', 'RR23_TMS_FLT_F6_techrep2', 'RR23_TMS_GC_G1_techrep2', 'RR23_TMS_VIV_V1_techrep2']; extra: []
+  file of interest: GLDS-515_rna_seq_qc_metrics_GLbulkRNAseq.csv
+
+######## OSD-611
+runsheet GLDS-592_rna_seq_bulkRNASeq_v2_runsheet.csv 12 samples; has_ERCC/paired: [False]
+  GLDS-592_rna_seq_Normalized_Counts_GLbulkRNAseq.csv: 10 cols; runsheet samples missing: ['Mouse_hippocampus_2', 'Mouse_hippocampus_5']; extra: []
+  GLDS-592_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: 12 cols; runsheet samples missing: []; extra: []
+  GLDS-592_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv: 12 cols; runsheet samples missing: []; extra: []
+  GLDS-592_rna_seq_VST_Counts_GLbulkRNAseq.csv: 10 cols; runsheet samples missing: ['Mouse_hippocampus_2', 'Mouse_hippocampus_5']; extra: []
+  GLDS-592_rna_seq_SampleTable_GLbulkRNAseq.csv: 10 cols; runsheet samples missing: ['Mouse_hippocampus_2', 'Mouse_hippocampus_5']; extra: []
+  file of interest: GLDS-592_rna_seq_qc_metrics_GLbulkRNAseq.csv
+
+######## OSD-936
+runsheet GLDS-764_rna_seq_bulkRNASeq_v2_runsheet_FLT.csv 8 samples; has_ERCC/paired: [ True]
+  GLDS-764_rna_seq_Normalized_Counts_FLT_GLbulkRNAseq.csv: 7 cols; runsheet samples missing: ['1g_48h_ISS_2']; extra: []
+  GLDS-764_rna_seq_Normalized_Counts_Ground_GLbulkRNAseq.csv: 7 cols; runsheet samples missing: ['1g_24h_ISS_1', '1g_24h_ISS_2', '1g_48h_ISS_1', '1g_48h_ISS_2', 'microg_24h_ISS_1', 'microg_24h_ISS_2', 'microg_48h_ISS_1', 'microg_48h_ISS_2']; extra: ['1g_1', 's-microg_1h', 's-microg_24h', 's-microg_1h_laminin', 's-microg_24h_laminin', '1g_laminin_1', '1g_laminin_2']
+  GLDS-764_rna_seq_RSEM_Unnormalized_Counts_FLT_GLbulkRNAseq.csv: 8 cols; runsheet samples missing: []; extra: []
+  GLDS-764_rna_seq_RSEM_Unnormalized_Counts_Ground_GLbulkRNAseq.csv: 8 cols; runsheet samples missing: ['1g_24h_ISS_1', '1g_24h_ISS_2', '1g_48h_ISS_1', '1g_48h_ISS_2', 'microg_24h_ISS_1', 'microg_24h_ISS_2', 'microg_48h_ISS_1', 'microg_48h_ISS_2']; extra: ['1g_1', '1g_2', 's-microg_1h', 's-microg_24h', 's-microg_1h_laminin', 's-microg_24h_laminin', '1g_laminin_1', '1g_laminin_2']
+  GLDS-764_rna_seq_STAR_Unnormalized_Counts_FLT_GLbulkRNAseq.csv: 8 cols; runsheet samples missing: []; extra: []
+  GLDS-764_rna_seq_STAR_Unnormalized_Counts_Ground_GLbulkRNAseq.csv: 8 cols; runsheet samples missing: ['1g_24h_ISS_1', '1g_24h_ISS_2', '1g_48h_ISS_1', '1g_48h_ISS_2', 'microg_24h_ISS_1', 'microg_24h_ISS_2', 'microg_48h_ISS_1', 'microg_48h_ISS_2']; extra: ['1g_1', '1g_2', '1g_laminin_1', '1g_laminin_2', 's-microg_1h', 's-microg_1h_laminin', 's-microg_24h', 's-microg_24h_laminin']
+  GLDS-764_rna_seq_VST_Counts_FLT_GLbulkRNAseq.csv: 7 cols; runsheet samples missing: ['1g_48h_ISS_2']; extra: []
+  GLDS-764_rna_seq_VST_Counts_Ground_GLbulkRNAseq.csv: 7 cols; runsheet samples missing: ['1g_24h_ISS_1', '1g_24h_ISS_2', '1g_48h_ISS_1', '1g_48h_ISS_2', 'microg_24h_ISS_1', 'microg_24h_ISS_2', 'microg_48h_ISS_1', 'microg_48h_ISS_2']; extra: ['1g_1', 's-microg_1h', 's-microg_24h', 's-microg_1h_laminin', 's-microg_24h_laminin', '1g_laminin_1', '1g_laminin_2']
+  GLDS-764_rna_seq_SampleTable_FLT_GLbulkRNAseq.csv: 7 cols; runsheet samples missing: ['1g_48h_ISS_2']; extra: []
+  GLDS-764_rna_seq_SampleTable_Ground_GLbulkRNAseq.csv: 7 cols; runsheet samples missing: ['1g_24h_ISS_1', '1g_24h_ISS_2', '1g_48h_ISS_1', '1g_48h_ISS_2', 'microg_24h_ISS_1', 'microg_24h_ISS_2', 'microg_48h_ISS_1', 'microg_48h_ISS_2']; extra: ['1g_1', 's-microg_1h', 's-microg_24h', 's-microg_1h_laminin', 's-microg_24h_laminin', '1g_laminin_1', '1g_laminin_2']
+runsheet GLDS-764_rna_seq_bulkRNASeq_v2_runsheet_Ground.csv 8 samples; has_ERCC/paired: [False]
+  GLDS-764_rna_seq_Normalized_Counts_FLT_GLbulkRNAseq.csv: 7 cols; runsheet samples missing: ['1g_1', '1g_2', 's-microg_1h', 's-microg_24h', 's-microg_1h_laminin', 's-microg_24h_laminin', '1g_laminin_1', '1g_laminin_2']; extra: ['1g_24h_ISS_1', '1g_24h_ISS_2', '1g_48h_ISS_1', 'microg_24h_ISS_1', 'microg_24h_ISS_2', 'microg_48h_ISS_1', 'microg_48h_ISS_2']
+  GLDS-764_rna_seq_Normalized_Counts_Ground_GLbulkRNAseq.csv: 7 cols; runsheet samples missing: ['1g_2']; extra: []
+  GLDS-764_rna_seq_RSEM_Unnormalized_Counts_FLT_GLbulkRNAseq.csv: 8 cols; runsheet samples missing: ['1g_1', '1g_2', 's-microg_1h', 's-microg_24h', 's-microg_1h_laminin', 's-microg_24h_laminin', '1g_laminin_1', '1g_laminin_2']; extra: ['1g_24h_ISS_1', '1g_24h_ISS_2', '1g_48h_ISS_1', '1g_48h_ISS_2', 'microg_24h_ISS_1', 'microg_24h_ISS_2', 'microg_48h_ISS_1', 'microg_48h_ISS_2']
+  GLDS-764_rna_seq_RSEM_Unnormalized_Counts_Ground_GLbulkRNAseq.csv: 8 cols; runsheet samples missing: []; extra: []
+  GLDS-764_rna_seq_STAR_Unnormalized_Counts_FLT_GLbulkRNAseq.csv: 8 cols; runsheet samples missing: ['1g_1', '1g_2', 's-microg_1h', 's-microg_24h', 's-microg_1h_laminin', 's-microg_24h_laminin', '1g_laminin_1', '1g_laminin_2']; extra: ['1g_24h_ISS_1', '1g_24h_ISS_2', '1g_48h_ISS_1', '1g_48h_ISS_2', 'microg_24h_ISS_1', 'microg_24h_ISS_2', 'microg_48h_ISS_1', 'microg_48h_ISS_2']
+  GLDS-764_rna_seq_STAR_Unnormalized_Counts_Ground_GLbulkRNAseq.csv: 8 cols; runsheet samples missing: []; extra: []
+  GLDS-764_rna_seq_VST_Counts_FLT_GLbulkRNAseq.csv: 7 cols; runsheet samples missing: ['1g_1', '1g_2', 's-microg_1h', 's-microg_24h', 's-microg_1h_laminin', 's-microg_24h_laminin', '1g_laminin_1', '1g_laminin_2']; extra: ['1g_24h_ISS_1', '1g_24h_ISS_2', '1g_48h_ISS_1', 'microg_24h_ISS_1', 'microg_24h_ISS_2', 'microg_48h_ISS_1', 'microg_48h_ISS_2']
+  GLDS-764_rna_seq_VST_Counts_Ground_GLbulkRNAseq.csv: 7 cols; runsheet samples missing: ['1g_2']; extra: []
+  GLDS-764_rna_seq_SampleTable_FLT_GLbulkRNAseq.csv: 7 cols; runsheet samples missing: ['1g_1', '1g_2', 's-microg_1h', 's-microg_24h', 's-microg_1h_laminin', 's-microg_24h_laminin', '1g_laminin_1', '1g_laminin_2']; extra: ['1g_24h_ISS_1', '1g_24h_ISS_2', '1g_48h_ISS_1', 'microg_24h_ISS_1', 'microg_24h_ISS_2', 'microg_48h_ISS_1', 'microg_48h_ISS_2']
+  GLDS-764_rna_seq_SampleTable_Ground_GLbulkRNAseq.csv: 7 cols; runsheet samples missing: ['1g_2']; extra: []
+  file of interest: GLDS-764_rna_seq_qc_metrics_FLT_GLbulkRNAseq.csv
+  file of interest: GLDS-764_rna_seq_qc_metrics_Ground_GLbulkRNAseq.csv
+
+######## OSD-423
+runsheet GLDS-423_rna_seq_FOR_DGE_bulkRNASeq_v1_runsheet.csv 12 samples; has_ERCC/paired: [False]
+  GLDS-423_rna_seq_Normalized_Counts.csv: 12 cols; runsheet samples missing: []; extra: []
+  GLDS-423_rna_seq_RSEM_Unnormalized_Counts.csv: 20 cols; runsheet samples missing: []; extra: ['SLS-2_TMS_FLT_F15_Cut1_LibRep1', 'SLS-2_TMS_FLT_F15_Cut1_LibRep2', 'SLS-2_TMS_FLT_F15_Cut1_LibRep3', 'SLS-2_TMS_FLT_F15_Cut1_LibRep4', 'SLS-2_TMS_GC_G12_Cut1_LibRep1', 'SLS-2_TMS_GC_G12_Cut1_LibRep2', 'SLS-2_TMS_GC_G12_Cut1_LibRep3', 'SLS-2_TMS_GC_G12_Cut1_LibRep4']
+  GLDS-423_rna_seq_STAR_Unnormalized_Counts.csv: 20 cols; runsheet samples missing: []; extra: ['SLS-2_TMS_FLT_F15_Cut1_LibRep1', 'SLS-2_TMS_FLT_F15_Cut1_LibRep2', 'SLS-2_TMS_FLT_F15_Cut1_LibRep3', 'SLS-2_TMS_FLT_F15_Cut1_LibRep4', 'SLS-2_TMS_GC_G12_Cut1_LibRep1', 'SLS-2_TMS_GC_G12_Cut1_LibRep2', 'SLS-2_TMS_GC_G12_Cut1_LibRep3', 'SLS-2_TMS_GC_G12_Cut1_LibRep4']
+  GLDS-423_rna_seq_SampleTable.csv: 12 cols; runsheet samples missing: []; extra: []
+runsheet GLDS-423_rna_seq_bulkRNASeq_v1_runsheet.csv 20 samples; has_ERCC/paired: [False]
+  GLDS-423_rna_seq_Normalized_Counts.csv: 12 cols; runsheet samples missing: ['SLS-2_TMS_FLT_F15_Cut1_LibRep1', 'SLS-2_TMS_FLT_F15_Cut1_LibRep2', 'SLS-2_TMS_FLT_F15_Cut1_LibRep3', 'SLS-2_TMS_FLT_F15_Cut1_LibRep4', 'SLS-2_TMS_GC_G12_Cut1_LibRep1', 'SLS-2_TMS_GC_G12_Cut1_LibRep2', 'SLS-2_TMS_GC_G12_Cut1_LibRep3', 'SLS-2_TMS_GC_G12_Cut1_LibRep4']; extra: []
+  GLDS-423_rna_seq_RSEM_Unnormalized_Counts.csv: 20 cols; runsheet samples missing: []; extra: []
+  GLDS-423_rna_seq_STAR_Unnormalized_Counts.csv: 20 cols; runsheet samples missing: []; extra: []
+  GLDS-423_rna_seq_SampleTable.csv: 12 cols; runsheet samples missing: ['SLS-2_TMS_FLT_F15_Cut1_LibRep1', 'SLS-2_TMS_FLT_F15_Cut1_LibRep2', 'SLS-2_TMS_FLT_F15_Cut1_LibRep3', 'SLS-2_TMS_FLT_F15_Cut1_LibRep4', 'SLS-2_TMS_GC_G12_Cut1_LibRep1', 'SLS-2_TMS_GC_G12_Cut1_LibRep2', 'SLS-2_TMS_GC_G12_Cut1_LibRep3', 'SLS-2_TMS_GC_G12_Cut1_LibRep4']; extra: []
+
+######## OSD-462
+runsheet GLDS-462_rna_seq_bulkRNASeq_v2_runsheet_UPX.csv 46 samples; has_ERCC/paired: [False]
+  GLDS-462_rna_seq_Normalized_Counts_UPX_GLbulkRNAseq.csv: 42 cols; runsheet samples missing: ['RR10_KDN_WT_FLT_F5_UPX_techrep2', 'RR10_KDN_WT_FLT_F5_UPX_techrep3', 'RR10_KDN_WT_FLT_F5_UPX_techrep4', 'RR10_KDN_WT_FLT_F5_UPX_techrep5']; extra: []
+  GLDS-462_rna_seq_RSEM_Unnormalized_Counts_UPX_GLbulkRNAseq.csv: 46 cols; runsheet samples missing: []; extra: []
+  GLDS-462_rna_seq_STAR_Unnormalized_Counts_UPX_GLbulkRNAseq.csv: 46 cols; runsheet samples missing: []; extra: []
+  GLDS-462_rna_seq_VST_Counts_UPX_GLbulkRNAseq.csv: 42 cols; runsheet samples missing: ['RR10_KDN_WT_FLT_F5_UPX_techrep2', 'RR10_KDN_WT_FLT_F5_UPX_techrep3', 'RR10_KDN_WT_FLT_F5_UPX_techrep4', 'RR10_KDN_WT_FLT_F5_UPX_techrep5']; extra: []
+  GLDS-462_rna_seq_SampleTable_UPX_GLbulkRNAseq.csv: 42 cols; runsheet samples missing: ['RR10_KDN_WT_FLT_F5_UPX_techrep2', 'RR10_KDN_WT_FLT_F5_UPX_techrep3', 'RR10_KDN_WT_FLT_F5_UPX_techrep4', 'RR10_KDN_WT_FLT_F5_UPX_techrep5']; extra: []
+runsheet GLDS-462_rna_seq_bulkRNASeq_v2_runsheet_mRNA.csv 46 samples; has_ERCC/paired: [ True]
+  GLDS-462_rna_seq_Normalized_Counts_mRNA_GLbulkRNAseq.csv: 42 cols; runsheet samples missing: ['RR10_KDN_WT_FLT_F1_mRNA_techrep2', 'RR10_KDN_WT_FLT_F1_mRNA_techrep3', 'RR10_KDN_WT_GC_G3_mRNA_techrep2', 'RR10_KDN_WT_GC_G3_mRNA_techrep3']; extra: []
+  GLDS-462_rna_seq_RSEM_Unnormalized_Counts_mRNA_GLbulkRNAseq.csv: 46 cols; runsheet samples missing: []; extra: []
+  GLDS-462_rna_seq_STAR_Unnormalized_Counts_mRNA_GLbulkRNAseq.csv: 46 cols; runsheet samples missing: []; extra: []
+  GLDS-462_rna_seq_VST_Counts_mRNA_GLbulkRNAseq.csv: 42 cols; runsheet samples missing: ['RR10_KDN_WT_FLT_F1_mRNA_techrep2', 'RR10_KDN_WT_FLT_F1_mRNA_techrep3', 'RR10_KDN_WT_GC_G3_mRNA_techrep2', 'RR10_KDN_WT_GC_G3_mRNA_techrep3']; extra: []
+  GLDS-462_rna_seq_SampleTable_mRNA_GLbulkRNAseq.csv: 42 cols; runsheet samples missing: ['RR10_KDN_WT_FLT_F1_mRNA_techrep2', 'RR10_KDN_WT_FLT_F1_mRNA_techrep3', 'RR10_KDN_WT_GC_G3_mRNA_techrep2', 'RR10_KDN_WT_GC_G3_mRNA_techrep3']; extra: []
+runsheet GLDS-462_rna_seq_bulkRNASeq_v2_runsheet_totRNA.csv 49 samples; has_ERCC/paired: [ True]
+  GLDS-462_rna_seq_Normalized_Counts_totRNA_GLbulkRNAseq.csv: 41 cols; runsheet samples missing: ['RR10_KDN_WT_BSL_B1_totRNA_techrep2', 'RR10_KDN_WT_BSL_B1_totRNA_techrep3', 'RR10_KDN_WT_FLT_F1_totRNA_techrep2', 'RR10_KDN_WT_FLT_F1_totRNA_techrep3', 'RR10_KDN_WT_GC_G3_totRNA_techrep2', 'RR10_KDN_WT_GC_G3_totRNA_techrep3', 'RR10_KDN_WT_VIV_V1_totRNA_techrep2', 'RR10_KDN_WT_VIV_V1_totRNA_techrep3']; extra: []
+  GLDS-462_rna_seq_RSEM_Unnormalized_Counts_totRNA_GLbulkRNAseq.csv: 49 cols; runsheet samples missing: []; extra: []
+  GLDS-462_rna_seq_STAR_Unnormalized_Counts_totRNA_GLbulkRNAseq.csv: 49 cols; runsheet samples missing: []; extra: []
+  GLDS-462_rna_seq_VST_Counts_totRNA_GLbulkRNAseq.csv: 41 cols; runsheet samples missing: ['RR10_KDN_WT_BSL_B1_totRNA_techrep2', 'RR10_KDN_WT_BSL_B1_totRNA_techrep3', 'RR10_KDN_WT_FLT_F1_totRNA_techrep2', 'RR10_KDN_WT_FLT_F1_totRNA_techrep3', 'RR10_KDN_WT_GC_G3_totRNA_techrep2', 'RR10_KDN_WT_GC_G3_totRNA_techrep3', 'RR10_KDN_WT_VIV_V1_totRNA_techrep2', 'RR10_KDN_WT_VIV_V1_totRNA_techrep3']; extra: []
+  GLDS-462_rna_seq_SampleTable_totRNA_GLbulkRNAseq.csv: 41 cols; runsheet samples missing: ['RR10_KDN_WT_BSL_B1_totRNA_techrep2', 'RR10_KDN_WT_BSL_B1_totRNA_techrep3', 'RR10_KDN_WT_FLT_F1_totRNA_techrep2', 'RR10_KDN_WT_FLT_F1_totRNA_techrep3', 'RR10_KDN_WT_GC_G3_totRNA_techrep2', 'RR10_KDN_WT_GC_G3_totRNA_techrep3', 'RR10_KDN_WT_VIV_V1_totRNA_techrep2', 'RR10_KDN_WT_VIV_V1_totRNA_techrep3']; extra: []
+  file of interest: GLDS-462_rna_seq_qc_metrics_UPX_GLbulkRNAseq.csv
+  file of interest: GLDS-462_rna_seq_qc_metrics_mRNA_GLbulkRNAseq.csv
+  file of interest: GLDS-462_rna_seq_qc_metrics_totRNA_GLbulkRNAseq.csv
+
+######## OSD-514
+runsheet GLDS-514_rna_seq_bulkRNASeq_v2_runsheet.csv 24 samples; has_ERCC/paired: [ True]
+  GLDS-514_rna-seq_Normalized_Counts.csv: 24 cols; runsheet samples missing: ['Earth_M1', 'Earth_M2', 'Earth_M3', 'Earth_M4', 'Earth_F1', 'Earth_F2', 'Earth_F3', 'Earth_F4', 'SFug_M1', 'SFug_M2', 'SFug_M3', 'SFug_M4', 'SFug_F1', 'SFug_F2', 'SFug_F3', 'SFug_F4', 'SF1g_M1', 'SF1g_M2', 'SF1g_M3', 'SF1g_M4', 'SF1g_F1', 'SF1g_F2', 'SF1g_F3', 'SF1g_F4']; extra: ['ug_M3_CRRA190004236-1a_HV3NWDSXX_L2', 'ug_F1_CRRA190004230-1a_HV3NWDSXX_L2', 'AGC_F2_CRRA190004247-1a_HV3NWDSXX_L4', 'AGC_F4_CRRA190004249-1a_HV3NWDSXX_L4', 'AGC_F1_CRRA190004246-1a_HV3NWDSXX_L4', 'ug_F2_CRRA190004231-1a_HV3NWDSXX_L2', 's_1g_F3_CRRA190004240-1a_HV3NWDSXX_L4', 'AGC_M4_CRRA190004253-1a_HV3NWDSXX_L4', 's_1g_F1_CRRA190004238-1a_HV3NWDSXX_L2', 'ug_M2_CRRA190004235-1a_HV3NWDSXX_L2', 's_1g_M3_CRRA190004244-1a_HV3NWDSXX_L4', 'ug_F3_CRRA190004232-1a_HV3NWDSXX_L2', 'ug_M1_CRRA190004234-1a_HV3NWDSXX_L2', 's_1g_F2_CRRA190004239-1a_HV3NWDSXX_L2', 'AGC_M2_CRRA190004251-1a_HV3NWDSXX_L4', 'ug_M4_CRRA190004237-1a_HV3NWDSXX_L2', 's_1g_F4_CRRA190004241-1a_HV3NWDSXX_L4', 'AGC_F3_CRRA190004248-1a_HV3NWDSXX_L4', 'AGC_M1_CRRA190004250-1a_HV3NWDSXX_L4', 's_1g_M2_CRRA190004243-1a_HV3NWDSXX_L4', 's_1g_M4_CRRA190004245-1a_HV3NWDSXX_L4', 'AGC_M3_CRRA190004252-1a_HV3NWDSXX_L4', 's_1g_M1_CRRA190004242-1a_HV3NWDSXX_L4', 'ug_F4_CRRA190004233-1a_HV3NWDSXX_L2']
+  GLDS-514_rna_seq_Normalized_Counts_GLbulkRNAseq.csv: 24 cols; runsheet samples missing: []; extra: []
+  GLDS-514_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: 24 cols; runsheet samples missing: []; extra: []
+  GLDS-514_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv: 24 cols; runsheet samples missing: []; extra: []
+  GLDS-514_rna_seq_VST_Counts_GLbulkRNAseq.csv: 24 cols; runsheet samples missing: []; extra: []
+  GLDS-514_rna-seq_SampleTable.csv: 24 cols; runsheet samples missing: ['Earth_M1', 'Earth_M2', 'Earth_M3', 'Earth_M4', 'Earth_F1', 'Earth_F2', 'Earth_F3', 'Earth_F4', 'SFug_M1', 'SFug_M2', 'SFug_M3', 'SFug_M4', 'SFug_F1', 'SFug_F2', 'SFug_F3', 'SFug_F4', 'SF1g_M1', 'SF1g_M2', 'SF1g_M3', 'SF1g_M4', 'SF1g_F1', 'SF1g_F2', 'SF1g_F3', 'SF1g_F4']; extra: ['ug_M3_CRRA190004236-1a_HV3NWDSXX_L2', 'ug_F1_CRRA190004230-1a_HV3NWDSXX_L2', 'AGC_F2_CRRA190004247-1a_HV3NWDSXX_L4', 'AGC_F4_CRRA190004249-1a_HV3NWDSXX_L4', 'AGC_F1_CRRA190004246-1a_HV3NWDSXX_L4', 'ug_F2_CRRA190004231-1a_HV3NWDSXX_L2', 's_1g_F3_CRRA190004240-1a_HV3NWDSXX_L4', 'AGC_M4_CRRA190004253-1a_HV3NWDSXX_L4', 's_1g_F1_CRRA190004238-1a_HV3NWDSXX_L2', 'ug_M2_CRRA190004235-1a_HV3NWDSXX_L2', 's_1g_M3_CRRA190004244-1a_HV3NWDSXX_L4', 'ug_F3_CRRA190004232-1a_HV3NWDSXX_L2', 'ug_M1_CRRA190004234-1a_HV3NWDSXX_L2', 's_1g_F2_CRRA190004239-1a_HV3NWDSXX_L2', 'AGC_M2_CRRA190004251-1a_HV3NWDSXX_L4', 'ug_M4_CRRA190004237-1a_HV3NWDSXX_L2', 's_1g_F4_CRRA190004241-1a_HV3NWDSXX_L4', 'AGC_F3_CRRA190004248-1a_HV3NWDSXX_L4', 'AGC_M1_CRRA190004250-1a_HV3NWDSXX_L4', 's_1g_M2_CRRA190004243-1a_HV3NWDSXX_L4', 's_1g_M4_CRRA190004245-1a_HV3NWDSXX_L4', 'AGC_M3_CRRA190004252-1a_HV3NWDSXX_L4', 's_1g_M1_CRRA190004242-1a_HV3NWDSXX_L4', 'ug_F4_CRRA190004233-1a_HV3NWDSXX_L2']
+  GLDS-514_rna_seq_SampleTable_GLbulkRNAseq.csv: 24 cols; runsheet samples missing: []; extra: []
+  file of interest: GLDS-514_rna_seq_qc_metrics_GLbulkRNAseq.csv

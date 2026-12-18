@@ -1,0 +1,26 @@
+--- count-column identity across sheets (featureCounts): fraction of genes with identical counts
+RP1 vs FP1 R+1 featureCounts identical-fraction by crew [1. 1. 1. 1.]
+RP1 vs FP1 R+1 salmon identical-fraction by crew [0.994 0.996 0.994 0.985]
+RP2 vs FP2 R+1 featureCounts identical-fraction by crew [1. 1. 1. 1.]
+RP2 vs FP2 R+1 salmon identical-fraction by crew [0.994 0.996 0.994 0.985]
+RP2 vs FP2 R+82 featureCounts identical-fraction by crew [1. 1. 1. 1.]
+RP2 vs FP2 R+82 salmon identical-fraction by crew [0.994 0.999 0.995 0.995]
+RP4 vs FP3 R+1 featureCounts identical-fraction by crew [1. 1. 1. 1.]
+RP4 vs FP3 R+1 salmon identical-fraction by crew [0.994 0.996 0.994 0.985]
+RP4 vs FP3 R+194 featureCounts identical-fraction by crew [1. 1. 1. 1.]
+RP4 vs FP3 R+194 salmon identical-fraction by crew [0.995 0.998 0.996 0.996]
+LP1 vs FP2 R+45 featureCounts identical-fraction by crew [1. 1. 1. 1.]
+LP1 vs FP2 R+45 salmon identical-fraction by crew [0.99  0.993 0.988 0.991]
+LP2 vs FP2 R+82 featureCounts identical-fraction by crew [1. 1. 1. 1.]
+LP2 vs FP2 R+82 salmon identical-fraction by crew [0.994 0.999 0.995 0.995]
+--- identity check: RPx log2FC should equal (LP log2FC - FP1 log2FC) if signs are right (R+x vs R+1 = (R+x vs pre) - (R+1 vs pre))
+RP1 vs LP1 -FP1 DESeq2 n= 61852 spearman -0.496 slope -2.384
+RP1 vs LP1 -FP1 pipeline-transcriptome-de n= 15913 spearman -0.949 slope -0.943
+RP2 vs LP2 -FP1 DESeq2 n= 61852 spearman -0.568 slope -1.721
+RP2 vs LP2 -FP1 pipeline-transcriptome-de n= 15375 spearman -0.979 slope -0.951
+RP4 vs LP4 -FP1 DESeq2 n= 61852 spearman -0.46 slope -1.167
+RP4 vs LP4 -FP1 pipeline-transcriptome-de n= 15539 spearman -0.979 slope -0.956
+FP1 featureCounts/DESeq2 control: genes with total count >= 30 n= 9164 spearman 0.256
+FP1 featureCounts/DESeq2 control: genes with total count >= 100 n= 5519 spearman 0.351
+FP1 featureCounts/DESeq2 control: genes with total count >= 300 n= 2337 spearman 0.521
+FP1 featureCounts/DESeq2 control: genes with total count >= 1000 n= 714 spearman 0.662

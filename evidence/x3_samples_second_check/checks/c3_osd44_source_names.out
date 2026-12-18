@@ -1,0 +1,14 @@
+CEL | ArrayExpress Source Name (genotype, condition) | NASA Source Name (genotype, spaceflight) | match
+4_Ground_WT_Col_4_052510.CEL | ('Sample 3', 'wild type genotype', 'ground') | Sample 1 Wild Type Ground Control | different Sample number | group assignment OK
+3_Ground_WT_Col_3_052510.CEL | ('Sample 2', 'wild type genotype', 'ground') | Sample 2 Wild Type Ground Control | SAME name | group assignment OK
+2_Ground_WT_Col_2_052510.CEL | ('Sample 1', 'wild type genotype', 'ground') | Sample 3 Wild Type Ground Control | different Sample number | group assignment OK
+12_Flight_WT_Col_4_052710.CEL | ('Sample 6', 'wild type genotype', 'microgravity') | Sample 4 Wild Type Space Flight | different Sample number | group assignment OK
+9_Flight_WT_Col_1_052710.CEL | ('Sample 4', 'wild type genotype', 'microgravity') | Sample 5 Wild Type Space Flight | different Sample number | group assignment OK
+11_Flight_WT_Col_3_052510.CEL | ('Sample 5', 'wild type genotype', 'microgravity') | Sample 6 Wild Type Space Flight | different Sample number | group assignment OK
+6_Ground_Act2_2_052510.CEL | ('Sample 7', 'act2-3', 'ground') | Sample 7 act2-3 Ground Control | SAME name | group assignment OK
+8_Ground_Act2_4_052510.CEL | ('Sample 9', 'act2-3', 'ground') | Sample 8 act2-3 Ground Control | different Sample number | group assignment OK
+7_Ground_Act2_3_052510.CEL | ('Sample 8', 'act2-3', 'ground') | Sample 9 act2-3 Ground Control | different Sample number | group assignment OK
+14_Flight_Act2_2_052710.CEL | ('Sample 11', 'act2-3', 'microgravity') | Sample 10 act2-3 Space Flight | different Sample number | group assignment OK
+13_Flight_Act2_1_052510.CEL | ('Sample 10', 'act2-3', 'microgravity') | Sample 11 act2-3 Space Flight | different Sample number | group assignment OK
+16_Flight_Act2_4_052710.CEL | ('Sample 12', 'act2-3', 'microgravity') | Sample 12 act2-3 Space Flight | SAME name | group assignment OK
+rows where Sample number differs from ArrayExpress: 9 of 12

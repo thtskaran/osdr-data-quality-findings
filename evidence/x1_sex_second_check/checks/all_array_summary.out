@@ -1,0 +1,64 @@
+arrays with recorded sex: 674 of 1194
+           n  nF   nM  mismatch
+study                          
+OSD-109   15   0   15         0
+OSD-111   18   0   18         0
+OSD-117   15   0   15         0
+OSD-135   23   0   23         0
+OSD-152   50  25   25        39
+OSD-153   17  17    0         0
+OSD-155   95  47   48         0
+OSD-160   12  12    0         1
+OSD-21    23  23    0         0
+OSD-25    17  17    0         0
+OSD-304   24   0   24         0
+OSD-370   60   0   60         0
+OSD-4      8   8    0         0
+OSD-455  248   0  248         2
+OSD-61     6   0    6         0
+OSD-80    37  37    0         0
+OSD-87     6   6    0         0
+overall mismatches: 42 of 674
+       study                                       array recorded  xist     y   gap rec call
+144  OSD-152                  GSM225984_Cyanine-3_sample     Male  8.54  1.32 -7.22   M    F
+145  OSD-152                  GSM225985_Cyanine-3_sample     Male  8.22  1.14 -7.09   M    F
+146  OSD-152                  GSM225986_Cyanine-3_sample     Male  7.90  0.86 -7.04   M    F
+147  OSD-152                  GSM225987_Cyanine-3_sample     Male  8.52  1.27 -7.25   M    F
+148  OSD-152                  GSM225988_Cyanine-3_sample     Male  8.81  1.08 -7.74   M    F
+149  OSD-152                  GSM225989_Cyanine-3_sample   Female  0.74  2.72  1.98   F    M
+150  OSD-152                  GSM225990_Cyanine-3_sample   Female -1.96  2.73  4.69   F    M
+151  OSD-152                  GSM225991_Cyanine-3_sample   Female  0.74  2.59  1.85   F    M
+152  OSD-152                  GSM225992_Cyanine-3_sample   Female  0.85  2.90  2.04   F    M
+153  OSD-152                  GSM225993_Cyanine-3_sample   Female  0.37  2.72  2.35   F    M
+154  OSD-152                  GSM225994_Cyanine-3_sample     Male  9.10  1.12 -7.98   M    F
+155  OSD-152                  GSM225995_Cyanine-3_sample     Male  9.11  0.88 -8.23   M    F
+156  OSD-152                  GSM225996_Cyanine-3_sample     Male  8.76  1.81 -6.95   M    F
+157  OSD-152                  GSM225997_Cyanine-3_sample     Male  8.35  1.39 -6.96   M    F
+158  OSD-152                  GSM225998_Cyanine-3_sample     Male  8.30  1.16 -7.14   M    F
+159  OSD-152                  GSM225999_Cyanine-3_sample   Female  0.60  2.60  2.00   F    M
+160  OSD-152                  GSM226000_Cyanine-3_sample   Female  0.35  2.47  2.12   F    M
+161  OSD-152                  GSM226001_Cyanine-3_sample   Female  0.73  2.56  1.84   F    M
+162  OSD-152                  GSM226002_Cyanine-3_sample   Female -0.36  2.69  3.06   F    M
+163  OSD-152                  GSM226003_Cyanine-3_sample   Female  0.22  2.75  2.52   F    M
+164  OSD-152                  GSM226004_Cyanine-3_sample   Female  1.83  2.83  1.00   F    M
+165  OSD-152                  GSM226005_Cyanine-3_sample   Female  1.18  2.72  1.54   F    M
+169  OSD-152                  GSM226009_Cyanine-3_sample     Male  7.58  1.41 -6.17   M    F
+170  OSD-152                  GSM226010_Cyanine-3_sample     Male  7.61  1.73 -5.88   M    F
+171  OSD-152                  GSM226011_Cyanine-3_sample     Male  6.54  1.46 -5.08   M    F
+172  OSD-152                  GSM226012_Cyanine-3_sample     Male  6.37  1.54 -4.82   M    F
+173  OSD-152                  GSM226013_Cyanine-3_sample     Male  5.88  1.60 -4.28   M    F
+174  OSD-152                  GSM226014_Cyanine-3_sample     Male  6.54  1.50 -5.04   M    F
+175  OSD-152                  GSM226015_Cyanine-3_sample     Male  7.76  1.31 -6.45   M    F
+176  OSD-152                  GSM226016_Cyanine-3_sample     Male  7.19  1.62 -5.57   M    F
+177  OSD-152                  GSM226017_Cyanine-3_sample     Male  7.58  1.55 -6.03   M    F
+178  OSD-152                  GSM226018_Cyanine-3_sample     Male  7.65  1.55 -6.10   M    F
+186  OSD-152                  GSM226026_Cyanine-3_sample   Female  0.71  2.71  2.00   F    M
+187  OSD-152                  GSM226027_Cyanine-3_sample   Female  1.27  2.66  1.38   F    M
+188  OSD-152                  GSM226028_Cyanine-3_sample   Female  0.90  2.90  2.00   F    M
+189  OSD-152                  GSM226029_Cyanine-3_sample   Female  1.13  2.62  1.49   F    M
+190  OSD-152                  GSM226030_Cyanine-3_sample   Female  0.29  2.63  2.34   F    M
+191  OSD-152                  GSM226031_Cyanine-3_sample   Female  1.00  2.69  1.68   F    M
+192  OSD-152                  GSM226032_Cyanine-3_sample   Female  1.81  2.54  0.73   F    M
+306  OSD-160  Mmus_BAL-TAL_4T1-Tumor_shamIR_IsoCTRL_Rep1   Female  1.16  2.18  1.01   F    M
+675  OSD-455                                  GSM3537626     Male  3.20  0.80 -2.40   M    F
+698  OSD-455                                  GSM3537649     Male  0.86  0.57 -0.29   M    F

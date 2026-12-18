@@ -1,0 +1,38 @@
+SUBSET n=6 ground vs 6 flight
+  Actb       ground 21.90 flight 23.47 shift 1.58  Welch p=0.006
+  B2m        ground 20.16 flight 21.52 shift 1.36  Welch p=0.010
+  Gapdh      ground 21.87 flight 22.35 shift 0.48  Welch p=0.357
+  Gusb       ground 27.44 flight 28.80 shift 1.36  Welch p=0.006
+  Hsp90ab1   ground 22.82 flight 23.99 shift 1.17  Welch p=0.017
+  Gusb+Actb  ground 24.67 flight 26.14 shift 1.47  Welch p=0.005
+  median Ct of other genes: ground 27.97 flight 28.96 shift 0.99 Welch p=0.029
+  per-gene shift (non-HK): median 0.83 IQR [0.31, 1.26]; fraction later in flight 0.85
+        normalisation   n  median_log2FC  frac_up  n_|FC|>1.5  n_p<.05  up  down  p<.05&|FC|>2
+0   A_paper_Gusb+Actb  84           0.64     0.86          45       39  39     0            22
+1            B_all5HK  84           0.36     0.73          38       24  21     3            10
+2  C_median_all_genes  84           0.17     0.58          37       22  14     8             9
+3    D_mean_all_genes  84          -0.12     0.44          33       24   7    17             9
+paper reports 30/84 with P<0.05 (sheet "P <" column): 0
+paper Table 2: genes with P<=0.05: 30 of 84 ; up 30 down 0
+of the 30 genes significant in the paper: p<0.05 under global-median normalisation: 13 ; |FC|>1.5 under C: 15 ; sign unchanged: 26
+          paper  paper_P  A_paper_Gusb+Actb  B_all5HK  C_median_all_genes  D_mean_all_genes  p_under_C
+Ucp1       29.3    0.122             29.306    24.134              21.095            17.306      0.010
+Acacb       4.0    0.001              4.027     3.316               2.899             2.378      0.001
+Dio2        5.5    0.042              5.478     4.511               3.943             3.235      0.055
+Slc2a4      2.2    0.002              2.235     1.840               1.609             1.320      0.013
+Fasn        2.5    0.009              2.538     2.090               1.827             1.499      0.108
+Cdkn1a      3.0    0.001              3.022     2.489               2.176             1.785      0.010
+Srebf1      2.5    0.001              2.502     2.061               1.801             1.478      0.006
+Gata3       4.5    0.079              4.461     3.674               3.211             2.635      0.077
+Shh         5.0    0.014              5.040     4.151               3.628             2.977      0.041
+Bmp2        2.9    0.020              2.911     2.397               2.095             1.719      0.023
+Bmp7        3.5    0.030              3.534     2.910               2.544             2.087      0.017
+Cfd         2.3    0.002              2.255     1.857               1.623             1.332      0.071
+Nr1h3       1.5    0.001              1.476     1.215               1.062            -1.148      0.709
+Mapk14      1.7    0.002              1.677     1.381               1.207            -1.010      0.127
+Cebpb       2.2    0.003              2.219     1.827               1.597             1.310      0.016
+Ccnd1       1.8    0.008              1.778     1.464               1.280             1.050      0.093
+Ppargc1b    2.4    0.003              2.376     1.956               1.710             1.403      0.030
+Ppard       2.0    0.003              1.963     1.617               1.413             1.159      0.012
+Creb1       1.8    0.003              1.795     1.478               1.292             1.060      0.064
+Tcf7l2      1.6    0.007              1.561     1.286               1.124            -1.084      0.176

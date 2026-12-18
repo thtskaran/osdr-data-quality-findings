@@ -1,0 +1,23 @@
+flagged total 126
+g   A   B   C
+t            
+1  17   9  12
+2  26  21  41
+
+Tier 1 by study and grade:
+g        A  B  C
+study           
+OSD-236  0  0  1
+OSD-244  9  4  3
+OSD-245  0  0  1
+OSD-248  2  1  1
+OSD-273  0  1  0
+OSD-274  0  0  3
+OSD-379  0  1  3
+OSD-515  3  2  0
+OSD-576  1  0  0
+OSD-580  1  0  0
+OSD-949  1  0  0
+
+unique biological samples flagged (tier 1): 38  A: 17  A+B: 26
+claimed-ids present: {'NEW': 98, 'NEW (V2-B "further ten weaker" may overlap)': 15, 'V2-B (named five)': 5, 'V2-E': 4, 'V2-D': 2, 'V2-C': 1, 'V2-A': 1}

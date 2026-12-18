@@ -1,0 +1,43 @@
+
+=== OSD-244  n=57  thymocyte median CPM-sum=5017
+{'clean': 34, 'T1': 10, 'T3': 10, 'T2': 3}
+                       thymocyte  thym_pct_of_median  rho_vs_core                foreign_list  foreign_n_x0.5  foreign_n_x2.0 tier
+TMS_BSL_LAR_Rep4_B4       223.79                4.46         0.53  heart,lung,liver,blood,fat               5               4   T1
+TMS_FLT_LAR_Rep3_F4       234.26                4.67         0.56     skmuscle,heart,lung,fat               5               3   T1
+TMS_BSL_ISS-T_Rep2_B2     246.88                4.92         0.73              skmuscle,heart               3               2   T1
+TMS_FLT_LAR_Rep7_F8       273.86                5.46         0.66                         fat               1               0   T1
+TMS_FLT_ISS-T_Rep8_F8     309.42                6.17         0.58             liver,blood,fat               4               1   T1
+TMS_GC_ISS-T_Rep4_G4      327.23                6.52         0.63                   heart,fat               3               0   T1
+TMS_FLT_LAR_Rep4_F5       422.67                8.42         0.60        heart,lung,blood,fat               4               2   T1
+TMS_FLT_ISS-T_Rep4_F4     782.75               15.60         0.73                       liver               2               1   T1
+TMS_FLT_ISS-T_Rep2_F2     846.20               16.87         0.81                    skmuscle               1               0   T1
+TMS_FLT_LAR_Rep2_F2       870.62               17.35         0.58              heart,lung,fat               5               2   T1
+TMS_FLT_ISS-T_Rep7_F7    1617.34               32.24         0.81                  heart,lung               2               0   T2
+TMS_BSL_ISS-T_Rep1_B1    1899.52               37.86         0.84                                           0               0   T2
+TMS_BSL_ISS-T_Rep3_B3    2156.25               42.98         0.84                    skmuscle               2               1   T2
+TMS_FLT_ISS-T_Rep1_F1    2590.59               51.64         0.87                       liver               1               1   T3
+TMS_BSL_ISS-T_Rep9_B9    2752.05               54.85         0.80                   heart,fat               2               1   T3
+TMS_GC_LAR_Rep8_G9       2977.29               59.34         0.74     skmuscle,heart,lung,fat               4               1   T3
+TMS_BSL_LAR_Rep8_B8      3320.69               66.19         0.85                    skmuscle               2               1   T3
+TMS_FLT_LAR_Rep5_F6      3822.88               76.20         0.82                   blood,fat               3               1   T3
+TMS_FLT_ISS-T_Rep3_F3    4545.18               90.59         0.89         skmuscle,lung,liver               4               2   T3
+TMS_BSL_ISS-T_Rep7_B7    4589.03               91.47         0.93                       heart               1               1   T3
+TMS_BSL_LAR_Rep5_B5      5754.82              114.70         0.94                    skmuscle               1               1   T3
+TMS_GC_ISS-T_Rep3_G3     5937.95              118.35         0.96                       heart               2               0   T3
+TMS_GC_ISS-T_Rep5_G5     6333.39              126.24         0.91               skmuscle,lung               2               1   T3
+clean samples: rho_vs_core min/median: 0.791 0.943
+flagged samples rho_vs_core: {'min': 0.534, '50%': 0.808, 'max': 0.962}
+
+=== OSD-515  n=30  thymocyte median CPM-sum=6553
+{'clean': 22, 'T2': 4, 'T1': 2, 'T3': 2}
+                 thymocyte  thym_pct_of_median  rho_vs_core                   foreign_list  foreign_n_x0.5  foreign_n_x2.0 tier
+RR23_TMS_FLT_F8     641.48                9.79         0.69            skmuscle,lung,blood               3               3   T1
+RR23_TMS_FLT_F7     723.61               11.04         0.73            skmuscle,lung,blood               4               2   T1
+RR23_TMS_FLT_F9    1611.66               24.60         0.68  skmuscle,heart,lung,blood,fat               5               3   T2
+RR23_TMS_VIV_V9    2168.21               33.09         0.83                 heart,lung,fat               3               0   T2
+RR23_TMS_VIV_V7    3005.89               45.87         0.89                 skmuscle,blood               3               1   T2
+RR23_TMS_GC_G7     3233.44               49.35         0.87                       skmuscle               2               0   T2
+RR23_TMS_VIV_V3    3569.44               54.47         0.94                          blood               1               0   T3
+RR23_TMS_GC_G2     6876.93              104.95         0.97                       skmuscle               1               1   T3
+clean samples: rho_vs_core min/median: 0.827 0.958
+flagged samples rho_vs_core: {'min': 0.682, '50%': 0.848, 'max': 0.968}

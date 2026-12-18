@@ -1,0 +1,80 @@
+mm_factor  False  True 
+grp                    
+ISS-T         40      0
+LAR           24     16
+total mismatch Age factor vs name code: 16 of 80
+total mismatch eut-age vs name code: 0
+                     Sample Name Factor Value[Spaceflight] Factor Value[Age] Parameter Value[Age at Euthanasia] code
+30   RRRM2_R-KDN_FLT_LAR_OLD_FO1              Space Flight                12                                 37  OLD
+32   RRRM2_R-KDN_FLT_LAR_OLD_FO5              Space Flight                12                                 37  OLD
+33   RRRM2_R-KDN_FLT_LAR_YNG_FY6              Space Flight                29                                 20  YNG
+35  RRRM2_R-KDN_FLT_LAR_YNG_FY10              Space Flight                29                                 20  YNG
+37  RRRM2_R-KDN_FLT_LAR_YNG_FY14              Space Flight                29                                 20  YNG
+38  RRRM2_R-KDN_FLT_LAR_OLD_FO17              Space Flight                12                                 37  OLD
+50    RRRM2_R-KDN_GC_LAR_YNG_GY1            Ground Control                29                                 20  YNG
+51    RRRM2_R-KDN_GC_LAR_YNG_GY3            Ground Control                29                                 20  YNG
+52    RRRM2_R-KDN_GC_LAR_YNG_GY5            Ground Control                29                                 20  YNG
+55   RRRM2_R-KDN_GC_LAR_OLD_GO11            Ground Control                12                                 37  OLD
+56   RRRM2_R-KDN_GC_LAR_OLD_GO13            Ground Control                12                                 37  OLD
+57   RRRM2_R-KDN_GC_LAR_OLD_GO15            Ground Control                12                                 37  OLD
+71   RRRM2_R-KDN_VIV_LAR_OLD_VO3          Vivarium Control                12                                 37  OLD
+73   RRRM2_R-KDN_VIV_LAR_OLD_VO7          Vivarium Control                12                                 37  OLD
+78  RRRM2_R-KDN_VIV_LAR_YNG_VY16          Vivarium Control                29                                 20  YNG
+79  RRRM2_R-KDN_VIV_LAR_YNG_VY19          Vivarium Control                29                                 20  YNG
+Factor Value[Age]  12  29
+code                     
+OLD                 8  32
+YNG                32   8
+Parameter Value[Age at Euthanasia]  12  20  29  37
+code                                              
+OLD                                  0   0  10  30
+YNG                                 10  30   0   0
+Parameter Value[Recovery Duration on Earth]
+      50
+24    30
+Name: count, dtype: int64
+code                                                                           OLD  YNG
+Factor Value[Spaceflight] Factor Value[Age] Factor Value[Euthanasia Location]          
+Basal Control             12 week           On Earth                             0   10
+                          29 week           On Earth                            10    0
+Ground Control            12 week           On Earth                             3    7
+                          29 week           On Earth                             7    3
+Space Flight              12 week           On Earth                             3    2
+                                            On ISS                               0    5
+                          29 week           On Earth                             2    3
+                                            On ISS                               5    0
+Vivarium Control          12 week           On Earth                             2    8
+                          29 week           On Earth                             8    2
+code                                   OLD  YNG
+condition                                      
+Basal.Control...12.week...On.Earth       0   10
+Basal.Control...29.week...On.Earth      10    0
+Ground.Control...12.week...On.Earth      3    7
+Ground.Control...29.week...On.Earth      7    3
+Space.Flight...12.week...On.Earth        3    2
+Space.Flight...12.week...On.ISS          0    5
+Space.Flight...29.week...On.Earth        2    3
+Space.Flight...29.week...On.ISS          5    0
+Vivarium.Control...12.week...On.Earth    2    8
+Vivarium.Control...29.week...On.Earth    8    2
+Traceback (most recent call last):
+  File "<project>/scripts/research_venv/lib64/python3.14/site-packages/pandas/core/indexes/base.py", line 3816, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 172, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 201, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7726, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7734, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Factor Value[Age]'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<project>/research_notes/NASA record verification/x4_fields_second_check/checks/d_check.py", line 32, in <module>
+    m=rs.merge(df,on='Sample Name'); print('runsheet age == ISA age:',(m['Factor Value[Age]_x'].str.replace(' week','')==m[A]).mean())
+                                                                                                                         ~^^^
+  File "<project>/scripts/research_venv/lib64/python3.14/site-packages/pandas/core/frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "<project>/scripts/research_venv/lib64/python3.14/site-packages/pandas/core/indexes/base.py", line 3823, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Factor Value[Age]'

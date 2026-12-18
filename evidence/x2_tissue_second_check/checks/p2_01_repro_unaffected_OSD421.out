@@ -1,0 +1,22 @@
+OSD 421 samples 20 groups: {'Space.Flight': 10, 'Ground.Control': 10}
+panel medians/max: {'liver': 78.0, 'skmuscle': 68.0, 'heart': 18.0, 'blood': 16849.0, 'lymphoid': 2264.0, 'fat': 2008.0, 'lung': 8.0, 'thymocyte': 1589.0, 'myelin': 18.0} {'liver': 228.0, 'skmuscle': 203.0, 'heart': 824.0, 'blood': 31755.0, 'lymphoid': 4241.0, 'fat': 6309.0, 'lung': 23.0, 'thymocyte': 3656.0, 'myelin': 50.0}
+pydeseq2 time 98 s
+   n_nasa   n_py  n_both  pearson_lfc  spearman_lfc  median_abs_lfc_diff  spearman_logp  nasa_sig_padj<0.05  py_sig_padj<0.05  overlap_0.05  jaccard_0.05  nasa_sig_padj<0.1  py_sig_padj<0.1  overlap_0.1  jaccard_0.1
+0   22978  22978   22978       0.9697        0.9617               0.0291         0.8712                1340              1434          1172        0.7316               1840             1942         1605       0.7373
+
+MEDIANS across contrasts:
+ n_nasa                 22978.0000
+n_py                   22978.0000
+n_both                 22978.0000
+pearson_lfc                0.9697
+spearman_lfc               0.9617
+median_abs_lfc_diff        0.0291
+spearman_logp              0.8712
+nasa_sig_padj<0.05      1340.0000
+py_sig_padj<0.05        1434.0000
+overlap_0.05            1172.0000
+jaccard_0.05               0.7316
+nasa_sig_padj<0.1       1840.0000
+py_sig_padj<0.1         1942.0000
+overlap_0.1             1605.0000
+jaccard_0.1                0.7373

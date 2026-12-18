@@ -1,0 +1,315 @@
+== OSD-147 vs OSD-205
+OSD-147: Arg1 functions in the physiological adaptation of undifferentiated plant cells to spaceflight | released 01-Sep-2017 | acc ['GSE81442'] | pmid ['29088549', '30658467'] | n=18 | mission ['SpaceX-2'] | project ['Undifferentiated Cell development in Arabidopsis plants in Microgravity']
+OSD-205: HSFA2 functions in the physiological adaptation of undifferentiated plant cells to spaceflight micro | released 01-Dec-2018 | acc ['GSE95388'] | pmid ['30658467'] | n=16 | mission ['SpaceX-2'] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 18 B 16 shared exact 10 shared after normalising 10
+files: A 33 B 44 same name-stem+size: 12 (>=100KB: 10 )
+   by category: {'Microarray Data Files': 10, 'GeneLab Processed Microarray Data Files': 2}
+   example: ['microarray_GSM2152575_11988_Ferl_GCA1.2_ATH1-121501_.CEL.gz', 'microarray_GSM2152572_11904_Ferl_FB1_ATH1-121501_.CEL.gz', 'microarray_GSM2152570_11987_Ferl_FA1.2_ATH1-121501_.CEL.gz']
+md5 lists on disk: A 6 B 6 A files whose md5 appears in B: 0 []
+== OSD-14 vs OSD-15
+OSD-14: Response of Pseudomonas aeruginosa PAO1 to low shear modeled microgravity | released 29-Jul-2010 | acc ['E-GEOD-16970'] | pmid ['20236169'] | n=8 | mission [] | project []
+OSD-15: Transcriptional and proteomic response of Pseudomonas aeruginosa PAO1 to spaceflight conditions invo | released 28-Jun-2011 | acc ['E-GEOD-22684'] | pmid ['21169425'] | n=8 | mission ['STS-115'] | project ['Effect of Spaceflight on Microbial Gene Expression and Virulence']
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 8 B 8 shared exact 2 shared after normalising 2
+files: A 20 B 20 same name-stem+size: 4 (>=100KB: 2 )
+   by category: {'Microarray Data Files': 2, 'GeneLab Processed Microarray Data Files': 2}
+   example: ['microarray_GSM424833.CEL', 'array_software_versions_GLmicroarray.md', 'array_processed_md5sum_GLmicroarray.tsv']
+md5 lists on disk: A 6 B 6 A files whose md5 appears in B: 0 []
+== OSD-55 vs OSD-128
+OSD-55: microRNA expression profiles in human peripheral blood lymphocytes cultured in modeled microgravity | released 17-Jul-2014 | acc ['E-GEOD-57400'] | pmid ['25045661'] | n=24 | mission [] | project []
+OSD-128: Identification of miRNAs involved in cell response to ionizing radiation and modeled microgravity | released 29-Apr-2012 | acc ['GSE20120'] | pmid ['22347458'] | n=72 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 24 B 72 shared exact 0 shared after normalising 0
+files: A 2 B 3 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 0
+== OSD-56 vs OSD-129
+OSD-56: Gene expression profiling of human peripheral blood lymphocytes cultured in modeled microgravity | released 17-Jul-2014 | acc ['E-GEOD-57408'] | pmid ['25045661'] | n=10 | mission [] | project []
+OSD-129: Gene expression profiling of PBL in response to ionizing radiation and modeled microgravity | released 10-Apr-2012 | acc ['GSE20173'] | pmid ['22347458'] | n=20 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 10 B 20 shared exact 0 shared after normalising 0
+files: A 2 B 32 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 5
+== OSD-40 vs OSD-44
+OSD-40: Gene expression profiling of C. elegans under various thermal conditions | released Jun-30-2010 | acc ['E-GEOD-14475'] | pmid [] | n=12 | mission [] | project []
+OSD-44: Transcriptomics analysis of etiolated Arabidopsis thaliana seedlings in response to microgravity | released 15-Sep-2015 | acc ['E-MTAB-3011'] | pmid ['25587145'] | n=12 | mission ['STS-131'] | project ['Investigations of the Plant Cytoskeleton in Microgravity With Gene Profiling and Cytochemistry']
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 12 B 12 shared exact 0 shared after normalising 0
+files: A 13 B 24 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 6
+== OSD-815 vs OSD-816
+OSD-815: The ex vivo human translaminar autonomous system to study spaceflight associated neuro-ocular syndro | released 23-Jul-2026 | acc [] | pmid [''] | n=44 | mission [] | project []
+OSD-816: The ex vivo human translaminar autonomous system to study spaceflight associated neuro-ocular syndro | released 23-Jul-2026 | acc [] | pmid [''] | n=25 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 44 B 25 shared exact 0 shared after normalising 0
+files: A 74 B 67 same name-stem+size: 23 (>=100KB: 23 )
+   by category: {'Supplemental Materials': 23}
+   example: ['sup_32115_Processed_Pressure_Data.zip', 'sup_39574_Processed_Pressure_Data.zip', 'sup_41204_Processed_Pressure_Data.zip']
+md5 lists on disk: A 0 B 0
+== OSD-679 vs OSD-680
+OSD-679: Head-Down Tilt As a Model for Intracranial and Intraocular Pressures, and Retinal Changes during Spa | released 16-Dec-2024 | acc [] | pmid [] | n=644 | mission [] | project ['OS-136']
+OSD-680: Head-Down Tilt As a Model for Intracranial and Intraocular Pressures, and Retinal Changes during Spa | released 16-Dec-2024 | acc [] | pmid [] | n=68 | mission [] | project ['OS-136']
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 644 B 68 shared exact 68 shared after normalising 68
+files: A 20 B 7 same name-stem+size: 3 (>=100KB: 1 )
+   by category: {'Supplemental Materials': 3}
+   example: ['sup_Fuller_DataDictionary.xlsx', 'sup_SANS Master List.xlsx', 'sup_DSA SANS ReadMe.pdf']
+md5 lists on disk: A 0 B 0
+== OSD-583 vs OSD-660
+OSD-583: Characterization of mouse ocular responses (intraocular pressure) to a 35-day (RR-9) spaceflight mis | released 27-Jan-2023 | acc [] | pmid ['31160660'] | n=100 | mission ['SpaceX-12'] | project ['Rodent Research 9 (RR9) (ARC00XX200)']
+OSD-660: Toward countering muscle and bone loss with spaceflight: GSK3 as a potential target (Tibialis Anteri | released 26-Sep-2023 | acc [] | pmid [''] | n=40 | mission ['SpaceX-12'] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 100 B 40 shared exact 40 shared after normalising 40
+files: A 3 B 3 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 0
+== OSD-557 vs OSD-583
+OSD-557: Spaceflight influences gene expression, photoreceptor integrity, and oxidative stress related damage | released 30-May-2023 | acc [] | pmid ['31527661', '33191924'] | n=35 | mission ['SpaceX-12'] | project ['Rodent Research 9 (RR9) (ARC00XX200), RR9 Retina MicroCT Measurements']
+OSD-583: Characterization of mouse ocular responses (intraocular pressure) to a 35-day (RR-9) spaceflight mis | released 27-Jan-2023 | acc [] | pmid ['31160660'] | n=100 | mission ['SpaceX-12'] | project ['Rodent Research 9 (RR9) (ARC00XX200)']
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 35 B 100 shared exact 35 shared after normalising 35
+files: A 62 B 3 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 0
+== OSD-896 vs OSD-897
+OSD-896: Deficits in Sustained Attention and Changes in Dopaminergic Protein Levels following Exposure to Pro | released 18-Nov-2025 | acc [] | pmid [''] | n=37 | mission [] | project []
+OSD-897: Deficits in Sustained Attention and Changes in Dopaminergic Protein Levels following Exposure to Pro | released 20-Nov-2025 | acc [] | pmid [''] | n=37 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 37 B 37 shared exact 37 shared after normalising 37
+files: A 7 B 5 same name-stem+size: 2 (>=100KB: 0 )
+   by category: {'Data Dictionary': 1, 'Western Blot': 1}
+   example: ['dictionary_Davis2015_DataDictionary.csv', 'western-blot_F-L_FC and PC Westerns_05Apr2024.xlsx']
+md5 lists on disk: A 0 B 0
+== OSD-310 vs OSD-351
+OSD-310: Spaceflight-induced (STS-62) vertebral bone loss in ovariectomized rats is associated with increased | released 27-Mar-2023 | acc ['NNX12AL24G__3471201692'] | pmid [''] | n=22 | mission ['STS-62'] | project ['Role of Marrow Adipocytes in Bone Loss during Simulated Spaceflight (NNX12AL24G)']
+OSD-351: Effects of Spaceflight on Bone Microarchitecture in the Axial and Appendicular Skeleton in Growing O | released 20-Jan-2023 | acc ['LSDA_NNX12AL24G__3471210148'] | pmid ['26691062'] | n=102 | mission ['STS-62'] | project ['Role of Marrow Adipocytes in Bone Loss during Simulated Spaceflight (NNX12AL24G)']
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 22 B 102 shared exact 22 shared after normalising 22
+files: A 3 B 5 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 0
+== OSD-654 vs OSD-661
+OSD-654: Toward countering muscle and bone loss with spaceflight: GSK3 as a potential target (Tibia, RR9 and  | released 04-Oct-2023 | acc [] | pmid [''] | n=35 | mission ['SpaceX-12'] | project []
+OSD-661: Toward countering muscle and bone loss with spaceflight: GSK3 as a potential target (Lumbar Spine, H | released 25-Oct-2023 | acc [] | pmid [''] | n=10 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 35 B 10 shared exact 10 shared after normalising 10
+files: A 5 B 3 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 0
+== OSD-738 vs OSD-751
+OSD-738: Effects of Space Flight on Inflammasome Activation in the Brain of Mice (Brain, Western Blot and ECL | released 10-Mar-2025 | acc [] | pmid [''] | n=20 | mission ['SpaceX-4'] | project ['Role of DJ1 protein in dopamine dysregulation of the brain in spaceflight condition']
+OSD-751: Effects of Space Flight on Inflammasome Activation in the Brain of Mice (Cortex; ECLIA) | released 10-Mar-2025 | acc [] | pmid [''] | n=8 | mission ['SpaceX-4'] | project ['Role of DJ1 protein in dopamine dysregulation of the brain in spaceflight condition']
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 20 B 8 shared exact 8 shared after normalising 8
+files: A 19 B 4 same name-stem+size: 2 (>=100KB: 0 )
+   by category: {'Data Dictionary': 1, 'ECLIA': 1}
+   example: ['dictionary_Roy_DataDictionary.csv', 'Immunoassay_Roy_ECLIA_AllTissues_SUBMITTED.xlsx']
+md5 lists on disk: A 0 B 0
+== OSD-980 vs OSD-981
+OSD-980: Cold stress during room temperature housing alters skeletal response to simulated microgravity (hind | released 19-May-2026 | acc [] | pmid ['36584865'] | n=300 | mission [] | project []
+OSD-981: Bone Marrow Adipose Tissue Is Not Required for Reconstitution of the Immune System Following Irradia | released 08-May-2026 | acc [] | pmid ['38396660'] | n=140 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 300 B 140 shared exact 100 shared after normalising 100
+files: A 4 B 10 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 0
+== OSD-363 vs OSD-364
+OSD-363: Inflammatory gene expression signatures in idiopathic intracranial hypertension: possible implicatio | released 12-Mar-2021 | acc [] | pmid ['29354685'] | n=21 | mission [] | project ['Brain Gene Expression Signatures from Cerebrospinal Fluid Exosome RNA Profiling']
+OSD-364: Inflammatory gene expression signatures in idiopathic intracranial hypertension: possible implicatio | released 12-Mar-2021 | acc [] | pmid ['29354685'] | n=21 | mission [] | project ['Brain Gene Expression Signatures from Cerebrospinal Fluid Exosome RNA Profiling']
+title identical: False | description identical: True | description of one contains other: True
+sample names: A 21 B 21 shared exact 21 shared after normalising 21
+files: A 3 B 3 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 0
+== OSD-596 vs OSD-836
+OSD-596: Artificial gravity partially protects space-induced neurological deficits in Drosophila melanogaster | released 25-May-2023 | acc [] | pmid [''] | n=83 | mission ['SpaceX-14'] | project []
+OSD-836: Effects of photon irradiation in the presence and absence of hindlimb unloading on the behavioral pe | released 02-Jun-2025 | acc [] | pmid [''] | n=97 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 83 B 97 shared exact 67 shared after normalising 67
+files: A 3 B 10 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 0
+== OSD-969 vs OSD-970
+OSD-969: Evidence for increased thermogenesis in female C57BL/6J mice housed aboard the international space s | released 03-Mar-2026 | acc [] | pmid [''] | n=16 | mission ['SpaceX-4'] | project ['OS-818']
+OSD-970: Evidence for increased thermogenesis in female C57BL/6J mice housed aboard the international space s | released 03-Mar-2026 | acc [] | pmid [''] | n=16 | mission ['SpaceX-4'] | project ['OS-818']
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 16 B 16 shared exact 12 shared after normalising 12
+files: A 2 B 2 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 0
+== OSD-267 vs OSD-269
+OSD-267: Microbiological and nutritional analysis of lettuce crops grown on the International Space Station-V | released 21-Feb-2020 | acc [] | pmid ['32210992'] | n=12 | mission ['SpaceX-3'] | project ['Veggie Hardware Validation Test (VEG-01)']
+OSD-269: Microbiological and nutritional analysis of lettuce crops grown on the International Space Station-V | released 21-Feb-2020 | acc [] | pmid ['32210992', ''] | n=15 | mission ['SpaceX-8'] | project ["'Veggie' Vegetable Production System Proof of Concept Flight"]
+title identical: False | description identical: True | description of one contains other: True
+sample names: A 12 B 15 shared exact 9 shared after normalising 9
+files: A 217 B 106 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 164 B 0
+== OSD-215 vs OSD-216
+OSD-215: HARV replication of the BRIC-21 Bacillus subtilis spaceflight samples | released 04-Dec-2020 | acc [] | pmid ['33074712'] | n=8 | mission [] | project []
+OSD-216: HARV replication of the BRIC-23 Bacillus subtilis spaceflight | released 04-Dec-2020 | acc [] | pmid ['33074712'] | n=8 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 8 B 8 shared exact 4 shared after normalising 4
+files: A 139 B 17 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 120 B 0
+== OSD-374 vs OSD-611
+OSD-374: Bi-directional and shared epigenomic signatures following proton irradiation | released 28-Apr-2022 | acc [] | pmid ['28860502'] | n=16 | mission [] | project ['The Relation between Cognitive Injury Network Stability and Epigenetic Change Following Exposure to Space Radiation']
+OSD-611: Postsynaptic density radiation signature following space irradiation | released 16-Jan-2025 | acc [] | pmid ['37440997'] | n=13 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 16 B 13 shared exact 12 shared after normalising 12
+files: A 152 B 214 same name-stem+size: 1 (>=100KB: 0 )
+   by category: {'GeneLab Processed RNA-Seq Files': 1}
+   example: ['rna_seq_software_versions_GLbulkRNAseq.md']
+md5 lists on disk: A 125 B 173 A files whose md5 appears in B: 1 ['software_versions_GLbulkRNAseq.md']
+== OSD-109 vs OSD-117
+OSD-109: Delayed Cardiomyocyte Response to Total Body Particle Radiation Exposure - Identification of Regulat | released 01-Jan-2016 | acc ['E-GEOD-68874'] | pmid ['26408534', '30717456'] | n=15 | mission [] | project ['Evaluation of Space Radiation-induced Myocardial and BM-derived EPC Damage and Assessment of Associated Long-term Degenerative Cardiovascula
+OSD-117: Delayed Cardiomyocyte Response to Total Body Particle Radiation Exposure - Identification of Regulat | released 01-Jan-2016 | acc ['E-GEOD-68875'] | pmid ['26408534', '30717456'] | n=15 | mission [] | project ['Evaluation of Space Radiation-induced Myocardial and BM-derived EPC Damage and Assessment of Associated Long-term Degenerative Cardiovascula
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 15 B 15 shared exact 0 shared after normalising 7
+files: A 27 B 27 same name-stem+size: 2 (>=100KB: 0 )
+   by category: {'GeneLab Processed Microarray Data Files': 2}
+   example: ['array_software_versions_GLmicroarray.md', 'array_processed_md5sum_GLmicroarray.tsv']
+md5 lists on disk: A 6 B 6 A files whose md5 appears in B: 0 []
+== OSD-111 vs OSD-135
+OSD-111: Global gene expression analysis highlights microgravity sensitive key genes in soleus and EDL of 30  | released 15-Jan-2017 | acc ['GSE80223'] | pmid ['28076365', '30044882', '29520055'] | n=18 | mission ['Bion_M1'] | project []
+OSD-135: Global gene expression analysis highlights microgravity sensitive key genes in longissimus dorsi and | released 23-May-2017 | acc ['GSE94381'] | pmid ['28529490'] | n=23 | mission ['Bion_M1'] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 18 B 23 shared exact 0 shared after normalising 0
+files: A 27 B 32 same name-stem+size: 2 (>=100KB: 0 )
+   by category: {'GeneLab Processed Microarray Data Files': 2}
+   example: ['array_software_versions_GLmicroarray.md', 'array_processed_md5sum_GLmicroarray.tsv']
+md5 lists on disk: A 3 B 3 A files whose md5 appears in B: 0 []
+== OSD-240 vs OSD-241
+OSD-240: Transcriptional analysis of dorsal skin from mice flown on the RR-5 mission | released 12-Aug-2019 | acc [] | pmid [] | n=20 | mission ['SpaceX-11'] | project ['Rodent Research-5']
+OSD-241: Transcriptional analysis of femoral skin from mice flown on the RR-5 mission | released 12-Aug-2019 | acc [] | pmid [] | n=19 | mission ['SpaceX-11'] | project ['Rodent Research-5']
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 20 B 19 shared exact 0 shared after normalising 0
+files: A 477 B 455 same name-stem+size: 2 (>=100KB: 0 )
+   by category: {'GeneLab Processed RNA-Seq Files': 2}
+   example: ['rna_seq_contrasts_GLbulkRNAseq.csv', 'rna_seq_software_versions_GLbulkRNAseq.md']
+md5 lists on disk: A 352 B 336 A files whose md5 appears in B: 2 ['contrasts_GLbulkRNAseq.csv', 'software_versions_GLbulkRNAseq.md']
+== OSD-302 vs OSD-311
+OSD-302: ISS Enterobacteriales Genomes | released 31-May-2020 | acc ['PRJNA635942'] | pmid [] | n=19 | mission [] | project ['ISS Microbial Observatory']
+OSD-311: Part two: ISS Enterobacteriales | released 31-Jul-2020 | acc ['PRJNA635942'] | pmid [] | n=12 | mission [] | project ['ISS Microbial Observatory']
+title identical: False | description identical: True | description of one contains other: True
+sample names: A 19 B 12 shared exact 0 shared after normalising 0
+files: A 58 B 13 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 0
+== OSD-781 vs OSD-787
+OSD-781: Skeletal muscle-on-a-chip in microgravity as a platform for regeneration modeling and drug screening | released 02-Jul-2024 | acc ['GSE238215'] | pmid [''] | n=8 | mission ['NG-16'] | project []
+OSD-787: Skeletal muscle-on-a-chip in microgravity as a platform for regeneration modeling and drug screening | released 02-Jul-2024 | acc ['GSE238215'] | pmid [''] | n=8 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 8 B 8 shared exact 0 shared after normalising 0
+files: A 162 B 162 same name-stem+size: 3 (>=100KB: 0 )
+   by category: {'RNA-Seq': 1, 'GeneLab Processed RNA-Seq Files': 2}
+   example: ['rna-seq_raw_md5sum_GLbulkRNAseq.tsv', 'rna_seq_processed_md5sum_GLbulkRNAseq.tsv', 'rna_seq_software_versions_GLbulkRNAseq.md']
+md5 lists on disk: A 159 B 159 A files whose md5 appears in B: 1 ['software_versions_GLbulkRNAseq.md']
+== OSD-863 vs OSD-871
+OSD-863: Effects of microgravity on human iPSC-derived neural organoids on the International Space Station -  | released 14-Aug-2024 | acc ['GSE259421'] | pmid ['39441987'] | n=19 | mission ['SpaceX-19'] | project []
+OSD-871: Effects of microgravity on human iPSC-derived neural organoids on the International Space Station -  | released 14-Aug-2024 | acc ['GSE259421'] | pmid ['39441987'] | n=23 | mission ['SpaceX-19'] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 19 B 23 shared exact 0 shared after normalising 0
+files: A 338 B 402 same name-stem+size: 1 (>=100KB: 0 )
+   by category: {'GeneLab Processed RNA-Seq Files': 1}
+   example: ['rna_seq_software_versions_GLbulkRNAseq.md']
+md5 lists on disk: A 335 B 399 A files whose md5 appears in B: 1 ['software_versions_GLbulkRNAseq.md']
+== OSD-990 vs OSD-998
+OSD-990: Transcriptional Response in Human Jurkat T Lymphocytes to a near Physiological Hypergravity Environm | released 07-Feb-2023 | acc ['GSE221579'] | pmid ['36674869'] | n=60 | mission [] | project []
+OSD-998: Transcriptional Response in Human Jurkat T Lymphocytes to a near Physiological Hypergravity Environm | released 07-Feb-2023 | acc ['GSE221579'] | pmid [''] | n=20 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 60 B 20 shared exact 0 shared after normalising 0
+files: A 123 B 43 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 0
+== OSD-999 vs OSD-1000
+OSD-999: Sex‐Specific Changes in Brain Organoids from Acute Simulated Galactic Cosmic Radiation are Rescued b | released 08-Dec-2025 | acc ['GSE309755'] | pmid [''] | n=48 | mission [] | project []
+OSD-1000: Sex‐Specific Changes in Brain Organoids from Acute Simulated Galactic Cosmic Radiation are Rescued b | released 08-Dec-2025 | acc ['GSE309755'] | pmid [''] | n=18 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 48 B 18 shared exact 0 shared after normalising 0
+files: A 99 B 21 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 0
+== OSD-973 vs OSD-974
+OSD-973: Microarray analysis of differentially expressed genes in the kidneys and testes of mice after long-t | released 27-May-2009 | acc ['GSE14290'] | pmid ['19398854'] | n=12 | mission [] | project []
+OSD-974: Microarray analysis of differentially expressed genes in the kidneys and testes of mice after long-t | released 27-May-2009 | acc ['GSE14290'] | pmid ['19398854'] | n=12 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 12 B 12 shared exact 0 shared after normalising 0
+files: A 2 B 2 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 0
+== OSD-718 vs OSD-719
+OSD-718: Effects of 32 Days Aboard the ISS on Gastrocnemius Tendon Nanomechanics (Gastrocnemius tendon, RR-1  | released 24-Sep-2024 | acc [] | pmid [] | n=17 | mission ['SpaceX-4'] | project []
+OSD-719: Sexual Dimorphism during Integrative Endocrine and Immune Responses to Ionizing Radiation in Mice -- | released 17-May-2024 | acc [] | pmid ['38409284'] | n=12 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 17 B 12 shared exact 0 shared after normalising 0
+files: A 14 B 226 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 223
+== OSD-55 vs OSD-56
+OSD-55: microRNA expression profiles in human peripheral blood lymphocytes cultured in modeled microgravity | released 17-Jul-2014 | acc ['E-GEOD-57400'] | pmid ['25045661'] | n=24 | mission [] | project []
+OSD-56: Gene expression profiling of human peripheral blood lymphocytes cultured in modeled microgravity | released 17-Jul-2014 | acc ['E-GEOD-57408'] | pmid ['25045661'] | n=10 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 24 B 10 shared exact 0 shared after normalising 0
+files: A 2 B 2 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 0
+== OSD-128 vs OSD-129
+OSD-128: Identification of miRNAs involved in cell response to ionizing radiation and modeled microgravity | released 29-Apr-2012 | acc ['GSE20120'] | pmid ['22347458'] | n=72 | mission [] | project []
+OSD-129: Gene expression profiling of PBL in response to ionizing radiation and modeled microgravity | released 10-Apr-2012 | acc ['GSE20173'] | pmid ['22347458'] | n=20 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: True
+sample names: A 72 B 20 shared exact 0 shared after normalising 0
+files: A 3 B 32 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 5
+== OSD-157 vs OSD-152
+OSD-157: Gene expression in human peripheral blood 48 hours after exposure to ionizing radiation | released 11-Sep-2013 | acc ['E-GEOD-44201'] | pmid ['24168352'] | n=75 | mission [] | project []
+OSD-152: Transcription profiling of human peripheral blood to development gene expression signatures for prac | released 18-Oct-2008 | acc ['E-GEOD-8917'] | pmid ['18572087'] | n=50 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 75 B 50 shared exact 0 shared after normalising 0
+files: A 94 B 61 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 10 B 5 A files whose md5 appears in B: 0 []
+== OSD-176 vs OSD-178
+OSD-176: Regulation of early signaling and gene expression in the alpha-particle and bystander response of IM | released 21-Jul-2010 | acc ['E-GEOD-18760'] | pmid ['20670442'] | n=12 | mission [] | project []
+OSD-178: IMR90 radiation bystander time-course experiment 0.5Gy alpha particle | released 14-Jan-2011 | acc ['E-GEOD-21059'] | pmid ['21205307'] | n=72 | mission [] | project []
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 12 B 72 shared exact 0 shared after normalising 0
+files: A 14 B 84 same name-stem+size: 0 (>=100KB: 0 )
+   by category: {}
+   example: []
+md5 lists on disk: A 0 B 5
+== OSD-74 vs OSD-80
+OSD-74: Densely Ionizing Radiation Effects on the Microenvironment Promote Aggressive Trp53 Null Mammary Car | released 10-Oct-2014 | acc ['E-GEOD-56704'] | pmid ['25304265'] | n=45 | mission [] | project ['NSCOR: The contribution of non-targeted effects in HZE cancer risk']
+OSD-80: Response of mammary tissue to high-LET HZE particle (Silicon ions) radiation or low-LET gamma-rays | released 30-Nov-2013 | acc ['E-GEOD-48392'] | pmid ['24038768'] | n=37 | mission [] | project ['NSCOR: The contribution of non-targeted effects in HZE cancer risk']
+title identical: False | description identical: False | description of one contains other: False
+sample names: A 45 B 37 shared exact 0 shared after normalising 0
+files: A 57 B 49 same name-stem+size: 2 (>=100KB: 0 )
+   by category: {'GeneLab Processed Microarray Data Files': 2}
+   example: ['array_software_versions_GLmicroarray.md', 'array_processed_md5sum_GLmicroarray.tsv']
+md5 lists on disk: A 6 B 6 A files whose md5 appears in B: 0 []

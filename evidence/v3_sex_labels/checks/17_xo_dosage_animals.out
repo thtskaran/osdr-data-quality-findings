@@ -1,0 +1,39 @@
+      study                                        sample             source                          tissue  n_XXpeers  n_malepeers  Kdm6a_ratio_vs_XX  Kdm5c_ratio_vs_XX  Eif2s3x_ratio_vs_XX  Ddx3x_ratio_vs_XX  Kdm6a_cpm  Kdm5c_cpm  Eif2s3x_cpm  Ddx3x_cpm  Xist_cpm  XXpeer_Xist_med
+0   OSD-202          Mmus_C57-6J_BRN_HLU_IR_1mon_Rep2_M57                 57                           brain         39            0               0.70               0.83                 0.84               0.99       22.8       51.0        118.7      324.0      0.88            481.8
+1   OSD-240                  Mmus_BAL-TAL_DSKN_GC_Rep1_G1            GC1-LAR                     dorsal skin         18            1               0.56               0.87                 0.70               0.87       64.4      142.6        147.5      376.7      0.46           1737.5
+2   OSD-241                  Mmus_BAL-TAL_FSKN_GC_Rep1_G1            GC1-LAR            femoral lateral skin         18            0               0.60               1.13                 0.83               1.05       69.8      212.1        192.6      490.7      0.48           1817.6
+3   OSD-243               Mmus_C57-6T_DSKN_GC_LAR_Rep8_G9           LAR GC 9                     dorsal skin         52            0               0.75               0.86                 1.15               1.49      102.8      118.7        285.3      842.8      5.88           3219.1
+4   OSD-244                Mmus_C57-6T_TMS_GC_LAR_Rep8_G9           LAR GC 9                          Thymus         56            0               0.40               0.85                 0.64               0.73       52.6       81.4        130.6      377.2      0.28           3814.5
+5   OSD-245                Mmus_C57-6T_LVR_GC_LAR_Rep7_G9           LAR GC 9                           Liver         58            0               0.44               0.66                 0.50               0.55        9.7       21.9         53.6       98.1      0.26           1023.7
+6   OSD-246                Mmus_C57-6T_SPL_GC_LAR_Rep7_G9          LAR GC 9                           Spleen         43            0               0.61               0.73                 0.62               1.11       60.5       92.5         72.4      178.3      3.03           4028.8
+7   OSD-247                Mmus_C57-6T_CLN_GC_LAR_Rep7_G9           LAR GC 9                descending colon         53            0               0.51               0.45                 0.64               0.94       33.7       61.7        127.5      302.1      3.05           1260.0
+8   OSD-248                Mmus_C57-6T_LNG_GC_LAR_Rep8_G9           LAR GC 9                       Left Lung         57            0               0.87               0.32                 0.81               1.32       85.8       31.0        158.6      698.4      0.92           2183.5
+9   OSD-253        RR7_KDN_GCrerun_25days_White_Rep3_GR19         GCRerun_19                     Left kidney        110            0               0.36               0.75                 0.58               0.75       17.9       47.3        104.0      240.5      0.04            393.4
+10  OSD-253        RR7_KDN_GCrerun_25days_White_Rep5_GR36         GCRerun_36                     Left kidney        110            0               0.23               0.57                 0.45               0.43       11.4       35.6         80.3      138.8      0.08            393.4
+11  OSD-272  Mmus_C57-6J_SPL_WCar_CryoC_ThirdSet_Rep3_M46                M46                          Spleen         56            0               0.42               0.56                 0.65               0.79       35.5       33.3         78.6      189.2      1.68           2659.5
+12  OSD-272      Mmus_C57-6J_SPL_WCar_DI_CTRLSet_Rep3_M54                M54                          Spleen         56            0               0.45               0.49                 0.71               0.87       38.6       28.7         85.0      209.4      0.15           2659.5
+13  OSD-273  Mmus_C57-6J_LVR_WCar_CryoC_ThirdSet_Rep2_M46                M46                           Liver         60            0               0.58               0.74                 0.64               0.82       16.5       64.0         81.8      197.3      2.21            508.4
+14  OSD-273      Mmus_C57-6J_LVR_WCar_DI_CTRLSet_Rep3_M54                M54                           Liver         60            0               0.60               0.77                 0.55               0.77       17.1       66.1         69.8      184.4      0.52            508.4
+15  OSD-274  Mmus_C57-6J_SLS_WCar_CryoC_ThirdSet_Rep3_M46                M46                          Soleus         39            0               0.46               0.58                 0.59               0.71       13.0       27.7         86.9      177.0      0.04             49.2
+16  OSD-274      Mmus_C57-6J_SLS_WCar_DI_CTRLSet_Rep3_M54                M54                          Soleus         39            0               0.50               0.72                 0.60               0.81       13.9       34.3         88.6      203.5      0.00             49.2
+17  OSD-379                    RR8_LVR_BSL_ISS-T_YNG_BI17          BL_ISS_17          Left Lobe of the Liver        140            0               0.74               1.17                 0.85               1.08       14.6       62.1         82.9      204.0      3.36            618.2
+18  OSD-561                    RRRM2_Cb_GC_ISS-T_OLD_GO14  RRRM-2_HGC_ISS_14  right hemisphere of cerebellum         25            0               0.14               0.18                 0.07               0.13        1.9        3.2          8.7       10.8     13.01             57.9
+19  OSD-562                  RRRM2_HPC_FLT_ISS-T_OLD_FO12   RRRM-2_FL_ISS_12               Right hippocampus         26            0               0.23               0.20                 0.12               0.19        3.0        4.3         13.6       17.6     16.96             46.5
+20  OSD-580                  RRRM2_HRT_BSL_ISS-T_OLD_BO19   RRRM-2_BL_ISS_19                           Heart         35            0               0.28               0.21                 0.29               0.21        4.7        4.9         28.0       29.2     18.24             43.6
+21  OSD-580                   RRRM2_HRT_GC_ISS-T_OLD_GO15  RRRM-2_HGC_ISS_15                           Heart         35            0               0.45               0.22                 0.30               0.31        7.6        5.2         29.8       43.7     18.02             43.6
+22  OSD-580                  RRRM2_HRT_VIV_ISS-T_OLD_VO12  RRRM-2_VGC_ISS_12                           Heart         35            0               0.16               0.06                 0.09               0.12        2.7        1.4          8.9       16.0     10.74             43.6
+
+XX/XY ratio of escapees within study+tissue (n=7 groups)
+       Kdm6a  Kdm5c  Eif2s3x  Ddx3x
+count   7.00   7.00     7.00   7.00
+mean    1.78   1.64     1.80   1.39
+std     0.26   0.15     0.31   0.28
+min     1.44   1.48     1.58   1.01
+25%     1.56   1.50     1.68   1.22
+50%     1.87   1.70     1.71   1.44
+75%     1.95   1.76     1.73   1.48
+max     2.13   1.82     2.49   1.89
+
+female-labelled RNA-seq mouse: samples 2152 animals(approx key) 899 | Y-negative samples 2151 animals 898
+male-labelled: samples 1098 animals 625
+XO-like animals 14 ['57', 'BL_ISS_17', 'GC1-LAR', 'GCRerun_19', 'GCRerun_36', 'LAR GC 9', 'LAR GC 9 ', 'M46', 'M54', 'RRRM-2_BL_ISS_19', 'RRRM-2_FL_ISS_12', 'RRRM-2_HGC_ISS_14', 'RRRM-2_HGC_ISS_15', 'RRRM-2_VGC_ISS_12']

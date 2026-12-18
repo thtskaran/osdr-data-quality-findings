@@ -1,0 +1,11 @@
+leaf-like: B(leaf_FLT label) - A(root_FLT label) genes tested 20201 q<0.05 & |lfc|>1: 193
+root-like: D(leaf_GC label) - C(root_GC label) genes tested 20201 q<0.05 & |lfc|>1: 0
+control, leaf-like A vs root-like C genes tested 20201 q<0.05 & |lfc|>1: 8714
+leaf-like 6 libs, all 10 splits 3v3, DEG counts (the real split B/A is one of them): [np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(193)]
+root-like 6 libs, all 10 splits, DEG counts: [np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0)]
+
+spearman of the two within-organ log2FC (B-A vs D-C) over 20201 genes: 0.16
+genes significant in both: 0  same sign (B-A and D-C): 0
+If flight = B and D (claim): shared genes move together => same sign above. If flight = B and C or A and D, signs flip.
+leaf authors DEGs 608 in my tested set 602 spearman(authors logFC, my FT-label minus GC-label lfc)= 0.883  sign agreement 0.997
+root authors DEGs 65 in my tested set 63 spearman(authors logFC, my FT-label minus GC-label lfc)= 0.833  sign agreement 1.0

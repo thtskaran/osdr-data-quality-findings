@@ -1,0 +1,21 @@
+            STAR   RSEM  lib_STAR  Xist_CPM_STAR
+GSM7711927     6    6.0  20215120           0.30
+GSM7711931    23   22.0  17817127           1.29
+GSM7711933     0    0.0  24293386           0.00
+GSM7711937     1    1.0  20187808           0.05
+GSM7711938     0    0.0  14979519           0.00
+GSM7711939     6    6.0  16208111           0.37
+GSM7711940     2    2.0  20690266           0.10
+GSM7711941     0    0.0  20809973           0.00
+GSM7711942     1    1.0  17075300           0.06
+GSM7711944   149  154.0  19664853           7.58
+GSM7711945     6    6.0  21439557           0.28
+GSM7711946     2    2.0  17362041           0.12
+GSM7711949     2    5.0  15283243           0.13
+GSM7711952    19   17.0  14489081           1.31
+GSM7711953    17   17.0  17198225           0.99
+
+other 14 males: Xist STAR counts min/median/max: 0 2.0 23 | CPM max 1.31
+GSM7711944: STAR count 149 CPM 7.58
+female Xist CPM: min/median/max 322.0 444.0 1780.0
+GSM7711944 Xist as fraction of female median: 0.0171 ; other males' max fraction 0.003

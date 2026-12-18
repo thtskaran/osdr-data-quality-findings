@@ -1,0 +1,49 @@
+               n  studies
+cls                      
+liver        628       17
+kidney       405        7
+heart        265        6
+muscle       256       13
+spleen       247       10
+skin         240        7
+soleus       203        8
+thymus       149        5
+retina       139        5
+lung         128        3
+colon         93        2
+bone          81        3
+adrenal       68        4
+cerebellum    65        3
+cecum         64        1
+hippocampus   57        4
+cerebrum      51        3
+bone_marrow   48        2
+brain         46        2
+mammary       43        1
+cells         36        3
+optic_nerve   35        1
+placenta      30        1
+eye           27        2
+wat           24        1
+bat           24        1
+tumor         23        1
+blood         12        1
+Series([], dtype: int64)
+Traceback (most recent call last):
+  File "<project>/research_notes/NASA record verification/v2_tissue_identity/checks/02_build_cpm.py", line 56, in <module>
+    assert list(z['samples'])==list(sm['sample'].iloc[i:i+n]), s
+                ~^^^^^^^^^^^
+  File "<project>/scripts/research_venv/lib64/python3.14/site-packages/numpy/lib/_npyio_impl.py", line 257, in __getitem__
+    return format.read_array(
+           ~~~~~~~~~~~~~~~~~^
+        bytes,
+        ^^^^^^
+    ...<2 lines>...
+        max_header_size=self.max_header_size
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<project>/scripts/research_venv/lib64/python3.14/site-packages/numpy/lib/_format_impl.py", line 833, in read_array
+    raise ValueError("Object arrays cannot be loaded when "
+                     "allow_pickle=False")
+ValueError: Object arrays cannot be loaded when allow_pickle=False

@@ -1,0 +1,208 @@
+
+===== MAIN norm counts file columns 44 ['Unnamed: 0', 'Mmus_C57-6T_SPL_BSL_LAR_Rep1_B3']
+DE embedded sample cols 43 ; norm-count cols 43 ; same set True ; same order True
+only in DE: [] only in NC: []
+rows DE 36045 NC 36045 common ids 36045 dupes DE 0 NC 0
+max abs diff overall 1.0000000000309228 ; cells with |diff|>1e-6: 1549935 of 1549935
+per-sample max abs diff (nonzero only):
+Mmus_C57-6T_SPL_BSL_LAR_Rep1_B3       1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep2_B4       1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep3_B5       1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep4_B6       1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep5_B7       1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep6_B8       1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep7_B9       1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep8_B10      1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep9_B1       1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep10_B2      1.0
+Mmus_C57-6T_SPL_BSL_ISS-T_Rep1_B6     1.0
+Mmus_C57-6T_SPL_BSL_ISS-T_Rep2_B7     1.0
+Mmus_C57-6T_SPL_BSL_ISS-T_Rep3_B8     1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep1_G3        1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep2_G4        1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep3_G5        1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep4_G6        1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep5_G7        1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep6_G8        1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep7_G9        1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep8_G10       1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep9_G2        1.0
+Mmus_C57-6T_SPL_GC_ISS-T_Rep1_G3      1.0
+Mmus_C57-6T_SPL_GC_ISS-T_Rep2_G4      1.0
+Mmus_C57-6T_SPL_GC_ISS-T_Rep3_G5      1.0
+Mmus_C57-6T_SPL_GC_ISS-T_Rep4_G6      1.0
+Mmus_C57-6T_SPL_GC_ISS-T_Rep5_G8      1.0
+Mmus_C57-6T_SPL_GC_ISS-T_Rep6_G9      1.0
+Mmus_C57-6T_SPL_GC_ISS-T_Rep7_G10     1.0
+Mmus_C57-6T_SPL_FLT_LAR_Rep1_F3       1.0
+Mmus_C57-6T_SPL_FLT_LAR_Rep2_F4       1.0
+Mmus_C57-6T_SPL_FLT_LAR_Rep3_F5       1.0
+Mmus_C57-6T_SPL_FLT_LAR_Rep4_F6       1.0
+Mmus_C57-6T_SPL_FLT_LAR_Rep6_F8       1.0
+Mmus_C57-6T_SPL_FLT_LAR_Rep7_F9       1.0
+Mmus_C57-6T_SPL_FLT_LAR_Rep8_F10      1.0
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep1_F3     1.0
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep2_F4     1.0
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep3_F5     1.0
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep4_F7     1.0
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep5_F8     1.0
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep6_F9     1.0
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep7_F10    1.0
+genes with any diff: 36045 of 36045
+ENSEMBL                                               
+ENSMUSG00000001525  Mmus_C57-6T_SPL_FLT_LAR_Rep7_F9       1.0
+ENSMUSG00000021116  Mmus_C57-6T_SPL_FLT_ISS-T_Rep2_F4     1.0
+ENSMUSG00000064380  Mmus_C57-6T_SPL_BSL_LAR_Rep6_B8       1.0
+ENSMUSG00000029007  Mmus_C57-6T_SPL_GC_ISS-T_Rep7_G10     1.0
+ENSMUSG00000040195  Mmus_C57-6T_SPL_FLT_ISS-T_Rep7_F10    1.0
+ENSMUSG00000039789  Mmus_C57-6T_SPL_BSL_LAR_Rep4_B6       1.0
+ENSMUSG00000022218  Mmus_C57-6T_SPL_GC_ISS-T_Rep1_G3      1.0
+ENSMUSG00000031488  Mmus_C57-6T_SPL_BSL_LAR_Rep5_B7       1.0
+max relative diff (|d|/(x+1)) 1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep1_B3 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep1_B3 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep2_B4 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep2_B4 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep3_B5 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep3_B5 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep4_B6 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep4_B6 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep5_B7 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep5_B7 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep6_B8 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep6_B8 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep7_B9 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep7_B9 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep8_B10 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep8_B10 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep9_B1 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep9_B1 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep10_B2 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep10_B2 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_BSL_ISS-T_Rep1_B6 best matching NC column: Mmus_C57-6T_SPL_BSL_ISS-T_Rep1_B6 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_BSL_ISS-T_Rep2_B7 best matching NC column: Mmus_C57-6T_SPL_BSL_ISS-T_Rep2_B7 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_BSL_ISS-T_Rep3_B8 best matching NC column: Mmus_C57-6T_SPL_BSL_ISS-T_Rep3_B8 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep1_G3 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep1_G3 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep2_G4 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep2_G4 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep3_G5 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep3_G5 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep4_G6 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep4_G6 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep5_G7 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep5_G7 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep6_G8 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep6_G8 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep7_G9 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep7_G9 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep8_G10 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep8_G10 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_GC_LAR_Rep9_G2 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep9_G2 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_GC_ISS-T_Rep1_G3 best matching NC column: Mmus_C57-6T_SPL_GC_ISS-T_Rep1_G3 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_GC_ISS-T_Rep2_G4 best matching NC column: Mmus_C57-6T_SPL_GC_ISS-T_Rep2_G4 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_GC_ISS-T_Rep3_G5 best matching NC column: Mmus_C57-6T_SPL_GC_ISS-T_Rep3_G5 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_GC_ISS-T_Rep4_G6 best matching NC column: Mmus_C57-6T_SPL_GC_ISS-T_Rep4_G6 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_GC_ISS-T_Rep5_G8 best matching NC column: Mmus_C57-6T_SPL_GC_ISS-T_Rep5_G8 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_GC_ISS-T_Rep6_G9 best matching NC column: Mmus_C57-6T_SPL_GC_ISS-T_Rep6_G9 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_GC_ISS-T_Rep7_G10 best matching NC column: Mmus_C57-6T_SPL_GC_ISS-T_Rep7_G10 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_FLT_LAR_Rep1_F3 best matching NC column: Mmus_C57-6T_SPL_FLT_LAR_Rep1_F3 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_FLT_LAR_Rep2_F4 best matching NC column: Mmus_C57-6T_SPL_FLT_LAR_Rep2_F4 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_FLT_LAR_Rep3_F5 best matching NC column: Mmus_C57-6T_SPL_FLT_LAR_Rep3_F5 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_FLT_LAR_Rep4_F6 best matching NC column: Mmus_C57-6T_SPL_FLT_LAR_Rep4_F6 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_FLT_LAR_Rep6_F8 best matching NC column: Mmus_C57-6T_SPL_FLT_LAR_Rep6_F8 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_FLT_LAR_Rep7_F9 best matching NC column: Mmus_C57-6T_SPL_FLT_LAR_Rep7_F9 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_FLT_LAR_Rep8_F10 best matching NC column: Mmus_C57-6T_SPL_FLT_LAR_Rep8_F10 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep1_F3 best matching NC column: Mmus_C57-6T_SPL_FLT_ISS-T_Rep1_F3 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep2_F4 best matching NC column: Mmus_C57-6T_SPL_FLT_ISS-T_Rep2_F4 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep3_F5 best matching NC column: Mmus_C57-6T_SPL_FLT_ISS-T_Rep3_F5 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep4_F7 best matching NC column: Mmus_C57-6T_SPL_FLT_ISS-T_Rep4_F7 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep5_F8 best matching NC column: Mmus_C57-6T_SPL_FLT_ISS-T_Rep5_F8 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep6_F9 best matching NC column: Mmus_C57-6T_SPL_FLT_ISS-T_Rep6_F9 maxdiff 1.0  own maxdiff 1.0
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep7_F10 best matching NC column: Mmus_C57-6T_SPL_FLT_ISS-T_Rep7_F10 maxdiff 1.0  own maxdiff 1.0
+
+===== rRNArm norm counts file columns 44 ['Unnamed: 0', 'Mmus_C57-6T_SPL_BSL_LAR_Rep1_B3']
+DE embedded sample cols 44 ; norm-count cols 43 ; same set False ; same order False
+only in DE: ['Mmus_C57-6T_SPL_FLT_LAR_Rep5_F7'] only in NC: []
+rows DE 37102 NC 36022 common ids 36022 dupes DE 0 NC 0
+max abs diff overall 230760.78522699885 ; cells with |diff|>1e-6: 1548946 of 1548946
+per-sample max abs diff (nonzero only):
+Mmus_C57-6T_SPL_BSL_LAR_Rep1_B3        63490.91
+Mmus_C57-6T_SPL_BSL_LAR_Rep2_B4       110656.56
+Mmus_C57-6T_SPL_BSL_LAR_Rep3_B5        96473.33
+Mmus_C57-6T_SPL_BSL_LAR_Rep4_B6       116084.27
+Mmus_C57-6T_SPL_BSL_LAR_Rep5_B7       114079.81
+Mmus_C57-6T_SPL_BSL_LAR_Rep6_B8       120803.65
+Mmus_C57-6T_SPL_BSL_LAR_Rep7_B9       126608.03
+Mmus_C57-6T_SPL_BSL_LAR_Rep8_B10      113643.20
+Mmus_C57-6T_SPL_BSL_LAR_Rep9_B1        43357.35
+Mmus_C57-6T_SPL_BSL_LAR_Rep10_B2       78412.81
+Mmus_C57-6T_SPL_BSL_ISS-T_Rep1_B6      94319.73
+Mmus_C57-6T_SPL_BSL_ISS-T_Rep2_B7     149215.20
+Mmus_C57-6T_SPL_BSL_ISS-T_Rep3_B8     110001.40
+Mmus_C57-6T_SPL_GC_LAR_Rep1_G3        102356.31
+Mmus_C57-6T_SPL_GC_LAR_Rep2_G4        116334.52
+Mmus_C57-6T_SPL_GC_LAR_Rep3_G5        149703.47
+Mmus_C57-6T_SPL_GC_LAR_Rep4_G6         83127.80
+Mmus_C57-6T_SPL_GC_LAR_Rep5_G7        101411.70
+Mmus_C57-6T_SPL_GC_LAR_Rep6_G8         87125.27
+Mmus_C57-6T_SPL_GC_LAR_Rep7_G9         84878.11
+Mmus_C57-6T_SPL_GC_LAR_Rep8_G10       102392.25
+Mmus_C57-6T_SPL_GC_LAR_Rep9_G2         78638.59
+Mmus_C57-6T_SPL_GC_ISS-T_Rep1_G3      179939.86
+Mmus_C57-6T_SPL_GC_ISS-T_Rep2_G4      132103.21
+Mmus_C57-6T_SPL_GC_ISS-T_Rep3_G5      115335.93
+Mmus_C57-6T_SPL_GC_ISS-T_Rep4_G6      158066.59
+Mmus_C57-6T_SPL_GC_ISS-T_Rep5_G8      183219.68
+Mmus_C57-6T_SPL_GC_ISS-T_Rep6_G9      185066.79
+Mmus_C57-6T_SPL_GC_ISS-T_Rep7_G10     140993.82
+Mmus_C57-6T_SPL_FLT_LAR_Rep1_F3        66953.29
+Mmus_C57-6T_SPL_FLT_LAR_Rep2_F4       100484.85
+Mmus_C57-6T_SPL_FLT_LAR_Rep3_F5       106687.37
+Mmus_C57-6T_SPL_FLT_LAR_Rep4_F6        93114.06
+Mmus_C57-6T_SPL_FLT_LAR_Rep6_F8        64084.84
+Mmus_C57-6T_SPL_FLT_LAR_Rep7_F9       126145.25
+Mmus_C57-6T_SPL_FLT_LAR_Rep8_F10      118212.11
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep1_F3     183138.82
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep2_F4     156450.15
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep3_F5     181395.89
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep4_F7     230760.79
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep5_F8     226767.58
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep6_F9     166489.28
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep7_F10    121612.70
+genes with any diff: 36022 of 36022
+ENSEMBL                                              
+ENSMUSG00000118841  Mmus_C57-6T_SPL_FLT_ISS-T_Rep4_F7    230760.8
+                    Mmus_C57-6T_SPL_FLT_ISS-T_Rep5_F8    226767.6
+                    Mmus_C57-6T_SPL_GC_ISS-T_Rep6_G9     185066.8
+                    Mmus_C57-6T_SPL_GC_ISS-T_Rep5_G8     183219.7
+                    Mmus_C57-6T_SPL_FLT_ISS-T_Rep1_F3    183138.8
+ENSMUSG00000118866  Mmus_C57-6T_SPL_FLT_ISS-T_Rep3_F5    181395.9
+ENSMUSG00000118841  Mmus_C57-6T_SPL_GC_ISS-T_Rep1_G3     179939.9
+                    Mmus_C57-6T_SPL_FLT_ISS-T_Rep3_F5    174827.1
+max relative diff (|d|/(x+1)) 1.0
+Mmus_C57-6T_SPL_BSL_LAR_Rep1_B3 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep1_B3 maxdiff 63490.908  own maxdiff 63490.91
+Mmus_C57-6T_SPL_BSL_LAR_Rep2_B4 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep2_B4 maxdiff 110656.565  own maxdiff 110656.56
+Mmus_C57-6T_SPL_BSL_LAR_Rep3_B5 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep3_B5 maxdiff 96473.331  own maxdiff 96473.33
+Mmus_C57-6T_SPL_BSL_LAR_Rep4_B6 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep4_B6 maxdiff 116084.273  own maxdiff 116084.27
+Mmus_C57-6T_SPL_BSL_LAR_Rep5_B7 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep5_B7 maxdiff 114079.807  own maxdiff 114079.81
+Mmus_C57-6T_SPL_BSL_LAR_Rep6_B8 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep6_B8 maxdiff 120803.645  own maxdiff 120803.65
+Mmus_C57-6T_SPL_BSL_LAR_Rep7_B9 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep7_B9 maxdiff 126608.034  own maxdiff 126608.03
+Mmus_C57-6T_SPL_BSL_LAR_Rep8_B10 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep8_B10 maxdiff 113643.202  own maxdiff 113643.2
+Mmus_C57-6T_SPL_BSL_LAR_Rep9_B1 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep9_B1 maxdiff 43357.345  own maxdiff 43357.35
+Mmus_C57-6T_SPL_BSL_LAR_Rep10_B2 best matching NC column: Mmus_C57-6T_SPL_BSL_LAR_Rep10_B2 maxdiff 78412.806  own maxdiff 78412.81
+Mmus_C57-6T_SPL_BSL_ISS-T_Rep1_B6 best matching NC column: Mmus_C57-6T_SPL_BSL_ISS-T_Rep1_B6 maxdiff 94319.727  own maxdiff 94319.73
+Mmus_C57-6T_SPL_BSL_ISS-T_Rep2_B7 best matching NC column: Mmus_C57-6T_SPL_BSL_ISS-T_Rep2_B7 maxdiff 149215.204  own maxdiff 149215.2
+Mmus_C57-6T_SPL_BSL_ISS-T_Rep3_B8 best matching NC column: Mmus_C57-6T_SPL_BSL_ISS-T_Rep3_B8 maxdiff 110001.4  own maxdiff 110001.4
+Mmus_C57-6T_SPL_GC_LAR_Rep1_G3 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep1_G3 maxdiff 102356.312  own maxdiff 102356.31
+Mmus_C57-6T_SPL_GC_LAR_Rep2_G4 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep2_G4 maxdiff 116334.524  own maxdiff 116334.52
+Mmus_C57-6T_SPL_GC_LAR_Rep3_G5 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep3_G5 maxdiff 149703.466  own maxdiff 149703.47
+Mmus_C57-6T_SPL_GC_LAR_Rep4_G6 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep4_G6 maxdiff 83127.803  own maxdiff 83127.8
+Mmus_C57-6T_SPL_GC_LAR_Rep5_G7 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep5_G7 maxdiff 101411.7  own maxdiff 101411.7
+Mmus_C57-6T_SPL_GC_LAR_Rep6_G8 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep6_G8 maxdiff 87125.269  own maxdiff 87125.27
+Mmus_C57-6T_SPL_GC_LAR_Rep7_G9 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep7_G9 maxdiff 84878.107  own maxdiff 84878.11
+Mmus_C57-6T_SPL_GC_LAR_Rep8_G10 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep8_G10 maxdiff 102392.249  own maxdiff 102392.25
+Mmus_C57-6T_SPL_GC_LAR_Rep9_G2 best matching NC column: Mmus_C57-6T_SPL_GC_LAR_Rep9_G2 maxdiff 78638.589  own maxdiff 78638.59
+Mmus_C57-6T_SPL_GC_ISS-T_Rep1_G3 best matching NC column: Mmus_C57-6T_SPL_GC_ISS-T_Rep1_G3 maxdiff 179939.86  own maxdiff 179939.86
+Mmus_C57-6T_SPL_GC_ISS-T_Rep2_G4 best matching NC column: Mmus_C57-6T_SPL_GC_ISS-T_Rep2_G4 maxdiff 132103.209  own maxdiff 132103.21
+Mmus_C57-6T_SPL_GC_ISS-T_Rep3_G5 best matching NC column: Mmus_C57-6T_SPL_GC_ISS-T_Rep3_G5 maxdiff 115335.927  own maxdiff 115335.93
+Mmus_C57-6T_SPL_GC_ISS-T_Rep4_G6 best matching NC column: Mmus_C57-6T_SPL_GC_ISS-T_Rep4_G6 maxdiff 158066.593  own maxdiff 158066.59
+Mmus_C57-6T_SPL_GC_ISS-T_Rep5_G8 best matching NC column: Mmus_C57-6T_SPL_GC_ISS-T_Rep5_G8 maxdiff 183219.68  own maxdiff 183219.68
+Mmus_C57-6T_SPL_GC_ISS-T_Rep6_G9 best matching NC column: Mmus_C57-6T_SPL_GC_ISS-T_Rep6_G9 maxdiff 185066.791  own maxdiff 185066.79
+Mmus_C57-6T_SPL_GC_ISS-T_Rep7_G10 best matching NC column: Mmus_C57-6T_SPL_GC_ISS-T_Rep7_G10 maxdiff 140993.817  own maxdiff 140993.82
+Mmus_C57-6T_SPL_FLT_LAR_Rep1_F3 best matching NC column: Mmus_C57-6T_SPL_FLT_LAR_Rep1_F3 maxdiff 66953.294  own maxdiff 66953.29
+Mmus_C57-6T_SPL_FLT_LAR_Rep2_F4 best matching NC column: Mmus_C57-6T_SPL_FLT_LAR_Rep2_F4 maxdiff 100484.853  own maxdiff 100484.85
+Mmus_C57-6T_SPL_FLT_LAR_Rep3_F5 best matching NC column: Mmus_C57-6T_SPL_FLT_LAR_Rep3_F5 maxdiff 106687.366  own maxdiff 106687.37
+Mmus_C57-6T_SPL_FLT_LAR_Rep4_F6 best matching NC column: Mmus_C57-6T_SPL_FLT_LAR_Rep4_F6 maxdiff 93114.062  own maxdiff 93114.06
+Mmus_C57-6T_SPL_FLT_LAR_Rep6_F8 best matching NC column: Mmus_C57-6T_SPL_FLT_LAR_Rep6_F8 maxdiff 64084.836  own maxdiff 64084.84
+Mmus_C57-6T_SPL_FLT_LAR_Rep7_F9 best matching NC column: Mmus_C57-6T_SPL_FLT_LAR_Rep7_F9 maxdiff 126145.249  own maxdiff 126145.25
+Mmus_C57-6T_SPL_FLT_LAR_Rep8_F10 best matching NC column: Mmus_C57-6T_SPL_FLT_LAR_Rep8_F10 maxdiff 118212.11  own maxdiff 118212.11
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep1_F3 best matching NC column: Mmus_C57-6T_SPL_FLT_ISS-T_Rep1_F3 maxdiff 183138.817  own maxdiff 183138.82
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep2_F4 best matching NC column: Mmus_C57-6T_SPL_FLT_ISS-T_Rep2_F4 maxdiff 156450.155  own maxdiff 156450.15
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep3_F5 best matching NC column: Mmus_C57-6T_SPL_FLT_ISS-T_Rep3_F5 maxdiff 181395.89  own maxdiff 181395.89
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep4_F7 best matching NC column: Mmus_C57-6T_SPL_FLT_ISS-T_Rep4_F7 maxdiff 230760.785  own maxdiff 230760.79
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep5_F8 best matching NC column: Mmus_C57-6T_SPL_FLT_ISS-T_Rep5_F8 maxdiff 226767.579  own maxdiff 226767.58
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep6_F9 best matching NC column: Mmus_C57-6T_SPL_FLT_ISS-T_Rep6_F9 maxdiff 166489.282  own maxdiff 166489.28
+Mmus_C57-6T_SPL_FLT_ISS-T_Rep7_F10 best matching NC column: Mmus_C57-6T_SPL_FLT_ISS-T_Rep7_F10 maxdiff 121612.699  own maxdiff 121612.7

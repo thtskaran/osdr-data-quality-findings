@@ -1,0 +1,13 @@
+top correlations of 199_11_Heart:
+199_10_Thymus    0.996
+199_36_Thymus    0.993
+199_23_Thymus    0.993
+199_7_Colon      0.654
+199_33_Colon     0.646
+199_20_Colon     0.640
+correlation with other Heart samples: {'199_37_Heart': 0.585, '199_24_Heart': 0.577}
+correlation 199_10_Thymus vs 199_11_Heart: 0.996 ; thymus vs thymus: 0.994
+Myh6 {'199_10_Thymus': 0.0, '199_23_Thymus': 0.8, '199_36_Thymus': 0.2, '199_11_Heart': 0.0, '199_24_Heart': 454.4, '199_37_Heart': 523.6}
+Tnnt2 {'199_10_Thymus': 0.6, '199_23_Thymus': 2.2, '199_36_Thymus': 1.1, '199_11_Heart': 0.4, '199_24_Heart': 1124.3, '199_37_Heart': 1049.7}
+Cd3e {'199_10_Thymus': 53.7, '199_23_Thymus': 51.5, '199_36_Thymus': 55.3, '199_11_Heart': 54.9, '199_24_Heart': 0.0, '199_37_Heart': 0.3}
+Dntt {'199_10_Thymus': 158.6, '199_23_Thymus': 163.7, '199_36_Thymus': 176.3, '199_11_Heart': 155.2, '199_24_Heart': 0.0, '199_37_Heart': 0.9}

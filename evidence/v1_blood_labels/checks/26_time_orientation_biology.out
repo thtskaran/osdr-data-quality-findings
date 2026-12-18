@@ -1,0 +1,38 @@
+                                 class    gene  mean_log2_groupA(P1-4,P9) controls  mean_log2_groupB(P5-8,P10) controls   B-A       p
+0   immediate-early / handling-induced     FOS                               13.93                                13.74 -0.19  0.6090
+1   immediate-early / handling-induced    FOSB                                6.09                                 6.89  0.81  0.1936
+2   immediate-early / handling-induced     JUN                               10.67                                10.76  0.10  0.7902
+3   immediate-early / handling-induced    JUNB                               11.01                                11.52  0.51  0.1409
+4   immediate-early / handling-induced    EGR1                               12.81                                12.19 -0.62  0.1722
+5   immediate-early / handling-induced    EGR2                               10.03                                 9.26 -0.78  0.1335
+6   immediate-early / handling-induced    EGR3                                7.32                                 7.17 -0.15  0.7805
+7   immediate-early / handling-induced    IER2                               15.26                                15.62  0.36  0.1552
+8   immediate-early / handling-induced    IER3                               12.53                                12.72  0.19  0.5916
+9   immediate-early / handling-induced   DUSP1                               12.35                                12.72  0.38  0.2978
+10  immediate-early / handling-induced   DUSP2                                9.97                                10.12  0.15  0.4686
+11  immediate-early / handling-induced    ATF3                                6.00                                 6.28  0.27  0.3561
+12  immediate-early / handling-induced   NR4A1                                7.26                                 6.44 -0.82  0.1066
+13  immediate-early / handling-induced   NR4A2                                7.14                                 6.64 -0.51  0.2824
+14  immediate-early / handling-induced   ZFP36                               12.76                                13.13  0.37  0.2033
+15  immediate-early / handling-induced    KLF4                                5.53                                 5.89  0.36  0.5294
+16                  neutrophil-lineage  FCGR3B                               10.11                                11.14  1.03  0.0870
+17                  neutrophil-lineage   CSF3R                               10.78                                10.98  0.20  0.7484
+18                  neutrophil-lineage  S100A8                               13.31                                15.22  1.90  0.0074
+19                  neutrophil-lineage  S100A9                                9.91                                12.19  2.28  0.0016
+20                  neutrophil-lineage    FPR1                               12.32                                13.02  0.70  0.2225
+21                  neutrophil-lineage    MNDA                               12.22                                13.68  1.46  0.0721
+22                  neutrophil-lineage    NCF2                               12.53                                13.36  0.82  0.0739
+23                  neutrophil-lineage    SELL                                8.56                                 8.97  0.41  0.1070
+24                      T/B-lymphocyte    CD3E                                6.45                                 6.45 -0.00  0.9818
+25                      T/B-lymphocyte    CD3D                                9.10                                 8.88 -0.22  0.0794
+26                      T/B-lymphocyte    CD3G                                9.49                                 9.21 -0.29  0.2467
+27                      T/B-lymphocyte   CD79A                               10.19                                10.71  0.52  0.1471
+28                      T/B-lymphocyte   CD79B                                5.89                                 6.75  0.86  0.0942
+29                      T/B-lymphocyte   MS4A1                                6.09                                 6.04 -0.06  0.8671
+30                      T/B-lymphocyte    IL7R                               12.64                                12.29 -0.35  0.2292
+31                      T/B-lymphocyte     LCK                               10.88                                10.25 -0.63  0.0006
+32                      T/B-lymphocyte     CD2                               12.08                                11.55 -0.53  0.0386
+33                      T/B-lymphocyte   CD247                               10.60                                10.13 -0.47  0.0092
+T/B-lymphocyte : mean(B-A)= -0.12  genes lower in B: 7 of 10
+immediate-early / handling-induced : mean(B-A)= 0.03  genes lower in B: 6 of 16
+neutrophil-lineage : mean(B-A)= 1.1  genes lower in B: 0 of 8

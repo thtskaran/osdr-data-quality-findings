@@ -1,0 +1,7 @@
+genes in table: 23251
+(leaf & Ground Control)v(leaf & Space Flight)                  tested  23240 | adj p<0.05:  15193 | and |log2FC|>1:   9069
+(leaf & Ground Control)v(root & Ground Control)                tested  20990 | adj p<0.05:    140 | and |log2FC|>1:     58
+(leaf & Ground Control)v(root & Space Flight)                  tested  23240 | adj p<0.05:  15378 | and |log2FC|>1:   9169
+(leaf & Space Flight)v(root & Ground Control)                  tested  23240 | adj p<0.05:  15428 | and |log2FC|>1:   9151
+(leaf & Space Flight)v(root & Space Flight)                    tested  21887 | adj p<0.05:   3487 | and |log2FC|>1:   1029
+(root & Ground Control)v(root & Space Flight)                  tested  23240 | adj p<0.05:  15324 | and |log2FC|>1:   9206

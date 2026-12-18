@@ -1,0 +1,24 @@
+['TAIR', 'SYMBOL', 'GENENAME', 'REFSEQ', 'ENTREZID', 'STRING_id', 'GOSLIM_IDS', 'ProbesetID', 'count_ENSEMBL_mappings', 'Atha_Col-0_wo_WT_GC_Rep1', 'Atha_Col-0_wo_WT_GC_Rep2', 'Atha_Col-0_wo_WT_GC_Rep3', 'Atha_Col-0_wo_WT_FLT_Rep1', 'Atha_Col-0_wo_WT_FLT_Rep2']
+annotation cols ['SYMBOL', 'GENENAME', 'REFSEQ', 'ENTREZID', 'STRING_id', 'GOSLIM_IDS', 'ProbesetID', 'count_ENSEMBL_mappings']
+(22810, 20)
+annotation column holding AT3G18780: STRING_id
+TAIR                                                                                                                                                          AT3G18780
+SYMBOL                                                                                                                                         ACT2|DER1|ENL2|FIZ2|LSR2
+GENENAME                       Encodes an actin that is constitutively expressed in vegetative structures but not pollen. ACT2 is involved in tip growth of root hairs.
+REFSEQ                                                                                          NM_001338358|NM_001338359|NM_112764|NP_001319585|NP_001327851|NP_188508
+Atha_Col-0_wo_WT_GC_Rep1                                                                                                                                           13.1
+Atha_Col-0_wo_WT_GC_Rep2                                                                                                                                          13.52
+Atha_Col-0_wo_WT_GC_Rep3                                                                                                                                          13.44
+Atha_Col-0_wo_WT_FLT_Rep1                                                                                                                                         12.84
+Atha_Col-0_wo_WT_FLT_Rep2                                                                                                                                         13.59
+Atha_Col-0_wo_WT_FLT_Rep3                                                                                                                                         13.42
+Atha_Col-0_wo_act2-3_GC_Rep1                                                                                                                                       5.32
+Atha_Col-0_wo_act2-3_GC_Rep2                                                                                                                                       5.89
+Atha_Col-0_wo_act2-3_GC_Rep3                                                                                                                                       5.31
+Atha_Col-0_wo_act2-3_FLT_Rep1                                                                                                                                      5.26
+Atha_Col-0_wo_act2-3_FLT_Rep2                                                                                                                                      5.47
+Atha_Col-0_wo_act2-3_FLT_Rep3                                                                                                                                      5.44
+AT5G12020 {'Atha_Col-0_wo_WT_GC_Rep1': 2.4, 'Atha_Col-0_wo_WT_GC_Rep2': 2.5, 'Atha_Col-0_wo_WT_GC_Rep3': 2.3, 'Atha_Col-0_wo_WT_FLT_Rep1': 3.0, 'Atha_Col-0_wo_WT_FLT_Rep2': 2.5, 'Atha_Col-0_wo_WT_FLT_Rep3': 2.5, 'Atha_Col-0_wo_act2-3_GC_Rep1': 2.5, 'Atha_Col-0_wo_act2-3_GC_Rep2': 2.4, 'Atha_Col-0_wo_act2-3_GC_Rep3': 2.6, 'Atha_Col-0_wo_act2-3_FLT_Rep1': 2.6, 'Atha_Col-0_wo_act2-3_FLT_Rep2': 2.5, 'Atha_Col-0_wo_act2-3_FLT_Rep3': 2.7}
+AT1G53540 {'Atha_Col-0_wo_WT_GC_Rep1': 3.2, 'Atha_Col-0_wo_WT_GC_Rep2': 3.3, 'Atha_Col-0_wo_WT_GC_Rep3': 3.6, 'Atha_Col-0_wo_WT_FLT_Rep1': 3.2, 'Atha_Col-0_wo_WT_FLT_Rep2': 3.0, 'Atha_Col-0_wo_WT_FLT_Rep3': 3.5, 'Atha_Col-0_wo_act2-3_GC_Rep1': 3.5, 'Atha_Col-0_wo_act2-3_GC_Rep2': 4.6, 'Atha_Col-0_wo_act2-3_GC_Rep3': 4.3, 'Atha_Col-0_wo_act2-3_FLT_Rep1': 3.3, 'Atha_Col-0_wo_act2-3_FLT_Rep2': 3.3, 'Atha_Col-0_wo_act2-3_FLT_Rep3': 3.2}
+AT3G46230 {'Atha_Col-0_wo_WT_GC_Rep1': 6.2, 'Atha_Col-0_wo_WT_GC_Rep2': 6.0, 'Atha_Col-0_wo_WT_GC_Rep3': 6.3, 'Atha_Col-0_wo_WT_FLT_Rep1': 6.6, 'Atha_Col-0_wo_WT_FLT_Rep2': 6.9, 'Atha_Col-0_wo_WT_FLT_Rep3': 7.4, 'Atha_Col-0_wo_act2-3_GC_Rep1': 6.2, 'Atha_Col-0_wo_act2-3_GC_Rep2': 7.4, 'Atha_Col-0_wo_act2-3_GC_Rep3': 7.2, 'Atha_Col-0_wo_act2-3_FLT_Rep1': 6.6, 'Atha_Col-0_wo_act2-3_FLT_Rep2': 6.8, 'Atha_Col-0_wo_act2-3_FLT_Rep3': 7.0}
+AT4G25200 {'Atha_Col-0_wo_WT_GC_Rep1': 2.8, 'Atha_Col-0_wo_WT_GC_Rep2': 3.0, 'Atha_Col-0_wo_WT_GC_Rep3': 3.1, 'Atha_Col-0_wo_WT_FLT_Rep1': 3.5, 'Atha_Col-0_wo_WT_FLT_Rep2': 3.2, 'Atha_Col-0_wo_WT_FLT_Rep3': 3.3, 'Atha_Col-0_wo_act2-3_GC_Rep1': 3.1, 'Atha_Col-0_wo_act2-3_GC_Rep2': 3.0, 'Atha_Col-0_wo_act2-3_GC_Rep3': 3.1, 'Atha_Col-0_wo_act2-3_FLT_Rep1': 3.2, 'Atha_Col-0_wo_act2-3_FLT_Rep2': 3.1, 'Atha_Col-0_wo_act2-3_FLT_Rep3': 3.2}

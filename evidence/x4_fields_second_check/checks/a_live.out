@@ -1,0 +1,16 @@
+576 submission 12-Dec-2022 release 20-Jan-2023
+['Sample Name', 'C:Organism', 'C:Strain', 'C:Genotype', 'C:Material Type', 'C:Age at Launch', 'C:Sex', 'C:Animal Source', 'F:Spaceflight', 'P:habitat', 'P:duration', 'P:light cycle', 'P:Enrichment material', 'P:Diet', 'P:Feeding Schedule', 'P:Sample Preservation Method', 'P:Sample Storage Temperature', 'P:Euthanasia Method', 'P:Age at euthanasia', 'P:Body Weight upon Euthanasia', 'P:Euthanasia Date', 'PC:Source Description', 'P:ionizing radiation', 'P:ionizing radiation categorized by source', 'P:exposure duration', 'P:absorbed radiation dose', 'P:absorbed radiation dose rate', 'P:vehicle']
+['P:Euthanasia Date']
+F:Spaceflight     P:Euthanasia Date
+Ground Control    14-Jan-2021          9
+Space Flight      14-Jan-2021          9
+Vivarium Control  20-Jan-2021          9
+dtype: int64
+525 submission 02-Sep-2022 release 18-Oct-2022
+['Sample Name', 'C:Organism', 'C:Strain', 'C:Animal Source', 'C:Genotype', 'C:Age at Launch', 'C:Sex', 'C:Material Type', 'F:Spaceflight', 'P:habitat', 'P:duration', 'P:light cycle', 'P:Enrichment material', 'P:Diet', 'P:Feeding Schedule', 'P:Body Weight upon Euthanasia', 'P:Euthanasia Method', 'P:Sample Preservation Method', 'P:Sample Storage Temperature', 'P:ionizing radiation', 'P:absorbed radiation dose', 'P:absorbed radiation dose rate', 'P:exposure duration', 'P:ionizing radiation categorized by source', 'P:vehicle', 'PC:RFID', 'PC:ALSDA Subject ID', 'PC:Euthanasia Date', 'PC:BSP Dissection Date', 'PC:Source Description']
+['PC:Euthanasia Date']
+F:Spaceflight     PC:Euthanasia Date
+Ground Control    17-Jan-2021           10
+Space Flight      17-Jan-2021           10
+Vivarium Control  17-Jan-2021            9
+dtype: int64

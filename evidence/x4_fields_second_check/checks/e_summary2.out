@@ -1,0 +1,34 @@
+457_Nrf2KO_SpaceFlight     GSM4613957  211994 exons7-11: 13 flank: 10 ratio 2.21
+457_Nrf2KO_SpaceFlight     GSM4613958  212129 exons7-11: 10 flank: 7 ratio 2.38
+457_WildType_SpaceFlight   GSM4613959  511055 exons7-11: 5 flank: 9 ratio 0.94
+457_Nrf2KO_SpaceFlight     GSM4613960  513499 exons7-11: 24 flank: 24 ratio 1.75
+457_WildType_SpaceFlight   GSM4613961  510468 exons7-11: 7 flank: 16 ratio 0.76
+457_WildType_SpaceFlight   GSM4613962  511312 exons7-11: 8 flank: 15 ratio 0.92
+457_WildType_SpaceFlight   GSM4613963  510699 exons7-11: 5 flank: 14 ratio 0.61
+457_WildType_SpaceFlight   GSM4613964  508142 exons7-11: 8 flank: 15 ratio 0.92
+457_Nrf2KO_SpaceFlight     GSM4613965  510904 exons7-11: 29 flank: 40 ratio 1.28
+457_WildType_SpaceFlight   GSM4613966  508586 exons7-11: 6 flank: 11 ratio 0.93
+457_Nrf2KO_SpaceFlight     GSM4613967  509756 exons7-11: 23 flank: 27 ratio 1.49
+457_Nrf2KO_SpaceFlight     GSM4613968  508961 exons7-11: 25 flank: 33 ratio 1.33
+457_Nrf2KO_Groundcontrol   GSM4613969  511769 exons7-11: 14 flank: 26 ratio 0.94
+457_Nrf2KO_Groundcontrol   GSM4613970  504795 exons7-11: 21 flank: 29 ratio 1.27
+457_WildType_Groundcontrol GSM4613971  214038 exons7-11: 2 flank: 5 ratio 0.65
+457_Nrf2KO_Groundcontrol   GSM4613972  512219 exons7-11: 18 flank: 20 ratio 1.56
+457_WildType_Groundcontrol GSM4613973  213101 exons7-11: 1 flank: 4 ratio 0.4
+457_WildType_Groundcontrol GSM4613974  515589 exons7-11: 4 flank: 6 ratio 1.1
+457_WildType_Groundcontrol GSM4613975  515321 exons7-11: 4 flank: 12 ratio 0.57
+457_WildType_Groundcontrol GSM4613976  509561 exons7-11: 5 flank: 17 ratio 0.51
+457_Nrf2KO_Groundcontrol   GSM4613977  515917 exons7-11: 19 flank: 23 ratio 1.44
+457_WildType_Groundcontrol GSM4613978  513831 exons7-11: 7 flank: 10 ratio 1.19
+457_Nrf2KO_Groundcontrol   GSM4613979  512200 exons7-11: 23 flank: 20 ratio 2.0
+457_Nrf2KO_Groundcontrol   GSM4613980  511090 exons7-11: 19 flank: 15 ratio 2.18
+--- pooled 457 liver by group (exons 7-11 vs flank)
+457_Nrf2KO_SpaceFlight n= 6 124 141 1.56
+457_WildType_SpaceFlight n= 6 39 80 0.86
+457_Nrf2KO_Groundcontrol n= 6 114 133 1.52
+457_WildType_Groundcontrol n= 6 23 54 0.75
+--- controls pooled (exons 7-11 vs flank)
+('CTRL_6J', 'kidney') n= 3 9 18 0.87
+('CTRL_6J', 'liver') n= 6 3 24 0.22
+('CTRL_6N', 'kidney') n= 3 54 99 0.97
+('CTRL_6N', 'liver') n= 5 32 46 1.23

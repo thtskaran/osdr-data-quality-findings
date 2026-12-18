@@ -1,0 +1,29 @@
+condition
+Sku5...4.day...Ground.Control    4
+Sku5...4.day...Space.Flight      4
+WS...4.day...Ground.Control      4
+WS...4.day...Space.Flight        4
+Sku5...8.day...Ground.Control    4
+Sku5...8.day...Space.Flight      4
+WS...8.day...Ground.Control      4
+WS...8.day...Space.Flight        4
+4.day 4 4
+8.day 4 4
+leaf 4 4
+root 4 4
+
+Spearman correlation (all shared genes) of log2FC; positive means same direction as flight-minus-ground
+rows: OSD-217 contrast; columns: reference flight-minus-ground contrast
+                                     WS root 4.day FLT-GC (OSD-281)  WS root 8.day FLT-GC (OSD-281)  Col-0 leaf FLT-GC (OSD-427)  Col-0 root FLT-GC (OSD-427)
+217 leaf-type B-A (claim: FLT - GC)                          -0.024                          -0.002                        0.205                        0.037
+217 root-type D-C (claim: FLT - GC)                           0.035                          -0.113                        0.105                        0.215
+
+Same, restricted to genes with |t|>3 in the reference dataset (n genes shown in brackets)
+  217 leaf-type B-A vs WS root 4.day FLT-GC (OSD-281): rho=0.128  sign agreement=0.503 [917]
+  217 leaf-type B-A vs WS root 8.day FLT-GC (OSD-281): rho=-0.072  sign agreement=0.482 [2722]
+  217 leaf-type B-A vs Col-0 leaf FLT-GC (OSD-427): rho=0.296  sign agreement=0.633 [3071]
+  217 leaf-type B-A vs Col-0 root FLT-GC (OSD-427): rho=0.015  sign agreement=0.564 [2619]
+  217 root-type D-C vs WS root 4.day FLT-GC (OSD-281): rho=0.418  sign agreement=0.632 [917]
+  217 root-type D-C vs WS root 8.day FLT-GC (OSD-281): rho=-0.213  sign agreement=0.388 [2722]
+  217 root-type D-C vs Col-0 leaf FLT-GC (OSD-427): rho=0.229  sign agreement=0.600 [3071]
+  217 root-type D-C vs Col-0 root FLT-GC (OSD-427): rho=0.218  sign agreement=0.649 [2619]

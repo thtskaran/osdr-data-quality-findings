@@ -1,0 +1,54 @@
+(47531, 39) ['199_1_Pancreas', '199_2_Liver', '199_3_Stomach']
+                      sample    home  f_home  f_thymus  f_heart  f_liver  f_muscle  f_brain  f_kidney  f_colon  f_lung  f_spleen  f_adipose  f_blood  max_foreign max_foreign_tissue  false_flag  false_flag_flat_0.10_rule
+0                199_2_Liver   liver   0.994     0.000    0.000    0.994     0.000    0.000     0.001    0.004   0.000     0.000      0.001    0.000        0.004              colon       False                      False
+1                199_7_Colon   colon   0.999     0.000    0.000    0.000     0.000    0.000     0.001    0.999   0.000     0.000      0.000    0.000        0.001             kidney       False                      False
+2               199_8_Kidney  kidney   1.000     0.000    0.000    0.000     0.000    0.000     1.000    0.000   0.000     0.000      0.000    0.000        0.000              colon       False                      False
+3           199_9_Quadriceps  muscle   0.962     0.001    0.003    0.000     0.962    0.011     0.002    0.002   0.004     0.005      0.011    0.000        0.011            adipose       False                      False
+4              199_10_Thymus  thymus   0.998     0.998    0.000    0.000     0.000    0.001     0.000    0.001   0.000     0.000      0.000    0.000        0.001              colon       False                      False
+5               199_11_Heart   heart   0.000     0.999    0.000    0.000     0.000    0.001     0.000    0.000   0.000     0.000      0.000    0.000        0.999             thymus        True                       True
+6               199_13_Brain   brain   0.999     0.001    0.000    0.000     0.000    0.999     0.000    0.000   0.000     0.000      0.000    0.000        0.001             thymus       False                      False
+7               199_15_Liver   liver   0.995     0.000    0.000    0.995     0.000    0.001     0.000    0.004   0.000     0.000      0.001    0.000        0.004              colon       False                      False
+8               199_20_Colon   colon   0.992     0.000    0.000    0.000     0.000    0.000     0.000    0.992   0.000     0.000      0.007    0.000        0.007            adipose       False                      False
+9              199_21_Kidney  kidney   0.998     0.000    0.000    0.000     0.000    0.000     0.998    0.001   0.000     0.000      0.000    0.000        0.001              colon       False                      False
+10         199_22_Quadriceps  muscle   0.970     0.000    0.004    0.000     0.970    0.008     0.002    0.002   0.001     0.003      0.010    0.000        0.010            adipose       False                      False
+11             199_23_Thymus  thymus   0.999     0.999    0.000    0.000     0.000    0.000     0.000    0.001   0.000     0.000      0.000    0.000        0.001              colon       False                      False
+12              199_24_Heart   heart   0.996     0.001    0.996    0.000     0.001    0.000     0.000    0.002   0.000     0.000      0.000    0.000        0.002              colon       False                      False
+13              199_26_Brain   brain   0.999     0.000    0.000    0.000     0.000    0.999     0.000    0.000   0.000     0.000      0.000    0.000        0.000              colon       False                      False
+14              199_28_Liver   liver   0.989     0.000    0.000    0.989     0.000    0.001     0.000    0.008   0.000     0.000      0.002    0.000        0.008              colon       False                      False
+15              199_33_Colon   colon   0.988     0.000    0.000    0.000     0.000    0.001     0.001    0.988   0.003     0.000      0.007    0.000        0.007            adipose       False                      False
+16             199_34_Kidney  kidney   0.999     0.000    0.000    0.000     0.000    0.000     0.999    0.000   0.000     0.000      0.000    0.000        0.000              brain       False                      False
+17         199_35_Quadriceps  muscle   0.921     0.000    0.005    0.000     0.921    0.048     0.000    0.001   0.002     0.005      0.017    0.000        0.048              brain       False                      False
+18             199_36_Thymus  thymus   1.000     1.000    0.000    0.000     0.000    0.000     0.000    0.000   0.000     0.000      0.000    0.000        0.000              brain       False                      False
+19              199_37_Heart   heart   0.972     0.014    0.972    0.000     0.012    0.001     0.000    0.001   0.000     0.000      0.000    0.000        0.014             thymus       False                      False
+20              199_39_Brain   brain   0.999     0.001    0.000    0.000     0.000    0.999     0.000    0.000   0.000     0.000      0.000    0.000        0.001             thymus       False                      False
+21                CD1; liver   liver   0.999     0.000    0.000    0.999     0.000    0.000     0.000    0.001   0.000     0.000      0.000    0.000        0.001              colon       False                      False
+22                CD1; brain   brain   1.000     0.000    0.000    0.000     0.000    1.000     0.000    0.000   0.000     0.000      0.000    0.000        0.000             thymus       False                      False
+23            C57BL/6; brain   brain   0.998     0.001    0.000    0.000     0.000    0.998     0.000    0.000   0.000     0.001      0.000    0.000        0.001             spleen       False                      False
+24            C57BL/6; liver   liver   1.000     0.000    0.000    1.000     0.000    0.000     0.000    0.000   0.000     0.000      0.000    0.000        0.000              colon       False                      False
+25                 CD1; lung    lung   0.981     0.004    0.000    0.000     0.000    0.000     0.012    0.000   0.981     0.002      0.000    0.000        0.012             kidney       False                      False
+26               CD1; kidney  kidney   0.993     0.000    0.000    0.000     0.000    0.000     0.993    0.000   0.000     0.000      0.006    0.000        0.006            adipose       False                      False
+27             DBA/2J; brain   brain   0.999     0.000    0.000    0.000     0.000    0.999     0.001    0.000   0.000     0.000      0.000    0.000        0.001             kidney       False                      False
+28  C57BL/6; skeletal muscle  muscle   0.912     0.000    0.000    0.000     0.912    0.047     0.001    0.000   0.001     0.005      0.033    0.000        0.047              brain       False                      False
+29             DBA/2J; liver   liver   1.000     0.000    0.000    1.000     0.000    0.000     0.000    0.000   0.000     0.000      0.000    0.000        0.000             thymus       False                      False
+30             C57BL/6; lung    lung   0.951     0.012    0.000    0.000     0.000    0.000     0.004    0.000   0.951     0.033      0.000    0.000        0.033             spleen       False                      False
+31                CD1; colon   colon   0.683     0.135    0.002    0.001     0.000    0.013     0.032    0.683   0.010     0.121      0.003    0.000        0.135             thymus       False                       True
+32             DBA/2J; heart   heart   0.951     0.000    0.951    0.000     0.000    0.000     0.003    0.000   0.013     0.003      0.026    0.004        0.026            adipose       False                      False
+33            DBA/2J; spleen  spleen   0.949     0.051    0.000    0.000     0.000    0.000     0.000    0.000   0.000     0.949      0.000    0.000        0.051             thymus       False                      False
+34           C57BL/6; kidney  kidney   0.987     0.000    0.000    0.000     0.000    0.000     0.987    0.000   0.000     0.000      0.013    0.000        0.013            adipose       False                      False
+35           C57BL/6; spleen  spleen   0.968     0.032    0.000    0.000     0.000    0.000     0.000    0.000   0.000     0.968      0.000    0.000        0.032             thymus       False                      False
+36            C57BL/6; colon   colon   0.801     0.102    0.000    0.001     0.000    0.004     0.033    0.801   0.004     0.046      0.009    0.000        0.102             thymus       False                       True
+37   DBA/2J; skeletal muscle  muscle   0.873     0.000    0.015    0.000     0.873    0.025     0.000    0.000   0.007     0.005      0.076    0.000        0.076            adipose       False                      False
+38             DBA/2J; colon   colon   0.808     0.107    0.001    0.000     0.000    0.006     0.032    0.808   0.001     0.032      0.012    0.000        0.107             thymus       False                       True
+39              DBA/2J; lung    lung   0.981     0.005    0.000    0.000     0.000    0.000     0.007    0.000   0.981     0.003      0.004    0.000        0.007             kidney       False                      False
+40      CD1; skeletal muscle  muscle   0.858     0.000    0.001    0.000     0.858    0.022     0.004    0.001   0.003     0.004      0.106    0.000        0.106            adipose       False                       True
+41            DBA/2J; kidney  kidney   0.999     0.001    0.000    0.000     0.000    0.000     0.999    0.000   0.000     0.000      0.000    0.000        0.001             thymus       False                      False
+42                CD1; heart   heart   0.840     0.000    0.840    0.000     0.000    0.000     0.011    0.000   0.038     0.022      0.061    0.028        0.061            adipose       False                      False
+43               CD1; spleen  spleen   0.989     0.000    0.000    0.000     0.000    0.000     0.000    0.000   0.000     0.989      0.000    0.011        0.000               lung       False                      False
+
+False-flag rate on atlas samples: 1 of 44
+
+Atlas thymus (anatomy null): foreign fractions
+           sample  f_thymus  f_heart  f_liver  f_muscle  f_brain  f_kidney  f_colon  f_lung  f_spleen  f_adipose  f_blood
+4   199_10_Thymus     0.998      0.0      0.0       0.0    0.001       0.0    0.001     0.0       0.0        0.0      0.0
+11  199_23_Thymus     0.999      0.0      0.0       0.0    0.000       0.0    0.001     0.0       0.0        0.0      0.0
+18  199_36_Thymus     1.000      0.0      0.0       0.0    0.000       0.0    0.000     0.0       0.0        0.0      0.0

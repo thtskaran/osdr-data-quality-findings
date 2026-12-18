@@ -1,0 +1,96 @@
+call            F     M  mixed  none
+species rec                         
+human   ?      12    76     40    16
+        F      57     3      0    10
+        M       2   195      3     0
+mouse   ?      53    30     11     3
+        F    1945     2      2    36
+        M       3  1076      3    12
+n recorded F/M: 3349 | discordant: 76
+        study                                        sample species        tissue rec   call  xist_cpm  y_cpm  y_det    libsize
+279   OSD-202          Mmus_C57-6J_BRN_HLU_IR_1mon_Rep2_M57   mouse  Mus musculus   F   none       0.9    0.0      0   13580617
+551   OSD-240                  Mmus_BAL-TAL_DSKN_GC_Rep1_G1   mouse  Mus musculus   F   none       0.5    0.3      2   34997971
+568   OSD-240                 Mmus_BAL-TAL_DSKN_FLT_Rep8_F8   mouse  Mus musculus   F  mixed    1203.2   35.6      4   32895329
+571   OSD-241                  Mmus_BAL-TAL_FSKN_GC_Rep1_G1   mouse  Mus musculus   F   none       0.5    0.1      1   29142439
+630   OSD-243               Mmus_C57-6T_DSKN_GC_LAR_Rep8_G9   mouse  Mus musculus   F   none       5.9    0.1      1   33482877
+683   OSD-244                Mmus_C57-6T_TMS_GC_LAR_Rep8_G9   mouse  Mus musculus   F   none       0.3    0.0      0   60456636
+739   OSD-245                Mmus_C57-6T_LVR_GC_LAR_Rep7_G9   mouse  Mus musculus   F   none       0.3    0.0      0  102604861
+801   OSD-246                Mmus_C57-6T_SPL_GC_LAR_Rep7_G9   mouse  Mus musculus   F   none       3.0    0.0      1   40907943
+841   OSD-247                Mmus_C57-6T_CLN_GC_LAR_Rep7_G9   mouse  Mus musculus   F   none       3.0    0.0      0   59440407
+897   OSD-248                Mmus_C57-6T_LNG_GC_LAR_Rep8_G9   mouse  Mus musculus   F   none       0.9    0.0      0   42494328
+1029  OSD-253        RR7_KDN_GCrerun_25days_White_Rep3_GR19   mouse  Mus musculus   F   none       0.0    0.0      0   72654451
+1046  OSD-253        RR7_KDN_GCrerun_25days_White_Rep5_GR36   mouse  Mus musculus   F   none       0.1    0.0      0   91688709
+1216  OSD-272  Mmus_C57-6J_SPL_WCar_CryoC_ThirdSet_Rep3_M46   mouse  Mus musculus   F   none       1.7    0.0      1   44756994
+1222  OSD-272      Mmus_C57-6J_SPL_WCar_DI_CTRLSet_Rep3_M54   mouse  Mus musculus   F   none       0.2    0.0      1   38760517
+1275  OSD-273  Mmus_C57-6J_LVR_WCar_CryoC_ThirdSet_Rep2_M46   mouse  Mus musculus   F   none       2.2    0.0      0   76885482
+1283  OSD-273      Mmus_C57-6J_LVR_WCar_DI_CTRLSet_Rep3_M54   mouse  Mus musculus   F   none       0.5    0.0      0   78746484
+1316  OSD-274  Mmus_C57-6J_SLS_WCar_CryoC_ThirdSet_Rep3_M46   mouse  Mus musculus   F   none       0.0    0.0      0   80283334
+1324  OSD-274      Mmus_C57-6J_SLS_WCar_DI_CTRLSet_Rep3_M54   mouse  Mus musculus   F   none       0.0    0.0      0   92119402
+1553  OSD-379                    RR8_LVR_BSL_ISS-T_YNG_BI17   mouse  Mus musculus   F   none       3.4    0.0      0   45281834
+1707  OSD-419                             RR1_GST-R_FLT_M23   mouse  Mus musculus   F   none      11.9    0.0      1   24812009
+1708  OSD-419                             RR1_GST-R_FLT_M24   mouse  Mus musculus   F   none      13.5    0.0      0   25227898
+1709  OSD-419                             RR1_GST-R_FLT_M25   mouse  Mus musculus   F   none      13.3    0.0      0   21425737
+1710  OSD-419                             RR1_GST-R_FLT_M26   mouse  Mus musculus   F   none       8.1    0.0      0   19603512
+1711  OSD-419                              RR1_GST-R_GC_M33   mouse  Mus musculus   F   none      13.4    0.0      0   26137649
+1712  OSD-419                              RR1_GST-R_GC_M34   mouse  Mus musculus   F   none       4.9    0.0      0    8939896
+1713  OSD-419                              RR1_GST-R_GC_M35   mouse  Mus musculus   F   none       8.2    0.0      0   14591054
+1714  OSD-419                              RR1_GST-R_GC_M36   mouse  Mus musculus   F   none      10.8    0.0      0   34069469
+1715  OSD-419                              RR1_GST-R_GC_M37   mouse  Mus musculus   F   none       6.1    0.0      1   43065891
+1716  OSD-419                              RR1_GST-R_GC_M38   mouse  Mus musculus   F   none       6.9    0.0      0   14871423
+1717  OSD-419                              RR1_GST-R_GC_M39   mouse  Mus musculus   F   none      13.4    0.0      0   13507359
+1718  OSD-419                              RR1_GST-R_GC_M40   mouse  Mus musculus   F   none      10.9    0.1      1   16231109
+2320  OSD-516                                        367477   human  Homo sapiens   M      F      23.3    0.2      2   12327631
+2321  OSD-516                                        367478   human  Homo sapiens   M      F      14.2    0.1      1    9974890
+2360  OSD-539                                    GSM6238903   human  Homo sapiens   F      M       0.0  457.3      7   24543779
+2361  OSD-539                                    GSM6238904   human  Homo sapiens   F      M       0.0  394.1      7   24831452
+2362  OSD-539                                    GSM6238905   human  Homo sapiens   F      M       0.2  451.0      7   29999883
+2404  OSD-561                    RRRM2_Cb_GC_ISS-T_OLD_GO14   mouse  Mus musculus   F   none      13.0    0.0      0   67881908
+2417  OSD-561                      RRRM2_Cb_FLT_LAR_OLD_FO5   mouse  Mus musculus   F   none      19.5    0.0      1   84007285
+2427  OSD-562                  RRRM2_HPC_FLT_ISS-T_OLD_FO12   mouse  Mus musculus   F   none      17.0    0.0      0   53530820
+2434  OSD-562                   RRRM2_HPC_FLT_ISS-T_YNG_FY3   mouse  Mus musculus   F   none      18.5    0.0      0   83966041
+2473  OSD-566                                             1   mouse  Mus musculus   F  mixed     202.8  209.7      4   30746453
+2480  OSD-566                                             8   mouse  Mus musculus   M  mixed     420.8  112.0      4   21028849
+2503  OSD-576                              RR23_R-TA_VIV_V1   mouse  Mus musculus   M  mixed     269.5   67.2      5   73060440
+2779  OSD-719                                            15   mouse  Mus musculus   M      F    1764.9    0.0      0   14610761
+2780  OSD-719                                            16   mouse  Mus musculus   M      F    1540.2    0.0      0   16825981
+2781  OSD-719                                            17   mouse  Mus musculus   M      F     110.2    0.0      0   22414283
+2783  OSD-719                                            19   mouse  Mus musculus   F      M       0.2  120.4      4   14291680
+2784  OSD-719                                            20   mouse  Mus musculus   F      M       0.2   95.4      4   14852545
+2845  OSD-720                                    GSM8394999   mouse  Mus musculus   F   none       0.1    0.0      0   16476149
+2912  OSD-759                            MHU-8_ON_HGC_HGC07   mouse  Mus musculus   M  mixed      21.4  278.2      4   47759699
+3048  OSD-783                                    GSM8380509   human  Homo sapiens   M  mixed       8.4  211.3      7   47979057
+3068  OSD-784                                    GSM8380510   human  Homo sapiens   M  mixed       9.4  210.3      7   47693024
+3069  OSD-784                                    GSM8380512   human  Homo sapiens   M  mixed       8.9  255.3      7   51474420
+3084  OSD-792                               N38_1Gy_Nday3_1   mouse  Mus musculus   M   none       0.0    0.0      0   26820261
+3085  OSD-792                               N38_1Gy_Nday3_2   mouse  Mus musculus   M   none       0.0    0.0      0   24870757
+3086  OSD-792                               N38_1Gy_Nday3_3   mouse  Mus musculus   M   none       0.0    0.0      0   22759588
+3087  OSD-792                                N38_1Gy_SMd3_1   mouse  Mus musculus   M   none       0.0    0.0      0   20403940
+3088  OSD-792                                N38_1Gy_SMd3_2   mouse  Mus musculus   M   none       0.0    0.0      0   23299652
+3089  OSD-792                                N38_1Gy_SMd3_3   mouse  Mus musculus   M   none       0.1    0.0      0   26261217
+3090  OSD-792                                N38_Non_day3_1   mouse  Mus musculus   M   none       0.1    0.0      0   27026006
+3091  OSD-792                                N38_Non_day3_2   mouse  Mus musculus   M   none       0.1    0.0      0   22732662
+3092  OSD-792                                N38_Non_day3_3   mouse  Mus musculus   M   none       0.2    0.0      0   25365569
+3093  OSD-792                                  N38_SMday3_1   mouse  Mus musculus   M   none       0.0    0.0      0   25545191
+3094  OSD-792                                  N38_SMday3_2   mouse  Mus musculus   M   none       0.4    0.0      0   21929658
+3095  OSD-792                                  N38_SMday3_3   mouse  Mus musculus   M   none       0.1    0.0      0   23299679
+3172  OSD-863                                    GSM8115892   human  Homo sapiens   F   none       3.3    0.1      2   30766038
+3173  OSD-863                                    GSM8115893   human  Homo sapiens   F   none       4.8    0.0      0   23054853
+3174  OSD-863                                    GSM8115894   human  Homo sapiens   F   none       2.2    0.1      2   33561964
+3175  OSD-863                                    GSM8115895   human  Homo sapiens   F   none       2.1    0.0      0   29726824
+3176  OSD-863                                    GSM8115896   human  Homo sapiens   F   none       2.1    0.0      0   30335604
+3177  OSD-863                                    GSM8115897   human  Homo sapiens   F   none       2.9    0.1      2   30783979
+3182  OSD-863                                    GSM8115902   human  Homo sapiens   F   none       3.0    0.1      2   33069764
+3184  OSD-863                                    GSM8115904   human  Homo sapiens   F   none       3.2    0.0      1   33625629
+3185  OSD-863                                    GSM8115905   human  Homo sapiens   F   none       3.5    0.0      0   25243757
+3186  OSD-863                                    GSM8115906   human  Homo sapiens   F   none       4.6    0.0      1   35887015
+3327  OSD-881                                    GSM9055417   mouse  Mus musculus   F   none       1.1    0.0      0   20051381
+
+Female-tissue controls: 0
+Empty DataFrame
+Columns: []
+Index: []
+
+Male-tissue controls: 0
+Empty DataFrame
+Columns: []
+Index: []

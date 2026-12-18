@@ -1,0 +1,48 @@
+studies with factor-only sex (char=0, factor>0):
+            n  char   fac  other
+study                           
+OSD-148    42     0    42      0
+OSD-157    75     0    75      0
+OSD-174    60     0    60      0
+OSD-27     54     0    54      0
+OSD-287     8     0     8      0
+OSD-34     50     0    50      0
+OSD-479  1649     0  1649      0
+OSD-514    24     0    24      0
+OSD-516    77     0    77      0
+OSD-53     13     0    12      0
+OSD-539    18     0    18      0
+OSD-566    12     0    12      0
+OSD-592   175     0   175      0
+OSD-596    83     0    83      0
+OSD-616   239     0   239      0
+OSD-618   590     0   590      0
+OSD-640   232     0   232      0
+OSD-652   595     0   595      0
+OSD-653   238     0   238      0
+OSD-679   644     0   644      0
+OSD-680    68     0    68      0
+OSD-681    67     0    66      0
+OSD-689    20     0    20      0
+OSD-719    12     0    12      0
+OSD-720    60     0    60      0
+OSD-776   154     0   154      0
+OSD-777    50     0    50      0
+OSD-787     8     0     8      0
+OSD-825    40     0    40      0
+OSD-881    76     0    76      0
+OSD-949    30     0    30      0
+OSD-977   120     0   120      0
+OSD-999    48     0    48      0
+studies with both char and factor sex: 0
+studies with other sex columns only:
+           n  char  fac  other
+study                         
+OSD-146   80     0    0     80
+OSD-159   48     0    0     48
+OSD-209   10     0    0     10
+OSD-572  332     0    0    332
+char vs factor conflicts: 0
+Empty DataFrame
+Columns: [study, sample, sex_raw, factor_sex]
+Index: []

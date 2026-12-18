@@ -1,0 +1,47 @@
+(1) columns compared across sheets: 368  mismatching: 121
+    mismatching by source: {'salmon': 121}  featureCounts mismatches: []
+    distinct (source,crew,timepoint) columns: 56
+                    sample  featureCounts_total  ISA_read_depth     ratio
+0    C001_whole-blood_L-92              1398985       2208858.0  0.633352
+1    C001_whole-blood_L-44              1042463       2085897.0  0.499767
+2     C001_whole-blood_L-3               969371       2062576.0  0.469981
+3     C001_whole-blood_R+1              1353569       3584846.0  0.377581
+4    C002_whole-blood_L-92              3593622       4206285.0  0.854346
+5    C002_whole-blood_L-44              1094051       1754628.0  0.623523
+6     C002_whole-blood_L-3              3330709       7079574.0  0.470467
+7     C002_whole-blood_R+1              1315325       4565679.0  0.288090
+8    C003_whole-blood_L-92              2021357       2959327.0  0.683046
+9    C003_whole-blood_L-44               752972       1393626.0  0.540297
+10    C003_whole-blood_L-3              3914969       5384205.0  0.727121
+11    C003_whole-blood_R+1               414929       2196434.0  0.188910
+12   C004_whole-blood_L-92              2422466       3560478.0  0.680377
+13   C004_whole-blood_L-44              1741391       2662175.0  0.654123
+14    C004_whole-blood_L-3              3552738       4666798.0  0.761280
+15    C004_whole-blood_R+1              2877803       4716002.0  0.610221
+16   C001_whole-blood_R+45              2734330       4848088.0  0.564002
+17   C001_whole-blood_R+82              1273536       2563568.0  0.496783
+18   C002_whole-blood_R+45              2838495       3888038.0  0.730058
+19   C002_whole-blood_R+82               802490       1015333.0  0.790371
+20   C003_whole-blood_R+45              1667230       3771653.0  0.442042
+21   C003_whole-blood_R+82              1138499       1951532.0  0.583387
+23   C004_whole-blood_R+82               987322       2075735.0  0.475649
+24  C001_whole-blood_R+194              1447368       2404563.0  0.601926
+25  C002_whole-blood_R+194              1374619       1805139.0  0.761503
+26  C003_whole-blood_R+194              1476723       2246363.0  0.657384
+27  C004_whole-blood_R+194               566328       1207931.0  0.468841
+(2) Spearman totals vs ISA depth: 0.852 ; Pearson on log: 0.828
+(3) Spearman of pipeline(edgeR) log2FC between sheets (genes with non-NA both):
+    I4-FP1 vs I4-RP1 rho=0.598 n=16835
+    I4-FP1 vs I4-RP2 rho=0.457 n=16411
+    I4-FP1 vs I4-RP4 rho=0.547 n=16535
+    I4-FP1 vs I4-RP5 rho=0.604 n=16804
+    I4-FP1 vs I4-RP6 rho=0.704 n=17342
+    I4-FP1 vs I4-LP1 rho=0.204 n=18356
+    I4-LP1 vs I4-RP1 rho=-0.726 n=16495
+    I4-LP2 vs I4-RP2 rho=-0.854 n=15660
+    I4-LP4 vs I4-RP4 rho=-0.788 n=15903
+    I4-FP1 vs I4-LP2 rho=0.154 n=18235
+    DESeq2 log2FC (nonzero in both):
+    I4-RP1 vs I4-RP2 rho=0.327 n=14993
+    I4-RP1 vs I4-RP4 rho=0.746 n=1348
+    I4-RP2 vs I4-RP4 rho=0.659 n=1398

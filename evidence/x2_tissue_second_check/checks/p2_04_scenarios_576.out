@@ -1,0 +1,9 @@
+all excluded 0 time 46 s
+excl_V1 excluded 1 time 40 s
+ osd scenario  n_excluded contrast  n_num  n_den  sig_padj05  sig_padj10  sig_p05  sig_padj05_lfc1  n_tested
+ 576      all           0   F_vs_G      9      9        2177        2856     4449              511     20375
+ 576      all           0   F_vs_V      9      9        5195        6511     7617             1514     21844
+ 576      all           0   G_vs_V      9      9        2877        4132     5923              867     20375
+ 576  excl_V1           1   F_vs_G      9      9        4331        5482     6616              700     20421
+ 576  excl_V1           1   F_vs_V      9      8        7256        8564     9089             1393     22295
+ 576  excl_V1           1   G_vs_V      9      8        4412        5802     7004              786     20889

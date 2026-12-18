@@ -1,0 +1,6 @@
+<project>/scripts/research_venv/lib64/python3.14/site-packages/scipy/stats/_axis_nan_policy.py:644: RuntimeWarning: Precision loss occurred in moment calculation due to catastrophic cancellation. This occurs when the data are nearly identical. Results may be unreliable.
+  res = hypotest_fun_out(*samples, axis=axis, **kwds)
+|t|> 6 [('OSD-155 6 h controls (24 donors, 2010)', 235, np.float64(0.548)), ('OSD-157 48 h controls (5 donors, 2012-13)', 235, np.float64(-0.591))]
+|t|> 8 [('OSD-155 6 h controls (24 donors, 2010)', 64, np.float64(0.758)), ('OSD-157 48 h controls (5 donors, 2012-13)', 64, np.float64(-0.794))]
+|t|> 10 [('OSD-155 6 h controls (24 donors, 2010)', 31, np.float64(0.815)), ('OSD-157 48 h controls (5 donors, 2012-13)', 31, np.float64(-0.823))]
+interpretation: spearman>0 means the reference moves in the same direction as B relative to A (resembles B); <0 resembles A.

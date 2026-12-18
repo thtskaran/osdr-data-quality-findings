@@ -1,0 +1,19 @@
+all excluded 0 time 83 s
+excl_2named_flightLAR excluded 2 time 87 s
+excl_5named excluded 5 time 89 s
+ osd              scenario  n_excluded   contrast  n_num  n_den  sig_padj05  sig_padj10  sig_p05  sig_padj05_lfc1  n_tested
+ 244                   all           0 F30_vs_G30      7      8        5573        8930    10906             3480     29147
+ 244                   all           0 F60_vs_G60     10     10        2024        3532     6920             1681     24941
+ 244                   all           0  F30_vs_B1      7     10          17          71     5870               16     36157
+ 244                   all           0  G30_vs_B1      8     10          17          52     2041               17     30549
+ 244                   all           0 F60_vs_F30     10      7         758        1283     4815              665     27044
+ 244 excl_2named_flightLAR           2 F30_vs_G30      5      8         258        3895     7931              193     24780
+ 244 excl_2named_flightLAR           2 F60_vs_G60     10     10        2005        3640     7042             1665     24780
+ 244 excl_2named_flightLAR           2  F30_vs_B1      5     10          13          39     3129               10     22690
+ 244 excl_2named_flightLAR           2  G30_vs_B1      8     10           9          49     1963                9     28260
+ 244 excl_2named_flightLAR           2 F60_vs_F30     10      5         605         858     3492              562     26867
+ 244           excl_5named           5 F30_vs_G30      5      8        3132        5949     8818             1784     27341
+ 244           excl_5named           5 F60_vs_G60      9     10        1295        2341     5598             1136     25269
+ 244           excl_5named           5  F30_vs_B1      5      9        1782        4170     7236             1243     22508
+ 244           excl_5named           5  G30_vs_B1      8      9          15          46     1719               15     26650
+ 244           excl_5named           5 F60_vs_F30      9      5         692        1181     4632              608     25959

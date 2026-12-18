@@ -1,0 +1,60 @@
+== 667 s_OSD-667.txt 39 ['Characteristics[Age at Launch]', 'Parameter Value[Age at Euthanasia]']
+Factor Value[Genotype]  Characteristics[Age at Launch]  Parameter Value[Age at Euthanasia]
+Wild Type               14-15                           15-16                                 19
+p21-null                14-15                           15-16                                 20
+Characteristics[Age at Launch] <StringArray>
+['14-15']
+Length: 1, dtype: str
+== 462 s_OSD-462.txt 58 ['Characteristics[Age at Launch]']
+Factor Value[Spaceflight]  Characteristics[Age at Launch]
+Basal Control              14 - 15                           13
+Ground Control             14 - 15                           13
+Space Flight               14 - 15                           18
+Vivarium Control           14 - 15                           14
+Characteristics[Age at Launch] <StringArray>
+['14 - 15']
+Length: 1, dtype: str
+Characteristics[Launch Mission] <StringArray>
+['Not Applicable', 'SpaceX-21']
+Length: 2, dtype: str
+== 563 s_OSD-563.txt 10 ['Characteristics[Age at Launch]', 'Parameter Value[Age at Euthanasia]']
+Factor Value[Spaceflight]  Characteristics[Age at Launch]  Parameter Value[Age at Euthanasia]
+Ground Control             14 - 15                         18 - 19                               5
+Space Flight               14 - 15                         18 - 19                               5
+Characteristics[Age at Launch] <StringArray>
+['14 - 15']
+Length: 1, dtype: str
+== 564 s_OSD-564.txt 10 ['Characteristics[Age at Launch]', 'Parameter Value[Age at Euthanasia]']
+Factor Value[Spaceflight]  Characteristics[Age at Launch]  Parameter Value[Age at Euthanasia]
+Ground Control             14 - 15                         18 - 19                               5
+Space Flight               14 - 15                         18 - 19                               5
+Characteristics[Age at Launch] <StringArray>
+['14 - 15']
+Length: 1, dtype: str
+== 612 s_OSD-612.txt 10 ['Characteristics[Age at Launch]', 'Characteristics[Age at Euthanasia]']
+Factor Value[Spaceflight]  Characteristics[Age at Launch]  Characteristics[Age at Euthanasia]
+Ground Control             14 - 15                         18 -19                                5
+Space Flight               14 - 15                         18 -19                                5
+Characteristics[Age at Launch] <StringArray>
+['14 - 15']
+Length: 1, dtype: str
+== 899 s_OSD-899.txt 64 ['Characteristics[Age at Launch]', 'Parameter Value[Age at Euthanasia]']
+Factor Value[Genotype]  Characteristics[Age at Launch]  Parameter Value[Age at Euthanasia]
+Wild Type               14-15                           15-16                                 10
+                                                        18-19                                  5
+                                                        19-20                                 17
+p21-null                14-15                           15-16                                 10
+                                                        18-19                                  5
+                                                        19-20                                 17
+Characteristics[Age at Launch] <StringArray>
+['14-15']
+Length: 1, dtype: str
+== 900 s_OSD-900.txt 42 ['Characteristics[Age at Launch]', 'Parameter Value[Age at Euthanasia]']
+Factor Value[Spaceflight]  Characteristics[Age at Launch]  Parameter Value[Age at Euthanasia]
+Basal Control              14-15                           15-16                                 12
+Ground Control             14-15                           19-20                                 10
+Space Flight               14-15                           18-19                                 10
+Vivarium Control           14-15                           19-20                                 10
+Characteristics[Age at Launch] <StringArray>
+['14-15']
+Length: 1, dtype: str

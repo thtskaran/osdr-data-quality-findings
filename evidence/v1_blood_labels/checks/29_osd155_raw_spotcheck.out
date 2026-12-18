@@ -1,0 +1,6 @@
+GSM575908 | ISA donor/sex/dose ('FNs1', 'Female', '0.1') | raw log2 RPS4Y1 4.0 XIST 13.4 | barcode 251485033589_1_2 08-19-2008 14:30:26 | Spearman raw vs NASA normalised (all probes): 0.985
+GSM575909 | ISA donor/sex/dose ('FNs1', 'Female', '0.5') | raw log2 RPS4Y1 4.0 XIST 13.8 | barcode 251485033589_1_3 08-19-2008 14:30:26 | Spearman raw vs NASA normalised (all probes): 0.9859
+GSM575910 | ISA donor/sex/dose ('FNs1', 'Female', '0') | raw log2 RPS4Y1 4.0 XIST 13.83 | barcode 251485033589_1_1 08-19-2008 14:30:26 | Spearman raw vs NASA normalised (all probes): 0.9847
+GSM575911 | ISA donor/sex/dose ('FNs1', 'Female', '2') | raw log2 RPS4Y1 4.0 XIST 13.64 | barcode 251485033589_1_4 08-19-2008 14:30:26 | Spearman raw vs NASA normalised (all probes): 0.9859
+GSM575912 | ISA donor/sex/dose ('FNs2', 'Female', '0.1') | raw log2 RPS4Y1 4.0 XIST 14.37 | barcode 251485033590_1_2 08-19-2008 15:23:51 | Spearman raw vs NASA normalised (all probes): 0.9855
+GSM575913 | ISA donor/sex/dose ('FNs2', 'Female', '0.5') | raw log2 RPS4Y1 4.0 XIST 13.68 | barcode 251485033590_1_3 08-19-2008 15:23:51 | Spearman raw vs NASA normalised (all probes): 0.9816

@@ -1,0 +1,20 @@
+mus_musculus Y score GMM means (np.float64(0.008621680479231234), np.float64(5.345441897123365)) lo<= 1.42 valley 2.17 hi>= 2.92
+mus_musculus Xist GMM means (np.float64(0.18419407522878684), np.float64(9.728796155265924)) lo<= 2.78 valley 3.53 hi>= 4.28
+rattus_norvegicus Y score GMM means (np.float64(0.0), np.float64(3.6991068049490696)) lo<= 0.31 valley 1.06 hi>= 1.81
+homo_sapiens Y score GMM means (np.float64(0.0650700015401587), np.float64(4.863982615126862)) lo<= 1.91 valley 2.66 hi>= 3.41
+homo_sapiens Xist GMM means (np.float64(0.08075037228292745), np.float64(7.186783133180542)) lo<= 2.01 valley 2.76 hi>= 3.51
+species            called   
+homo_sapiens       male          271
+                   female        103
+                   mixed          76
+                   no_signal      21
+                   ambiguous      17
+mus_musculus       female       2284
+                   male         1189
+                   no_signal      34
+                   ambiguous      34
+                   mixed          16
+rattus_norvegicus  male           29
+                   female?         8
+                   ambiguous       3
+Name: count, dtype: int64

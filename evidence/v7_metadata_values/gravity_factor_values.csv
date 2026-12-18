@@ -1,0 +1,195 @@
+factor,value,unit,n_studies,n_samples_rows,studies,class
+Altered Gravity,0.004G by centrifugation,,1,32,OSD-480,real_gravity_level_with_platform
+Altered Gravity,0.006G by centrifugation,,1,32,OSD-480,real_gravity_level_with_platform
+Altered Gravity,0.011G by centrifugation,,1,32,OSD-480,real_gravity_level_with_platform
+Altered Gravity,0.09G by centrifugation,,1,3,OSD-251,real_gravity_level_with_platform
+Altered Gravity,0.107G by centrifugation,,1,32,OSD-480,real_gravity_level_with_platform
+Altered Gravity,0.127G by centrifugation,,1,32,OSD-480,real_gravity_level_with_platform
+Altered Gravity,0.166G by centrifugation,,1,32,OSD-480,real_gravity_level_with_platform
+Altered Gravity,0.18G by centrifugation,,1,3,OSD-251,real_gravity_level_with_platform
+Altered Gravity,0.1G by Magnetic Levitation,,1,3,OSD-8,ground_simulator_with_nominal_g_level
+Altered Gravity,0.1G by centrifugation,,1,6,OSD-346,real_gravity_level_with_platform
+Altered Gravity,0.25G by centrifugation,,1,2,OSD-346,real_gravity_level_with_platform
+Altered Gravity,0.29G by centrifugation,,1,40,OSD-480,real_gravity_level_with_platform
+Altered Gravity,0.33G by centrifugation,,3,18,OSD-758 OSD-759 OSD-1003,real_gravity_level_with_platform
+Altered Gravity,0.34G by centrifugation,,1,6,OSD-314,real_gravity_level_with_platform
+Altered Gravity,0.36G by centrifugation,,1,3,OSD-251,real_gravity_level_with_platform
+Altered Gravity,0.38G by centrifugation,,2,52,OSD-346 OSD-480,real_gravity_level_with_platform
+Altered Gravity,0.3G by centrifugation,,1,2,OSD-346,real_gravity_level_with_platform
+Altered Gravity,0.4G with partial weight bearing,,4,453,OSD-616 OSD-617 OSD-652 OSD-653,ground_model_with_nominal_g_level
+Altered Gravity,0.526G by centrifugation,,1,32,OSD-480,real_gravity_level_with_platform
+Altered Gravity,0.57G by centrifugation,,1,4,OSD-251,real_gravity_level_with_platform
+Altered Gravity,0.5G by centrifugation,,1,2,OSD-346,real_gravity_level_with_platform
+Altered Gravity,0.645G by centrifugation,,1,32,OSD-480,real_gravity_level_with_platform
+Altered Gravity,0.64G by centrifugation,,1,3,OSD-346,real_gravity_level_with_platform
+Altered Gravity,0.65G by centrifugation,,1,3,OSD-346,real_gravity_level_with_platform
+Altered Gravity,0.66G by centrifugation,,2,12,OSD-758 OSD-759,real_gravity_level_with_platform
+Altered Gravity,0.67G by centrifugation,,1,6,OSD-1003,real_gravity_level_with_platform
+Altered Gravity,0.763G by centrifugation,,1,32,OSD-480,real_gravity_level_with_platform
+Altered Gravity,0.76G by centrifugation,,1,14,OSD-223,real_gravity_level_with_platform
+Altered Gravity,0G with hindlimb unloading,,4,459,OSD-616 OSD-617 OSD-652 OSD-653,ground_model_with_nominal_g_level
+Altered Gravity,1.8G by parabolic flight,,3,29,OSD-172 OSD-283 OSD-485,real_gravity_level_with_platform
+Altered Gravity,1.9G by Magnetic Levitation,,1,2,OSD-8,ground_simulator_with_nominal_g_level
+Altered Gravity,1/6G with centrifugation,,1,6,OSD-714,real_gravity_level_with_platform
+Altered Gravity,10G by centrifugation,,1,3,OSD-190,real_gravity_level_with_platform
+Altered Gravity,10G with centrifugation,,1,3,OSD-36,real_gravity_level_with_platform
+Altered Gravity,12G with centrifugation,,1,10,OSD-70,real_gravity_level_with_platform
+Altered Gravity,13.5G by parabolic flight,,1,5,OSD-297,real_gravity_level_with_platform
+Altered Gravity,15G by centrifugation,,1,3,OSD-190,real_gravity_level_with_platform
+Altered Gravity,1G,,3,93,OSD-514 OSD-592 OSD-596,ground_control_1g_or_simple_level
+Altered Gravity,1G  with centrifugation,,1,11,OSD-70,real_gravity_level_with_platform
+Altered Gravity,1G In-flight Control in Reference Centrifuge,,1,9,OSD-188,real_gravity_level_with_platform
+Altered Gravity,1G by CBEF,,1,24,OSD-425,real_gravity_level_with_platform
+Altered Gravity,1G by Magnetic Levitation,,1,3,OSD-8,ground_simulator_with_nominal_g_level
+Altered Gravity,1G by centrifugation,,23,133,OSD-8 OSD-13 OSD-41 OSD-75 OSD-112 OSD-238 OSD-239 OSD-251 OSD-288 OSD-289 OSD-346 OSD-426 OSD-431 OSD-437 OSD-480 OSD-532 OSD-686 OSD-758 OSD-759 OSD-811 OSD-936 OSD-956 OSD-1003,real_gravity_level_with_platform
+Altered Gravity,1G by horizontal flight,,3,21,OSD-172 OSD-283 OSD-485,real_gravity_level_with_platform
+Altered Gravity,1G by random positioning machine,,2,5,OSD-8 OSD-1005,ground_simulator_with_nominal_g_level
+Altered Gravity,1G controls,,4,460,OSD-616 OSD-617 OSD-652 OSD-653,ground_control_1g_or_simple_level
+Altered Gravity,1G in centrifuge,,4,97,OSD-514 OSD-592 OSD-595 OSD-596,real_gravity_level_with_platform
+Altered Gravity,1G on Earth,,34,308,OSD-8 OSD-29 OSD-34 OSD-35 OSD-36 OSD-41 OSD-63 OSD-70 OSD-75 OSD-112 OSD-123 OSD-172 OSD-189 OSD-190 OSD-223 OSD-238 OSD-239 OSD-283 OSD-288 OSD-289 OSD-297 OSD-314 OSD-426 OSD-431 OSD-437 OSD-532 OSD-541 OSD-686 OSD-714 OSD-758 OSD-759 OSD-936 OSD-1003 OSD-1005,ground_control_1g_or_simple_level
+Altered Gravity,1G on Earth Baseline,,1,7,OSD-189,ground_control_1g_or_simple_level
+Altered Gravity,1G with centrifugation,,2,5,OSD-29 OSD-714,real_gravity_level_with_platform
+Altered Gravity,1G with magnetic levitator,,1,6,OSD-70,ground_simulator_with_nominal_g_level
+Altered Gravity,2G by Magnetic Levitation,,1,3,OSD-8,ground_simulator_with_nominal_g_level
+Altered Gravity,2G by centrifugation,,2,33,OSD-8 OSD-63,real_gravity_level_with_platform
+Altered Gravity,2G with centrifugation,,1,8,OSD-34,real_gravity_level_with_platform
+Altered Gravity,2G with magnetic levitation,,1,3,OSD-34,ground_simulator_with_nominal_g_level
+Altered Gravity,2G with magnetic levitator,,1,6,OSD-70,ground_simulator_with_nominal_g_level
+Altered Gravity,3G with centrifugation,,2,6,OSD-35 OSD-123,real_gravity_level_with_platform
+Altered Gravity,5G by centrifugation,,1,3,OSD-190,real_gravity_level_with_platform
+Altered Gravity,5G with centrifugation,,1,3,OSD-123,real_gravity_level_with_platform
+Altered Gravity,6G with centrifugation,,1,8,OSD-70,real_gravity_level_with_platform
+Altered Gravity,9G by centrifugation,,1,5,OSD-189,real_gravity_level_with_platform
+Altered Gravity,Cell Culture Control,,1,7,OSD-188,control_or_flight_phase_label
+Altered Gravity,"Gravity, Altered",,4,44,OSD-428 OSD-434 OSD-436 OSD-450,placeholder_ontology_term_no_level
+Altered Gravity,Ground Control,,2,30,OSD-406 OSD-624,control_or_flight_phase_label
+Altered Gravity,Ground control,,2,6,OSD-428 OSD-434,control_or_flight_phase_label
+Altered Gravity,Hardware 1G Ground Control,,1,7,OSD-188,control_or_flight_phase_label
+Altered Gravity,In-flight Baseline Control,,1,7,OSD-188,control_or_flight_phase_label
+Altered Gravity,Level flight,,1,4,OSD-450,control_or_flight_phase_label
+Altered Gravity,Suborbital Flight,,2,30,OSD-406 OSD-624,control_or_flight_phase_label
+Altered Gravity,uG,,34,262,OSD-13 OSD-29 OSD-35 OSD-36 OSD-41 OSD-63 OSD-75 OSD-112 OSD-223 OSD-238 OSD-239 OSD-251 OSD-288 OSD-289 OSD-314 OSD-346 OSD-425 OSD-426 OSD-431 OSD-437 OSD-514 OSD-532 OSD-592 OSD-595 OSD-596 OSD-686 OSD-714 OSD-758 OSD-759 OSD-811 OSD-936 OSD-956 OSD-1003 OSD-1005,ground_control_1g_or_simple_level
+Altered Gravity,uG In-flight,,1,9,OSD-188,real_gravity_level_with_platform
+Altered Gravity,uG by Magnetic Levitation,,1,3,OSD-8,ground_simulator_with_nominal_g_level
+Altered Gravity,uG by clinostat,,2,9,OSD-189 OSD-541,ground_simulator_with_nominal_g_level
+Altered Gravity,uG by parabolic flight,,4,33,OSD-172 OSD-283 OSD-297 OSD-485,real_gravity_level_with_platform
+Altered Gravity,uG by random positioning machine,,3,15,OSD-8 OSD-936 OSD-1005,ground_simulator_with_nominal_g_level
+Altered Gravity,uG with clinorotation,,1,1,OSD-35,ground_simulator_with_nominal_g_level
+Altered Gravity,uG with magnetic levitation,,1,5,OSD-34,ground_simulator_with_nominal_g_level
+Altered Gravity,uG with magnetic levitator,,1,6,OSD-70,ground_simulator_with_nominal_g_level
+Altered Gravity,uG with random positioning machine,,3,22,OSD-34 OSD-36 OSD-70,ground_simulator_with_nominal_g_level
+Altered Gravity Duration,1,hour,1,2,OSD-936,duration_not_gravity_level
+Altered Gravity Duration,24,hour,1,10,OSD-936,duration_not_gravity_level
+Altered Gravity Duration,48,hour,1,4,OSD-936,duration_not_gravity_level
+Altered Gravity Simulator,LDC,,2,37,OSD-34 OSD-70,device_name
+Altered Gravity Simulator,LDC rotational control,,1,4,OSD-34,device_name
+Altered Gravity Simulator,Magnetic Levitator,,2,31,OSD-34 OSD-70,device_name
+Altered Gravity Simulator,MidiCAR centrifuge,,1,6,OSD-36,device_name
+Altered Gravity Simulator,Not Applicable,,1,5,OSD-36,device_name
+Altered Gravity Simulator,Outside LDC,,1,4,OSD-34,device_name
+Altered Gravity Simulator,Outside Magnetic Levitator,,1,8,OSD-34,device_name
+Altered Gravity Simulator,Outside RPM,,1,6,OSD-34,device_name
+Altered Gravity Simulator,Outside the LDC,,1,11,OSD-70,device_name
+Altered Gravity Simulator,Outside the Magnetic Levitator,,1,12,OSD-70,device_name
+Altered Gravity Simulator,Outside the RPM,,1,10,OSD-70,device_name
+Altered Gravity Simulator,RPM,,3,27,OSD-34 OSD-36 OSD-70,device_name
+Gravity environment at imbibition,1g,,1,5,OSD-622,ground_control_1g_or_simple_level
+Gravity environment at imbibition,ug,,1,6,OSD-622,ground_control_1g_or_simple_level
+Hindlimb Reloading Duration,,Not Applicable,2,34,OSD-228 OSD-295,duration_not_gravity_level
+Hindlimb Reloading Duration,0,day,1,6,OSD-228,duration_not_gravity_level
+Hindlimb Reloading Duration,1,day,1,6,OSD-228,duration_not_gravity_level
+Hindlimb Reloading Duration,14,day,1,58,OSD-679,duration_not_gravity_level
+Hindlimb Reloading Duration,28,day,1,16,OSD-679,duration_not_gravity_level
+Hindlimb Reloading Duration,3,day,1,8,OSD-295,duration_not_gravity_level
+Hindlimb Reloading Duration,7,day,2,29,OSD-228 OSD-679,duration_not_gravity_level
+Hindlimb Reloading Duration,90,day,1,76,OSD-679,duration_not_gravity_level
+Hindlimb Reloading Duration,Not Applicable,,1,456,OSD-679,duration_not_gravity_level
+Hindlimb Reloading Duration,Not Available,,1,14,OSD-679,duration_not_gravity_level
+Hindlimb Unloading,,,1,1,OSD-681,not_applicable_or_blank
+Hindlimb Unloading,Baseline,,1,40,OSD-679,ground_model_unloading_state_no_g_level
+Hindlimb Unloading,Baseline Control,,1,60,OSD-980,ground_model_unloading_state_no_g_level
+Hindlimb Unloading,Hindlimb Suspension,,1,10,OSD-227,ground_model_unloading_state_no_g_level
+Hindlimb Unloading,Hindlimb Unloaded,,34,1315,OSD-19 OSD-21 OSD-32 OSD-202 OSD-203 OSD-211 OSD-214 OSD-225 OSD-228 OSD-237 OSD-295 OSD-334 OSD-335 OSD-336 OSD-337 OSD-467 OSD-618 OSD-640 OSD-661 OSD-679 OSD-680 OSD-681 OSD-832 OSD-833 OSD-834 OSD-835 OSD-836 OSD-837 OSD-876 OSD-880 OSD-935 OSD-949 OSD-980 OSD-984,ground_model_unloading_state_no_g_level
+Hindlimb Unloading,Hindlimb Unloaded and Reloaded,,3,14,OSD-21 OSD-876 OSD-880,ground_model_unloading_state_no_g_level
+Hindlimb Unloading,Normal Loading Control,,3,552,OSD-467 OSD-618 OSD-640,ground_model_unloading_state_no_g_level
+Hindlimb Unloading,Normally Loaded Control,,30,1029,OSD-19 OSD-21 OSD-32 OSD-202 OSD-203 OSD-211 OSD-214 OSD-225 OSD-228 OSD-237 OSD-295 OSD-334 OSD-335 OSD-336 OSD-337 OSD-679 OSD-680 OSD-681 OSD-832 OSD-833 OSD-834 OSD-835 OSD-836 OSD-837 OSD-876 OSD-880 OSD-935 OSD-949 OSD-980 OSD-984,ground_model_unloading_state_no_g_level
+Hindlimb Unloading,Not Applicable,,5,102,OSD-21 OSD-832 OSD-833 OSD-834 OSD-984,not_applicable_or_blank
+Hindlimb Unloading,Not Available,,1,26,OSD-679,not_applicable_or_blank
+Hindlimb Unloading,Sham Hindlimb Unloading Control,,1,36,OSD-837,ground_model_unloading_state_no_g_level
+Hindlimb Unloading,active recovery (AR),,1,9,OSD-540,ground_model_unloading_state_no_g_level
+Hindlimb Unloading,after training and before unloading,,1,109,OSD-354,ground_model_unloading_state_no_g_level
+Hindlimb Unloading,after training and unloading,,1,12,OSD-354,ground_model_unloading_state_no_g_level
+Hindlimb Unloading,baseline,,1,11,OSD-540,ground_model_unloading_state_no_g_level
+Hindlimb Unloading,before training and unloading,,1,109,OSD-354,ground_model_unloading_state_no_g_level
+Hindlimb Unloading,control,,1,10,OSD-227,ground_model_unloading_state_no_g_level
+Hindlimb Unloading,sham,,1,3,OSD-548,ground_model_unloading_state_no_g_level
+Hindlimb Unloading,tail suspension,,1,3,OSD-548,ground_model_unloading_state_no_g_level
+Hindlimb Unloading,unilateral lower limb suspension (ULLS),,1,11,OSD-540,ground_model_unloading_state_no_g_level
+Hindlimb Unloading Duration,14,day,1,44,OSD-679,duration_not_gravity_level
+Hindlimb Unloading Duration,28,day,1,20,OSD-679,duration_not_gravity_level
+Hindlimb Unloading Duration,7,day,1,20,OSD-679,duration_not_gravity_level
+Hindlimb Unloading Duration,90,day,1,218,OSD-679,duration_not_gravity_level
+Hindlimb Unloading Duration,Not Applicable,,1,316,OSD-679,duration_not_gravity_level
+Hindlimb Unloading Duration,Not Available,,1,26,OSD-679,duration_not_gravity_level
+Hindlimb unloading,Hindlimb Loaded Control,,1,16,OSD-201,ground_model_unloading_state_no_g_level
+Hindlimb unloading,Hindlimb Unloaded,,1,16,OSD-201,ground_model_unloading_state_no_g_level
+Hypergravity,1G Control,,2,16,OSD-990 OSD-998,ground_control_1g_or_simple_level
+Hypergravity,1G on Earth,,1,4,OSD-85,ground_control_1g_or_simple_level
+Hypergravity,1G on Earth for 6 days,,1,4,OSD-60,ground_control_1g_or_simple_level
+Hypergravity,300G by centrifugation,,1,12,OSD-998,real_gravity_level_with_platform
+Hypergravity,3G by centrifugation,,1,4,OSD-85,real_gravity_level_with_platform
+Hypergravity,3G by centrifugation for 5 days followed by 1G on Earth for 1 day,,1,4,OSD-60,ground_control_1g_or_simple_level
+Hypergravity,3G by centrifugation for 5 days followed by 1G on the axis of the centrifuge,,1,4,OSD-60,real_gravity_level_with_platform
+Hypergravity,3G by centrifugation for 6 days,,1,12,OSD-60,real_gravity_level_with_platform
+Hypergravity,9G by centrifugation,,1,48,OSD-990,real_gravity_level_with_platform
+Hypergravity,Heat Stress Control,,1,4,OSD-998,control_or_flight_phase_label
+Hypergravity Duration,,Not Applicable,1,12,OSD-990,duration_not_gravity_level
+Hypergravity Duration,15,minute,1,6,OSD-990,duration_not_gravity_level
+Hypergravity Duration,20,second,1,6,OSD-990,duration_not_gravity_level
+Hypergravity Duration,3,minute,1,6,OSD-990,duration_not_gravity_level
+Hypergravity Duration,5,minute,1,6,OSD-990,duration_not_gravity_level
+Hypergravity Duration,60,minute,1,6,OSD-990,duration_not_gravity_level
+Hypergravity Duration,7,minute,1,6,OSD-990,duration_not_gravity_level
+Hypergravity Duration,75,second,1,6,OSD-990,duration_not_gravity_level
+Hypergravity Duration,9,minute,1,6,OSD-990,duration_not_gravity_level
+Microgravity Simulation,1/6G by suspension,,1,2,OSD-72,ground_model_with_nominal_g_level
+Microgravity Simulation,1G by HARV,,5,29,OSD-12 OSD-86 OSD-106 OSD-119 OSD-683,ground_simulator_with_nominal_g_level
+Microgravity Simulation,1G by RWV,,8,117,OSD-14 OSD-56 OSD-90 OSD-356 OSD-722 OSD-788 OSD-812 OSD-987,ground_simulator_with_nominal_g_level
+Microgravity Simulation,1G by clinostat,,1,12,OSD-45,ground_simulator_with_nominal_g_level
+Microgravity Simulation,1G by magnetic levitator,,1,12,OSD-27,ground_simulator_with_nominal_g_level
+Microgravity Simulation,1G by random positioning machine,,1,3,OSD-127,ground_simulator_with_nominal_g_level
+Microgravity Simulation,1G by static RWV,,1,40,OSD-728,ground_simulator_with_nominal_g_level
+Microgravity Simulation,1G in 3D clinostat,,1,4,OSD-940,ground_simulator_with_nominal_g_level
+Microgravity Simulation,1G in RWV,,1,12,OSD-729,ground_simulator_with_nominal_g_level
+Microgravity Simulation,1G in incubator,,2,50,OSD-728 OSD-729,ground_simulator_with_nominal_g_level
+Microgravity Simulation,1G on Earth,,28,315,OSD-5 OSD-15 OSD-18 OSD-27 OSD-30 OSD-31 OSD-43 OSD-55 OSD-72 OSD-76 OSD-91 OSD-107 OSD-110 OSD-122 OSD-125 OSD-129 OSD-144 OSD-199 OSD-215 OSD-216 OSD-277 OSD-315 OSD-331 OSD-528 OSD-598 OSD-689 OSD-792 OSD-810,ground_control_1g_or_simple_level
+Microgravity Simulation,2G by magnetic levitator,,1,7,OSD-27,ground_simulator_with_nominal_g_level
+Microgravity Simulation,Baseline Control,,2,25,OSD-728 OSD-729,control_or_flight_phase_label
+Microgravity Simulation,Clinorotated for 4 minutes,,1,6,OSD-565,ground_simulator_with_nominal_g_level
+Microgravity Simulation,Not Applcable,,1,3,OSD-722,not_applicable_or_blank
+Microgravity Simulation,Not Applicable,,8,115,OSD-15 OSD-72 OSD-110 OSD-119 OSD-122 OSD-277 OSD-315 OSD-565,not_applicable_or_blank
+Microgravity Simulation,pool,,1,4,OSD-122,control_or_flight_phase_label
+Microgravity Simulation,uG,,1,3,OSD-31,ground_control_1g_or_simple_level
+Microgravity Simulation,uG by 2D clinostat,,1,4,OSD-76,ground_simulator_with_nominal_g_level
+Microgravity Simulation,uG by 2D-clinostat,,1,55,OSD-110,ground_simulator_with_nominal_g_level
+Microgravity Simulation,uG by 3D clinostat,,4,16,OSD-31 OSD-528 OSD-792 OSD-940,ground_simulator_with_nominal_g_level
+Microgravity Simulation,uG by HARV,,8,36,OSD-12 OSD-86 OSD-91 OSD-106 OSD-119 OSD-215 OSD-216 OSD-683,ground_simulator_with_nominal_g_level
+Microgravity Simulation,uG by RWV,,19,316,OSD-5 OSD-14 OSD-18 OSD-30 OSD-55 OSD-56 OSD-90 OSD-122 OSD-129 OSD-199 OSD-277 OSD-356 OSD-598 OSD-722 OSD-728 OSD-729 OSD-788 OSD-812 OSD-987,ground_simulator_with_nominal_g_level
+Microgravity Simulation,uG by centrifugation,,1,10,OSD-689,ground_simulator_with_nominal_g_level
+Microgravity Simulation,uG by clinostat,,2,13,OSD-45 OSD-331,ground_simulator_with_nominal_g_level
+Microgravity Simulation,uG by magnetic levitator,,1,13,OSD-27,ground_simulator_with_nominal_g_level
+Microgravity Simulation,uG by random positioning machine,,7,32,OSD-14 OSD-27 OSD-127 OSD-144 OSD-528 OSD-810 OSD-987,ground_simulator_with_nominal_g_level
+Microgravity Simulation,uG by rotary cell culture system,,3,18,OSD-107 OSD-125 OSD-315,ground_simulator_with_nominal_g_level
+Microgravity Simulation,uG by rotating wall vessel,,1,2,OSD-15,ground_simulator_with_nominal_g_level
+Microgravity Simulation,uG with clinorotation,,1,4,OSD-43,ground_simulator_with_nominal_g_level
+Partial Weight Bearing,20% of normal loading (PWB20),,2,75,OSD-477 OSD-608,ground_model_unloading_state_no_g_level
+Partial Weight Bearing,40% of normal loading (PWB40),,3,86,OSD-418 OSD-477 OSD-608,ground_model_unloading_state_no_g_level
+Partial Weight Bearing,70% of normal loading (PWB70),,2,83,OSD-477 OSD-608,ground_model_unloading_state_no_g_level
+Partial Weight Bearing,normal loading with full harness (PWB100),,3,84,OSD-418 OSD-477 OSD-608,ground_model_unloading_state_no_g_level
+Payload,VEG-01A,,1,5,OSD-745,other_not_gravity
+Payload,VEG-01B,,1,43,OSD-745,other_not_gravity
+Payload,VEG-03A,,1,12,OSD-745,other_not_gravity
+Payload,VEG-04A,,2,118,OSD-655 OSD-780,other_not_gravity
+Payload,VEG-04B,,2,126,OSD-655 OSD-780,other_not_gravity
+Simulated Microgravity,1G on Earth,,1,36,OSD-128,ground_control_1g_or_simple_level
+Simulated Microgravity,uG by RWV,,1,36,OSD-128,ground_simulator_with_nominal_g_level

@@ -1,0 +1,8 @@
+resolved ok: https://genelab-alsda-repo-prod.s3.amazonaws.com/alsda-data/LSDS-168/Pose%20Esti
+486225160 485211715 splits.undistorted.seed=0/train.pkg.slp
+170859 27048 splits.undistorted.seed=0/test.slp
+474784 103698 splits.undistorted.seed=0/train.slp
+166904 26236 splits.undistorted.seed=0/val.slp
+61847955 61398548 splits.undistorted.seed=0/val.pkg.slp
+61371277 60937984 splits.undistorted.seed=0/test.pkg.slp
+members 6 total uncompressed 610256939

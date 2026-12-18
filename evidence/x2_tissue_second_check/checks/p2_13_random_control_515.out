@@ -1,0 +1,5 @@
+flight samples: ['RR23_TMS_FLT_F1', 'RR23_TMS_FLT_F3', 'RR23_TMS_FLT_F4', 'RR23_TMS_FLT_F5', 'RR23_TMS_FLT_F7', 'RR23_TMS_FLT_F8', 'RR23_TMS_FLT_F9'] named: ['RR23_TMS_FLT_F7', 'RR23_TMS_FLT_F8', 'RR23_TMS_FLT_F9'] n combos 4
+{'osd': 515, 'removed': 'RR23_TMS_FLT_F3;RR23_TMS_FLT_F4;RR23_TMS_FLT_F5', 'n_flight_left': 4, 'sig_padj05': 9970, 'sig_padj10': 12287, 'sig_p05': 12591}
+{'osd': 515, 'removed': 'RR23_TMS_FLT_F1;RR23_TMS_FLT_F3;RR23_TMS_FLT_F5', 'n_flight_left': 4, 'sig_padj05': 9443, 'sig_padj10': 11645, 'sig_p05': 12043}
+{'osd': 515, 'removed': 'RR23_TMS_FLT_F1;RR23_TMS_FLT_F3;RR23_TMS_FLT_F4', 'n_flight_left': 4, 'sig_padj05': 8713, 'sig_padj10': 10728, 'sig_p05': 11347}
+{'osd': 515, 'removed': 'RR23_TMS_FLT_F1;RR23_TMS_FLT_F4;RR23_TMS_FLT_F5', 'n_flight_left': 4, 'sig_padj05': 9908, 'sig_padj10': 12099, 'sig_p05': 12431}

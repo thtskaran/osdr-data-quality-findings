@@ -1,0 +1,14 @@
+chloroplast converted k-mers 256160
+sample	description	control-organ	reads	chloroplast-matching reads	percent
+GSM3330758	Flight Col-0 Leaves	leaf	100000	34194	34.19%  (shuffled-read false-positive 0.218%)
+GSM3330759	Flight Col-0 Leaves	leaf	100000	36533	36.53%  (shuffled-read false-positive 0.198%)
+GSM3330762	Flight Col-0 Roots	root	100000	7849	7.85%  (shuffled-read false-positive 0.216%)
+GSM3330763	Flight Col-0 Roots	root	100000	7872	7.87%  (shuffled-read false-positive 0.279%)
+GSM3330766	Ground Col-0 Leaves	leaf	100000	37858	37.86%  (shuffled-read false-positive 0.185%)
+GSM3330767	Ground Col-0 Leaves	leaf	100000	37455	37.45%  (shuffled-read false-positive 0.180%)
+GSM3330770	Ground Col-0 Roots (NASA says leaf)	TEST	100000	8058	8.06%  (shuffled-read false-positive 0.243%)
+GSM3330771	Ground Col-0 Roots (NASA says leaf)	TEST	100000	8027	8.03%  (shuffled-read false-positive 0.290%)
+GSM3330772	Ground Col-0 Roots (NASA says leaf)	TEST	100000	7474	7.47%  (shuffled-read false-positive 0.262%)
+GSM3330773	Ground Col-0 Roots (NASA says leaf)	TEST	100000	6706	6.71%  (shuffled-read false-positive 0.280%)
+GSM3330774	Flight elp2-5 Leaves	leaf	100000	34645	34.65%  (shuffled-read false-positive 0.255%)
+GSM3330786	Ground elp2-5 Roots	root	100000	9018	9.02%  (shuffled-read false-positive 0.267%)

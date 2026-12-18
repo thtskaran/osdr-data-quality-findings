@@ -1,0 +1,7 @@
+label	species	reads	X_reads	Y_reads_sum	X_per_M	Y_per_M	bl_source
+202b_M57	mouse	557269	1	0	2	0	False
+202b_M58	mouse	560255	239	0	427	0	False
+720b_F38	mouse	710973	0	0	0	0	False
+720b_Fctl	mouse	714610	78	0	109	0	False
+881b_F39	mouse	747141	0	0	0	0	False
+881b_Fctl	mouse	753185	12	0	16	0	False

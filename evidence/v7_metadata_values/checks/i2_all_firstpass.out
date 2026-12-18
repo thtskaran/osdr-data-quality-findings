@@ -1,0 +1,63 @@
+files 3 contrast rows 21736 studies 244 DE tables 421 skipped DE tables 0
+{'counts': 15874, 'log': 5862}
+status
+OK                                                       20348
+SOME_SIGN_DISAGREEMENT                                    1230
+GROUP_A_NOT_IN_SAMPLETABLE;GROUP_B_NOT_IN_SAMPLETABLE      110
+MISSING_Stat                                                30
+OVER80PCT_SIGNIFICANT                                       18
+strong genes 55034770 agree 55019482 disagree 15168 fraction disagree 0.0002756075840782109
+counts contrasts 15874 strong 21546660 dis 15168 contrasts with any dis 1230 median r 0.9995 min r 0.6633 median slope 1.0136
+log contrasts 5862 strong 33488110 dis 0 contrasts with any dis 0 median r 1.0 min r 1.0 median slope 1.0
+contrasts with dis_frac>0.05: 110  >0.5: 0
+sig&|lfc|>=1:  22144394 sign disagree 1642
+contrasts with frac_lfc_exact0>0.5: 0  >0.05: 1094  max 0.16691
+contrasts with frac_sig>0.8: 18
+reverse-sum max: 0.0
+status
+SOME_SIGN_DISAGREEMENT        1230
+GROUP_A_NOT_IN_SAMPLETABLE     110
+GROUP_B_NOT_IN_SAMPLETABLE     110
+MISSING_Stat                    30
+OVER80PCT_SIGNIFICANT           18
+        study                                                           de_file                                                                                                                               contrast   scale  n_A  n_B  pearson_r  dis_frac                  status
+1182  OSD-240  GLDS-240_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv                                                                                                        (Ground Control)v(Space Flight)  counts   10   10     0.8758  0.205357  SOME_SIGN_DISAGREEMENT
+1183  OSD-240  GLDS-240_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv                                                                                                        (Space Flight)v(Ground Control)  counts   10   10     0.8758  0.205357  SOME_SIGN_DISAGREEMENT
+1244  OSD-245         GLDS-245_rna_seq_differential_expression_GLbulkRNAseq.csv                                      (Basal Control & 1 day & On Earth & Carcass)v(Basal Control & 1 day & On Earth & Upon euthanasia)  counts   10   10     0.8732  0.070876  SOME_SIGN_DISAGREEMENT
+1245  OSD-245         GLDS-245_rna_seq_differential_expression_GLbulkRNAseq.csv                                   (Basal Control & 1 day & On Earth & Carcass)v(Ground Control & ~30 day & On Earth & Upon euthanasia)  counts   10    9     0.8499  0.082102  SOME_SIGN_DISAGREEMENT
+1246  OSD-245         GLDS-245_rna_seq_differential_expression_GLbulkRNAseq.csv                                           (Basal Control & 1 day & On Earth & Carcass)v(Ground Control & ~60 day & On Earth & Carcass)  counts   10   10     0.8710  0.049279  SOME_SIGN_DISAGREEMENT
+1247  OSD-245         GLDS-245_rna_seq_differential_expression_GLbulkRNAseq.csv                                     (Basal Control & 1 day & On Earth & Carcass)v(Space Flight & ~30 day & On Earth & Upon euthanasia)  counts   10   10     0.8356  0.106776  SOME_SIGN_DISAGREEMENT
+1248  OSD-245         GLDS-245_rna_seq_differential_expression_GLbulkRNAseq.csv                                               (Basal Control & 1 day & On Earth & Carcass)v(Space Flight & ~60 day & On ISS & Carcass)  counts   10   10     0.7141  0.144309  SOME_SIGN_DISAGREEMENT
+1259  OSD-245         GLDS-245_rna_seq_differential_expression_GLbulkRNAseq.csv                                      (Basal Control & 1 day & On Earth & Upon euthanasia)v(Basal Control & 1 day & On Earth & Carcass)  counts   10   10     0.8732  0.070876  SOME_SIGN_DISAGREEMENT
+1260  OSD-245         GLDS-245_rna_seq_differential_expression_GLbulkRNAseq.csv                                   (Ground Control & ~30 day & On Earth & Upon euthanasia)v(Basal Control & 1 day & On Earth & Carcass)  counts    9   10     0.8499  0.082102  SOME_SIGN_DISAGREEMENT
+1261  OSD-245         GLDS-245_rna_seq_differential_expression_GLbulkRNAseq.csv                                           (Ground Control & ~60 day & On Earth & Carcass)v(Basal Control & 1 day & On Earth & Carcass)  counts   10   10     0.8710  0.049279  SOME_SIGN_DISAGREEMENT
+1262  OSD-245         GLDS-245_rna_seq_differential_expression_GLbulkRNAseq.csv                                     (Space Flight & ~30 day & On Earth & Upon euthanasia)v(Basal Control & 1 day & On Earth & Carcass)  counts   10   10     0.8356  0.106776  SOME_SIGN_DISAGREEMENT
+1263  OSD-245         GLDS-245_rna_seq_differential_expression_GLbulkRNAseq.csv                                               (Space Flight & ~60 day & On ISS & Carcass)v(Basal Control & 1 day & On Earth & Carcass)  counts   10   10     0.7141  0.144309  SOME_SIGN_DISAGREEMENT
+1284  OSD-246  GLDS-246_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv                          (Ground Control & ~30 day & On Earth & Upon euthanasia)v(Space Flight & ~30 day & On Earth & Upon euthanasia)  counts    9    7     0.7587  0.082090  SOME_SIGN_DISAGREEMENT
+1299  OSD-246  GLDS-246_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv                          (Space Flight & ~30 day & On Earth & Upon euthanasia)v(Ground Control & ~30 day & On Earth & Upon euthanasia)  counts    7    9     0.7587  0.082090  SOME_SIGN_DISAGREEMENT
+1304  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                                      (Basal Control & 1 day & On Earth & Carcass)v(Basal Control & 1 day & On Earth & Upon euthanasia)  counts    9   10     0.7720  0.156118  SOME_SIGN_DISAGREEMENT
+1307  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                                     (Basal Control & 1 day & On Earth & Carcass)v(Space Flight & ~30 day & On Earth & Upon euthanasia)  counts    9   10     0.8622  0.059574  SOME_SIGN_DISAGREEMENT
+1308  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                                               (Basal Control & 1 day & On Earth & Carcass)v(Space Flight & ~60 day & On ISS & Carcass)  counts    9   10     0.8275  0.032951  SOME_SIGN_DISAGREEMENT
+1309  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                           (Basal Control & 1 day & On Earth & Upon euthanasia)v(Ground Control & ~30 day & On Earth & Upon euthanasia)  counts   10    9     0.7860  0.161765  SOME_SIGN_DISAGREEMENT
+1310  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                                   (Basal Control & 1 day & On Earth & Upon euthanasia)v(Ground Control & ~60 day & On Earth & Carcass)  counts   10   10     0.8401  0.057526  SOME_SIGN_DISAGREEMENT
+1311  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                             (Basal Control & 1 day & On Earth & Upon euthanasia)v(Space Flight & ~30 day & On Earth & Upon euthanasia)  counts   10   10     0.8162  0.134146  SOME_SIGN_DISAGREEMENT
+1312  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                                       (Basal Control & 1 day & On Earth & Upon euthanasia)v(Space Flight & ~60 day & On ISS & Carcass)  counts   10   10     0.8861  0.089041  SOME_SIGN_DISAGREEMENT
+1314  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                          (Ground Control & ~30 day & On Earth & Upon euthanasia)v(Space Flight & ~30 day & On Earth & Upon euthanasia)  counts    9   10     0.8699  0.117949  SOME_SIGN_DISAGREEMENT
+1317  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                                            (Ground Control & ~60 day & On Earth & Carcass)v(Space Flight & ~60 day & On ISS & Carcass)  counts   10   10     0.6826  0.109940  SOME_SIGN_DISAGREEMENT
+1319  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                                      (Basal Control & 1 day & On Earth & Upon euthanasia)v(Basal Control & 1 day & On Earth & Carcass)  counts   10    9     0.7720  0.156118  SOME_SIGN_DISAGREEMENT
+1322  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                                     (Space Flight & ~30 day & On Earth & Upon euthanasia)v(Basal Control & 1 day & On Earth & Carcass)  counts   10    9     0.8622  0.059574  SOME_SIGN_DISAGREEMENT
+1323  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                                               (Space Flight & ~60 day & On ISS & Carcass)v(Basal Control & 1 day & On Earth & Carcass)  counts   10    9     0.8275  0.032951  SOME_SIGN_DISAGREEMENT
+1324  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                           (Ground Control & ~30 day & On Earth & Upon euthanasia)v(Basal Control & 1 day & On Earth & Upon euthanasia)  counts    9   10     0.7860  0.161765  SOME_SIGN_DISAGREEMENT
+1325  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                                   (Ground Control & ~60 day & On Earth & Carcass)v(Basal Control & 1 day & On Earth & Upon euthanasia)  counts   10   10     0.8401  0.057526  SOME_SIGN_DISAGREEMENT
+1326  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                             (Space Flight & ~30 day & On Earth & Upon euthanasia)v(Basal Control & 1 day & On Earth & Upon euthanasia)  counts   10   10     0.8162  0.134146  SOME_SIGN_DISAGREEMENT
+1327  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                                       (Space Flight & ~60 day & On ISS & Carcass)v(Basal Control & 1 day & On Earth & Upon euthanasia)  counts   10   10     0.8861  0.089041  SOME_SIGN_DISAGREEMENT
+1329  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                          (Space Flight & ~30 day & On Earth & Upon euthanasia)v(Ground Control & ~30 day & On Earth & Upon euthanasia)  counts   10    9     0.8699  0.117949  SOME_SIGN_DISAGREEMENT
+1332  OSD-248         GLDS-248_rna_seq_differential_expression_GLbulkRNAseq.csv                                            (Space Flight & ~60 day & On ISS & Carcass)v(Ground Control & ~60 day & On Earth & Carcass)  counts   10   10     0.6826  0.109940  SOME_SIGN_DISAGREEMENT
+1826  OSD-255         GLDS-255_rna_seq_differential_expression_GLbulkRNAseq.csv                                                                                                        (Ground Control)v(Space Flight)  counts    8    8     0.8076  0.262500  SOME_SIGN_DISAGREEMENT
+1827  OSD-255         GLDS-255_rna_seq_differential_expression_GLbulkRNAseq.csv                                                                                                        (Space Flight)v(Ground Control)  counts    8    8     0.8076  0.262500  SOME_SIGN_DISAGREEMENT
+3800  OSD-379         GLDS-379_rna_seq_differential_expression_GLbulkRNAseq.csv                (Basal Control & 0 day & On Earth & Carcass & 10 to 12 week)v(Space Flight & 22 to 23 day & On ISS & Carcass & 32 week)  counts   10   10     0.8615  0.015198  SOME_SIGN_DISAGREEMENT
+3894  OSD-379         GLDS-379_rna_seq_differential_expression_GLbulkRNAseq.csv                  (Space Flight & 22 to 23 day & On ISS & Carcass & 32 week)v(Vivarium Control & 23 day & On Earth & Carcass & 32 week)  counts   10    8     0.8993  0.020896  SOME_SIGN_DISAGREEMENT
+3897  OSD-379         GLDS-379_rna_seq_differential_expression_GLbulkRNAseq.csv  (Space Flight & ~40 day & On Earth & Upon euthanasia & 10 to 12 week)v(Space Flight & ~40 day & On Earth & Upon euthanasia & 32 week)  counts    8    7     0.8045  0.007937  SOME_SIGN_DISAGREEMENT
+3920  OSD-379         GLDS-379_rna_seq_differential_expression_GLbulkRNAseq.csv                (Space Flight & 22 to 23 day & On ISS & Carcass & 32 week)v(Basal Control & 0 day & On Earth & Carcass & 10 to 12 week)  counts   10   10     0.8615  0.015198  SOME_SIGN_DISAGREEMENT
+4014  OSD-379         GLDS-379_rna_seq_differential_expression_GLbulkRNAseq.csv                  (Vivarium Control & 23 day & On Earth & Carcass & 32 week)v(Space Flight & 22 to 23 day & On ISS & Carcass & 32 week)  counts    8   10     0.8993  0.020896  SOME_SIGN_DISAGREEMENT
+4017  OSD-379         GLDS-379_rna_seq_differential_expression_GLbulkRNAseq.csv  (Space Flight & ~40 day & On Earth & Upon euthanasia & 32 week)v(Space Flight & ~40 day & On Earth & Upon euthanasia & 10 to 12 week)  counts    7    8     0.8045  0.007937  SOME_SIGN_DISAGREEMENT

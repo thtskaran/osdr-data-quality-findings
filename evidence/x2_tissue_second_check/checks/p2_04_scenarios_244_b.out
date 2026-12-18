@@ -1,0 +1,25 @@
+excl_blindT1 excluded 10 time 90 s
+excl_blindT1T2 excluded 13 time 89 s
+excl_blindT1T2T3 excluded 23 time 103 s
+excl_flightLAR_T1T2 excluded 4 time 122 s
+ osd            scenario  n_excluded   contrast  n_num  n_den  sig_padj05  sig_padj10  sig_p05  sig_padj05_lfc1  n_tested
+ 244        excl_blindT1          10 F30_vs_G30      3      8          51         114     4130               50     24229
+ 244        excl_blindT1          10 F60_vs_G60      7      9        1992        3506     6665             1725     24909
+ 244        excl_blindT1          10  F30_vs_B1      3      9          30          60     1850               29     21506
+ 244        excl_blindT1          10  G30_vs_B1      8      9          10          37     1794               10     33081
+ 244        excl_blindT1          10 F60_vs_F30      7      3         358         486     1992              354     24909
+ 244      excl_blindT1T2          13 F30_vs_G30      3      8          79         205     4190               77     25233
+ 244      excl_blindT1T2          13 F60_vs_G60      6      9         779        1363     4686              729     23898
+ 244      excl_blindT1T2          13  F30_vs_B1      3      9           9          39     1842                9     23228
+ 244      excl_blindT1T2          13  G30_vs_B1      8      9           5          27     1840                5     27923
+ 244      excl_blindT1T2          13 F60_vs_F30      6      3         337         420     1742              331     25233
+ 244    excl_blindT1T2T3          23 F30_vs_G30      2      7          12          15     1998               11     21242
+ 244    excl_blindT1T2T3          23 F60_vs_G60      4      7         448         954     4350              422     23849
+ 244    excl_blindT1T2T3          23  F30_vs_B1      2      7           8           9      728                5     33628
+ 244    excl_blindT1T2T3          23  G30_vs_B1      7      7           5           6     1940                4     33628
+ 244    excl_blindT1T2T3          23 F60_vs_F30      4      2          11          52     1249                9     21895
+ 244 excl_flightLAR_T1T2           4 F30_vs_G30      3      8          22          47     3151               22     24593
+ 244 excl_flightLAR_T1T2           4 F60_vs_G60     10     10        2198        4034     7418             1799     25283
+ 244 excl_flightLAR_T1T2           4  F30_vs_B1      3     10          13          26     1344               13     35653
+ 244 excl_flightLAR_T1T2           4  G30_vs_B1      8     10           6          38     1944                6     30812
+ 244 excl_flightLAR_T1T2           4 F60_vs_F30     10      3         436         567     2269              433     26665

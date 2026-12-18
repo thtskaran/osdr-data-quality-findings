@@ -1,0 +1,11 @@
+consensus weights vs 665 weights: corr 0.5474090648888305
+signature from TA   : r(EDL score, consensus weight)=+0.494 (perm p=0.0040)  r(EDL score, 665-listed weight)=-0.082
+signature from Quad : r(EDL score, consensus weight)=+0.319 (perm p=0.0548)  r(EDL score, 665-listed weight)=-0.277
+signature from SLS  : r(EDL score, consensus weight)=+0.190 (perm p=0.1690)  r(EDL score, 665-listed weight)=-0.235
+signature from LVR  : r(EDL score, consensus weight)=-0.042 (perm p=0.5672)  r(EDL score, 665-listed weight)=+0.077
+signature from KDN  : r(EDL score, consensus weight)=+0.271 (perm p=0.0848)  r(EDL score, 665-listed weight)=-0.008
+signature from ADR  : r(EDL score, consensus weight)=+0.179 (perm p=0.1916)  r(EDL score, 665-listed weight)=+0.040
+signature from LNG  : r(EDL score, consensus weight)=-0.204 (perm p=0.8370)  r(EDL score, 665-listed weight)=+0.025
+signature from TMS  : r(EDL score, consensus weight)=+0.202 (perm p=0.1632)  r(EDL score, 665-listed weight)=+0.008
+signature from Cb   : r(EDL score, consensus weight)=+0.188 (perm p=0.1790)  r(EDL score, 665-listed weight)=+0.009
+signature from SPL  : r(EDL score, consensus weight)=-0.012 (perm p=0.5260)  r(EDL score, 665-listed weight)=-0.095

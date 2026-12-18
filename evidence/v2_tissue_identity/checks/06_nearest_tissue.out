@@ -1,0 +1,59 @@
+3487 samples; 408 with a different best class
+study     cls          best1      
+OSD-1003  bone         bone_marrow     1
+OSD-104   soleus       muscle          3
+OSD-202   brain        cerebrum        4
+                       hippocampus     8
+OSD-203   retina       eye             1
+OSD-214   bone_marrow  bone            1
+OSD-244   thymus       lung            1
+                       mammary         6
+OSD-247   colon        cecum           1
+OSD-248   lung         mammary         2
+OSD-273   liver        lung            1
+OSD-318   tumor        bone            2
+                       placenta       19
+                       spleen          1
+                       wat             1
+OSD-352   brain        cerebrum        1
+OSD-374   hippocampus  cerebrum        7
+OSD-379   liver        muscle          1
+OSD-421   thymus       spleen          1
+OSD-457   bat          adrenal        19
+                       mammary         2
+                       muscle          3
+          bone         eye             1
+                       hippocampus    11
+                       muscle          2
+                       optic_nerve     2
+                       tumor          12
+          cerebrum     hippocampus    24
+          wat          mammary        24
+OSD-467   bone         bone_marrow     4
+                       muscle          1
+OSD-511   mammary      lung            1
+                       skin           14
+                       thymus          3
+                       wat            25
+OSD-512   adrenal      liver           1
+OSD-515   thymus       mammary         2
+OSD-562   hippocampus  cerebrum        8
+OSD-563   cerebellum   hippocampus     2
+OSD-576   muscle       cells           1
+OSD-611   hippocampus  brain           4
+                       cerebrum        7
+OSD-612   cerebrum     cerebellum      3
+                       hippocampus     2
+OSD-613   cerebrum     brain           1
+                       hippocampus    10
+OSD-667   colon        cecum           3
+OSD-719   blood        bone_marrow    12
+OSD-759   optic_nerve  eye             6
+                       muscle          1
+                       skin            2
+                       soleus         26
+OSD-770   soleus       muscle          6
+OSD-813   placenta     tumor          30
+OSD-899   cecum        colon          64
+OSD-901   cells        tumor           6
+OSD-949   soleus       wat             1

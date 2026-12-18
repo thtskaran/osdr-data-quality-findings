@@ -1,0 +1,64 @@
+
+OSD-720 focal GSM8394999: value | study median | study min-max
+  rin                          nan | nan | nan - nan  (rank NA of 60)
+  ratio_genebody_cov_3_to_5    1.500055832287939 | 1.56 | 1.32 - 2.71  (rank 19 of 60)
+  mean_genebody_cov_5_20       51.68106854871128 | 50.8 | 33.7 - 55.2  (rank 34 of 60)
+  mean_genebody_cov_80_95      77.52448829536712 | 80.3 | 71.6 - 91.6  (rank 11 of 60)
+  rrna_contamination           1.75 | 4.43 | 0.63 - 11.8  (rank 11 of 60)
+  raw_percent_duplicates_f     64.62376226228737 | 71.8 | 64.6 - 77.8  (rank 1 of 60)
+  uniquely_mapped_percent      77.66 | 78 | 70.4 - 80.6  (rank 27 of 60)
+  gene_detected_gt10           14006 | 1.42e+04 | 1.32e+04 - 1.51e+04  (rank 17 of 60)
+
+OSD-881 focal GSM9055417: value | study median | study min-max
+  rin                          5.7 | 6.6 | 3.6 - 9.1  (rank 20 of 76)
+  ratio_genebody_cov_3_to_5    2.1723520613725626 | 2.5 | 1.55 - 7.74  (rank 27 of 76)
+  mean_genebody_cov_5_20       40.48451000598744 | 36.5 | 12.5 - 51.4  (rank 50 of 76)
+  mean_genebody_cov_80_95      87.94660876516495 | 90.3 | 77.6 - 97.4  (rank 30 of 76)
+  rrna_contamination           5.84 | 4.05 | 1.3 - 15.8  (rank 62 of 76)
+  raw_percent_duplicates_f     79.40303983446609 | 73.9 | 64.9 - 83.1  (rank 69 of 76)
+  uniquely_mapped_percent      65.9 | 68.7 | 60.9 - 77.1  (rank 9 of 76)
+  gene_detected_gt10           13876 | 1.42e+04 | 1.34e+04 - 1.53e+04  (rank 15 of 76)
+
+OSD-202 focal Mmus_C57-6J_BRN_HLU_IR_1mon_Rep2_M57: value | study median | study min-max
+  rin                          8.4 | 8.3 | 7 - 8.8  (rank 15 of 40)
+  ratio_genebody_cov_3_to_5    0.43112269488656946 | 0.472 | 0.371 - 1.03  (rank 11 of 40)
+  mean_genebody_cov_5_20       93.92346569012706 | 94.1 | 85.5 - 97.9  (rank 17 of 40)
+  mean_genebody_cov_80_95      40.492537641413826 | 44.4 | 35.3 - 87.7  (rank 11 of 40)
+  rrna_contamination           8.8 | 8.76 | 6.19 - 21  (rank 21 of 40)
+  raw_percent_duplicates_f     48.73733825202863 | 54.7 | 48.7 - 73.7  (rank 1 of 40)
+  uniquely_mapped_percent      81.23 | 78.5 | 63.5 - 84.3  (rank 34 of 40)
+  gene_detected_gt10           15304 | 1.55e+04 | 1.51e+04 - 1.67e+04  (rank 10 of 40)
+
+OSD-719 focal 17: value | study median | study min-max
+Traceback (most recent call last):
+  File "<project>/research_notes/NASA record verification/x1_sex_second_check/checks/qc_focal.py", line 14, in <module>
+    print(f"  {c:28s} {v} | {s[c].median():.3g} | {s[c].min():.3g} - {s[c].max():.3g}  (rank {int((s[c] < v).sum()) + 1 if v==v else 'NA'} of {len(s)})")
+                             ~~~~~~~~~~~^^
+  File "<project>/scripts/research_venv/lib64/python3.14/site-packages/pandas/util/_decorators.py", line 335, in wrapper
+    return func(*args, **kwargs)
+  File "<project>/scripts/research_venv/lib64/python3.14/site-packages/pandas/core/series.py", line 9781, in median
+    return NDFrame.median(
+           ~~~~~~~~~~~~~~^
+        self, axis=axis, skipna=skipna, numeric_only=numeric_only, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<project>/scripts/research_venv/lib64/python3.14/site-packages/pandas/core/generic.py", line 12040, in median
+    return self._stat_function(
+           ~~~~~~~~~~~~~~~~~~~^
+        "median", nanops.nanmedian, axis, skipna, numeric_only, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<project>/scripts/research_venv/lib64/python3.14/site-packages/pandas/core/generic.py", line 11982, in _stat_function
+    return self._reduce(
+           ~~~~~~~~~~~~^
+        func, name=name, axis=axis, skipna=skipna, numeric_only=numeric_only
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<project>/scripts/research_venv/lib64/python3.14/site-packages/pandas/core/series.py", line 9046, in _reduce
+    result = delegate._reduce(name, skipna=skipna, **kwds)
+  File "<project>/scripts/research_venv/lib64/python3.14/site-packages/pandas/core/arrays/string_.py", line 981, in _reduce
+    raise TypeError(f"Cannot perform reduction '{name}' with string dtype")
+TypeError: Cannot perform reduction 'median' with string dtype

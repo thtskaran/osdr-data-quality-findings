@@ -1,0 +1,21 @@
+{'studies': 634, 'with_mission_dates': 311}
+Counter({'INFO_SUBMISSION_EQUALS_RELEASE_PRE2014': 11, 'RELEASE_BEFORE_SUBMISSION': 4, 'SUBMISSION_BEFORE_EARLIEST_MISSION_START': 2, 'UNPARSEABLE_sub': 1, 'RELEASE_BEFORE_EARLIEST_MISSION_START': 1, 'UNPARSEABLE_me': 1, 'MISSION_END_BEFORE_START': 1})
+{'study': 'OSD-12', 'submission': 'Jul-07-2007', 'release': 'Jul-07-2007', 'mission_start': '', 'mission_end': '', 'flags': 'INFO_SUBMISSION_EQUALS_RELEASE_PRE2014', 'note': ''}
+{'study': 'OSD-149', 'submission': '26-Jul-11', 'release': '26-Jul-11', 'mission_start': '', 'mission_end': '', 'flags': 'INFO_SUBMISSION_EQUALS_RELEASE_PRE2014', 'note': ''}
+{'study': 'OSD-151', 'submission': '30-Aug-2011', 'release': '30-Aug-2011', 'mission_start': '', 'mission_end': '', 'flags': 'INFO_SUBMISSION_EQUALS_RELEASE_PRE2014', 'note': ''}
+{'study': 'OSD-154', 'submission': '30-Jul-2010', 'release': '30-Jul-2010', 'mission_start': '', 'mission_end': '', 'flags': 'INFO_SUBMISSION_EQUALS_RELEASE_PRE2014', 'note': ''}
+{'study': 'OSD-155', 'submission': '19-Mar-2011', 'release': '19-Mar-2011', 'mission_start': '', 'mission_end': '', 'flags': 'INFO_SUBMISSION_EQUALS_RELEASE_PRE2014', 'note': ''}
+{'study': 'OSD-17', 'submission': '08-Mar-2012', 'release': '08-Mar-2012', 'mission_start': '04/05/2010', 'mission_end': '04/20/2010', 'flags': 'INFO_SUBMISSION_EQUALS_RELEASE_PRE2014', 'note': ''}
+{'study': 'OSD-176', 'submission': '21-Jul-2010', 'release': '21-Jul-2010', 'mission_start': '', 'mission_end': '', 'flags': 'INFO_SUBMISSION_EQUALS_RELEASE_PRE2014', 'note': ''}
+{'study': 'OSD-182', 'submission': '4-Apr-2011', 'release': '4-Apr-2011', 'mission_start': '', 'mission_end': '', 'flags': 'INFO_SUBMISSION_EQUALS_RELEASE_PRE2014', 'note': ''}
+{'study': 'OSD-193', 'submission': '01-Aug-2012', 'release': '01-Mar-2018', 'mission_start': '01/10/2015', 'mission_end': '02/11/2015', 'flags': 'SUBMISSION_BEFORE_EARLIEST_MISSION_START', 'note': ''}
+{'study': 'OSD-195', 'submission': '16-Oct-20717', 'release': '17-Oct-2018', 'mission_start': '', 'mission_end': '', 'flags': 'UNPARSEABLE_sub', 'note': ''}
+{'study': 'OSD-26', 'submission': '01-Dec-2012', 'release': '01-Dec-2012', 'mission_start': '01/10/2015', 'mission_end': '02/11/2015', 'flags': 'RELEASE_BEFORE_EARLIEST_MISSION_START;SUBMISSION_BEFORE_EARLIEST_MISSION_START;INFO_SUBMISSION_EQUALS_RELEASE_PRE2014', 'note': ''}
+{'study': 'OSD-263', 'submission': '19-Jan-2018', 'release': '20-Dec-2017', 'mission_start': '', 'mission_end': '', 'flags': 'RELEASE_BEFORE_SUBMISSION', 'note': ''}
+{'study': 'OSD-28', 'submission': 'Apr-09-2012', 'release': 'Jun-01-2012', 'mission_start': 'Feb-07-2008', 'mission_end': 'Sep-11 2009', 'flags': 'UNPARSEABLE_me', 'note': ''}
+{'study': 'OSD-296', 'submission': '12-Apr-2023', 'release': '30-Nov-2009', 'mission_start': '', 'mission_end': '', 'flags': 'RELEASE_BEFORE_SUBMISSION', 'note': ''}
+{'study': 'OSD-43', 'submission': '06-Sep-2012', 'release': '06-Sep-2012', 'mission_start': '', 'mission_end': '', 'flags': 'INFO_SUBMISSION_EQUALS_RELEASE_PRE2014', 'note': ''}
+{'study': 'OSD-542', 'submission': '02-Nov-2022', 'release': '08-Oct-2022', 'mission_start': '', 'mission_end': '', 'flags': 'RELEASE_BEFORE_SUBMISSION', 'note': ''}
+{'study': 'OSD-7', 'submission': '04-Oct-2013', 'release': '04-Oct-2013', 'mission_start': '11/16/09', 'mission_end': '11/27/09', 'flags': 'INFO_SUBMISSION_EQUALS_RELEASE_PRE2014', 'note': ''}
+{'study': 'OSD-751', 'submission': '08-Apr-2025', 'release': '10-Mar-2025', 'mission_start': '09/21/2014', 'mission_end': '10/25/2014', 'flags': 'RELEASE_BEFORE_SUBMISSION', 'note': ''}
+{'study': 'OSD-773', 'submission': '13-Sep-2024', 'release': '11-May-2026', 'mission_start': '09/01/2022, 03/14/2023, 02/19/2022', 'mission_end': ', 04/15/2023, 06/22/2022', 'flags': 'MISSION_END_BEFORE_START', 'note': ''}

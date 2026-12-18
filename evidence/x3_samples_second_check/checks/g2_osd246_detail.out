@@ -1,0 +1,40 @@
+MAIN DE-NC difference: unique rounded values [1.] min 0.9999999999904503 max 1.0000000000309228 median 1.0
+MAIN example [2512.98068990736, 2356.73251261381, 2897.61945127433] [2511.98068990736, 2355.73251261381, 2896.61945127433]
+MAIN min value in DE 1.0  in NC 0.0
+
+rRNArm rows: DE 37102 NC 36022  DE-only ids 1080  NC-only 0
+min DE 1.0 min NC 0.0
+DE/NC ratio quantiles for NC>100: {0.01: 0.973, 0.05: 0.976, 0.5: 0.981, 0.95: 0.987, 0.99: 0.991}
+abs diff quantiles over all cells {0.5: 1.0, 0.9: 39.0, 0.99: 214.45, 0.999: 1326.18, 1.0: 230760.79}
+DE_rRNArm vs main NC: common ids 36022
+abs diff vs MAIN NC quantiles {0.5: 1.0, 0.9: 39.0, 0.99: 214.46, 1.0: 230746.87}
+per-sample log-correlation DE vs NC(rRNArm): min 0.9983 max 0.9986
+column sums (DE rRNArm / NC rRNArm / NC main), first 3 samples
+Mmus_C57-6T_SPL_BSL_LAR_Rep1_B3 39060490 39903201 40004824
+Mmus_C57-6T_SPL_BSL_LAR_Rep2_B4 43146464 44083972 44154856
+Mmus_C57-6T_SPL_BSL_LAR_Rep3_B5 50141749 51134785 51221591
+DE-only gene ids (first 10): ['ENSMUSG00000000724', 'ENSMUSG00000001804', 'ENSMUSG00000002057', 'ENSMUSG00000006200', 'ENSMUSG00000010796', 'ENSMUSG00000015519', 'ENSMUSG00000018868', 'ENSMUSG00000018893', 'ENSMUSG00000019834', 'ENSMUSG00000019932']
+                           SYMBOL                                                          GENENAME
+ENSEMBL                                                                                            
+ENSMUSG00000000724         Cryba1                                               crystallin, beta A1
+ENSMUSG00000001804           Dsg4                                                      desmoglein 4
+ENSMUSG00000002057          Foxn1                                                   forkhead box N1
+ENSMUSG00000006200          Rhox6                                           reproductive homeobox 6
+ENSMUSG00000010796           Asz1  ankyrin repeat, SAM and basic leucine zipper domain containing 1
+ENSMUSG00000015519  2310057J18Rik                                        RIKEN cDNA 2310057J18 gene
+ENSMUSG00000018868         Pnpla5                    patatin-like phospholipase domain containing 5
+ENSMUSG00000018893             Mb                                                         myoglobin
+ENSMUSG00000019834       Slc22a16  solute carrier family 22 (organic cation transporter), member 16
+ENSMUSG00000019932           Kera                                                         keratocan
+number of cells with |diff|>1500: 1301 of 1548946 ; genes with any |diff|>1500: 74 of 36022
+                                0         SYMBOL
+ENSEMBL                                         
+ENSMUSG00000118841  230760.785227          Rn7s2
+ENSMUSG00000118866  181395.889763          Rn7s1
+ENSMUSG00000064339  121445.345372            NaN
+ENSMUSG00002076161   94176.627974          Rn7sk
+ENSMUSG00000052305   26254.187004  Hbb-b1|Hbb-bs
+ENSMUSG00000064337   21965.212518            NaN
+ENSMUSG00000092837   20030.695621          Rpph1
+ENSMUSG00000092341   17376.525399         Malat1
+colsum ratio DE/NC quantiles {0.0: 0.977, 0.5: 0.979, 1.0: 0.981}

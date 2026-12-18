@@ -1,0 +1,69 @@
+                     a                       b  n_shared_tested  spearman_lfc_all_genes  sig_a  sig_b  sig_both  sig_both_same_sign  spearman_lfc_sig_in_either
+      244_NASA_F30vG30            515_NASA_FvG            23926                   0.570   4560   3941       636                 609                       0.669
+      244_NASA_F30vG30            421_NASA_FvG            15583                   0.098   3701   1333       227                 103                      -0.017
+      244_NASA_F30vG30  289_NASA_MHU1_uG_vs_GC            16067                   0.324   3878   2364       530                 487                       0.371
+      244_NASA_F30vG30 289_NASA_MHU2_uG_vs_VIV            14276                  -0.047   3561    985       135                  49                      -0.152
+            244_py_all            515_NASA_FvG            23916                   0.560   5019   3940       692                 660                       0.663
+            244_py_all              515_py_all            24430                   0.555   5071   4113       701                 680                       0.662
+            244_py_all       515_py_exclF7F8F9            20189                  -0.044   4715    368        54                  32                      -0.081
+            244_py_all       515_py_excl5named            19362                   0.143   4616    677       130                  97                       0.101
+            244_py_all            421_NASA_FvG            15580                   0.095   4036   1333       253                 132                      -0.013
+            244_py_all  289_NASA_MHU1_uG_vs_GC            16065                   0.319   4235   2364       596                 545                       0.364
+            244_py_all 289_NASA_MHU2_uG_vs_VIV            14274                  -0.046   3866    984       163                  63                      -0.139
+         244_py_exclT1            515_NASA_FvG            22846                  -0.145     47   3846         6                   3                      -0.510
+         244_py_exclT1              515_py_all            23118                  -0.146     48   4007         6                   3                      -0.510
+         244_py_exclT1       515_py_exclF7F8F9            20037                   0.111     44    366         0                   0                       0.107
+         244_py_exclT1       515_py_excl5named            19270                   0.094     41    676         1                   1                       0.020
+         244_py_exclT1            421_NASA_FvG            15473                  -0.168     21   1327         0                   0                      -0.377
+         244_py_exclT1  289_NASA_MHU1_uG_vs_GC            16019                   0.072     20   2359         2                   2                       0.035
+         244_py_exclT1 289_NASA_MHU2_uG_vs_VIV            14247                  -0.235     12    977         2                   2                      -0.326
+     244_py_excl2named            515_NASA_FvG            23150                   0.463    224   3894        22                  21                       0.588
+     244_py_excl2named              515_py_all            23468                   0.461    228   4060        25                  24                       0.607
+     244_py_excl2named       515_py_exclF7F8F9            20088                   0.008    205    367         1                   1                      -0.053
+     244_py_excl2named       515_py_excl5named            19291                   0.150    193    677         4                   4                       0.086
+     244_py_excl2named            421_NASA_FvG            15497                   0.038    164   1328        15                   6                       0.051
+     244_py_excl2named  289_NASA_MHU1_uG_vs_GC            16029                   0.272    161   2360        20                  19                       0.387
+     244_py_excl2named 289_NASA_MHU2_uG_vs_VIV            14252                  -0.112    142    979         7                   4                      -0.215
+          515_NASA_FvG            421_NASA_FvG            15529                   0.312   2755   1332       425                 413                       0.535
+          515_NASA_FvG  289_NASA_MHU1_uG_vs_GC            16065                   0.388   2685   2364       488                 460                       0.499
+          515_NASA_FvG 289_NASA_MHU2_uG_vs_VIV            14276                   0.149   2334    984       188                 159                       0.309
+            515_py_all            421_NASA_FvG            15543                   0.316   2865   1333       441                 424                       0.534
+            515_py_all  289_NASA_MHU1_uG_vs_GC            16072                   0.390   2798   2364       500                 472                       0.500
+            515_py_all 289_NASA_MHU2_uG_vs_VIV            14280                   0.147   2423    984       177                 153                       0.307
+     515_py_exclF7F8F9            421_NASA_FvG            15322                   0.183    320   1318       100                  96                       0.553
+     515_py_exclF7F8F9  289_NASA_MHU1_uG_vs_GC            15998                   0.153    334   2364        66                  60                       0.338
+     515_py_exclF7F8F9 289_NASA_MHU2_uG_vs_VIV            14253                   0.095    311    979        42                  38                       0.169
+     515_py_excl5named            421_NASA_FvG            15227                   0.257    617   1316       193                 187                       0.588
+     515_py_excl5named  289_NASA_MHU1_uG_vs_GC            15963                   0.229    633   2361       141                 133                       0.407
+     515_py_excl5named 289_NASA_MHU2_uG_vs_VIV            14240                   0.106    602    979        73                  66                       0.156
+          421_NASA_FvG  289_NASA_MHU1_uG_vs_GC            14252                   0.338   1289   2258       451                 439                       0.592
+          421_NASA_FvG 289_NASA_MHU2_uG_vs_VIV            13372                   0.310   1258    913       212                 202                       0.556
+289_NASA_MHU1_uG_vs_GC 289_NASA_MHU2_uG_vs_VIV            14296                   0.309   2312    986       327                 298                       0.497
+    244_py_all_F60vG60              515_py_all            23563                   0.552   1872   4072       386                 376                       0.519
+    244_py_all_F60vG60       515_py_exclF7F8F9            20105                  -0.063   1617    368        11                   3                      -0.074
+    244_py_all_F60vG60            421_NASA_FvG            15504                   0.211    989   1330        80                  65                       0.475
+    244_py_all_F60vG60  289_NASA_MHU1_uG_vs_GC            16035                   0.425   1047   2361       266                 255                       0.590
+ 244_py_exclT1_F60vG60              515_py_all            23409                   0.615   1889   4037       603                 599                       0.649
+ 244_py_exclT1_F60vG60       515_py_exclF7F8F9            20072                  -0.014   1641    367        10                   4                      -0.050
+ 244_py_exclT1_F60vG60            421_NASA_FvG            15487                   0.233    954   1330        65                  52                       0.454
+ 244_py_exclT1_F60vG60  289_NASA_MHU1_uG_vs_GC            16026                   0.428    943   2360       242                 227                       0.576
+            244_py_all      244_py_all_F60vG60            24941                   0.616   5311   2024       466                 458                       0.729
+         244_py_exclT1   244_py_exclT1_F60vG60            24229                   0.055     51   1975        18                   9                      -0.297
+
+Genes significant (padj<0.05) with the same sign in >=2 of 4 missions:
+  NASA tables as published: 1863
+  re-analysis, all samples: 1983
+  re-analysis, 244 T1 + 515 F7F8F9 excluded: 528
+  421 & 289 only (neither has affected samples): 439
+  244 NASA: sig=5027; also sig in 421: 227 (103 same sign)
+  244 NASA: sig=5027; also sig in 289: 530 (487 same sign)
+  244 py all: sig=5573; also sig in 421: 253 (132 same sign)
+  244 py all: sig=5573; also sig in 289: 596 (545 same sign)
+  244 py excl T1: sig=51; also sig in 421: 0 (0 same sign)
+  244 py excl T1: sig=51; also sig in 289: 2 (2 same sign)
+  515 NASA: sig=3947; also sig in 421: 425 (413 same sign)
+  515 NASA: sig=3947; also sig in 289: 488 (460 same sign)
+  515 py all: sig=4123; also sig in 421: 441 (424 same sign)
+  515 py all: sig=4123; also sig in 289: 500 (472 same sign)
+  515 py excl F7F8F9: sig=368; also sig in 421: 100 (96 same sign)
+  515 py excl F7F8F9: sig=368; also sig in 289: 66 (60 same sign)

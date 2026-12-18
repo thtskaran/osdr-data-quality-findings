@@ -1,0 +1,101 @@
+
+== V2-A OSD-576 RR23_R-TA_VIV_V1 key= VIV_V1 mission= RR23
+  OSD-463 RR23_LVR_VIV_V1                                  liver      home=1.00  top: liver 1.00, adipose 0.00, kidney 0.00  flag=False Xist=0.0 Ysum=163.3
+  OSD-464 RR23_LNG_VIV_V1                                  lung       home=0.96  top: lung 0.96, blood 0.03, kidney 0.01  flag=False Xist=0.2 Ysum=173.0
+  OSD-506 RR23_SPL_VIV_V1                                  spleen     home=0.94  top: spleen 0.94, thymus 0.02, brain 0.01  flag=False Xist=9.0 Ysum=333.6
+  OSD-512 RR23_ADR_VIV_V1                                  adrenal    home=0.48  top: adipose 0.35, liver 0.15, blood 0.01  flag=True Xist=0.0 Ysum=172.4
+  OSD-513 RR23_KDN_VIV_V1_techrep1                         kidney     home=0.97  top: kidney 0.97, adipose 0.03, blood 0.00  flag=False Xist=0.0 Ysum=124.6
+  OSD-513 RR23_KDN_VIV_V1_techrep2                         kidney     home=0.97  top: kidney 0.97, adipose 0.03, blood 0.01  flag=False Xist=0.1 Ysum=111.3
+  OSD-515 RR23_TMS_VIV_V1_techrep1                         thymus     home=0.70  top: thymus 0.70, adipose 0.12, spleen 0.11  flag=False Xist=0.2 Ysum=263.1
+  OSD-515 RR23_TMS_VIV_V1_techrep2                         thymus     home=0.70  top: thymus 0.70, adipose 0.12, spleen 0.11  flag=False Xist=0.2 Ysum=246.7
+  OSD-525 RR23_Cb_VIV_V1                                   cerebellum home=1.00  top: brain 1.00, kidney 0.00, colon 0.00  flag=False Xist=0.6 Ysum=353.0
+  OSD-576 RR23_R-TA_VIV_V1                                 muscle     home=0.00  top: thymus 0.47, kidney 0.26, colon 0.18  flag=True Xist=272.1 Ysum=67.8
+  OSD-665 RR23_R-EDL_VIV_V1_techrep1                       muscle     home=1.00  top: muscle 1.00, lung 0.00, thymus 0.00  flag=False Xist=0.1 Ysum=187.3
+  OSD-665 RR23_R-EDL_VIV_V1_techrep2                       muscle     home=1.00  top: muscle 1.00, thymus 0.00, spleen 0.00  flag=False Xist=0.1 Ysum=207.6
+  OSD-666 RR23_R-Quad_VIV_V1                               muscle     home=1.00  top: muscle 1.00, spleen 0.00, thymus 0.00  flag=False Xist=0.1 Ysum=206.9
+  OSD-770 RR23_R-SLS_VIV_V1_techrep1                       soleus     home=0.96  top: muscle 0.96, heart 0.02, adipose 0.02  flag=False Xist=0.0 Ysum=192.8
+  OSD-770 RR23_R-SLS_VIV_V1_techrep2                       soleus     home=0.96  top: muscle 0.96, heart 0.02, adipose 0.01  flag=False Xist=0.1 Ysum=203.5
+
+== V2-B OSD-244 Mmus_C57-6T_TMS_BSL_LAR_Rep4_B4 key= BSL_LAR_Rep4_B4 mission= RR6
+  OSD-243 Mmus_C57-6T_DSKN_BSL_LAR_Rep4_B4                 skin       home=0.94  top: muscle 0.06, spleen 0.00, blood 0.00  flag=False Xist=3170.5 Ysum=0.0
+  OSD-244 Mmus_C57-6T_TMS_BSL_LAR_Rep4_B4                  thymus     home=0.00  top: lung 0.34, spleen 0.29, adipose 0.24  flag=True Xist=575.1 Ysum=0.0
+  OSD-247 Mmus_C57-6T_CLN_BSL_LAR_Rep4_B4                  colon      home=1.00  top: colon 1.00, spleen 0.00, thymus 0.00  flag=False Xist=361.1 Ysum=0.0
+  OSD-248 Mmus_C57-6T_LNG_BSL_LAR_Rep4_B4                  lung       home=0.85  top: lung 0.85, blood 0.05, spleen 0.04  flag=False Xist=2423.2 Ysum=0.0
+
+== V2-B OSD-244 Mmus_C57-6T_TMS_FLT_LAR_Rep3_F4 key= FLT_LAR_Rep3_F4 mission= RR6
+  OSD-244 Mmus_C57-6T_TMS_FLT_LAR_Rep3_F4                  thymus     home=0.03  top: lung 0.37, adipose 0.35, spleen 0.13  flag=True Xist=1258.2 Ysum=0.0
+
+== V2-B OSD-244 Mmus_C57-6T_TMS_FLT_LAR_Rep7_F8 key= FLT_LAR_Rep7_F8 mission= RR6
+  OSD-244 Mmus_C57-6T_TMS_FLT_LAR_Rep7_F8                  thymus     home=0.02  top: spleen 0.50, adipose 0.45, thymus 0.02  flag=True Xist=719.8 Ysum=0.0
+  OSD-245 Mmus_C57-6T_LVR_FLT_LAR_Rep7_F8                  liver      home=1.00  top: liver 1.00, spleen 0.00, lung 0.00  flag=False Xist=440.5 Ysum=0.0
+
+== V2-B OSD-244 Mmus_C57-6T_TMS_BSL_ISS-T_Rep2_B2 key= BSL_ISS-T_Rep2_B2 mission= RR6
+  OSD-244 Mmus_C57-6T_TMS_BSL_ISS-T_Rep2_B2                thymus     home=0.10  top: spleen 0.39, adipose 0.15, muscle 0.15  flag=True Xist=2634.9 Ysum=0.0
+
+== V2-B OSD-244 Mmus_C57-6T_TMS_FLT_ISS-T_Rep8_F8 key= FLT_ISS-T_Rep8_F8 mission= RR6
+  OSD-244 Mmus_C57-6T_TMS_FLT_ISS-T_Rep8_F8                thymus     home=0.00  top: spleen 0.60, adipose 0.26, liver 0.11  flag=True Xist=730.2 Ysum=0.0
+  OSD-248 Mmus_C57-6T_LNG_FLT_ISS-T_Rep8_F8                lung       home=0.74  top: lung 0.74, spleen 0.22, colon 0.01  flag=True Xist=2604.1 Ysum=0.0
+
+== V2-C OSD-248 Mmus_C57-6T_LNG_GC_ISS-T_Rep4_G4 key= GC_ISS-T_Rep4_G4 mission= RR6
+  OSD-243 Mmus_C57-6T_DSKN_GC_ISS-T_Rep4_G4                skin       home=0.98  top: thymus 0.01, adipose 0.00, colon 0.00  flag=False Xist=3584.9 Ysum=0.0
+  OSD-244 Mmus_C57-6T_TMS_GC_ISS-T_Rep4_G4                 thymus     home=0.06  top: adipose 0.60, spleen 0.21, thymus 0.06  flag=True Xist=797.0 Ysum=0.0
+  OSD-247 Mmus_C57-6T_CLN_GC_ISS-T_Rep4_G4                 colon      home=0.81  top: colon 0.81, spleen 0.08, adipose 0.06  flag=False Xist=631.5 Ysum=0.0
+  OSD-248 Mmus_C57-6T_LNG_GC_ISS-T_Rep4_G4                 lung       home=0.02  top: adipose 0.41, spleen 0.34, liver 0.21  flag=True Xist=391.5 Ysum=0.0
+
+== V2-D OSD-273 Mmus_C57-6J_LVR_WCar_CryoC_FirstSet_Rep4_M83 key= WCar_CryoC_FirstSet_Rep4_M83 mission= RRRM?/RR-Cryo
+  OSD-272 Mmus_C57-6J_SPL_WCar_CryoC_FirstSet_Rep4_M83     spleen     home=0.92  top: spleen 0.92, thymus 0.07, colon 0.00  flag=False Xist=2369.7 Ysum=0.0
+  OSD-273 Mmus_C57-6J_LVR_WCar_CryoC_FirstSet_Rep4_M83     liver      home=0.31  top: lung 0.66, liver 0.31, spleen 0.02  flag=True Xist=752.0 Ysum=0.0
+  OSD-274 Mmus_C57-6J_SLS_WCar_CryoC_FirstSet_Rep4_M83     soleus     home=0.94  top: muscle 0.94, heart 0.06, colon 0.00  flag=False Xist=40.8 Ysum=0.0
+
+== V2-D OSD-379 RR8_LVR_GC_LAR_YNG_GL5 key= GC_LAR_YNG_GL5 mission= RR8
+  OSD-379 RR8_LVR_GC_LAR_YNG_GL5                           liver      home=0.50  top: liver 0.50, muscle 0.37, heart 0.05  flag=True Xist=159.8 Ysum=0.0
+  OSD-511 RRRM1_MG_GC_LAR_YNG_GL5                          mammary    home=0.90  top: adipose 0.90, spleen 0.05, thymus 0.04  flag=False Xist=2049.2 Ysum=0.0
+
+== V2-E OSD-515 RR23_TMS_FLT_F7 key= FLT_F7 mission= RR23
+  OSD-463 RR23_LVR_FLT_F7_techrep1                         liver      home=0.99  top: liver 0.99, blood 0.01, adipose 0.00  flag=False Xist=0.0 Ysum=177.8
+  OSD-463 RR23_LVR_FLT_F7_techrep2                         liver      home=0.99  top: liver 0.99, blood 0.01, adipose 0.00  flag=False Xist=0.0 Ysum=170.7
+  OSD-464 RR23_LNG_FLT_F7_techrep1                         lung       home=0.85  top: lung 0.85, blood 0.07, adipose 0.06  flag=False Xist=0.1 Ysum=184.9
+  OSD-464 RR23_LNG_FLT_F7_techrep2                         lung       home=0.85  top: lung 0.85, blood 0.07, adipose 0.06  flag=False Xist=0.1 Ysum=178.5
+  OSD-506 RR23_SPL_FLT_F7                                  spleen     home=0.95  top: spleen 0.95, blood 0.04, lung 0.00  flag=False Xist=0.3 Ysum=129.9
+  OSD-512 RR23_ADR_FLT_F7                                  adrenal    home=0.41  top: liver 0.30, adipose 0.28, brain 0.01  flag=True Xist=0.0 Ysum=157.5
+  OSD-513 RR23_KDN_FLT_F7                                  kidney     home=0.97  top: kidney 0.97, adipose 0.02, blood 0.01  flag=False Xist=0.1 Ysum=142.7
+  OSD-515 RR23_TMS_FLT_F7                                  thymus     home=0.14  top: adipose 0.27, lung 0.27, spleen 0.17  flag=True Xist=0.0 Ysum=115.1
+  OSD-525 RR23_Cb_FLT_F7                                   cerebellum home=1.00  top: brain 1.00, adipose 0.00, colon 0.00  flag=False Xist=0.1 Ysum=296.1
+  OSD-576 RR23_R-TA_FLT_F7                                 muscle     home=0.96  top: muscle 0.96, adipose 0.02, blood 0.01  flag=False Xist=0.0 Ysum=178.8
+  OSD-665 RR23_R-EDL_FLT_F7                                muscle     home=1.00  top: muscle 1.00, blood 0.00, lung 0.00  flag=False Xist=0.0 Ysum=219.5
+  OSD-666 RR23_R-Quad_FLT_F7                               muscle     home=1.00  top: muscle 1.00, spleen 0.00, thymus 0.00  flag=False Xist=0.2 Ysum=235.1
+  OSD-770 RR23_R-SLS_FLT_F7                                soleus     home=1.00  top: muscle 1.00, adipose 0.00, colon 0.00  flag=False Xist=0.0 Ysum=206.7
+
+== V2-E OSD-515 RR23_TMS_FLT_F8 key= FLT_F8 mission= RR23
+  OSD-463 RR23_LVR_FLT_F8_techrep1                         liver      home=1.00  top: liver 1.00, blood 0.00, adipose 0.00  flag=False Xist=0.0 Ysum=147.8
+  OSD-463 RR23_LVR_FLT_F8_techrep2                         liver      home=1.00  top: liver 1.00, adipose 0.00, kidney 0.00  flag=False Xist=0.1 Ysum=96.3
+  OSD-463 RR23_LVR_FLT_F8_techrep3                         liver      home=1.00  top: liver 1.00, blood 0.00, adipose 0.00  flag=False Xist=0.0 Ysum=65.8
+  OSD-464 RR23_LNG_FLT_F8                                  lung       home=0.89  top: lung 0.89, blood 0.07, muscle 0.03  flag=False Xist=0.2 Ysum=210.0
+  OSD-506 RR23_SPL_FLT_F8                                  spleen     home=0.97  top: spleen 0.97, lung 0.01, kidney 0.01  flag=False Xist=0.3 Ysum=151.7
+  OSD-512 RR23_ADR_FLT_F8                                  adrenal    home=0.50  top: adipose 0.48, blood 0.01, lung 0.00  flag=False Xist=0.1 Ysum=176.7
+  OSD-513 RR23_KDN_FLT_F8                                  kidney     home=0.89  top: kidney 0.89, adipose 0.09, blood 0.02  flag=False Xist=0.1 Ysum=128.6
+  OSD-515 RR23_TMS_FLT_F8                                  thymus     home=0.10  top: lung 0.37, adipose 0.32, blood 0.13  flag=True Xist=0.1 Ysum=136.9
+  OSD-525 RR23_Cb_FLT_F8                                   cerebellum home=1.00  top: brain 1.00, thymus 0.00, spleen 0.00  flag=False Xist=0.0 Ysum=352.5
+  OSD-576 RR23_R-TA_FLT_F8                                 muscle     home=0.97  top: muscle 0.97, blood 0.01, adipose 0.01  flag=False Xist=0.0 Ysum=210.7
+  OSD-665 RR23_R-EDL_FLT_F8                                muscle     home=1.00  top: muscle 1.00, blood 0.00, adipose 0.00  flag=False Xist=0.0 Ysum=221.4
+  OSD-666 RR23_R-Quad_FLT_F8                               muscle     home=0.99  top: muscle 0.99, adipose 0.00, spleen 0.00  flag=False Xist=0.1 Ysum=276.5
+  OSD-770 RR23_R-SLS_FLT_F8                                soleus     home=1.00  top: muscle 1.00, adipose 0.00, blood 0.00  flag=False Xist=0.0 Ysum=197.0
+
+== V2-E OSD-515 RR23_TMS_FLT_F9 key= FLT_F9 mission= RR23
+  OSD-463 RR23_LVR_FLT_F9                                  liver      home=1.00  top: liver 1.00, adipose 0.00, blood 0.00  flag=False Xist=0.0 Ysum=103.2
+  OSD-464 RR23_LNG_FLT_F9                                  lung       home=0.93  top: lung 0.93, blood 0.04, adipose 0.01  flag=False Xist=0.0 Ysum=176.5
+  OSD-506 RR23_SPL_FLT_F9                                  spleen     home=0.99  top: spleen 0.99, adipose 0.00, lung 0.00  flag=False Xist=0.2 Ysum=204.1
+  OSD-512 RR23_ADR_FLT_F9                                  adrenal    home=0.52  top: adipose 0.47, brain 0.00, lung 0.00  flag=False Xist=0.0 Ysum=194.5
+  OSD-513 RR23_KDN_FLT_F9                                  kidney     home=0.92  top: kidney 0.92, adipose 0.05, lung 0.01  flag=False Xist=0.0 Ysum=74.1
+  OSD-515 RR23_TMS_FLT_F9                                  thymus     home=0.16  top: adipose 0.52, lung 0.24, thymus 0.16  flag=True Xist=0.1 Ysum=200.3
+  OSD-525 RR23_Cb_FLT_F9                                   cerebellum home=1.00  top: brain 1.00, muscle 0.00, thymus 0.00  flag=False Xist=0.1 Ysum=384.5
+  OSD-576 RR23_R-TA_FLT_F9                                 muscle     home=1.00  top: muscle 1.00, spleen 0.00, lung 0.00  flag=False Xist=0.1 Ysum=189.6
+  OSD-665 RR23_R-EDL_FLT_F9                                muscle     home=1.00  top: muscle 1.00, thymus 0.00, spleen 0.00  flag=False Xist=0.1 Ysum=223.0
+  OSD-666 RR23_R-Quad_FLT_F9                               muscle     home=1.00  top: muscle 1.00, spleen 0.00, thymus 0.00  flag=False Xist=0.1 Ysum=192.2
+  OSD-770 RR23_R-SLS_FLT_F9                                soleus     home=1.00  top: muscle 1.00, adipose 0.00, colon 0.00  flag=False Xist=0.3 Ysum=182.0
+
+== V2-E OSD-563 RR10_Cb_FLT_WT_F1 key= FLT_WT_F1 mission= RR10
+  OSD-563 RR10_Cb_FLT_WT_F1                                cerebellum home=1.00  top: brain 1.00, lung 0.00, liver 0.00  flag=False Xist=197.4 Ysum=0.1
+  OSD-564 RR10_HPC_FLT_WT_F1                               hippocampus home=1.00  top: brain 1.00, thymus 0.00, kidney 0.00  flag=False Xist=146.7 Ysum=0.0
+  OSD-612 RR10_BRN_FLT_WT_F1                               cerebrum   home=1.00  top: brain 1.00, lung 0.00, spleen 0.00  flag=False Xist=76.6 Ysum=0.0
+  OSD-900 RR10_LNG_FLT_WT_F1                               lung       home=0.99  top: lung 0.99, kidney 0.00, heart 0.00  flag=False Xist=607.2 Ysum=0.0

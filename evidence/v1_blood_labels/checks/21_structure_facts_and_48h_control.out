@@ -1,0 +1,49 @@
+GSM order == ascending barcode order: True ; barcodes strictly increasing along GSM225984..GSM226033
+deposit labels are an exact regular template over the barcode-sorted list (10 blocks of 5; doses 0,0.5,2,5,8 each; time 6 h for the first 25, 24 h for the last 25): True
+blocks of the template that coincide exactly with one physical set: [1, 2, 3, 4, 8, 10] (of 10)
+   proposed_time_h  proposed_rep sex_genes label_sex
+0                6             1    female      male
+1                6             2      male    female
+2                6             3    female      male
+3                6             4      male    female
+4                6             5      male    female
+5               24             1    female    female
+6               24             2    female      male
+7               24             3    female      male
+8               24             4      male      male
+9               24             5      male    female
+labelled sex by donor (6h rep1-5, 24h rep1-5): MFMFFMMMFF
+gene sex of set in the same order           : FMFMMFFFMM
+every one of the 10 donors has gene-sex opposite to the labelled sex under order matching: True
+permutation chance of an all-opposite sex pattern if donor order were unrelated to set order (time groups kept):  0.009605
+phys_set             P1    P10    P2    P3    P4     P5     P6     P7     P8    P9
+time_score_robust -0.55   0.31 -0.43 -0.66 -0.36   0.41   0.62   0.55   0.52 -0.11
+time_set           6.00  24.00  6.00  6.00  6.00  24.00  24.00  24.00  24.00  6.00
+OSD-157 48 h: label-free donor groups vs file-name donor letters ARI 0.808 | sex call vs deposit sex label agree 25 of 25
+dose: profile-based equals file-name dose for 15 of 25; rank-based 20 of 25
+           file_donor  file_dose  rec_group  profile  rank
+GSM1080650          X        0.0          3      0.0   0.0
+GSM1080649          X        0.5          4      0.5   0.5
+GSM1080651          X        2.0          3      0.5   0.5
+GSM1080652          X        5.0          3      2.0   5.0
+GSM1080653          X        8.0          3      5.0   2.0
+GSM1080655          Y        0.0          2      0.0   0.0
+GSM1080654          Y        0.5          2      0.5   0.5
+GSM1080656          Y        2.0          2      2.0   2.0
+GSM1080657          Y        5.0          2      8.0   5.0
+GSM1080658          Y        8.0          2      5.0   8.0
+GSM1080660          Z        0.0          0      0.0   0.0
+GSM1080659          Z        0.5          0      0.5   0.5
+GSM1080661          Z        2.0          0      2.0   2.0
+GSM1080662          Z        5.0          0      8.0   5.0
+GSM1080663          Z        8.0          0      5.0   8.0
+GSM1080615          a        0.0          1      0.0   0.0
+GSM1080614          a        0.5          1      0.5   0.5
+GSM1080616          a        2.0          1      2.0   2.0
+GSM1080617          a        5.0          1      5.0   5.0
+GSM1080618          a        8.0          1      8.0   8.0
+GSM1080620          b        0.0          4      0.0   0.0
+GSM1080619          b        0.5          4      2.0   2.0
+GSM1080621          b        2.0          4      5.0   5.0
+GSM1080622          b        5.0          3      8.0   8.0
+GSM1080623          b        8.0          4      8.0   8.0

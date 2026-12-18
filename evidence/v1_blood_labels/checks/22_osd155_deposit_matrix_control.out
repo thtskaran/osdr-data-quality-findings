@@ -1,0 +1,17 @@
+GEO GSE23515 samples 95
+                                  title       tissue  gender       age smoking status radiation dose donor
+gsm                                                                                                       
+GSM575908  Female_Non-smoker_0.1Gy_rep1  whole blood  female  24 years     non-smoker          0.1Gy  FNs1
+GSM575909  Female_Non-smoker_0.5Gy_rep1  whole blood  female  24 years     non-smoker          0.5Gy  FNs1
+GSM575910    Female_Non-smoker_0Gy_rep1  whole blood  female  24 years     non-smoker            0Gy  FNs1
+arrays in GEO matrix 95 ; present in NASA OSD-155 table 95 ; GEO arrays not in NASA: []
+NaN (below-background in authors processed values) filled with 2.21
+GEO labels vs genes:
+sex_genes  female  male
+sexl                   
+female         47     0
+male            0    48
+gaps Y,XIST 5.16 10.43
+donors with strictly increasing dose score over labelled doses: 24 of 24
+donors with a single sex label: 24 of 24
+label-free reconstruction on the GEO deposit values: donor ARI 1.0 ; dose accuracy 0.968

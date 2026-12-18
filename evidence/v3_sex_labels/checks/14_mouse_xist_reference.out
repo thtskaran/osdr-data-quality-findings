@@ -1,0 +1,123 @@
+                                 material  n_Ypos Xist_CPM_male[median,p99]  male_max  n_Yneg_Xhi Xist_CPM_female[p1,median]  female_min
+0                           Adrenal gland       0                      None       NaN          15             [225.8, 385.5]       218.2
+1              Adrenal glands- both sides       0                      None       NaN          11             [278.6, 446.5]       270.2
+2                                   Blood       5                [0.1, 0.2]       0.2           7            [143.9, 1447.8]       110.2
+3                             Bone Marrow      24                [0.1, 0.3]       0.3          24            [798.0, 1062.3]       794.0
+4                                   Brain       0                      None       NaN           6             [248.7, 308.9]       248.5
+5                                   Cecum       0                      None       NaN          64            [437.6, 1815.8]       424.5
+6                                   Cells       0                      None       NaN          19               [22.8, 96.7]        19.2
+7                         Cells, Cultured       6                [3.6, 4.3]       4.3           0                       None         NaN
+8                              Cerebellum      29                [0.0, 0.6]       0.7           0                       None         NaN
+9                                Cerebrum      24                [0.1, 3.6]       4.6           0                       None         NaN
+10                                  Colon       0                      None       NaN          39            [285.6, 1328.1]       206.5
+11                          Cortical Bone       0                      None       NaN          16             [649.6, 968.5]       649.3
+12  Extensor digitorum longus- both sides       0                      None       NaN          12               [45.8, 64.5]        45.4
+13                    Femur Cortical Bone      29                [0.3, 3.5]       4.6           0                       None         NaN
+14                          Gastrocnemius       9                [0.1, 0.2]       0.2          24             [258.4, 317.2]       255.1
+15                                  Heart       0                      None       NaN          46               [20.4, 47.8]        19.3
+16                            Hippocampus      18                [0.1, 0.9]       1.0           0                       None         NaN
+17                                 Kidney      12                [0.1, 0.3]       0.3           0                       None         NaN
+18                 Left Lobe of the Liver      61                [0.1, 1.8]       2.1         215              [72.8, 564.0]        34.0
+19                              Left Lung      28                [0.1, 0.4]       0.4          57            [701.2, 2183.5]       384.0
+20               Left cerebral hemisphere       0                      None       NaN          27               [35.0, 67.8]        32.9
+21                     Left gastrocnemius       0                      None       NaN          12             [202.6, 351.6]       199.7
+22                            Left kidney      30                [0.1, 0.1]       0.1         281              [51.7, 350.7]        42.0
+23                     Left lobe of liver      60               [1.2, 12.1]      13.9           0                       None         NaN
+24                Left quadriceps femoris       0                      None       NaN          75               [41.6, 78.9]        36.6
+25                            Left retina       0                      None       NaN          15            [544.4, 1234.7]       531.7
+26                 Left tibialis anterior       0                      None       NaN          12             [321.8, 383.2]       319.3
+27                         Left ventricle      50                [0.2, 0.5]       0.5          49              [93.6, 128.2]        92.7
+28                                  Liver      56                [0.1, 0.3]       0.3         232             [163.4, 811.4]       131.1
+29                               Mandible      12                [0.3, 2.1]       2.2           0                       None         NaN
+30                               Placenta      15              [40.3, 71.7]      74.0          15              [74.3, 265.0]        70.5
+31                     Quadriceps femoris       8                [0.0, 0.3]       0.3           6             [391.7, 589.4]       382.3
+32                                 Retina       0                      None       NaN          59           [1086.1, 1639.6]      1061.5
+33                             Right Lung       0                      None       NaN          42             [197.5, 560.3]       190.8
+34        Right extensor digitorum longus      30                [0.0, 0.1]       0.1           0                       None         NaN
+35                    Right gastrocnemius       0                      None       NaN           0                       None         NaN
+36                      Right hippocampus       0                      None       NaN          36               [19.4, 55.0]        18.5
+37                           Right kidney       0                      None       NaN          80             [125.6, 357.6]        40.5
+38                      Right optic nerve      70               [0.3, 20.0]      21.4           0                       None         NaN
+39               Right quadriceps femoris      29                [0.0, 0.3]       0.3           0                       None         NaN
+40                           Right retina      86                [0.1, 0.6]       0.7          14            [743.4, 1322.9]       741.1
+41                           Right soleus      30                [0.1, 0.3]       0.3           0                       None         NaN
+42                Right tibialis anterior      27              [0.0, 199.5]     269.5           0                       None         NaN
+43                        Right ventricle      38                [0.1, 0.5]       0.6          37              [37.4, 121.4]        30.3
+44                                 Soleus     105                [0.1, 1.1]       7.4          54               [31.3, 53.5]        30.6
+45                      Soleus-both sides       0                      None       NaN          12               [54.3, 77.1]        53.3
+46                                 Spleen      61                [0.2, 7.2]       8.7         158            [881.5, 2954.3]       555.8
+47                          Spleen-distal      20                [0.0, 0.1]       0.2           0                       None         NaN
+48                          Temporal Bone      24                [0.1, 0.3]       0.3           0                       None         NaN
+49                                 Thymus       0                      None       NaN          56            [637.1, 3814.5]       554.0
+50                                 Tissue       0                      None       NaN           1                       None      1701.0
+51               Trp53 null Mammary Tumor       0                      None       NaN          22              [48.0, 362.8]        35.2
+52                           Whole Spleen       0                      None       NaN           3           [1312.9, 1654.1]      1305.9
+53                          adrenal gland      37              [0.0, 342.3]     420.8           5            [839.9, 1048.7]       836.2
+54                                  brain       0                      None       NaN          39             [318.5, 481.8]       312.4
+55                   brown adipose tissue      24                [0.0, 0.2]       0.2           0                       None         NaN
+56                       descending colon       0                      None       NaN          53            [310.6, 1260.0]       284.8
+57                            dorsal skin      25              [0.2, 914.6]    1203.2         171           [1441.2, 2455.3]      1238.2
+58                                    eye       0                      None       NaN          15             [299.0, 520.8]       288.7
+59                   femoral lateral skin       0                      None       NaN          18            [989.2, 1817.6]       905.8
+60                           femoral skin      23                [0.2, 0.8]       0.8           0                       None         NaN
+61                  heart right ventricle       0                      None       NaN          40               [30.7, 68.8]        21.1
+62                               left eye       0                      None       NaN          12             [354.4, 766.2]       341.7
+63                          mammary gland       0                      None       NaN          43             [322.9, 884.5]       308.1
+64         right hemisphere of cerebellum       0                      None       NaN          35               [21.1, 65.3]        19.5
+65                                 thymus      92                [0.1, 5.6]       6.5           0                       None         NaN
+66                   white adipose tissue      24                [0.1, 0.3]       0.3           0                       None         NaN
+
+Y-negative with Xist log2CPM<4.28 : 52
+        study                                        sample              source     rec                        material        strain       libsize   Xist  Ddx3y  Eif2s3y   Kdm5d   Uty
+318   OSD-202          Mmus_C57-6J_BRN_HLU_IR_1mon_Rep2_M57                  57  female                           brain      C57BL/6J  1.358062e+07   0.88   0.00      0.0    0.00  0.00
+648   OSD-240                  Mmus_BAL-TAL_DSKN_GC_Rep1_G1             GC1-LAR  female                     dorsal skin        BALB/c  3.499797e+07   0.46   0.00      0.0    0.17  0.09
+667   OSD-241                  Mmus_BAL-TAL_FSKN_GC_Rep1_G1             GC1-LAR  female            femoral lateral skin        BALB/c  2.914244e+07   0.48   0.00      0.0    0.14  0.00
+750   OSD-243               Mmus_C57-6T_DSKN_GC_LAR_Rep8_G9            LAR GC 9  female                     dorsal skin   C57BL/6NTac  3.348288e+07   5.88   0.00      0.0    0.09  0.00
+807   OSD-244                Mmus_C57-6T_TMS_GC_LAR_Rep8_G9            LAR GC 9  female                          Thymus   C57BL/6NTac  6.045664e+07   0.28   0.00      0.0    0.00  0.00
+865   OSD-245                Mmus_C57-6T_LVR_GC_LAR_Rep7_G9            LAR GC 9  female                           Liver   C57BL/6NTac  1.026049e+08   0.26   0.00      0.0    0.00  0.00
+909   OSD-246                Mmus_C57-6T_SPL_GC_LAR_Rep7_G9           LAR GC 9   female                          Spleen   C57BL/6NTac  4.090794e+07   3.03   0.00      0.0    0.05  0.00
+964   OSD-247                Mmus_C57-6T_CLN_GC_LAR_Rep7_G9            LAR GC 9  female                descending colon   C57BL/6NTac  5.944041e+07   3.05   0.00      0.0    0.00  0.00
+1022  OSD-248                Mmus_C57-6T_LNG_GC_LAR_Rep8_G9            LAR GC 9  female                       Left Lung   C57BL/6NTac  4.249433e+07   0.92   0.00      0.0    0.00  0.00
+1112  OSD-253        RR7_KDN_GCrerun_25days_White_Rep3_GR19          GCRerun_19  female                     Left kidney           NaN  7.265445e+07   0.04   0.00      0.0    0.00  0.00
+1117  OSD-253        RR7_KDN_GCrerun_25days_White_Rep5_GR36          GCRerun_36  female                     Left kidney           NaN  9.168871e+07   0.08   0.00      0.0    0.00  0.00
+1287  OSD-272  Mmus_C57-6J_SPL_WCar_CryoC_ThirdSet_Rep3_M46                 M46  female                          Spleen      C57BL/6J  4.475699e+07   1.68   0.00      0.0    0.04  0.00
+1290  OSD-272      Mmus_C57-6J_SPL_WCar_DI_CTRLSet_Rep3_M54                 M54  female                          Spleen      C57BL/6J  3.876052e+07   0.15   0.00      0.0    0.03  0.00
+1346  OSD-273  Mmus_C57-6J_LVR_WCar_CryoC_ThirdSet_Rep2_M46                 M46  female                           Liver      C57BL/6J  7.688548e+07   2.21   0.00      0.0    0.00  0.00
+1350  OSD-273      Mmus_C57-6J_LVR_WCar_DI_CTRLSet_Rep3_M54                 M54  female                           Liver      C57BL/6J  7.874648e+07   0.52   0.00      0.0    0.00  0.00
+1388  OSD-274  Mmus_C57-6J_SLS_WCar_CryoC_ThirdSet_Rep3_M46                 M46  female                          Soleus      C57BL/6J  8.028333e+07   0.04   0.00      0.0    0.00  0.00
+1392  OSD-274      Mmus_C57-6J_SLS_WCar_DI_CTRLSet_Rep3_M54                 M54  female                          Soleus      C57BL/6J  9.211940e+07   0.00   0.00      0.0    0.00  0.00
+1507  OSD-318                                    GSM3688555  A1402_2JR - CAPE17    none        Trp53 null Mammary Tumor        BALB/c  4.612382e+05  10.84   0.00      0.0    0.00  0.00
+1594  OSD-374                         Mouse_hippocampus_7-8             Mouse 7    male                     Hippocampus      C57BL/6J  4.641828e+07   0.00   2.48      0.8    1.79  0.45
+1611  OSD-379                    RR8_LVR_BSL_ISS-T_YNG_BI17           BL_ISS_17  female          Left Lobe of the Liver  BALB/cAnNTac  4.528183e+07   3.36   0.00      0.0    0.00  0.00
+1765  OSD-419                             RR1_GST-R_FLT_M23         RR1_FLT_M23  female             Right gastrocnemius      C57BL/6J  2.481201e+07  11.93   0.00      0.0    0.00  0.04
+1766  OSD-419                             RR1_GST-R_FLT_M24         RR1_FLT_M24  female             Right gastrocnemius      C57BL/6J  2.522790e+07  13.52   0.00      0.0    0.00  0.00
+1767  OSD-419                             RR1_GST-R_FLT_M25         RR1_FLT_M25  female             Right gastrocnemius      C57BL/6J  2.142574e+07  13.30   0.00      0.0    0.00  0.00
+1768  OSD-419                             RR1_GST-R_FLT_M26         RR1_FLT_M26  female             Right gastrocnemius      C57BL/6J  1.960351e+07   8.06   0.00      0.0    0.00  0.00
+1769  OSD-419                              RR1_GST-R_GC_M33          RR1_GC_M33  female             Right gastrocnemius      C57BL/6J  2.613765e+07  13.43   0.00      0.0    0.00  0.00
+1770  OSD-419                              RR1_GST-R_GC_M34          RR1_GC_M34  female             Right gastrocnemius      C57BL/6J  8.939897e+06   4.92   0.00      0.0    0.00  0.00
+1771  OSD-419                              RR1_GST-R_GC_M35          RR1_GC_M35  female             Right gastrocnemius      C57BL/6J  1.459105e+07   8.16   0.00      0.0    0.00  0.00
+1772  OSD-419                              RR1_GST-R_GC_M36          RR1_GC_M36  female             Right gastrocnemius      C57BL/6J  3.406947e+07  10.80   0.00      0.0    0.00  0.00
+1773  OSD-419                              RR1_GST-R_GC_M37          RR1_GC_M37  female             Right gastrocnemius      C57BL/6J  4.306589e+07   6.13   0.02      0.0    0.00  0.00
+1774  OSD-419                              RR1_GST-R_GC_M38          RR1_GC_M38  female             Right gastrocnemius      C57BL/6J  1.487142e+07   6.93   0.00      0.0    0.00  0.00
+1775  OSD-419                              RR1_GST-R_GC_M39          RR1_GC_M39  female             Right gastrocnemius      C57BL/6J  1.350736e+07  13.40   0.00      0.0    0.00  0.00
+1776  OSD-419                              RR1_GST-R_GC_M40          RR1_GC_M40  female             Right gastrocnemius      C57BL/6J  1.623111e+07  10.90   0.00      0.0    0.06  0.00
+2479  OSD-561                    RRRM2_Cb_GC_ISS-T_OLD_GO14   RRRM-2_HGC_ISS_14  female  right hemisphere of cerebellum   C57BL/6NTac  6.788191e+07  13.01   0.00      0.0    0.00  0.00
+2492  OSD-562                  RRRM2_HPC_FLT_ISS-T_OLD_FO12    RRRM-2_FL_ISS_12  female               Right hippocampus   C57BL/6NTac  5.353082e+07  16.96   0.00      0.0    0.00  0.00
+2581  OSD-580                  RRRM2_HRT_BSL_ISS-T_OLD_BO19    RRRM-2_BL_ISS_19  female                           Heart   C57BL/6NTac  6.586762e+07  18.24   0.00      0.0    0.00  0.00
+2620  OSD-580                   RRRM2_HRT_GC_ISS-T_OLD_GO15   RRRM-2_HGC_ISS_15  female                           Heart   C57BL/6NTac  7.140101e+07  18.02   0.00      0.0    0.00  0.00
+2637  OSD-580                  RRRM2_HRT_VIV_ISS-T_OLD_VO12   RRRM-2_VGC_ISS_12  female                           Heart   C57BL/6NTac  7.067525e+07  10.74   0.00      0.0    0.00  0.00
+2668  OSD-611                           Mouse_hippocampus_5             Mouse 5    male                     Hippocampus      C57BL/6J  5.604040e+03   0.00   0.00      0.0  178.44  0.00
+2921  OSD-720                                    GSM8394999                 F38    none                  Left ventricle      C57BL/6J  1.647615e+07   0.12   0.00      0.0    0.00  0.00
+3174  OSD-792                               N38_1Gy_Nday3_1     N38_1Gy_Nday3_1    male                           Cells           NaN  2.682026e+07   0.04   0.00      0.0    0.00  0.00
+3175  OSD-792                               N38_1Gy_Nday3_2     N38_1Gy_Nday3_2    male                           Cells           NaN  2.487076e+07   0.00   0.00      0.0    0.00  0.00
+3176  OSD-792                               N38_1Gy_Nday3_3     N38_1Gy_Nday3_3    male                           Cells           NaN  2.275959e+07   0.04   0.00      0.0    0.00  0.00
+3177  OSD-792                                N38_1Gy_SMd3_1      N38_1Gy_SMd3_1    male                           Cells           NaN  2.040394e+07   0.05   0.00      0.0    0.00  0.00
+3178  OSD-792                                N38_1Gy_SMd3_2      N38_1Gy_SMd3_2    male                           Cells           NaN  2.329965e+07   0.04   0.00      0.0    0.00  0.00
+3179  OSD-792                                N38_1Gy_SMd3_3      N38_1Gy_SMd3_3    male                           Cells           NaN  2.626122e+07   0.11   0.00      0.0    0.00  0.00
+3180  OSD-792                                N38_Non_day3_1      N38_Non_day3_1    male                           Cells           NaN  2.702601e+07   0.15   0.00      0.0    0.00  0.00
+3181  OSD-792                                N38_Non_day3_2      N38_Non_day3_2    male                           Cells           NaN  2.273266e+07   0.13   0.00      0.0    0.00  0.00
+3182  OSD-792                                N38_Non_day3_3      N38_Non_day3_3    male                           Cells           NaN  2.536557e+07   0.16   0.00      0.0    0.00  0.00
+3183  OSD-792                                  N38_SMday3_1        N38_SMday3_1    male                           Cells           NaN  2.554519e+07   0.04   0.00      0.0    0.00  0.00
+3184  OSD-792                                  N38_SMday3_2        N38_SMday3_2    male                           Cells           NaN  2.192966e+07   0.36   0.00      0.0    0.00  0.00
+3185  OSD-792                                  N38_SMday3_3        N38_SMday3_3    male                           Cells           NaN  2.329968e+07   0.09   0.00      0.0    0.00  0.00
+3357  OSD-881                                    GSM9055417                 F39    none                 Right ventricle      C57BL/6J  2.005138e+07   1.15   0.00      0.0    0.00  0.00

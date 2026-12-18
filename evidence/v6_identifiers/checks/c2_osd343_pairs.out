@@ -1,0 +1,14 @@
+rows 80 unique sample numbers 40 modes {'NEG': 40, 'POS': 40}
+pairs whose NEG and POS rows disagree on any per-animal field:
+  ('22', 'grp', {'POS': 'Ground Control', 'NEG': 'Space Flight'})
+rows whose Source Name prefix disagrees with group factor:
+                        Sample Name Source Name  aid              tissue           grp
+64  20181018_lia_tissues_beh_NEG_22         GC2  GC2  Quadriceps femoris  Space Flight
+grp                 Ground Control  Space Flight
+tissue                                          
+Gastrocnemius                   20            20
+Quadriceps femoris              19            21
+grp
+Ground Control    10
+Space Flight      11
+Name: num, dtype: int64

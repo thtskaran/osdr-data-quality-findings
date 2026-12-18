@@ -1,0 +1,43 @@
+Arabidopsis thaliana: tables 31, samples 912, panel genes 2717
+   expressed panel genes used: 1737
+Mus musculus: tables 107, samples 3440, panel genes 4726
+   expressed panel genes used: 1383
+Brassica rapa: tables 1, samples 2, panel genes 3403
+   single study, skipped
+Oryzias latipes: tables 1, samples 12, panel genes 1995
+   single study, skipped
+Drosophila melanogaster: tables 8, samples 168, panel genes 1998
+   expressed panel genes used: 1062
+Homo sapiens: tables 27, samples 467, panel genes 5411
+   expressed panel genes used: 1409
+Escherichia coli: tables 1, samples 21, panel genes 428
+   single study, skipped
+Mus musculus; Not Applicable: tables 4, samples 47, panel genes 4714
+   expressed panel genes used: 1334
+Bacillus subtilis; Not Applicable: tables 1, samples 18, panel genes 384
+   single study, skipped
+Staphylococcus aureus: tables 1, samples 26, panel genes 251
+   single study, skipped
+Bacillus subtilis: tables 2, samples 14, panel genes 384
+   expressed panel genes used: 361
+Rattus norvegicus: tables 3, samples 40, panel genes 2505
+   expressed panel genes used: 1115
+Pseudomonas aeruginosa: tables 1, samples 66, panel genes 514
+   single study, skipped
+Leptopilina heterotoma: tables 1, samples 8, panel genes 2601
+   single study, skipped
+Leptopilina boulardi: tables 1, samples 8, panel genes 1776
+   single study, skipped
+Solanum lycopersicum: tables 1, samples 36, panel genes 2704
+   single study, skipped
+candidate cross-study sample pairs r>=0.995: 93
+study pairs: 6
+CALIB Arabidopsis thaliana within-study nearest-neighbour r percentiles(5,50,95,99.9): [0.9697 0.9888 0.9959 0.9977] | max r to any sample of ANOTHER study, percentiles(5,50,95,99,99.9) [0.8619 0.9405 1.     1.     1.    ]
+CALIB Mus musculus within-study nearest-neighbour r percentiles(5,50,95,99.9): [0.9686 0.9935 0.9972 0.9993] | max r to any sample of ANOTHER study, percentiles(5,50,95,99,99.9) [0.8529 0.9735 0.9907 1.     1.    ]
+CALIB Drosophila melanogaster within-study nearest-neighbour r percentiles(5,50,95,99.9): [0.9768 0.9946 0.9986 0.9987] | max r to any sample of ANOTHER study, percentiles(5,50,95,99,99.9) [0.8089 0.9298 0.9491 0.9577 0.9578]
+CALIB Homo sapiens within-study nearest-neighbour r percentiles(5,50,95,99.9): [0.9839 0.9936 0.9983 0.9992] | max r to any sample of ANOTHER study, percentiles(5,50,95,99,99.9) [0.7622 0.893  0.9895 0.9934 0.9954]
+CALIB Mus musculus; Not Applicable within-study nearest-neighbour r percentiles(5,50,95,99.9): [0.9903 0.9953 0.9974 0.9978] | max r to any sample of ANOTHER study, percentiles(5,50,95,99,99.9) [0.7324 0.9769 0.9897 0.9901 0.9901]
+CALIB Bacillus subtilis within-study nearest-neighbour r percentiles(5,50,95,99.9): [0.9872 0.9949 0.9964 0.9964] | max r to any sample of ANOTHER study, percentiles(5,50,95,99,99.9) [0.8892 0.9046 0.9264 0.9264 0.9264]
+CALIB Rattus norvegicus within-study nearest-neighbour r percentiles(5,50,95,99.9): [0.9169 0.9425 0.9812 1.    ] | max r to any sample of ANOTHER study, percentiles(5,50,95,99,99.9) [0.5478 0.7121 0.9349 0.9353 0.9353]
+exact full-vector duplicates across studies: 56 groups
+exit 0

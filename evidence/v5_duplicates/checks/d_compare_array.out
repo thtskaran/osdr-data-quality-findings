@@ -1,0 +1,33 @@
+group of 5 tables (Drosophila melanogaster, studies [np.str_('OSD-1'), np.str_('OSD-27'), np.str_('OSD-3'), np.str_('OSD-34'), np.str_('OSD-70')]...): samples 230, probes used 3274
+group of 7 tables (Mus musculus, studies [np.str_('OSD-109'), np.str_('OSD-117'), np.str_('OSD-25'), np.str_('OSD-29'), np.str_('OSD-4'), np.str_('OSD-74')]...): samples 145, probes used 5911
+group of 10 tables (Mus musculus, studies [np.str_('OSD-111'), np.str_('OSD-135'), np.str_('OSD-153'), np.str_('OSD-160'), np.str_('OSD-21'), np.str_('OSD-30')]...): samples 171, probes used 3743
+group of 3 tables (Caenorhabditis elegans, studies [np.str_('OSD-112'), np.str_('OSD-113'), np.str_('OSD-425')]...): samples 63, probes used 7274
+group of 12 tables (Arabidopsis thaliana, studies [np.str_('OSD-121'), np.str_('OSD-136'), np.str_('OSD-147'), np.str_('OSD-17'), np.str_('OSD-205'), np.str_('OSD-208')]...): samples 259, probes used 3764
+group of 13 tables (Homo sapiens, studies [np.str_('OSD-129'), np.str_('OSD-151'), np.str_('OSD-152'), np.str_('OSD-155'), np.str_('OSD-157'), np.str_('OSD-178')]...): samples 475, probes used 6917
+group of 2 tables (Pseudomonas aeruginosa, studies [np.str_('OSD-14'), np.str_('OSD-15')]...): samples 18, probes used 998
+group of 2 tables (Homo sapiens, studies [np.str_('OSD-154'), np.str_('OSD-78')]...): samples 45, probes used 3804
+group of 3 tables (Homo sapiens, studies [np.str_('OSD-172'), np.str_('OSD-188'), np.str_('OSD-189')]...): samples 87, probes used 11739
+group of 2 tables (Homo sapiens, studies [np.str_('OSD-183'), np.str_('OSD-542')]...): samples 80, probes used 5811
+group of 2 tables (Mus musculus, studies [np.str_('OSD-227'), np.str_('OSD-93')]...): samples 128, probes used 6827
+group of 3 tables (Mus musculus, studies [np.str_('OSD-304'), np.str_('OSD-455'), np.str_('OSD-548')]...): samples 278, probes used 6557
+group of 2 tables (Caenorhabditis elegans, studies [np.str_('OSD-35'), np.str_('OSD-42')]...): samples 11, probes used 3803
+group of 3 tables (Arabidopsis thaliana, studies [np.str_('OSD-428'), np.str_('OSD-434'), np.str_('OSD-450')]...): samples 33, probes used 6550
+group of 3 tables (Homo sapiens, studies [np.str_('OSD-52'), np.str_('OSD-546'), np.str_('OSD-71')]...): samples 35, probes used 5515
+group of 2 tables (Rattus norvegicus, studies [np.str_('OSD-6'), np.str_('OSD-63')]...): samples 78, probes used 5085
+pairs r>=0.99: 246 study pairs 5
+CALIB ('Drosophila melanogaster', 230, array([0.98258, 0.99266, 0.99625, 0.99717]), array([0.85114, 0.93917, 0.98578, 0.98677, 0.98834]))
+CALIB ('Mus musculus', 145, array([0.96715, 0.9852 , 0.9925 , 0.99434]), array([0.83538, 0.93021, 0.97676, 0.97873, 0.9788 ]))
+CALIB ('Mus musculus', 171, array([0.97094, 0.99112, 0.99585, 0.99624]), array([0.82355, 0.93331, 0.98728, 0.98988, 0.99117]))
+CALIB ('Caenorhabditis elegans', 63, array([0.99416, 0.99643, 0.99752, 0.99758]), array([0.94901, 0.97331, 0.9809 , 0.98137, 0.98137]))
+CALIB ('Arabidopsis thaliana', 259, array([0.94233, 0.99434, 0.99705, 0.99758]), array([0.75974, 0.95172, 1.     , 1.     , 1.     ]))
+CALIB ('Homo sapiens', 475, array([0.94562, 0.99276, 0.99802, 0.99912]), array([0.80141, 0.95676, 0.99993, 0.99997, 0.99998]))
+CALIB ('Pseudomonas aeruginosa', 18, array([0.33026, 0.98306, 0.99218, 0.99218]), array([0.76437, 0.85947, 1.     , 1.     , 1.     ]))
+CALIB ('Homo sapiens', 45, array([0.99135, 0.99625, 0.99755, 0.99761]), array([0.69927, 0.72638, 0.73621, 0.73769, 0.73769]))
+CALIB ('Homo sapiens', 87, array([0.99366, 0.99591, 0.99742, 0.99762]), array([0.9582 , 0.98063, 0.98497, 0.98505, 0.98505]))
+CALIB ('Homo sapiens', 80, array([0.97449, 0.99406, 0.99714, 0.99771]), array([0.66414, 0.71912, 0.73366, 0.74171, 0.74171]))
+CALIB ('Mus musculus', 128, array([0.98442, 0.99453, 0.9973 , 0.9977 ]), array([0.74676, 0.77271, 0.78134, 0.78382, 0.78399]))
+CALIB ('Mus musculus', 278, array([0.97117, 0.98774, 0.99598, 1.     ]), array([0.88169, 0.92315, 0.93928, 0.94257, 0.94413]))
+CALIB ('Caenorhabditis elegans', 11, array([0.98983, 0.99473, 0.99692, 0.99692]), array([0.82639, 0.8704 , 0.87949, 0.87949, 0.87949]))
+CALIB ('Arabidopsis thaliana', 33, array([0.97275, 0.98574, 0.98963, 0.98973]), array([0.93703, 0.94596, 0.95085, 0.95316, 0.95316]))
+CALIB ('Homo sapiens', 35, array([0.98113, 0.99308, 0.99661, 0.99711]), array([0.83589, 0.84649, 0.85771, 0.85807, 0.85807]))
+CALIB ('Rattus norvegicus', 78, array([0.96976, 0.9847 , 0.99698, 0.99771]), array([0.53652, 0.58555, 0.62594, 0.63236, 0.63236]))

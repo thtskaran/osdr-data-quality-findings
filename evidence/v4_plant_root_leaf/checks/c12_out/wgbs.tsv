@@ -1,0 +1,25 @@
+file	reads	chloroplast_reads	chloroplast_pct	pct_C_in_reads	first_header
+SRR5310738.interleaved.head.gz	200000	12181	6.09	1.38	@SRR5310738.1 1 length=101
+SRR5310741.interleaved.head.gz	200000	12549	6.27	1.45	@SRR5310741.1 1 length=101
+SRR5310744.interleaved.head.gz	200000	12436	6.22	1.46	@SRR5310744.1 1 length=101
+SRR5310747.interleaved.head.gz	200000	13315	6.66	1.39	@SRR5310747.1 1 length=101
+SRR5310750.interleaved.head.gz	200000	12320	6.16	1.4	@SRR5310750.1 1 length=101
+SRR5310753.interleaved.head.gz	200000	12156	6.08	1.43	@SRR5310753.1 1 length=101
+SRR5310756.interleaved.head.gz	200000	75072	37.54	1.15	@SRR5310756.1 1 length=101
+SRR5310759.interleaved.head.gz	200000	73660	36.83	1.2	@SRR5310759.1 1 length=101
+SRR5310762.interleaved.head.gz	200000	73795	36.9	1.23	@SRR5310762.1 1 length=101
+SRR5310765.interleaved.head.gz	200000	69473	34.74	1.47	@SRR5310765.1 1 length=101
+SRR5310768.interleaved.head.gz	200000	69240	34.62	1.31	@SRR5310768.1 1 length=101
+SRR5310771.interleaved.head.gz	200000	71298	35.65	1.32	@SRR5310771.1 1 length=101
+SRR7689231.interleaved.head.gz	200000	66861	33.43	1.41	@SRR7689231.1 1 length=101
+SRR7689279.interleaved.head.gz	200000	14014	7.01	1.9	@SRR7689279.1 1 length=101
+SRR7689327.interleaved.head.gz	200000	74317	37.16	1.61	@SRR7689327.1 1 length=101
+SRR7689339.interleaved.head.gz	200000	73658	36.83	1.61	@SRR7689339.1 1 length=101
+SRR7689375.interleaved.head.gz	200000	14355	7.18	1.74	@SRR7689375.1 1 length=101
+SRR7689387.interleaved.head.gz	200000	14181	7.09	2.43	@SRR7689387.1 1 length=101
+SRR7689399.interleaved.head.gz	200000	12780	6.39	2.21	@SRR7689399.1 1 length=101
+SRR7689411.interleaved.head.gz	200000	11553	5.78	2.51	@SRR7689411.1 1 length=101
+SRR7689423.interleaved.head.gz	200000	67132	33.57	1.95	@SRR7689423.1 1 length=101
+SRR7689471.interleaved.head.gz	200000	14677	7.34	3.25	@SRR7689471.1 1 length=101
+SRR7689519.interleaved.head.gz	200000	73463	36.73	1.37	@SRR7689519.1 1 length=101
+SRR7689567.interleaved.head.gz	200000	16082	8.04	2.04	@SRR7689567.1 1 length=101

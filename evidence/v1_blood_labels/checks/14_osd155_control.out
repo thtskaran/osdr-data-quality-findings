@@ -1,0 +1,25 @@
+<project>/research_notes/NASA record verification/v1_blood_labels/checks/14_osd155_control.py:52: Pandas4Warning: Starting with pandas version 4.0 all arguments of max will be keyword-only.
+  ct=pd.crosstab(meta.rec_donor,meta.donor); purity=(ct.max(1).sum()/ct.values.sum()); print('purity',round(purity,3))
+OSD-155 sex label vs gene call:
+ sex_by_genes  AMBIG  Female  Male
+sex                              
+Female            0      47     0
+Male              2       0    46
+Y-score gap (male min - female max): 2.22  XIST gap (female min - male max): 5.6
+dose probes 34
+donors with strictly increasing dose score across all labelled doses: 24 of 24
+donors not strictly monotone (mostly 0 vs 0.1 Gy or 0.5 vs 0.1): 0
+donors monotone for doses 0, 0.5, 2 only: 24
+mean score by dose: {0.0: -0.973, 0.1: -0.437, 0.5: 0.403, 2.0: 1.051}
+Female arrays 47 groups 12 sizes [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3] best objective 45.16 restarts reaching best 0.33
+Male arrays 46 groups 12 sizes [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2] best objective 42.78 restarts reaching best 0.5
+ARI donor reconstruction vs labelled donors: 0.9332
+purity 0.968
+dose assignment accuracy vs labels (all 4 doses): 0.947  per dose: {0.0: 1.0, 0.1: 0.958, 0.5: 0.917, 2.0: 0.913}
+dose_inferred  0.0  0.1  0.5  2.0
+dose                             
+0.0             24    0    0    0
+0.1              0   23    1    0
+0.5              0    0   22    2
+2.0              1    0    1   21
+with true donor groups, dose accuracy: 1.0

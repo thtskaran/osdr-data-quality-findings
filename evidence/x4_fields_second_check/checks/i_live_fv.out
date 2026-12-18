@@ -1,0 +1,6 @@
+92 ['Ionizing Radiation', 'Time of Sample Collection After Treatment', 'absorbed radiation dose'] {(0, 'NO value', 'unit'): 21, (1, 'NO value', 'unit'): 12, (2, 'value', 'no unit'): 6, (1, 'value', 'no unit'): 15, (2, 'NO value', 'unit'): 21, (0, 'value', 'no unit'): 6}
+74 ['Ionizing Radiation', 'Absorbed Radiation Dose'] {(0, 'NO value', 'unit'): 9, (1, 'value', 'no unit'): 9, (0, 'value', 'no unit'): 36, (1, 'NO value', 'unit'): 36}
+297 ['Altered Gravity', 'Treatment'] {(0, 'value', 'no unit'): 26, (1, 'value', 'no unit'): 26}
+771 ['Spaceflight', 'Age', 'Euthanasia Location'] {(0, 'NO value', 'unit'): 20, (1, 'NO value', 'no unit'): 20, (2, 'value', 'no unit'): 20, (0, 'NO value', 'no unit'): 10, (1, 'value', 'no unit'): 10, (2, 'NO value', 'unit'): 10, (0, 'value', 'no unit'): 50, (1, 'NO value', 'unit'): 50, (2, 'NO value', 'no unit'): 50}
+576 ['Spaceflight'] {(0, 'value', 'no unit'): 27}
+525 ['Spaceflight'] {(0, 'value', 'no unit'): 29}

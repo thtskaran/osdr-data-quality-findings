@@ -1,0 +1,51 @@
+20 {'with_value': 16}
+26 {'with_value': 6, 'neither': 6}
+36 {'with_value': 84}
+46 {'unit_only': 160, 'with_value': 88, 'neither': 16}
+55 {'with_value': 24}
+56 {'with_value': 10}
+74 {'unit_only': 45, 'with_value': 45}
+92 {'unit_only': 54, 'with_value': 27}
+107 {'with_value': 48}
+117 {'unit_only': 15, 'with_value': 15}
+124 {'with_value': 6}
+127 {'with_value': 6}
+137 {'with_value': 19}
+140 {'unit_only': 36}
+153 {'with_value': 34, 'unit_only': 17}
+157 {'unit_only': 150, 'with_value': 150}
+159 {'with_value': 48, 'unit_only': 48}
+161 {'with_value': 33}
+162 {'with_value': 21}
+163 {'with_value': 19}
+190 {'with_value': 18}
+193 {'with_value': 64, 'unit_only': 32}
+195 {'with_value': 24, 'unit_only': 24}
+263 {'with_value': 4}
+270 {'with_value': 46}
+296 {'neither': 72, 'with_value': 36, 'unit_only': 36}
+297 {'with_value': 52}
+343 {'with_value': 160}
+352 {'with_value': 18}
+457 unreadable
+462 {'with_value': 58}
+478 unreadable
+525 {'with_value': 29}
+542 {'neither': 30}
+563 {'with_value': 10}
+564 {'with_value': 10}
+569 {'neither': 81, 'unit_only': 81}
+576 {'with_value': 27}
+612 {'with_value': 10}
+667 {'with_value': 78}
+690 {'with_value': 48}
+751 {'with_value': 8}
+758 {'neither': 35, 'with_value': 35}
+759 {'neither': 35, 'with_value': 35}
+771 {'unit_only': 80, 'neither': 80, 'with_value': 80}
+899 {'with_value': 128}
+900 {'with_value': 84}
+952 {'unit_only': 177, 'with_value': 177}
+969 {'with_value': 16}
+970 {'with_value': 16}
+1003 {'neither': 29, 'with_value': 29}

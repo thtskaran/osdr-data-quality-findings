@@ -1,0 +1,8 @@
+I4-FP1 (R+1) vs (L-92, L-44, L-3) rows with >=2 values per group: 16237  Spearman(mine A-B prob diff in percent points, methylKit diff) = 0.496 ; sign agreement (|mine|>5): 0.596 of 5155 ; q<0.01 rows: 539
+I4-FP2 (R+1, R+45, R+82) vs (L-92, L-44, L-3) rows with >=2 values per group: 21022  Spearman(mine A-B prob diff in percent points, methylKit diff) = 0.574 ; sign agreement (|mine|>5): 0.562 of 6335 ; q<0.01 rows: 95
+I4-LP1 (R+45) vs (L-92, L-44, L-3) rows with >=2 values per group: 6849  Spearman(mine A-B prob diff in percent points, methylKit diff) = 0.570 ; sign agreement (|mine|>5): 0.591 of 2084 ; q<0.01 rows: 193
+I4-RP1 (R+45) vs (R+1) rows with >=2 values per group: 6575  Spearman(mine A-B prob diff in percent points, methylKit diff) = -0.625 ; sign agreement (|mine|>5): 0.459 of 2281 ; q<0.01 rows: 200
+I4-RP2 (R+82) vs (R+1) rows with >=2 values per group: 4447  Spearman(mine A-B prob diff in percent points, methylKit diff) = -0.675 ; sign agreement (|mine|>5): 0.338 of 1371 ; q<0.01 rows: 169
+I4-RP4 (R+194) vs (R+1) rows with >=2 values per group: 9257  Spearman(mine A-B prob diff in percent points, methylKit diff) = -0.722 ; sign agreement (|mine|>5): 0.405 of 3288 ; q<0.01 rows: 645
+I4-RP5 (R+82, R+194) vs (R+1) rows with >=2 values per group: 9622  Spearman(mine A-B prob diff in percent points, methylKit diff) = -0.577 ; sign agreement (|mine|>5): 0.429 of 3151 ; q<0.01 rows: 242
+I4-RP6 (R+45, R+82, R+194) vs (R+1) rows with >=2 values per group: 12320  Spearman(mine A-B prob diff in percent points, methylKit diff) = -0.516 ; sign agreement (|mine|>5): 0.450 of 4008 ; q<0.01 rows: 130

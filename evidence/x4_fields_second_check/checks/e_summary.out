@@ -1,0 +1,32 @@
+OSD-457 GSM4613971               TEST_457_rec liver  reads  214038 exons5-12: 2 flank(1-4,13-16): 5 density ratio 0.416
+OSD-457 GSM4613973               TEST_457_rec liver  reads  213101 exons5-12: 3 flank(1-4,13-16): 4 density ratio 0.763
+OSD-457 GSM4613957               TEST_457_rec liver  reads  211994 exons5-12: 15 flank(1-4,13-16): 8 density ratio 2.021
+OSD-457 GSM4613958               TEST_457_rec liver  reads  212129 exons5-12: 11 flank(1-4,13-16): 7 density ratio 1.679
+OSD-457 GSM4614066               TEST_457_rec kidney reads  222839 exons5-12: 5 flank(1-4,13-16): 7 density ratio 0.763
+OSD-457 GSM4614067               TEST_457_rec kidney reads  223933 exons5-12: 6 flank(1-4,13-16): 4 density ratio 1.527
+OSD-457 GSM4614071               TEST_457_rec kidney reads  224173 exons5-12: 11 flank(1-4,13-16): 10 density ratio 1.2
+OSD-457 GSM4614072               TEST_457_rec kidney reads  221804 exons5-12: 8 flank(1-4,13-16): 13 density ratio 0.679
+OSD-235 Mmus_C57-6J_LVR_CO2_C_DI CTRL_6J      liver  reads  199213 exons5-12: 0 flank(1-4,13-16): 0 density ratio NA
+OSD-235 Mmus_C57-6J_LVR_CO2_C_DI CTRL_6J      liver  reads  411574 exons5-12: 4 flank(1-4,13-16): 3 density ratio 1.309
+OSD-235 Mmus_C57-6J_LVR_CO2_C_DI CTRL_6J      liver  reads  379021 exons5-12: 0 flank(1-4,13-16): 4 density ratio 0.0
+OSD-463 RR23_LVR_FLT_F1          CTRL_6J      liver  reads  351695 exons5-12: 0 flank(1-4,13-16): 7 density ratio 0.0
+OSD-463 RR23_LVR_FLT_F2          CTRL_6J      liver  reads  355659 exons5-12: 0 flank(1-4,13-16): 4 density ratio 0.0
+OSD-463 RR23_LVR_FLT_F3          CTRL_6J      liver  reads  355165 exons5-12: 1 flank(1-4,13-16): 5 density ratio 0.208
+OSD-513 RR23_KDN_FLT_F1_techrep1 CTRL_6J      kidney reads  387889 exons5-12: 3 flank(1-4,13-16): 3 density ratio 0.982
+OSD-513 RR23_KDN_FLT_F1_techrep2 CTRL_6J      kidney reads  387130 exons5-12: 7 flank(1-4,13-16): 10 density ratio 0.763
+OSD-513 RR23_KDN_FLT_F2          CTRL_6J      kidney reads  192320 exons5-12: 3 flank(1-4,13-16): 5 density ratio 0.625
+OSD-245 Mmus_C57-6T_LVR_BSL_LAR_ CTRL_6N      liver  reads  437391 exons5-12: 10 flank(1-4,13-16): 8 density ratio 1.347
+OSD-245 Mmus_C57-6T_LVR_BSL_LAR_ CTRL_6N      liver  reads  439970 exons5-12: 15 flank(1-4,13-16): 13 density ratio 1.272
+OSD-245 Mmus_C57-6T_LVR_BSL_LAR_ CTRL_6N      liver  reads  528834 exons5-12: 6 flank(1-4,13-16): 4 density ratio 1.527
+OSD-294 SRR10011581              CTRL_6N      liver  reads  228715 exons5-12: 6 flank(1-4,13-16): 5 density ratio 1.249
+OSD-294 SRR10011582              CTRL_6N      liver  reads  466641 exons5-12: 7 flank(1-4,13-16): 10 density ratio 0.763
+OSD-771 RRRM2_R-KDN_BSL_ISS-T_YN CTRL_6N      kidney reads  468799 exons5-12: 27 flank(1-4,13-16): 34 density ratio 0.896
+OSD-771 RRRM2_R-KDN_BSL_ISS-T_YN CTRL_6N      kidney reads  196938 exons5-12: 18 flank(1-4,13-16): 20 density ratio 1.005
+OSD-771 RRRM2_R-KDN_BSL_ISS-T_YN CTRL_6N      kidney reads  427299 exons5-12: 30 flank(1-4,13-16): 29 density ratio 1.164
+--- pooled by group
+('CTRL_6J', 'kidney') n= 3 exons5-12: 13 flank: 18 density ratio 0.805
+('CTRL_6J', 'liver') n= 6 exons5-12: 5 flank: 23 density ratio 0.244
+('CTRL_6N', 'kidney') n= 3 exons5-12: 75 flank: 83 density ratio 1.029
+('CTRL_6N', 'liver') n= 5 exons5-12: 44 flank: 40 density ratio 1.244
+('TEST_457_recorded_6NCrl', 'kidney') n= 4 exons5-12: 30 flank: 34 density ratio 0.996
+('TEST_457_recorded_6NCrl', 'liver') n= 4 exons5-12: 31 flank: 24 density ratio 1.449

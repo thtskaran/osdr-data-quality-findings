@@ -1,0 +1,5 @@
+runs: 36  pairs: 630
+largest overlaps (shared unique sequences among first 2,000): [(18, 'SRR5306017', 'SRR5306021'), (18, 'SRR5306000', 'SRR5306020'), (18, 'SRR5305998', 'SRR5306000'), (18, 'SRR5305996', 'SRR5306003'), (17, 'SRR5305995', 'SRR5306000')]
+median overlap: 3.0
+
+marker-profile correlation between runs: max 0.9996  (identical files would give 1.0)

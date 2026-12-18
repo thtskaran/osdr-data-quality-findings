@@ -1,0 +1,229 @@
+898
+EMBEDDED_UNIT_IN_VALUE Time 7
+EMBEDDED_UNIT_IN_VALUE Primary: Wash Duration 6
+EMBEDDED_UNIT_IN_VALUE age 5
+EMBEDDED_UNIT_IN_VALUE Treatment Pressure (ICP:IOP) 4
+EMBEDDED_UNIT_IN_VALUE Frequency Of Measurements 3
+EMBEDDED_UNIT_IN_VALUE Adapter Ligation Strategy 3
+EMBEDDED_UNIT_IN_VALUE absorbed radiation dose rate 2
+EMBEDDED_UNIT_IN_VALUE Secondary: Concentration 2
+EMBEDDED_UNIT_IN_VALUE developmental stage 2
+EMBEDDED_UNIT_IN_VALUE time 2
+EMBEDDED_UNIT_IN_VALUE Growth Time 2
+EMBEDDED_UNIT_IN_VALUE Absorbed Radiation Dose 1
+EMBEDDED_UNIT_IN_VALUE Assay Start Time Relative To Light Transition 1
+EMBEDDED_UNIT_IN_VALUE Extract Storage Method 1
+EMBEDDED_UNIT_IN_VALUE Sample Collection Timepoint 1
+EMBEDDED_UNIT_IN_VALUE Dissection Timeline 1
+EMBEDDED_UNIT_IN_VALUE sampling time 1
+EMBEDDED_UNIT_IN_VALUE Time Acclimating To Testing Room 1
+EMBEDDED_UNIT_IN_VALUE Subject Handling Frequency 1
+EMBEDDED_UNIT_IN_VALUE Dye Concentration 1
+EMBEDDED_UNIT_IN_VALUE time between exposures 1
+EMBEDDED_UNIT_IN_VALUE Tissue Amount Homogenized 1
+EMBEDDED_UNIT_IN_VALUE Primary: Concentration 1
+EMBEDDED_UNIT_IN_VALUE Criteria For Training Completion 1
+EMBEDDED_UNIT_IN_VALUE Time of Sample Collection After Treatment 1
+MIXED_UNITS absorbed radiation dose rate 124
+MIXED_UNITS exposure duration 119
+MIXED_UNITS absorbed radiation dose 95
+MIXED_UNITS ionizing radiation energy 72
+MIXED_UNITS linear energy transfer 31
+MIXED_UNITS Sample Storage Temperature 21
+MIXED_UNITS duration 17
+MIXED_UNITS Time between landing to euthanasia 14
+MIXED_UNITS Time of Sample Collection After Treatment 12
+MIXED_UNITS Time 11
+MIXED_UNITS Absorbed Radiation Dose 11
+MIXED_UNITS QA Score 9
+MIXED_UNITS Age at Launch 8
+MIXED_UNITS Duration 8
+MIXED_UNITS Carcass Preservation Method 8
+MIXED_UNITS Hindlimb Unloading Duration 7
+MIXED_UNITS Exposure Duration 6
+MIXED_UNITS Maximum Total Absorbed Dose 5
+MIXED_UNITS Minimum Total Absorbed Dose 5
+MIXED_UNITS Growth Temperature 5
+MIXED_UNITS Source Storage Temperature 4
+MIXED_UNITS Hindlimb Reloading Duration 4
+MIXED_UNITS Recovery Duration on Earth 4
+MIXED_UNITS Treatment Duration 3
+MIXED_UNITS Carcass Weight 3
+MIXED_UNITS Age at sample harvest 3
+MIXED_UNITS Age at Experiment Start 3
+MIXED_UNITS Age at Irradiation 3
+MIXED_UNITS Altitude 2
+MIXED_UNITS Sample Weight 2
+MIXED_UNITS Light Intensity 2
+MIXED_UNITS light cycle 2
+MIXED_UNITS Mean Growth Temperature 2
+MIXED_UNITS Molybdenum 2
+MIXED_UNITS Duration in Space 1
+MIXED_UNITS flow rate 1
+MIXED_UNITS inoculum concentration 1
+MIXED_UNITS Growth time 1
+MIXED_UNITS Total CFU Count 1
+MIXED_UNITS Sample Storage Method 1
+MIXED_UNITS Average Absorbed Dose (SPDs only) 1
+MIXED_UNITS Abs. Dose (IRB/SAA) RD3-B3 1
+MIXED_UNITS Low LET Average Abs 1
+MIXED_UNITS High LET Average Abs 1
+MIXED_UNITS Low LET Min Abs 1
+MIXED_UNITS Low LET Max Abs 1
+MIXED_UNITS High LET Min Abs 1
+MIXED_UNITS High LET Max Abs 1
+MIXED_UNITS Carcass weight 1
+MIXED_UNITS Micronucleus Index 1
+MIXED_UNITS Sieve Size 1
+MIXED_UNITS Host Growth Time 1
+MIXED_UNITS CO2 Level 1
+MIXED_UNITS anoxia treatment duration 1
+MIXED_UNITS heat treatment duration 1
+MIXED_UNITS Treatment 1
+MIXED_UNITS Growth Temprature 1
+MIXED_UNITS Time of sample collection after treatment 1
+MIXED_UNITS Volume Of Interest Size 1
+MIXED_UNITS Volume of Interest Size 2 1
+MIXED_UNITS VOI Size 3 1
+MIXED_UNITS Age at time of sample harvest 1
+MIXED_UNITS Absorbed Radiation Dose Rate 1
+MIXED_UNITS Fragment Size 1
+MIXED_UNITS age 1
+MIXED_UNITS Time of Sample Collection After Euthanasia 1
+MIXED_UNITS Age at time of sample collection 1
+MIXED_UNITS Growth Time 1
+MIXED_UNITS Treatment Mean Growth Temperature 1
+MIXED_UNITS Light Quality 1
+MIXED_UNITS Treatment Light Color 1
+MIXED_UNITS Treatment Light Intensity 1
+MIXED_UNITS Time at 3G 1
+MIXED_UNITS Time at 1G 1
+MIXED_UNITS Body Weight at Euthanasia 1
+MIXED_UNITS ionizing radiation energy (in order of administration) 1
+MIXED_UNITS Relative Humidity 1
+MIXED_UNITS time 1
+MIXED_UNITS Time-of-wetness 1
+MIXED_UNITS Rotational Speed 1
+MIXED_UNITS Centrifuge Radius 1
+MIXED_UNITS Average Temperature (Launch) 1
+MIXED_UNITS Average Temperature (On-Orbit) 1
+MIXED_UNITS Average Temperature (Return) 1
+MIXED_UNITS Average Humidity (Launch) 1
+MIXED_UNITS Average Humidity (On-Orbit) 1
+MIXED_UNITS Average Humidity (Return) 1
+MIXED_UNITS Carbon dioxide concentration (On-Orbit) 1
+MIXED_UNITS Ammonia concentration (On-Orbit) 1
+MIXED_UNITS Age at Start of Experiment 1
+MIXED_UNITS Rotation Speed 1
+MIXED_UNITS Total Wet Biomass 1
+MIXED_UNITS Root Wet Biomass 1
+MIXED_UNITS Harvest Index 1
+MIXED_UNITS Aboveground Wet Biomass 1
+MIXED_UNITS Pre-growth Soil Electrical Conductivity 1
+MIXED_UNITS Pre-growth Soil CO2 Respiration 24hr 1
+MIXED_UNITS Pre-growth Soil CO2 Respiration 96hr 1
+MIXED_UNITS Post-growth Soil Electrical Conductivity 1
+MIXED_UNITS Post-growth Soil CO2 Respiration 24hr 1
+MIXED_UNITS Post-growth Soil CO2 Respiration 96hr 1
+MIXED_UNITS Treatment CO2 1
+MIXED_UNITS Magnetic Field 1
+MIXED_UNITS Rotation Rate 1
+MIXED_UNITS Treatment Pressure (ICP:IOP) 1
+MIXED_UNITS Optic Nerve Tilt 1
+MIXED_UNITS Days on System 1
+MIXED_UNITS Processed Amount 1
+MIXED_UNITS Barium 1
+MIXED_UNITS Cobalt 1
+MIXED_UNITS Nickel 1
+MIXED_UNITS Silicon 1
+MIXED_UNITS Vanadium 1
+MIXED_UNITS Yttrium 1
+MIXED_UNITS Zinc 1
+MIXED_UNITS Zirconium 1
+MIXED_UNITS Scandium 1
+MIXED_UNITS relative humidity 1
+MIXED_UNITS Quantity of treatment substrate 1
+MIXED_UNITS Age 1
+MIXED_UNITS Calcium 1
+MIXED_UNITS Iron 1
+MIXED_UNITS Potassium 1
+MIXED_UNITS Magnesium 1
+MIXED_UNITS Manganese 1
+MIXED_UNITS Sodium 1
+MIXED_UNITS Quantity of treatment medium 1
+MIXED_UNITS Growth Medium Al 1
+MIXED_UNITS Growth Medium Ca 1
+MIXED_UNITS Growth Medium Co 1
+MIXED_UNITS Growth Medium Cu 1
+MIXED_UNITS Growth Medium Fe 1
+MIXED_UNITS Growth Medium K 1
+MIXED_UNITS Growth Medium Mn 1
+MIXED_UNITS Growth Medium Mg 1
+MIXED_UNITS Growth Medium Na 1
+MIXED_UNITS Growth Medium Ni 1
+MIXED_UNITS Growth Medium Ti 1
+MIXED_UNITS Lambda Spike-In 1
+MIXED_UNITS Container Size 1
+MIXED_UNITS Aboveground Dry Biomass 1
+MIXED_UNITS Belowground Dry Biomass 1
+MIXED_UNITS Edible Freshweight Range 1
+MIXED_UNITS Edible Biomass Dry Weight Ratio 1
+MIXED_UNITS Inedible Belowground Biomass Dry Weight Ratio 1
+MIXED_UNITS Inedible Aboveground Biomass Dry Weight Ratio 1
+MIXED_UNITS Height of Light Source 1
+MIXED_UNITS treatment duration 1
+MIXED_UNITS hindlimb unloading duration 1
+MIXED_UNITS Corticosterone dose 1
+MIXED_UNITS radiation distance 1
+MIXED_UNITS Housing Temperature 1
+MIXED_UNITS Body Mass Week 0 1
+MIXED_UNITS Body Mass Week 1 1
+MIXED_UNITS Body Mass Week 2 1
+MIXED_UNITS Body Mass Week 3 1
+MIXED_UNITS Body Mass Week 4 1
+MIXED_UNITS Body Mass Week 5 1
+MIXED_UNITS Body Mass Week 6 1
+MIXED_UNITS Body Mass Week 7 1
+MIXED_UNITS Body Mass Week 8 1
+MIXED_UNITS Body Mass Week 9 1
+MIXED_UNITS Body Mass Week 10 1
+MIXED_UNITS Body Mass Week 11 1
+MIXED_UNITS Body Mass Week 12 1
+MIXED_UNITS Body Mass Week 13 1
+MIXED_UNITS Calcein Injection Mass 1
+MIXED_UNITS Sample Weight Sent for Analysis 1
+MIXED_UNITS Animal Weight at Euthanasia 1
+MIXED_UNITS Sample Wet Weight at Collection 1
+MIXED_UNITS Hypergravity Duration 1
+NUMERIC_NO_UNIT Minimum contig length 13
+NUMERIC_NO_UNIT Voltage 13
+NUMERIC_NO_UNIT Total length 6
+NUMERIC_NO_UNIT Maximum contig length 6
+NUMERIC_NO_UNIT Number of Cagemates 6
+NUMERIC_NO_UNIT pH 4
+NUMERIC_NO_UNIT Number Of Times EPM Assay Run 3
+NUMERIC_NO_UNIT linear energy transfer 3
+NUMERIC_NO_UNIT Number Of Testing Days 2
+NUMERIC_NO_UNIT Number Of Trials Per Testing Day 2
+NUMERIC_NO_UNIT Number Of Z Sections Per Image 2
+NUMERIC_NO_UNIT Number Of T Timepoints Per Image 2
+NUMERIC_NO_UNIT Amount Of Images Taken 2
+NUMERIC_NO_UNIT Number Of Cells Per Well Or Concentration 2
+NUMERIC_NO_UNIT Total Timepoints Per Sample 2
+NUMERIC_NO_UNIT pH of Growth Medium 1
+NUMERIC_NO_UNIT absorbed radiation dose rate 1
+NUMERIC_NO_UNIT Passage Number 1
+NUMERIC_NO_UNIT Average Percent Humidity 1
+NUMERIC_NO_UNIT Mouse Cage ID 1
+NUMERIC_NO_UNIT Number of Leaves at Time of Sample Collection 1
+NUMERIC_NO_UNIT Number Of Replicates Per Timepoint 1
+NUMERIC_NO_UNIT How Many People Imaged And Scored? 1
+NUMERIC_NO_UNIT Number Of Times Tissue Was Frozen 1
+NUMERIC_NO_UNIT Muscle Bath pH 1
+NUMERIC_NO_UNIT Pre-growth Soil pH 1
+NUMERIC_NO_UNIT Post-growth Soil pH 1
+NUMERIC_NO_UNIT Linear Energy Transfer 1
+NUMERIC_NO_UNIT Number of times EPM Assay Run 1
+NUMERIC_NO_UNIT Average Number of Fruit per tray per cycle 1
+NUMERIC_NO_UNIT Number Of Behavior Assay Sessions Per Day 1
+NUMERIC_NO_UNIT Total Number of Radiotherapy Dose Fractions Received 1

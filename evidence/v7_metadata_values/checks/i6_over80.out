@@ -1,0 +1,70 @@
+contrasts with >50% significant: 1186  >80%: 18  of 21736
+                                                                            n   maxsig
+study   de_file                                                                       
+OSD-112 GLDS-112_array_differential_expression_GLmicroarray.csv             4  0.65352
+OSD-125 GLDS-125_array_differential_expression_GLmicroarray.csv             8  0.57075
+OSD-145 GLDS-145_rna_seq_differential_expression_GLbulkRNAseq.csv           8  0.66834
+        GLDS-145_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv   10  0.67051
+OSD-188 GLDS-188_array_differential_expression_GLmicroarray.csv             8  0.85605
+OSD-208 GLDS-208_rna_seq_differential_expression_GLbulkRNAseq.csv           2  0.57868
+        GLDS-208_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv    2  0.57868
+OSD-217 GLDS-217_rna_seq_differential_expression.csv                        8  0.66386
+OSD-27  GLDS-27_array_differential_expression_GLmicroarray.csv             76  0.56991
+OSD-313 GLDS-313_rna_seq_differential_expression_GLbulkRNAseq.csv          12  0.59896
+        GLDS-313_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv   12  0.59925
+OSD-314 GLDS-314_rna_seq_differential_expression_GLbulkRNAseq.csv          10  0.59087
+        GLDS-314_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv   12  0.59120
+OSD-321 GLDS-321_rna_seq_differential_expression_GLbulkRNAseq.csv          36  0.55842
+        GLDS-321_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv   34  0.57096
+OSD-34  GLDS-34_array_differential_expression_GLmicroarray.csv             32  0.68747
+OSD-427 GLDS-427_rna_seq_differential_expression.csv                       72  0.76209
+OSD-455 GLDS-455_array_differential_expression_GLmicroarray.csv            40  0.56112
+OSD-46  GLDS-46_array_differential_expression_GLmicroarray.csv              6  0.51767
+OSD-565 GLDS-558_rna_seq_differential_expression.csv                       60  0.67923
+OSD-588 GLDS-583_rna-seq_differential_expression.csv                      228  0.82814
+        GLDS-583_rna_seq_differential_expression_GLbulkRNAseq.csv         216  0.77797
+        GLDS-583_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv  218  0.77635
+OSD-635 GLDS-608_rna_seq_differential_expression_GLbulkRNAseq.csv           2  0.51117
+        GLDS-608_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv    2  0.51108
+OSD-93  GLDS-93_array_differential_expression_GLmicroarray.csv              4  0.55464
+OSD-937 GLDS-765_rna_seq_differential_expression_GLbulkRNAseq.csv          32  0.58623
+        GLDS-765_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv   32  0.58632
+                                                                  count      mean       std      min       25%       50%       75%      max
+de_file                                                                                                                                    
+GLDS-583_rna-seq_differential_expression.csv                      240.0  0.684736  0.103803  0.42254  0.612932  0.699735  0.774420  0.82814
+GLDS-583_rna_seq_differential_expression_GLbulkRNAseq.csv         240.0  0.636660  0.092292  0.40962  0.568390  0.658385  0.719285  0.77797
+GLDS-583_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv  240.0  0.637652  0.092577  0.42022  0.568588  0.658485  0.718473  0.77635
+                                                                                                                                                                     contrast  frac_sig_padj05
+12055  (Ground Control & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Adult & uninfected)v(Ground Control & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Larva & Infected with Ground Lb17)          0.77797
+12175  (Ground Control & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Larva & Infected with Ground Lb17)v(Ground Control & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Adult & uninfected)          0.77797
+12194    (Space Flight & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Adult & uninfected)v(Ground Control & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Larva & Infected with Ground Lb17)          0.77071
+12074    (Ground Control & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Larva & Infected with Ground Lb17)v(Space Flight & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Adult & uninfected)          0.77071
+12072                                    (Ground Control & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Larva & Infected with Ground Lb17)v(Space Flight & y w & Adult & uninfected)          0.76564
+12192                                    (Space Flight & y w & Adult & uninfected)v(Ground Control & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Larva & Infected with Ground Lb17)          0.76564
+12148                                  (Ground Control & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Larva & Infected with Ground Lb17)v(Ground Control & y w & Adult & uninfected)          0.76462
+12028                                  (Ground Control & y w & Adult & uninfected)v(Ground Control & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Larva & Infected with Ground Lb17)          0.76462
+12049                                                   (Ground Control & y w & Larva & uninfected)v(Space Flight & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Adult & uninfected)          0.75850
+12169                                                   (Space Flight & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Adult & uninfected)v(Ground Control & y w & Larva & uninfected)          0.75850
+12245                                                     (Space Flight & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Adult & uninfected)v(Space Flight & y w & Larva & uninfected)          0.75240
+12125                                                     (Space Flight & y w & Larva & uninfected)v(Space Flight & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Adult & uninfected)          0.75240
+                                                                        contrast  frac_sig_padj05  n_A  n_B
+630        (1G In-flight Control in Reference Centrifuge)v(Cell Culture Control)          0.85605    9    7
+631  (1G In-flight Control in Reference Centrifuge)v(Hardware 1G Ground Control)          0.06294    9    7
+632  (1G In-flight Control in Reference Centrifuge)v(In-flight Baseline Control)          0.41713    9    7
+633                (1G In-flight Control in Reference Centrifuge)v(uG In-flight)          0.41219    9    9
+634                          (Cell Culture Control)v(Hardware 1G Ground Control)          0.83252    7    7
+635                          (Cell Culture Control)v(In-flight Baseline Control)          0.65615    7    7
+636                                        (Cell Culture Control)v(uG In-flight)          0.70125    7    9
+637                    (Hardware 1G Ground Control)v(In-flight Baseline Control)          0.35303    7    7
+638                                  (Hardware 1G Ground Control)v(uG In-flight)          0.37087    7    9
+639                                  (In-flight Baseline Control)v(uG In-flight)          0.00000    7    9
+640        (Cell Culture Control)v(1G In-flight Control in Reference Centrifuge)          0.85605    7    9
+641  (Hardware 1G Ground Control)v(1G In-flight Control in Reference Centrifuge)          0.06294    7    9
+642  (In-flight Baseline Control)v(1G In-flight Control in Reference Centrifuge)          0.41713    7    9
+643                (uG In-flight)v(1G In-flight Control in Reference Centrifuge)          0.41219    9    9
+644                          (Hardware 1G Ground Control)v(Cell Culture Control)          0.83252    7    7
+645                          (In-flight Baseline Control)v(Cell Culture Control)          0.65615    7    7
+646                                        (uG In-flight)v(Cell Culture Control)          0.70125    9    7
+647                    (In-flight Baseline Control)v(Hardware 1G Ground Control)          0.35303    7    7
+648                                  (uG In-flight)v(Hardware 1G Ground Control)          0.37087    9    7
+649                                  (uG In-flight)v(In-flight Baseline Control)          0.00000    9    7

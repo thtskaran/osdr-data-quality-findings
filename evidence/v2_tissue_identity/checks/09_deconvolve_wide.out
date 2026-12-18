@@ -1,0 +1,36 @@
+OSD-576 RR23_R-TA_VIV_V1 cls= muscle logcor=0.427
+   wide NNLS: adrenal 0.479, cerebellum 0.245, colon 0.101, eye 0.053, thymus 0.032, spleen 0.031
+   top genes: Rn7s1 167205, Rn7s2 83453, Rn7sk 72176, nan 12698, Malat1 11780, Eef1a1 9107, COX1 5944, Rmrp 3548, Actb 3401, Ahnak 3184, Lgals1 2866, nan 2850, nan 2664, Spp1 2342, Eef2 2226, nan 2173, Fn1 2027, Pkm 2004, Rpl23 1963, Ftl1 1962
+OSD-576 RR23_R-TA_VIV_V2 cls= muscle logcor=0.762
+   wide NNLS: muscle 0.382, colon 0.190, soleus 0.133, cerebellum 0.108, cecum 0.085, lung 0.085
+   top genes: Rn7s2 123504, nan 77943, Ttn 76400, Rn7s1 75680, COX1 26326, nan 20334, Myh4 19187, Rn7sk 17021, nan 15095, nan 12927, Neb 11350, Acta1 10440, Aldoa 9322, Tnnt3 8633, Malat1 7848, Ckm 7147, Atp2a1 6942, Myh1 6442, Mylpf 6333, ND1 6035
+OSD-244 Mmus_C57-6T_TMS_BSL_LAR_Rep4_B4 cls= thymus logcor=0.857
+   wide NNLS: wat 0.228, mammary 0.217, spleen 0.162, bat 0.125, heart 0.091, lung 0.080
+   top genes: Scd1 48951, nan 29213, COX1 25219, Rn7s1 15331, Rn7s2 15021, Hbb-b1|Hbb-bs 12587, nan 9151, Rn7sk 8965, Fasn 8081, nan 6271, Eef1a1 6261, Ahnak 5026, Car3 4951, Ttn 4755, Hba-a1 4153, Hba-a2 3955, nan 3853, CYTB 3726, Atp6-ps 3539, Myh6 3298
+OSD-244 Mmus_C57-6T_TMS_FLT_LAR_Rep3_F4 cls= thymus logcor=0.866
+   wide NNLS: cecum 0.176, lung 0.155, bat 0.151, spleen 0.104, mammary 0.098, soleus 0.073
+   top genes: nan 81729, COX1 47841, Rn7s2 22778, Rn7s1 21394, nan 17978, Rn7sk 15748, nan 15498, nan 9953, CYTB 9783, Ttn 8639, Atp6-ps 8500, nan 8428, Scd1 7685, Malat1 6875, ND1 6666, Fasn 4861, Ahnak 4564, Eef1a1 4273, ND4 4226, COX3 4111
+OSD-244 Mmus_C57-6T_TMS_FLT_LAR_Rep7_F8 cls= thymus logcor=0.775
+   wide NNLS: cecum 0.336, spleen 0.290, bat 0.171, wat 0.102, mammary 0.054, heart 0.018
+   top genes: nan 156853, COX1 59145, nan 28562, nan 24064, Scd1 16919, nan 16882, Atp6-ps 11978, CYTB 8691, ND1 7397, nan 7184, Rn7sk 7088, Eef1a1 6829, Rn7s2 5386, COX3 5224, Rn7s1 4641, Ighm 3756, Malat1 3459, Car3 3321, ND4 3284, Fabp4 2829
+OSD-244 Mmus_C57-6T_TMS_BSL_ISS-T_Rep2_B2 cls= thymus logcor=0.755
+   wide NNLS: cecum 0.337, spleen 0.254, bat 0.090, heart 0.088, soleus 0.083, mammary 0.075
+   top genes: nan 152045, COX1 70679, nan 22971, nan 22125, nan 19849, Atp6-ps 14420, Scd1 14275, CYTB 13234, Malat1 12397, Ttn 11873, ND1 10045, Rn7sk 8391, ND4 8109, ND2 4939, Eef1a1 4638, ND5 4422, nan 3665, Rn7s1 3450, COX3 3183, Rn7s2 2887
+OSD-244 Mmus_C57-6T_TMS_FLT_ISS-T_Rep8_F8 cls= thymus logcor=0.909
+   wide NNLS: spleen 0.309, mammary 0.257, bat 0.137, liver 0.121, wat 0.084, cecum 0.065
+   top genes: nan 64785, Scd1 37396, COX1 24551, Rn7s1 23870, Rn7s2 22178, Fasn 12405, Rn7sk 11672, nan 10714, Alb 8738, nan 8405, nan 7619, Hbb-b1|Hbb-bs 6729, Ighm 5497, CYTB 5267, Malat1 5057, Eef1a1 4980, Atp6-ps 4833, nan 3897, C3 3827, Ahnak 3710
+OSD-248 Mmus_C57-6T_LNG_GC_ISS-T_Rep4_G4 cls= lung logcor=0.904
+   wide NNLS: mammary 0.291, wat 0.235, liver 0.207, bat 0.121, spleen 0.110, bone_marrow 0.030
+   top genes: Scd1 60711, nan 34037, COX1 26135, Rn7s2 15929, Alb 15786, Rn7s1 10697, Fasn 10687, nan 9936, nan 6582, Car3 6562, Hbb-b1|Hbb-bs 6034, Rn7sk 5970, Eef1a1 5838, Ahnak 5782, Acaca 4805, Atp6-ps 4751, Trf 4548, C3 4371, Fabp4 4194, CYTB 4165
+OSD-273 Mmus_C57-6J_LVR_WCar_CryoC_FirstSet_Rep4_M83 cls= liver logcor=0.922
+   wide NNLS: liver 0.466, lung 0.364, mammary 0.054, spleen 0.033, bone 0.020, bat 0.020
+   top genes: Alb 22593, nan 19762, Rn7s2 18940, Rn7s1 15742, Rn7sk 13031, COX1 12270, Scd1 9166, Malat1 7023, Ahnak 5260, Trf 5161, Apoe 5029, C3 4967, Hbb-b1|Hbb-bs 4869, Apob 4811, nan 4660, Fasn 4265, Eef1a1 3754, nan 3499, nan 3205, Hba-a2 3058
+OSD-379 RR8_LVR_GC_LAR_YNG_GL5 cls= liver logcor=0.795
+   wide NNLS: thymus 0.312, liver 0.201, lung 0.197, soleus 0.169, muscle 0.070, mammary 0.027
+   top genes: nan 125977, Rn7s2 122052, COX1 42171, Rn7sk 35133, Ttn 20790, Alb 19788, nan 19770, nan 16293, Rn7s1 13517, nan 13006, Acta1 10684, Hbb-b1|Hbb-bs 7535, Myh4 6898, nan 6772, Ckm 6590, Apoe 6011, Trf 5893, Tnni2 5062, Tnnt3 4623, ND1 4582
+OSD-949 GSM7711936 cls= soleus logcor=0.868
+   wide NNLS: mammary 0.427, wat 0.350, optic_nerve 0.134, lung 0.043, blood 0.030, skin 0.007
+   top genes: Rn7s2 79211, Scd1 38923, Rn7s1 23733, Rn7sk 16301, Malat1 13435, Car3 10769, Gsn 10734, Fasn 10630, Ttn 10092, COX1 8634, Ahnak 8097, Rpph1 6822, Cfd 5422, Col3a1 3229, Lpl 3189, Eef1a1 3053, Lrp1 2891, Plin4 2837, Txnip 2565, Fabp4 2368
+OSD-563 RR10_Cb_FLT_WT_F1 cls= cerebellum logcor=0.793
+   wide NNLS: cerebellum 0.451, cecum 0.317, cerebrum 0.144, brain 0.087, kidney 0.001, liver 0.000
+   top genes: nan 237343, Rn7s1 122447, Rn7s2 114216, Rn7sk 63622, nan 33380, COX1 7729, nan 7583, nan 4698, COX3 4257, ATP6 3775, ND3 3203, ND1 2554, Rpph1 2245, CYTB 2152, Malat1 1975, Slc1a2 1767, ND4 1488, Calm1 1376, Eef1a1 1374, nan 1222

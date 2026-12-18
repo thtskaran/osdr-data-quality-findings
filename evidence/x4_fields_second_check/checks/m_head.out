@@ -1,0 +1,106 @@
+===== GLDS-561_long-readRNAseq_Direct_RNA_seq_Gene_Expression_Processed.xlsx
+-- I4-FP1 dims 61862 39
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq, Gene Expression', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-FP1', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-FP2 dims 61862 55
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-FP2', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-FP3 dims 61862 63
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-FP3', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-RP1 dims 61862 23
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-RP1', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-RP2 dims 61862 23
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-RP2', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-RP4 dims 61862 23
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-RP4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-RP5 dims 61862 31
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-RP5', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-RP6 dims 61862 39
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-RP6', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-LP1 dims 61862 39
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-LP1', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-LP2 dims 61862 39
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-LP2', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-LP4 dims 61862 39
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-LP4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-LP5 dims 61862 47
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-LP5', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-LP6 dims 61862 55
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-LP6', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+===== GLDS-561_directm6Aseq_Direct_RNA_seq_m6A_Processed_Data.xlsx
+-- I4-FP1 dims 57328 23
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-FP1', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-FP2 dims 57328 31
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-FP2', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-FP3 dims 57328 35
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-FP3', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-RP1 dims 57328 15
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-RP1', None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-RP2 dims 57328 15
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-RP2', None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-RP4 dims 57328 15
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-RP4', None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-RP5 dims 57328 19
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-RP5', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-RP6 dims 57328 23
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-RP6', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-LP1 dims 57328 23
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-LP1', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-LP2 dims 57328 23
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-LP2', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-LP4 dims 57328 23
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-LP4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-LP5 dims 57328 27
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-LP5', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+-- I4-LP6 dims 57328 31
+('### Mission', 'Inspiration4', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Data', 'Direct RNA-seq', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)
+('### Database Identifier', 'I4-LP6', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None)

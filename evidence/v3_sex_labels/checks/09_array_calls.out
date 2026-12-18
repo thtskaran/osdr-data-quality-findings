@@ -1,0 +1,50 @@
+unmatched: {'OSD-152': 50, 'OSD-79': 56, 'OSD-92': 27, 'OSD-93': 108}
+OSD-109 Mus male>male:15
+OSD-111 Mus male>male:18
+OSD-117 Mus male>male:15
+OSD-124 Hom none>male:6
+OSD-125 Hom none>male:8
+OSD-129 Hom none>male:20
+OSD-13 Hom none>ambiguous:9
+OSD-135 Mus male>male:23
+OSD-151 Hom none>male:30
+OSD-152 Hom unmatched>ambiguous:3 unmatched>female:2 unmatched>male:23 unmatched>mixed:22
+OSD-153 Mus female>female:17
+OSD-154 Hom none>ambiguous:2 none>female?:28
+OSD-155 Hom female>ambiguous:3 female>mixed:44 male>male:48
+OSD-160 Mus female>female:11 female>male:1
+OSD-172 Hom none>male:24
+OSD-178 Hom none>mixed:72
+OSD-182 Hom none>mixed:12
+OSD-183 Hom none>ambiguous:1 none>female?:48 none>male:1
+OSD-188 Hom none>male:39
+OSD-189 Hom none>male:24
+OSD-21 Mus female>ambiguous:1 female>female:22
+OSD-227 Mus male>male:20
+OSD-25 Mus female>female:17
+OSD-271 Rat female>male:19
+OSD-29 Mus none>ambiguous:3 none>female:4 none>mixed:1
+OSD-30 Mus none>male:6
+OSD-304 Mus male>male:24
+OSD-367 Hom none>ambiguous:1 none>male:15
+OSD-368 Hom none>male:12
+OSD-369 Hom none>male:6
+OSD-370 Hom male>male:60
+OSD-4 Mus female>female:8
+OSD-455 Mus male>ambiguous:3 male>male:244 male>mixed:1
+OSD-50 Mus NA>mixed:4
+OSD-52 Hom none>female?:6
+OSD-542 Hom male>male:30
+OSD-546 Hom none>male:13
+OSD-548 Mus male>male:6
+OSD-6 Rat none>male:6
+OSD-61 Mus male>male:6
+OSD-63 Rat female>female?:72
+OSD-71 Hom none>female?:4 none>male:12
+OSD-74 Mus none>female:45
+OSD-78 Hom none>female?:15
+OSD-79 Mus unmatched>female:56
+OSD-80 Mus female>ambiguous:1 female>female:36
+OSD-87 Mus female>female:6
+OSD-92 Hom unmatched>ambiguous:1 unmatched>male:26
+OSD-93 Mus unmatched>ambiguous:1 unmatched>female:107

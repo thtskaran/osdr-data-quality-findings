@@ -1,0 +1,54 @@
+              GeneName                                                                                      Description
+ProbeName                                                                                                              
+A_23_P259314    RPS4Y1                       "Homo sapiens ribosomal protein S4, Y-linked 1 (RPS4Y1), mRNA [NM_001008]"
+A_24_P130936     DDX3Y      "Homo sapiens DEAD (Asp-Glu-Ala-Asp) box polypeptide 3, Y-linked (DDX3Y), mRNA [NM_004660]"
+A_24_P942743       ZFY                             "Homo sapiens zinc finger protein, Y-linked (ZFY), mRNA [NM_003411]"
+A_23_P364792  CYorf15A               "Homo sapiens chromosome Y open reading frame 15A (CYorf15A), mRNA [NM_001005852]"
+A_23_P148629    EIF1AY  "Homo sapiens eukaryotic translation initiation factor 1A, Y-linked (EIF1AY), mRNA [NM_004681]"
+A_24_P237511    EIF1AY  "Homo sapiens eukaryotic translation initiation factor 1A, Y-linked (EIF1AY), mRNA [NM_004681]"
+A_23_P324384    RPS4Y2                    "Homo sapiens ribosomal protein S4, Y-linked 2 (RPS4Y2), mRNA [NM_001039567]"
+A_24_P500584      XIST                 Homo sapiens X (inactive)-specific transcript (XIST) on chromosome X [NR_001564]
+sex-call gaps (Y score, XIST): 2.82 6.4
+dose probes 36
+           file_donor  file_dose rep_title sex_label age_label  dose_label  RPS4Y1   XIST  Yscore sex_by_genes  dose_score  barcode  scan_date  sex_contradiction
+GSM1080650          X        0.0         3      male  25 years         0.0   12.36   4.00    8.41         male      -1.404      NaN        NaN              False
+GSM1080649          X        0.5         3      male  25 years         0.5   12.11   4.00    8.41         male      -0.443      NaN        NaN              False
+GSM1080651          X        2.0         3      male  25 years         2.0   11.76   4.19    7.74         male      -0.275      NaN        NaN              False
+GSM1080652          X        5.0         3      male  25 years         5.0   11.70   4.00    8.01         male      -0.213      NaN        NaN              False
+GSM1080653          X        8.0         3      male  25 years         8.0   11.89   4.17    8.18         male      -0.123      NaN        NaN              False
+GSM1080655          Y        0.0         4    female  25 years         0.0    4.09  11.92    4.74       female      -1.213      NaN        NaN              False
+GSM1080654          Y        0.5         4    female  25 years         0.5    4.00  11.74    4.78       female      -0.231      NaN        NaN              False
+GSM1080656          Y        2.0         4    female  25 years         2.0    4.00  11.66    4.87       female       0.523      NaN        NaN              False
+GSM1080657          Y        5.0         4    female  25 years         5.0    4.00  11.35    4.91       female       0.939      NaN        NaN              False
+GSM1080658          Y        8.0         4    female  25 years         8.0    4.00  10.89    4.92       female       0.856      NaN        NaN              False
+GSM1080660          Z        0.0         5    female  28 years         0.0    4.00  11.84    4.72       female      -1.230      NaN        NaN              False
+GSM1080659          Z        0.5         5    female  28 years         0.5    4.00  11.60    4.75       female       0.031      NaN        NaN              False
+GSM1080661          Z        2.0         5    female  28 years         2.0    4.00  11.20    4.74       female       0.616      NaN        NaN              False
+GSM1080662          Z        5.0         5    female  28 years         5.0    4.00  11.39    4.77       female       0.951      NaN        NaN              False
+GSM1080663          Z        8.0         5    female  28 years         8.0    4.00  11.26    4.67       female       1.003      NaN        NaN              False
+GSM1080615          a        0.0         1    female  34 years         0.0    4.00  11.61    4.73       female      -1.266      NaN        NaN              False
+GSM1080614          a        0.5         1    female  34 years         0.5    4.04  11.26    4.78       female      -0.159      NaN        NaN              False
+GSM1080616          a        2.0         1    female  34 years         2.0    4.00  10.92    4.87       female       0.464      NaN        NaN              False
+GSM1080617          a        5.0         1    female  34 years         5.0    4.00  11.08    4.81       female       0.610      NaN        NaN              False
+GSM1080618          a        8.0         1    female  34 years         8.0    4.02  10.59    4.93       female       0.883      NaN        NaN              False
+GSM1080620          b        0.0         2      male  30 years         0.0   12.07   4.00    8.61         male      -1.162      NaN        NaN              False
+GSM1080619          b        0.5         2      male  30 years         0.5   11.78   4.00    8.64         male      -0.376      NaN        NaN              False
+GSM1080621          b        2.0         2      male  30 years         2.0   11.83   4.00    8.56         male       0.201      NaN        NaN              False
+GSM1080622          b        5.0         2      male  30 years         5.0   11.79   4.00    8.64         male       0.436      NaN        NaN              False
+GSM1080623          b        8.0         2      male  30 years         8.0   11.81   4.00    8.56         male       0.583      NaN        NaN              False
+48h: sex contradictions 0 of 25
+file-name donor letter vs sex genes:
+ sex_by_genes  female  male
+file_donor                
+X                  0     5
+Y                  5     0
+Z                  5     0
+a                  5     0
+b                  0     5
+file-name dose == deposit dose label for all? True
+  donor  spearman_dose_vs_score                scores_in_dose_order
+0     X                     1.0  [-1.4, -0.44, -0.28, -0.21, -0.12]
+1     Y                     0.9    [-1.21, -0.23, 0.52, 0.94, 0.86]
+2     Z                     1.0      [-1.23, 0.03, 0.62, 0.95, 1.0]
+3     a                     1.0    [-1.27, -0.16, 0.46, 0.61, 0.88]
+4     b                     1.0     [-1.16, -0.38, 0.2, 0.44, 0.58]

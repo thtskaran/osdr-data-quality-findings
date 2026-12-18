@@ -1,0 +1,32 @@
+table: data/OSD-217/GLDS-217_rna_seq_Normalized_Counts.csv
+          NASA column  leaf genes log2  root genes log2 organ by genes organ by label group by label
+ Atha_Ws_root_GC_Rep1              9.7             10.9           ROOT           root             GC
+ Atha_Ws_root_GC_Rep2              9.8             10.8           ROOT           root             GC
+ Atha_Ws_root_GC_Rep3              9.9             11.2           ROOT           root             GC
+Atha_Ws_root_FLT_Rep1             17.6              2.3           LEAF           root            FLT
+Atha_Ws_root_FLT_Rep2             17.6              2.5           LEAF           root            FLT
+Atha_Ws_root_FLT_Rep3             17.5              3.1           LEAF           root            FLT
+ Atha_Ws_leaf_GC_Rep1             10.5             11.0           ROOT           leaf             GC
+ Atha_Ws_leaf_GC_Rep2             11.0             10.6           ROOT           leaf             GC
+ Atha_Ws_leaf_GC_Rep3              9.9             11.2           ROOT           leaf             GC
+Atha_Ws_leaf_FLT_Rep1             16.4              3.5           LEAF           leaf            FLT
+Atha_Ws_leaf_FLT_Rep2             17.5              2.9           LEAF           leaf            FLT
+Atha_Ws_leaf_FLT_Rep3             17.4              4.2           LEAF           leaf            FLT
+
+per gene (log2 normalised count):
+                       RBCS1A  LHCB1.1  CAB1  LHCB2.1  PRP3  EXPA7  RHS19  LRX1
+Atha_Ws_root_GC_Rep1     11.7      6.0  12.6      8.4  11.9    8.9   11.7  11.2
+Atha_Ws_root_GC_Rep2     11.8      6.6  12.8      8.0  11.6    9.0   11.5  11.0
+Atha_Ws_root_GC_Rep3     12.2      6.7  12.9      7.9  12.2    9.2   11.9  11.5
+Atha_Ws_root_FLT_Rep1    19.5     16.9  19.0     15.0   3.6    1.1    3.4   1.1
+Atha_Ws_root_FLT_Rep2    19.2     17.0  19.4     15.0   3.0    0.0    4.4   2.5
+Atha_Ws_root_FLT_Rep3    19.2     16.7  19.3     14.9   4.0    2.1    4.4   1.7
+Atha_Ws_leaf_GC_Rep1     12.5      6.8  13.4      9.1  12.0    9.0   11.7  11.0
+Atha_Ws_leaf_GC_Rep2     13.0      7.3  14.1      9.6  11.5    8.8   11.4  10.6
+Atha_Ws_leaf_GC_Rep3     11.8      6.6  13.0      8.2  12.2    9.1   12.0  11.3
+Atha_Ws_leaf_FLT_Rep1    19.1     15.4  18.2     13.1   4.0    2.2    5.2   2.6
+Atha_Ws_leaf_FLT_Rep2    19.2     16.9  19.1     14.7   3.8    0.0    4.4   3.3
+Atha_Ws_leaf_FLT_Rep3    19.2     16.9  19.1     14.5   4.6    3.3    5.4   3.5
+
+column-to-column correlation, min within the two gene-defined organ groups and max between them:
+  within min 0.962 | between max 0.579

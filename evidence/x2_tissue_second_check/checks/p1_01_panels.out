@@ -1,0 +1,50 @@
+
+=== OSD-248 n=58  missing markers: []
+median: {'liver': 510.0, 'skmuscle': 22.0, 'heart': 283.0, 'blood': 8283.0, 'lymphoid': 967.0, 'fat': 119.0, 'lung': 29965.0, 'thymocyte': 44.0, 'myelin': 51.0}
+min   : {'liver': 180.0, 'skmuscle': 5.0, 'heart': 3.0, 'blood': 1662.0, 'lymphoid': 455.0, 'fat': 21.0, 'lung': 80.0, 'thymocyte': 21.0, 'myelin': 21.0}
+max   : {'liver': 47426.0, 'skmuscle': 9130.0, 'heart': 1279.0, 'blood': 38349.0, 'lymphoid': 9539.0, 'fat': 8167.0, 'lung': 44220.0, 'thymocyte': 252.0, 'myelin': 116.0}
+
+=== OSD-379 n=141  missing markers: []
+median: {'liver': 110008.0, 'skmuscle': 2.0, 'heart': 1.0, 'blood': 635.0, 'lymphoid': 59.0, 'fat': 5.0, 'lung': 2.0, 'thymocyte': 121.0, 'myelin': 1.0}
+min   : {'liver': 35622.0, 'skmuscle': 0.0, 'heart': 0.0, 'blood': 99.0, 'lymphoid': 12.0, 'fat': 1.0, 'lung': 1.0, 'thymocyte': 40.0, 'myelin': 0.0}
+max   : {'liver': 198950.0, 'skmuscle': 53641.0, 'heart': 499.0, 'blood': 14581.0, 'lymphoid': 163.0, 'fat': 214.0, 'lung': 159.0, 'thymocyte': 257.0, 'myelin': 15.0}
+
+=== OSD-245 n=59  missing markers: []
+median: {'liver': 80650.0, 'skmuscle': 1.0, 'heart': 0.0, 'blood': 280.0, 'lymphoid': 65.0, 'fat': 4.0, 'lung': 2.0, 'thymocyte': 167.0, 'myelin': 1.0}
+min   : {'liver': 26889.0, 'skmuscle': 0.0, 'heart': 0.0, 'blood': 48.0, 'lymphoid': 33.0, 'fat': 1.0, 'lung': 1.0, 'thymocyte': 60.0, 'myelin': 1.0}
+max   : {'liver': 120731.0, 'skmuscle': 11317.0, 'heart': 33.0, 'blood': 1123.0, 'lymphoid': 540.0, 'fat': 51.0, 'lung': 5.0, 'thymocyte': 296.0, 'myelin': 5.0}
+
+=== OSD-236 n=63  missing markers: []
+median: {'liver': 97.0, 'skmuscle': 185637.0, 'heart': 10.0, 'blood': 441.0, 'lymphoid': 56.0, 'fat': 105.0, 'lung': 0.0, 'thymocyte': 1.0, 'myelin': 17.0}
+min   : {'liver': 9.0, 'skmuscle': 134666.0, 'heart': 3.0, 'blood': 132.0, 'lymphoid': 13.0, 'fat': 59.0, 'lung': 0.0, 'thymocyte': 1.0, 'myelin': 5.0}
+max   : {'liver': 14956.0, 'skmuscle': 245520.0, 'heart': 29.0, 'blood': 1780.0, 'lymphoid': 163.0, 'fat': 503.0, 'lung': 1.0, 'thymocyte': 34.0, 'myelin': 45.0}
+
+=== OSD-274 n=41  missing markers: []
+median: {'liver': 6.0, 'skmuscle': 58989.0, 'heart': 100.0, 'blood': 388.0, 'lymphoid': 4.0, 'fat': 88.0, 'lung': 0.0, 'thymocyte': 2.0, 'myelin': 21.0}
+min   : {'liver': 3.0, 'skmuscle': 49153.0, 'heart': 58.0, 'blood': 186.0, 'lymphoid': 2.0, 'fat': 60.0, 'lung': 0.0, 'thymocyte': 1.0, 'myelin': 12.0}
+max   : {'liver': 19409.0, 'skmuscle': 71453.0, 'heart': 157.0, 'blood': 769.0, 'lymphoid': 34.0, 'fat': 151.0, 'lung': 1.0, 'thymocyte': 52.0, 'myelin': 87.0}
+
+=== OSD-580 n=78  missing markers: []
+median: {'liver': 61.0, 'skmuscle': 1034.0, 'heart': 16753.0, 'blood': 13888.0, 'lymphoid': 21.0, 'fat': 311.0, 'lung': 1.0, 'thymocyte': 3.0, 'myelin': 8.0}
+min   : {'liver': 4.0, 'skmuscle': 68.0, 'heart': 744.0, 'blood': 1180.0, 'lymphoid': 5.0, 'fat': 69.0, 'lung': 0.0, 'thymocyte': 1.0, 'myelin': 1.0}
+max   : {'liver': 248.0, 'skmuscle': 1926.0, 'heart': 28354.0, 'blood': 125324.0, 'lymphoid': 529.0, 'fat': 1653.0, 'lung': 253.0, 'thymocyte': 347.0, 'myelin': 18.0}
+
+=== OSD-759 n=35  missing markers: []
+median: {'liver': 285.0, 'skmuscle': 46302.0, 'heart': 28.0, 'blood': 40.0, 'lymphoid': 16.0, 'fat': 174.0, 'lung': 2.0, 'thymocyte': 3.0, 'myelin': 3233.0}
+min   : {'liver': 16.0, 'skmuscle': 3015.0, 'heart': 1.0, 'blood': 11.0, 'lymphoid': 7.0, 'fat': 14.0, 'lung': 1.0, 'thymocyte': 1.0, 'myelin': 65.0}
+max   : {'liver': 2610.0, 'skmuscle': 70446.0, 'heart': 87.0, 'blood': 63.0, 'lymphoid': 37.0, 'fat': 1054.0, 'lung': 128.0, 'thymocyte': 17.0, 'myelin': 16697.0}
+
+=== OSD-244 n=57  missing markers: []
+median: {'liver': 222.0, 'skmuscle': 37.0, 'heart': 75.0, 'blood': 921.0, 'lymphoid': 4245.0, 'fat': 955.0, 'lung': 22.0, 'thymocyte': 5017.0, 'myelin': 74.0}
+min   : {'liver': 25.0, 'skmuscle': 3.0, 'heart': 1.0, 'blood': 52.0, 'lymphoid': 1235.0, 'fat': 46.0, 'lung': 4.0, 'thymocyte': 224.0, 'myelin': 34.0}
+max   : {'liver': 17805.0, 'skmuscle': 12788.0, 'heart': 6701.0, 'blood': 30737.0, 'lymphoid': 17206.0, 'fat': 6057.0, 'lung': 5722.0, 'thymocyte': 9481.0, 'myelin': 155.0}
+
+=== OSD-515 n=30  missing markers: []
+median: {'liver': 213.0, 'skmuscle': 37.0, 'heart': 63.0, 'blood': 3958.0, 'lymphoid': 3379.0, 'fat': 906.0, 'lung': 47.0, 'thymocyte': 6553.0, 'myelin': 117.0}
+min   : {'liver': 65.0, 'skmuscle': 18.0, 'heart': 2.0, 'blood': 728.0, 'lymphoid': 806.0, 'fat': 233.0, 'lung': 12.0, 'thymocyte': 641.0, 'myelin': 39.0}
+max   : {'liver': 794.0, 'skmuscle': 3056.0, 'heart': 1768.0, 'blood': 34205.0, 'lymphoid': 6295.0, 'fat': 7276.0, 'lung': 2690.0, 'thymocyte': 10026.0, 'myelin': 159.0}
+
+=== OSD-576 n=27  missing markers: []
+median: {'liver': 15.0, 'skmuscle': 97638.0, 'heart': 8.0, 'blood': 673.0, 'lymphoid': 20.0, 'fat': 103.0, 'lung': 0.0, 'thymocyte': 1.0, 'myelin': 6.0}
+min   : {'liver': 3.0, 'skmuscle': 30.0, 'heart': 5.0, 'blood': 12.0, 'lymphoid': 9.0, 'fat': 2.0, 'lung': 0.0, 'thymocyte': 0.0, 'myelin': 4.0}
+max   : {'liver': 28.0, 'skmuscle': 118307.0, 'heart': 12.0, 'blood': 2251.0, 'lymphoid': 1753.0, 'fat': 148.0, 'lung': 17.0, 'thymocyte': 17.0, 'myelin': 15.0}

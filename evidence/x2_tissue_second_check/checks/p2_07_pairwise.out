@@ -1,0 +1,8 @@
+{'osd': 244, 'label': '244 F30vsG30 pairwise all', 'n_num': 7, 'n_den': 8, 'sig_padj05': 1524, 'sig_padj10': 6665, 'sig_p05': 9842, 'n_tested': 27697}
+{'osd': 244, 'label': '244 F30vsG30 pairwise excl 2 named', 'n_num': 5, 'n_den': 8, 'sig_padj05': 75, 'sig_padj10': 141, 'sig_p05': 6384, 'n_tested': 26450}
+{'osd': 515, 'label': '515 FvsG pairwise all', 'n_num': 7, 'n_den': 9, 'sig_padj05': 3419, 'sig_padj10': 5341, 'sig_p05': 7359, 'n_tested': 24486}
+{'osd': 515, 'label': '515 FvsG pairwise excl F7F8F9', 'n_num': 4, 'n_den': 9, 'sig_padj05': 466, 'sig_padj10': 715, 'sig_p05': 2610, 'n_tested': 20436}
+{'osd': 576, 'label': '576 SpacevVivar pairwise all', 'n_num': 9, 'n_den': 9, 'sig_padj05': 4302, 'sig_padj10': 5479, 'sig_p05': 6725, 'n_tested': 21573}
+{'osd': 576, 'label': '576 SpacevVivar pairwise excl V1', 'n_num': 9, 'n_den': 8, 'sig_padj05': 6905, 'sig_padj10': 8262, 'sig_p05': 8827, 'n_tested': 21812}
+{'osd': 576, 'label': '576 GrounvVivar pairwise all', 'n_num': 9, 'n_den': 9, 'sig_padj05': 2291, 'sig_padj10': 3386, 'sig_p05': 5291, 'n_tested': 20542}
+{'osd': 576, 'label': '576 GrounvVivar pairwise excl V1', 'n_num': 9, 'n_den': 8, 'sig_padj05': 4783, 'sig_padj10': 6109, 'sig_p05': 7181, 'n_tested': 20386}

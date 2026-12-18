@@ -1,0 +1,38 @@
+<project>/research_notes/NASA record verification/x3_samples_second_check/checks/f1_isa_overlap.py:17: SyntaxWarning: "\[" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\["? A raw string is also an option.
+  return {k:re.findall(k+r'\t(.*)',t)[:1] for k in ['Study Title','Study Public Release Date','Comment\[Data Source Accession\]','Study Publication Title','Study PubMed ID','Study Description']}
+===== 193 218
+193 {'Study Title': 'During development, the Sku6 mutant roots engage different genes than ', 'Study Public Release Date': '01-Mar-2018', 'Comment\\[Data Source Accession\\]': 'GSE95582', 'Study Publication Title': 'Root skewing-associated genes impact the spaceflight response of Arabi', 'Study PubMed ID': '32194611'}
+218 {'Study Title': 'Plant development on ISS differs from the development on the ground an', 'Study Public Release Date': '24-Feb-2018', 'Comment\\[Data Source Accession\\]': 'GSE95373', 'Study Publication Title': None, 'Study PubMed ID': None}
+  id type SAM : n in 193 32 n in 218 32 shared 0 []
+  id type GSM : n in 193 32 n in 218 32 shared 0 []
+===== 218 281
+218 {'Study Title': 'Plant development on ISS differs from the development on the ground an', 'Study Public Release Date': '24-Feb-2018', 'Comment\\[Data Source Accession\\]': 'GSE95373', 'Study Publication Title': None, 'Study PubMed ID': None}
+281 {'Study Title': 'During development, the Sku5 mutant roots engage different genes than ', 'Study Public Release Date': '01-Mar-2020', 'Comment\\[Data Source Accession\\]': 'GSE95620', 'Study Publication Title': 'Genetic dissection of the Arabidopsis spaceflight transcriptome: Are s', 'Study PubMed ID': '28662188'}
+  id type SAM : n in 218 32 n in 281 32 shared 0 []
+  id type GSM : n in 218 32 n in 281 32 shared 0 []
+===== 55 128
+55 {'Study Title': 'microRNA expression profiles in human peripheral blood lymphocytes cul', 'Study Public Release Date': '17-Jul-2014', 'Comment\\[Data Source Accession\\]': 'E-GEOD-57400', 'Study Publication Title': '"Integration analysis of microRNA and mRNA expression profiles in huma', 'Study PubMed ID': '25045661'}
+128 {'Study Title': 'Identification of miRNAs involved in cell response to ionizing radiati', 'Study Public Release Date': '29-Apr-2012', 'Comment\\[Data Source Accession\\]': 'GSE20120', 'Study Publication Title': 'Analysis of miRNA and mRNA expression profiles highlights alterations ', 'Study PubMed ID': '22347458'}
+  id type E-G : n in 55 1 n in 128 0 shared 0 []
+  id type GSM : n in 55 24 n in 128 72 shared 24 ['GSM502114', 'GSM502115', 'GSM502349', 'GSM502350']
+===== 56 129
+56 {'Study Title': 'Gene expression profiling of human peripheral blood lymphocytes cultur', 'Study Public Release Date': '17-Jul-2014', 'Comment\\[Data Source Accession\\]': 'E-GEOD-57408', 'Study Publication Title': 'Integration analysis of microRNA and mRNA expression profiles in human', 'Study PubMed ID': '25045661'}
+129 {'Study Title': 'Gene expression profiling of PBL in response to ionizing radiation and', 'Study Public Release Date': '10-Apr-2012', 'Comment\\[Data Source Accession\\]': 'GSE20173', 'Study Publication Title': 'Analysis of miRNA and mRNA expression profiles highlights alterations ', 'Study PubMed ID': '22347458'}
+  id type E-G : n in 56 1 n in 129 0 shared 0 []
+  id type GSM : n in 56 10 n in 129 20 shared 10 ['GSM506089', 'GSM506090', 'GSM506093', 'GSM506094']
+===== 147 205
+147 {'Study Title': 'Arg1 functions in the physiological adaptation of undifferentiated pla', 'Study Public Release Date': '01-Sep-2017', 'Comment\\[Data Source Accession\\]': 'GSE81442', 'Study Publication Title': 'ARG1 Functions in the Physiological Adaptation of Undifferentiated Pla', 'Study PubMed ID': '29088549\t30658467'}
+205 {'Study Title': 'HSFA2 functions in the physiological adaptation of undifferentiated pl', 'Study Public Release Date': '01-Dec-2018', 'Comment\\[Data Source Accession\\]': 'GSE95388', 'Study Publication Title': 'HSFA2 Functions in the Physiological Adaptation of Undifferentiated Pl', 'Study PubMed ID': '30658467'}
+  id type GSM : n in 147 18 n in 205 22 shared 15 ['GSM2152569', 'GSM2152570', 'GSM2152571', 'GSM2152572']
+===== 14 15
+14 {'Study Title': 'Response of Pseudomonas aeruginosa PAO1 to low shear modeled micrograv', 'Study Public Release Date': '29-Jul-2010', 'Comment\\[Data Source Accession\\]': 'E-GEOD-16970', 'Study Publication Title': 'Response of Pseudomonas aeruginosa PAO1 to low shear modelled microgra', 'Study PubMed ID': '20236169'}
+15 {'Study Title': 'Transcriptional and proteomic response of Pseudomonas aeruginosa PAO1 ', 'Study Public Release Date': '28-Jun-2011', 'Comment\\[Data Source Accession\\]': 'E-GEOD-22684', 'Study Publication Title': 'Transcriptional and proteomic responses of Pseudomonas aeruginosa PAO1', 'Study PubMed ID': '21169425'}
+  id type GSM : n in 14 8 n in 15 8 shared 2 ['GSM424832', 'GSM424833']
+===== 313 314
+313 {'Study Title': 'Dissecting transcriptional responses of nucleolin mutants to red light', 'Study Public Release Date': '22-Oct-2020', 'Comment\\[Data Source Accession\\]': '', 'Study Publication Title': 'The Importance of Earth Reference Controls in Spaceflight -Omics Resea', 'Study PubMed ID': '33163940'}
+314 {'Study Title': 'Adaptive response of Arabidopsis seedlings in microgravity and Mars re', 'Study Public Release Date': '20-Jan-2021', 'Comment\\[Data Source Accession\\]': '', 'Study Publication Title': 'From Spaceflight to Mars g-Levels: Adaptive Response of A. Thaliana Se', 'Study PubMed ID': ''}
+===== 218 219
+218 {'Study Title': 'Plant development on ISS differs from the development on the ground an', 'Study Public Release Date': '24-Feb-2018', 'Comment\\[Data Source Accession\\]': 'GSE95373', 'Study Publication Title': None, 'Study PubMed ID': None}
+219 {'Study Title': '"Plant development on ISS differs from the development on the ground a', 'Study Public Release Date': '"24-Feb-2018"', 'Comment\\[Data Source Accession\\]': '"GSE95373"', 'Study Publication Title': '""', 'Study PubMed ID': '""'}
+  id type SAM : n in 218 32 n in 219 32 shared 32 ['SAMN06465142', 'SAMN06465144', 'SAMN06465146', 'SAMN06465148']
+  id type GSM : n in 218 32 n in 219 32 shared 32 ['GSM2509415', 'GSM2509416', 'GSM2509417', 'GSM2509418']

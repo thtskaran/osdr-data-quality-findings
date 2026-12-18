@@ -1,0 +1,26 @@
+,file_donor,file_dose,rep_title,sex_label,age_label,dose_label,RPS4Y1,XIST,Yscore,sex_by_genes,dose_score,barcode,scan_date,sex_contradiction
+GSM1080614,a,0.5,1,female,34 years,0.5,4.04,11.26,4.78,female,-0.159,,,False
+GSM1080615,a,0.0,1,female,34 years,0.0,4.0,11.61,4.73,female,-1.266,,,False
+GSM1080616,a,2.0,1,female,34 years,2.0,4.0,10.92,4.87,female,0.464,,,False
+GSM1080617,a,5.0,1,female,34 years,5.0,4.0,11.08,4.81,female,0.61,,,False
+GSM1080618,a,8.0,1,female,34 years,8.0,4.02,10.59,4.93,female,0.883,,,False
+GSM1080619,b,0.5,2,male,30 years,0.5,11.78,4.0,8.64,male,-0.376,,,False
+GSM1080620,b,0.0,2,male,30 years,0.0,12.07,4.0,8.61,male,-1.162,,,False
+GSM1080621,b,2.0,2,male,30 years,2.0,11.83,4.0,8.56,male,0.201,,,False
+GSM1080622,b,5.0,2,male,30 years,5.0,11.79,4.0,8.64,male,0.436,,,False
+GSM1080623,b,8.0,2,male,30 years,8.0,11.81,4.0,8.56,male,0.583,,,False
+GSM1080649,X,0.5,3,male,25 years,0.5,12.11,4.0,8.41,male,-0.443,,,False
+GSM1080650,X,0.0,3,male,25 years,0.0,12.36,4.0,8.41,male,-1.404,,,False
+GSM1080651,X,2.0,3,male,25 years,2.0,11.76,4.19,7.74,male,-0.275,,,False
+GSM1080652,X,5.0,3,male,25 years,5.0,11.7,4.0,8.01,male,-0.213,,,False
+GSM1080653,X,8.0,3,male,25 years,8.0,11.89,4.17,8.18,male,-0.123,,,False
+GSM1080654,Y,0.5,4,female,25 years,0.5,4.0,11.74,4.78,female,-0.231,,,False
+GSM1080655,Y,0.0,4,female,25 years,0.0,4.09,11.92,4.74,female,-1.213,,,False
+GSM1080656,Y,2.0,4,female,25 years,2.0,4.0,11.66,4.87,female,0.523,,,False
+GSM1080657,Y,5.0,4,female,25 years,5.0,4.0,11.35,4.91,female,0.939,,,False
+GSM1080658,Y,8.0,4,female,25 years,8.0,4.0,10.89,4.92,female,0.856,,,False
+GSM1080659,Z,0.5,5,female,28 years,0.5,4.0,11.6,4.75,female,0.031,,,False
+GSM1080660,Z,0.0,5,female,28 years,0.0,4.0,11.84,4.72,female,-1.23,,,False
+GSM1080661,Z,2.0,5,female,28 years,2.0,4.0,11.2,4.74,female,0.616,,,False
+GSM1080662,Z,5.0,5,female,28 years,5.0,4.0,11.39,4.77,female,0.951,,,False
+GSM1080663,Z,8.0,5,female,28 years,8.0,4.0,11.26,4.67,female,1.003,,,False

@@ -1,0 +1,48 @@
+=== V3-A: studies with recorded sex (characteristic or factor) and a usable expression table:
+studies: 154 samples: 5035
+status
+agree               4132
+undeterminable       420
+weak_agree           387
+DISAGREE              51
+atypical_pattern      45
+studies with >=1 definite disagreement: ['OSD-148', 'OSD-152', 'OSD-160', 'OSD-516', 'OSD-539', 'OSD-719']
+status   DISAGREE  agree  atypical_pattern  undeterminable  weak_agree
+study                                                                 
+OSD-148         1     38                 0               2           0
+OSD-152        39      9                 0               2           0
+OSD-160         1     11                 0               0           0
+OSD-516         2     72                 0               3           0
+OSD-539         3     15                 0               0           0
+OSD-719         5      7                 0               0           0
+
+=== V3-E candidate studies: no Characteristics[Sex]; sex only as Factor Value or absent; both sexes called
+called_sex  ambiguous  female  female?  male  male?  mixed  no_probes  no_signal recorded_in  n_rec_factor_M  n_rec_factor_F  both_sexes_called
+study                                                                                                                                          
+OSD-148             2      17        0    22      0      0          0          0      factor            22.0            19.0               True
+OSD-432             0      20        0    20      0      0          0          0        none             0.0             0.0               True
+OSD-516             3      37        0    37      0      0          0          0      factor            39.0            38.0               True
+OSD-539             0       6        0    12      0      0          0          0      factor             9.0             9.0               True
+OSD-566             0       5        0     5      0      2          0          0      factor             6.0             6.0               True
+OSD-719             0       7        0     5      0      0          0          0      factor             6.0             6.0               True
+OSD-720             0      29        0    30      0      0          0          1      factor            30.0            30.0               True
+OSD-787             0       4        0     4      0      0          0          0      factor             4.0             4.0               True
+OSD-813             3      15        0     2      0     10          0          0        none             0.0             0.0               True
+OSD-825             0      20        0    20      0      0          0          0      factor            20.0            20.0               True
+OSD-881             0      37        0    38      0      0          0          1      factor            38.0            38.0               True
+OSD-949             1      15        0    14      0      0          0          0      factor            15.0            15.0               True
+
+status of those with factor-recorded sex:
+status   DISAGREE  agree  atypical_pattern  undeterminable
+study                                                     
+OSD-148         1     38                 0               2
+OSD-516         2     72                 0               3
+OSD-539         3     15                 0               0
+OSD-566         0     10                 2               0
+OSD-689         0     12                 0               0
+OSD-719         5      7                 0               0
+OSD-720         0     59                 1               0
+OSD-787         0      8                 0               0
+OSD-825         0     40                 0               0
+OSD-881         0     75                 1               0
+OSD-949         0     29                 0               1

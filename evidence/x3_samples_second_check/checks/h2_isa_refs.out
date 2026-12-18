@@ -1,0 +1,10 @@
+588: SampleTable refs: GLDS-583_rna-seq_SampleTable.csv GLDS-583_rna_seq_SampleTable_GLbulkRNAseq.csv 
+   DE refs: GLDS-583_rna-seq_differential_expression.csv GLDS-583_rna_seq_differential_expression_GLbulkRNAseq.csv GLDS-583_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv 
+514: SampleTable refs: GLDS-514_rna-seq_SampleTable.csv GLDS-514_rna_seq_SampleTable_GLbulkRNAseq.csv 
+   DE refs: GLDS-514_rna-seq_differential_expression.csv GLDS-514_rna_seq_differential_expression_GLbulkRNAseq.csv GLDS-514_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv 
+577: SampleTable refs: GLDS-571_rna-seq_miR_SampleTable.csv GLDS-571_rna-seq_NOmiR_DEV_v_MAT_SampleTable.csv GLDS-571_rna-seq_NOmiR_SampleTable.csv GLDS-571_rna_seq_SampleTable_GLbulkRNAseq.csv 
+   DE refs: GLDS-571_rna_seq_differential_expression_GLbulkRNAseq.csv GLDS-571_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv GLDS-571_rna-seq_miR_differential_expression.csv GLDS-571_rna-seq_NOmiR_DEV_v_MAT_differential_expression.csv GLDS-571_rna-seq_NOmiR_differential_expression.csv 
+758: SampleTable refs: GLDS-664_rna-seq_SampleTable.csv GLDS-664_rna_seq_SampleTable_GLbulkRNAseq.csv 
+   DE refs: GLDS-664_rna-seq_differential_expression.csv GLDS-664_rna_seq_differential_expression_GLbulkRNAseq.csv GLDS-664_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv 
+759: SampleTable refs: GLDS-665_rna-seq_SampleTable.csv GLDS-665_rna_seq_SampleTable_GLbulkRNAseq.csv 
+   DE refs: GLDS-665_rna-seq_differential_expression.csv GLDS-665_rna_seq_differential_expression_GLbulkRNAseq.csv GLDS-665_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv 

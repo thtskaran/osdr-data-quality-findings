@@ -1,0 +1,3 @@
+all genes 25452 median dispersion 0.1462 mean 1.3193 genes with replaced outliers: 2748
+excl_V1 genes 24173 median dispersion 0.0666 mean 0.3894 genes with replaced outliers: 40
+median ratio dispersion(all)/dispersion(excl_V1) per gene: 1.392 ; share of genes with ratio>1.5: 0.438

@@ -1,0 +1,18 @@
+----- GLDS-561_long-readRNAseq_Direc I4-RP1
+3 ['### Comparison', '(R+45) vs (R+1)']
+4 ['### Data Note 1', 'FeatureCounts was used to calculate DEGs with DESeq2. Salmon was used with pipeline-transcriptome-de.']
+5 ['### Data Note 2', 'Positive logFC = higher abundance at (R+45); Negative logFC = lower abundance at (R+45).']
+6 [None, 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'I4-RP1', 'I4-RP1', 'I4-RP1', 'I4-RP1', 'I4-RP1', 'I4-RP1']
+7 [None, 'C001', 'C001', 'C002', 'C002', 'C003', 'C003', 'C004', 'C004', 'C001', 'C001', 'C002', 'C002', 'C003', 'C003', 'C004', 'C004', 'DESeq2', 'DESeq2', 'DESeq2', 'pipeline-transcriptome-de', 'pipeline-transcriptome-de', 'pipeline-transcriptome-de']
+8 [None, 'R+1', 'R+45', 'R+1', 'R+45', 'R+1', 'R+45', 'R+1', 'R+45', 'R+1', 'R+45', 'R+1', 'R+45', 'R+1', 'R+45', 'R+1', 'R+45', 'log2FC', 'p-value', 'adjusted p-value', 'log2FC', 'p-value', 'adjusted p-value']
+9 ['ENSEMBL', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+10 ['ENSG00000000003.15', 0, 1, 0, 2, 0, 0, 1, 1, 0, 1, 0, 2, 0, 0, 1, 0, -0.009, 0.459878579176326, 'NA', -1.60109924410436, 0.510507537652504, 0.986421242804838]
+----- GLDS-561_long-readRNAseq_Direc I4-FP1
+3 ['### Comparison', '(R+1) vs (L-92, L-44, L-3)']
+4 ['### Data Note 1', 'FeatureCounts was used to calculate DEGs with DESeq2. Salmon was used with pipeline-transcriptome-de.']
+5 ['### Data Note 2', 'Positive logFC = higher abundance at (R+1); Negative logFC = lower abundance at (R+1).']
+6 [None, 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'I4-FP1', 'I4-FP1', 'I4-FP1', 'I4-FP1', 'I4-FP1', 'I4-FP1']
+7 [None, 'C001', 'C001', 'C001', 'C001', 'C002', 'C002', 'C002', 'C002', 'C003', 'C003', 'C003', 'C003', 'C004', 'C004', 'C004', 'C004', 'C001', 'C001', 'C001', 'C001', 'C002', 'C002', 'C002', 'C002', 'C003', 'C003', 'C003', 'C003', 'C004', 'C004', 'C004', 'C004', 'DESeq2', 'DESeq2', 'DESeq2', 'pipeline-transcriptome-de', 'pipeline-transcriptome-de', 'pipeline-transcriptome-de']
+8 [None, 'L-92', 'L-44', 'L-3', 'R+1', 'L-92', 'L-44', 'L-3', 'R+1', 'L-92', 'L-44', 'L-3', 'R+1', 'L-92', 'L-44', 'L-3', 'R+1', 'L-92', 'L-44', 'L-3', 'R+1', 'L-92', 'L-44', 'L-3', 'R+1', 'L-92', 'L-44', 'L-3', 'R+1', 'L-92', 'L-44', 'L-3', 'R+1', 'log2FC', 'p-value', 'adjusted p-value', 'log2FC', 'p-value', 'adjusted p-value']
+9 ['ENSEMBL', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+10 ['ENSG00000000003.15', 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0.921127217152956, 'NA', -0.210231917454585, 0.891218003472406, 0.988984168693181]

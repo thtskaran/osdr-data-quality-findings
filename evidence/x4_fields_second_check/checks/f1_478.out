@@ -1,0 +1,113 @@
+212
+{'Launch-8': 106, 'Launch+36': 106}
+animal
+F1             [647C]
+F10            [4D68]
+F11            [550A]
+F12            [701D]
+F13            [000A]
+F15            [6753]
+F16            [3820]
+F18            [1105]
+F19            [5C24]
+F2             [7761]
+F20             [455]
+F3             [635E]
+F4       [2C38, 2C39]
+F5             [305C]
+F6             [440D]
+F7             [3965]
+F8             [013B]
+GC1            [2128]
+GC10           [2977]
+GC11           [5F06]
+GC12           [4539]
+GC13           [2209]
+GC14           [687E]
+GC15           [1630]
+GC16           [2D7D]
+GC18           [3B46]
+GC19           [5203]
+GC2            [5417]
+GC20           [7602]
+GC3            [4578]
+GC4            [2872]
+GC5            [7A69]
+GC6            [5E60]
+GC8            [1B4D]
+GC9            [1628]
+Viv1           [4B33]
+Viv10          [5A43]
+Viv11          [1B49]
+Viv12          [483A]
+Viv13          [2A37]
+Viv14          [4A4E]
+Viv15          [5364]
+Viv17          [6654]
+Viv18          [651B]
+Viv19          [0D57]
+Viv2           [6D62]
+Viv20          [3D1B]
+Viv3           [687C]
+Viv4           [270B]
+Viv6           [6F13]
+Viv7           [7E7F]
+Viv8           [3A3D]
+Viv9           [0A63]
+    Source Name Sample Name Comment[RFID] Factor Value[Time] Factor Value[Spaceflight]
+4            F4   F4_LH_Pre          2C38           Launch-8              Space Flight
+5            F4  F4_LH_Post          2C39          Launch+36              Space Flight
+110          F4   F4_LF_Pre          2C38           Launch-8              Space Flight
+111          F4  F4_LF_Post          2C39          Launch+36              Space Flight
+Series([], Name: animal, dtype: object)
+['Sample Name', 'Protocol REF', 'Parameter Value[Tracking And Analysis System]', 'Parameter Value[How Early Prior To The Testing Session Was Baseline Performed?]', 'Parameter Value[Both Baseline And Training Session Used Same Treadmill]', 'Protocol REF.1', 'Pa
+                                                                                                    0  ...                                                  2
+Sample Name                                                                                F13_LH_Pre  ...                                          F8_LH_Pre
+Protocol REF                                                                        Assay Arrangement  ...                                  Assay Arrangement
+Parameter Value[Tracking And Analysis System]       DigiGait System (Mouse Specifics) and DigiGait...  ...  DigiGait System (Mouse Specifics) and DigiGait...
+Parameter Value[How Early Prior To The Testing ...                           L-8 days (45 total days)  ...                           L-8 days (45 total days)
+Parameter Value[Both Baseline And Training Sess...                                                Yes  ...                                                Yes
+Protocol REF.1                                                                  Treadmill And Chamber  ...                              Treadmill And Chamber
+Parameter Value[Custom Made Or From A Vendor? D...                       DigiGait manufacturer system  ...                       DigiGait manufacturer system
+Protocol REF.2                                                             Gait Assay Characteristics  ...                         Gait Assay Characteristics
+Parameter Value[Prior Habituation To The Empty ...                                               None  ...                                               None
+Unit                                                                                                   ...                                                   
+Term Source REF                                                                                        ...                                                   
+Term Accession Number                                                                                  ...                                                   
+Parameter Value[Interval From Removal Of Animal...                                              1.5-5  ...                                              1.5-5
+Unit.1                                                                                         minute  ...                                             minute
+Term Source REF.1                                                                                  UO  ...                                                 UO
+Term Accession Number.1                                     http://purl.obolibrary.org/obo/UO_0000031  ...          http://purl.obolibrary.org/obo/UO_0000031
+Parameter Value[Speed Settings Of Belt]                                                            17  ...                                                 17
+Unit.2                                                                         centimeters per second  ...                             centimeters per second
+Term Source REF.2                                                                                 OSD  ...                                                OSD
+Term Accession Number.2                                                        https://osdr.nasa.gov/  ...                             https://osdr.nasa.gov/
+Parameter Value[Each Trial Duration]                                                                4  ...                                                  4
+Unit.3                                                                                         second  ...                                             second
+Term Source REF.3                                                                                  UO  ...                                                 UO
+Term Accession Number.3                                     http://purl.obolibrary.org/obo/UO_0000010  ...          http://purl.obolibrary.org/obo/UO_0000010
+Parameter Value[Definition Of Analyzable Or Acc...                 6-8 consecutive strides per animal  ...                 6-8 consecutive strides per animal
+Parameter Value[Were Right AND Left Limbs Measu...                                          Left Only  ...                                          Left Only
+Parameter Value[Was The Experimenter Blinded?]                                                     No  ...                                                 No
+Parameter Value[What Software Was Used And Quan...  DigiGait Analysis v.14 software and SigmaPlot ...  ...  DigiGait Analysis v.14 software and SigmaPlot ...
+Assay Name                                                                                       Gait  ...                                               Gait
+Raw Data File                                                                           Not Available  ...                                      Not Available
+
+[30 rows x 3 columns]
+<project>/data/OSD-478/LSDS-34_Gait_Left_Hind_GOOD_RAW_with_RFIDs.xlsx ['Sheet1', 'Sheet2', 'Sheet3']
+Sheet1 107
+(None, None, 'Time - Left Fore', 'Treatment', None, 'Group', 'ID', ' Swing ', ' %SwingStride ', ' Brake ', ' %BrakeStride ', ' Propel ', ' %PropelStride ', ' Stance')
+(' 000A', None, 'Pre', 'Flight', 'Flight', 1, 1, 0.109, 33.9, 0.039, 12.3, 0.173, 53.8, 0.212)
+(None, None, 'Post', 'Flight', 'Flight', 1, 1, 0.3, 53.6, 0.067, 12, 0.192, 34.4, 0.26)
+Sheet2 107
+(None, None, 'Time - Left Fore', 'Treatment')
+(' 000A', None, 'Pre', 'Flight')
+(None, None, 'Post', 'Flight')
+Sheet3 0
+<project>/data/OSD-478/LSDS-34_Gait_Left_Fore_GOOD_RAW_with_RFIDs.xlsx ['Sheet1', 'Sheet2', 'Sheet3']
+Sheet1 107
+('RFIDs', None, 'Time - Left Fore', 'Treatment', 'For Paper', 'Group', 'ID', ' Swing ', ' %SwingStride ', ' Brake ', ' %BrakeStride ', ' Propel ', ' %PropelStride ', None)
+(' 000A', None, 'Pre', 'Flight', 'Flight', 1, 1, 0.101, 31.4, 0.075, 23.4, 0.145, 45.2, None)
+(None, None, 'Post', 'Flight', 'Flight', 1, 1, 0.194, 48.7, 0.076, 19, 0.128, 32.2, None)
+Sheet2 0
+Sheet3 0

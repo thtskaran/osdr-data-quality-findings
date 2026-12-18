@@ -1,0 +1,25 @@
+GLDS-246_rna_seq_Normalized_Counts_GLbulkRNAseq.csv                          rows  36045 sample cols 43  has FLT_LAR_Rep5_F7: False
+GLDS-246_rna_seq_Normalized_Counts_rRNArm_GLbulkRNAseq.csv                   rows  36022 sample cols 43  has FLT_LAR_Rep5_F7: False
+GLDS-246_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv                   rows  57278 sample cols 44  has FLT_LAR_Rep5_F7: True
+GLDS-246_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv            rows  56924 sample cols 44  has FLT_LAR_Rep5_F7: True
+GLDS-246_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv                   rows  57278 sample cols 44  has FLT_LAR_Rep5_F7: True
+GLDS-246_rna_seq_SampleTable_GLbulkRNAseq.csv                                rows     43 sample cols 0  has FLT_LAR_Rep5_F7: False
+GLDS-246_rna_seq_VST_Counts_GLbulkRNAseq.csv                                 rows  36045 sample cols 43  has FLT_LAR_Rep5_F7: False
+GLDS-246_rna_seq_VST_Counts_rRNArm_GLbulkRNAseq.csv                          rows  36022 sample cols 43  has FLT_LAR_Rep5_F7: False
+GLDS-246_rna_seq_bulkRNASeq_v2_runsheet.csv                                  rows     44 sample cols 0  has FLT_LAR_Rep5_F7: False
+GLDS-246_rna_seq_contrasts_GLbulkRNAseq.csv                                  rows      2 sample cols 0  has FLT_LAR_Rep5_F7: False
+GLDS-246_rna_seq_differential_expression_GLbulkRNAseq.csv                    rows  36045 sample cols 43  has FLT_LAR_Rep5_F7: False
+GLDS-246_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv             rows  37102 sample cols 44  has FLT_LAR_Rep5_F7: True
+GLDS-246_rna_seq_qc_metrics_GLbulkRNAseq.csv                                 rows     44 sample cols 0  has FLT_LAR_Rep5_F7: False
+runsheet rows 44 has Rep5_F7 True
+                                                                                                                                                                            33
+Sample Name                                                                                                                                    Mmus_C57-6T_SPL_FLT_LAR_Rep5_F7
+has_ERCC                                                                                                                                                                  True
+organism                                                                   
+(44, 118)
+   osd_num                           sample      organism  tissue
+0  OSD-246  Mmus_C57-6T_SPL_BSL_LAR_Rep1_B3  Mus musculus  Spleen
+1  OSD-246  Mmus_C57-6T_SPL_BSL_LAR_Rep2_B4  Mus musculus  Spleen
+2  OSD-246  Mmus_C57-6T_SPL_BSL_LAR_Rep3_B5  Mus musculus  Spleen
+differential_expression_GLbulkRNAseq.csv	c5143f719d83b2abaf031483822cadd5
+differential_expression_rR

@@ -1,0 +1,6 @@
+KO vs WT (exons7-11, flank):  SignificanceResult(statistic=np.float64(1.8773251707087355), pvalue=np.float64(0.00035120808799419666))
+WT liver vs 6J liver controls: SignificanceResult(statistic=np.float64(3.701492537313433), pvalue=np.float64(0.039742164726711715))
+WT liver vs 6N liver controls: SignificanceResult(statistic=np.float64(0.6651119402985075), pvalue=np.float64(0.1591051096764517))
+KO liver vs 6N liver controls: SignificanceResult(statistic=np.float64(1.248631386861314), pvalue=np.float64(0.39477970570694676))
+6J vs 6N liver controls: SignificanceResult(statistic=np.float64(0.1796875), pvalue=np.float64(0.004348629596799328))
+6J vs 6N kidney controls: SignificanceResult(statistic=np.float64(0.9166666666666666), pvalue=1.0)

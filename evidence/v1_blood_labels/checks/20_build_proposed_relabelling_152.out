@@ -1,0 +1,60 @@
+    array_GSM                                         label_on_record proposed_donor_set proposed_sex proposed_dose_gy dose_confidence time_group
+0   GSM225984        male, age 39, 6 h, 0 Gy (deposit block 6 h rep1)                 A1       female              0.0            high          A
+1   GSM225985      male, age 39, 6 h, 0.5 Gy (deposit block 6 h rep1)                 A1       female              0.5            high          A
+2   GSM225986        male, age 39, 6 h, 2 Gy (deposit block 6 h rep1)                 A1       female              2.0            high          A
+3   GSM225987        male, age 39, 6 h, 5 Gy (deposit block 6 h rep1)                 A1       female              5.0            high          A
+4   GSM225988        male, age 39, 6 h, 8 Gy (deposit block 6 h rep1)                 A1       female              8.0            high          A
+5   GSM225989      female, age 20, 6 h, 0 Gy (deposit block 6 h rep2)                 A2         male              0.0            high          A
+6   GSM225990    female, age 20, 6 h, 0.5 Gy (deposit block 6 h rep2)                 A2         male              5.0            high          A
+7   GSM225991      female, age 20, 6 h, 2 Gy (deposit block 6 h rep2)                 A2         male              2.0            high          A
+8   GSM225992      female, age 20, 6 h, 5 Gy (deposit block 6 h rep2)                 A2         male              0.5            high          A
+9   GSM225993      female, age 20, 6 h, 8 Gy (deposit block 6 h rep2)                 A2         male              8.0            high          A
+10  GSM225994        male, age 53, 6 h, 0 Gy (deposit block 6 h rep3)                 A3       female              0.0            high          A
+11  GSM225995      male, age 53, 6 h, 0.5 Gy (deposit block 6 h rep3)                 A3       female              0.5            high          A
+12  GSM225996        male, age 53, 6 h, 2 Gy (deposit block 6 h rep3)                 A3       female              2.0            high          A
+13  GSM225997        male, age 53, 6 h, 5 Gy (deposit block 6 h rep3)                 A3       female           5 or 8          medium          A
+14  GSM225998        male, age 53, 6 h, 8 Gy (deposit block 6 h rep3)                 A3       female           5 or 8          medium          A
+15  GSM225999      female, age 35, 6 h, 0 Gy (deposit block 6 h rep4)                 A4         male              0.0            high          A
+16  GSM226000    female, age 35, 6 h, 0.5 Gy (deposit block 6 h rep4)                 A4         male              0.5            high          A
+17  GSM226001      female, age 35, 6 h, 2 Gy (deposit block 6 h rep4)                 A4         male              2.0            high          A
+18  GSM226002      female, age 35, 6 h, 5 Gy (deposit block 6 h rep4)                 A4         male              5.0            high          A
+19  GSM226003      female, age 35, 6 h, 8 Gy (deposit block 6 h rep4)                 A4         male              8.0            high          A
+20  GSM226004      female, age 36, 6 h, 0 Gy (deposit block 6 h rep5)                 A5         male              0.5            high          A
+21  GSM226005    female, age 36, 6 h, 0.5 Gy (deposit block 6 h rep5)                 A5         male              5.0            high          A
+22  GSM226006      female, age 36, 6 h, 2 Gy (deposit block 6 h rep5)                 B1       female              0.0            high          B
+23  GSM226007      female, age 36, 6 h, 5 Gy (deposit block 6 h rep5)                 B1       female              0.5            high          B
+24  GSM226008      female, age 36, 6 h, 8 Gy (deposit block 6 h rep5)                 B1       female              2.0            high          B
+25  GSM226009      male, age 38, 24 h, 0 Gy (deposit block 24 h rep1)                 B1       female              5.0            high          B
+26  GSM226010    male, age 38, 24 h, 0.5 Gy (deposit block 24 h rep1)                 B1       female              8.0            high          B
+27  GSM226011      male, age 38, 24 h, 2 Gy (deposit block 24 h rep1)                 B2       female              0.0            high          B
+28  GSM226012      male, age 38, 24 h, 5 Gy (deposit block 24 h rep1)                 B2       female              0.5            high          B
+29  GSM226013      male, age 38, 24 h, 8 Gy (deposit block 24 h rep1)                 B2       female              2.0            high          B
+30  GSM226014      male, age 47, 24 h, 0 Gy (deposit block 24 h rep2)                 B2       female              5.0            high          B
+31  GSM226015    male, age 47, 24 h, 0.5 Gy (deposit block 24 h rep2)                 B3       female              0.0            high          B
+32  GSM226016      male, age 47, 24 h, 2 Gy (deposit block 24 h rep2)                 B3       female              0.5            high          B
+33  GSM226017      male, age 47, 24 h, 5 Gy (deposit block 24 h rep2)                 B3       female              2.0            high          B
+34  GSM226018      male, age 47, 24 h, 8 Gy (deposit block 24 h rep2)                 B3       female           5 or 8          medium          B
+35  GSM226019      male, age 30, 24 h, 0 Gy (deposit block 24 h rep3)                 B4         male              0.0            high          B
+36  GSM226020    male, age 30, 24 h, 0.5 Gy (deposit block 24 h rep3)                 B4         male              0.5            high          B
+37  GSM226021      male, age 30, 24 h, 2 Gy (deposit block 24 h rep3)                 B4         male              2.0            high          B
+38  GSM226022      male, age 30, 24 h, 5 Gy (deposit block 24 h rep3)                 B4         male              5.0            high          B
+39  GSM226023      male, age 30, 24 h, 8 Gy (deposit block 24 h rep3)                 B4         male              8.0            high          B
+40  GSM226024    female, age 46, 24 h, 0 Gy (deposit block 24 h rep4)                 B3       female           5 or 8          medium          B
+41  GSM226025  female, age 46, 24 h, 0.5 Gy (deposit block 24 h rep4)                 B2       female              8.0            high          B
+42  GSM226026    female, age 46, 24 h, 2 Gy (deposit block 24 h rep4)                 A5         male              0.0            high          A
+43  GSM226027    female, age 46, 24 h, 5 Gy (deposit block 24 h rep4)                 A5         male              2.0            high          A
+44  GSM226028    female, age 46, 24 h, 8 Gy (deposit block 24 h rep4)                 A5         male              8.0            high          A
+45  GSM226029    female, age 23, 24 h, 0 Gy (deposit block 24 h rep5)                 B5         male              0.0            high          B
+46  GSM226030  female, age 23, 24 h, 0.5 Gy (deposit block 24 h rep5)                 B5         male              0.5            high          B
+47  GSM226031    female, age 23, 24 h, 2 Gy (deposit block 24 h rep5)                 B5         male              2.0            high          B
+48  GSM226032    female, age 23, 24 h, 5 Gy (deposit block 24 h rep5)                 B5         male              5.0            high          B
+49  GSM226033    female, age 23, 24 h, 8 Gy (deposit block 24 h rep5)                 B5         male              8.0            high          B
+
+SUMMARY (50 arrays)
+sex label contradicts gene sex: 40
+dose label wrong: 20 | of which labelled 0 Gy but irradiated or labelled irradiated but control-like: 4 4
+donor grouping wrong (array not with the other arrays of its proposed set under the deposit block): 7
+time label wrong if A=6h: 6  if B=6h: 44
+arrays with at least one wrong label (sex, dose or grouping): 45
+arrays whose sex, dose and grouping labels are all right: 5 ['GSM226019', 'GSM226020', 'GSM226021', 'GSM226022', 'GSM226023']
+dose confidence: {'high': 46, 'medium': 4}

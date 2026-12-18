@@ -1,0 +1,194 @@
+
+##### X2-G_244_F30vG30_2named
+{'label': 'X2-G_244_F30vG30_2named', 'osd': 244, 'contrast': 'F30_vs_G30', 'n_sig_all': 5573, 'n_sig_excl': 258, 'n_lost': 5316, 'n_gained': 1, 'n_kept': 257, 'frac_lost_of_all': 0.954, 'sig_all_in_elevated_sig': 164, 'sig_all_in_depleted_sig': 372, 'lost_in_elevated': 161, 'lost_in_depleted': 371, 'kept_in_elevated': 3, 'kept_in_depleted': 1, 'n_elevated_signature': 1040, 'n_depleted_signature': 780, 'sig_all_up': 1639, 'sig_all_down': 3934, 'up_in_elevated': 162, 'down_in_depleted': 372, 'sign_agree_among_sig_all_tested_both': 0.998, 'corr_lfc_all_vs_excl': 0.949}
+excluded: ['TMS_FLT_LAR_Rep3_F4', 'TMS_FLT_LAR_Rep7_F8']
+                                   sym  log2FoldChange   padj  ratio  lfc_excl  padj_excl
+ENSMUSG00000098371  ENSMUSG00000098371         -27.458  0.000  1.000   -26.709      0.000
+ENSMUSG00000096002             Vmn2r53          -3.921  0.000  0.823    -3.926      0.002
+ENSMUSG00000079017            Ifi27l2a           2.756  0.000  2.421     2.900      0.001
+ENSMUSG00000047953                 Gp5           3.206  0.000  1.043     3.609      0.000
+ENSMUSG00000028859               Csf3r           1.832  0.000  1.550     1.916      0.002
+ENSMUSG00000021587               Pcsk1          -2.086  0.001  0.389    -1.950      0.015
+ENSMUSG00000022438               Parvb           2.782  0.001  1.959     3.092      0.001
+ENSMUSG00000034664              Itga2b           3.552  0.002  3.525     3.914      0.001
+ENSMUSG00000027589              Pcmtd2          -1.050  0.002  0.537    -1.022      0.015
+ENSMUSG00000048173              Or1aa2          -4.264  0.002  0.962    -4.023      0.019
+ENSMUSG00000026107               Nabp1          -1.505  0.002  0.492    -1.502      0.010
+ENSMUSG00000046463  ENSMUSG00000046463          -1.805  0.002  0.521    -1.567      0.038
+ENSMUSG00000045812               Or4d5          -4.464  0.003  0.939    -4.905      0.015
+ENSMUSG00000059246               Foxb1          -3.710  0.003  0.716    -3.280      0.036
+ENSMUSG00000085776       5430402O13Rik          -1.395  0.003  0.454    -1.244      0.038
+ENSMUSG00000064405             Gm23925         -26.721  0.003  1.000     3.229        NaN
+ENSMUSG00000090619             Vmn2r60          -5.845  0.003  0.972    -5.749      0.024
+ENSMUSG00000099008             Gm17976          -2.956  0.003  0.768    -2.596      0.038
+ENSMUSG00000089756              Zfp966          -6.656  0.003  0.970    -6.290      0.032
+ENSMUSG00000120466  ENSMUSG00000120466          -4.653  0.003  0.937    -4.474      0.036
+ENSMUSG00000114419  ENSMUSG00000114419          -1.850  0.003  0.524    -1.705      0.038
+ENSMUSG00000117238  ENSMUSG00000117238          -3.168  0.003  0.821    -2.936      0.034
+ENSMUSG00000105549  ENSMUSG00000105549          -2.694  0.003  0.851    -2.611      0.032
+ENSMUSG00000112319  ENSMUSG00000112319          -2.928  0.004  0.816    -2.716      0.038
+ENSMUSG00000053310                Nrgn           3.137  0.004  1.280     3.543      0.002
+ENSMUSG00000040321              Zfp770          -1.308  0.004  0.456    -1.248      0.036
+ENSMUSG00000094747             Or4f14b          -3.275  0.004  0.802    -3.076      0.039
+ENSMUSG00000025245              Lztfl1          -1.302  0.004  0.374    -1.181      0.044
+ENSMUSG00000076822             Trav16n          -2.233  0.004  0.459    -2.085      0.036
+ENSMUSG00000037336              Mfsd2b           2.374  0.005  1.025     2.745      0.002
+
+##### X2-G_244_F30vG30_blindT1
+{'label': 'X2-G_244_F30vG30_blindT1', 'osd': 244, 'contrast': 'F30_vs_G30', 'n_sig_all': 5573, 'n_sig_excl': 51, 'n_lost': 5544, 'n_gained': 22, 'n_kept': 29, 'frac_lost_of_all': 0.995, 'sig_all_in_elevated_sig': 173, 'sig_all_in_depleted_sig': 440, 'lost_in_elevated': 172, 'lost_in_depleted': 440, 'kept_in_elevated': 1, 'kept_in_depleted': 0, 'n_elevated_signature': 760, 'n_depleted_signature': 858, 'sig_all_up': 1639, 'sig_all_down': 3934, 'up_in_elevated': 173, 'down_in_depleted': 440, 'sign_agree_among_sig_all_tested_both': 0.981, 'corr_lfc_all_vs_excl': 0.68}
+excluded: ['TMS_BSL_LAR_Rep4_B4', 'TMS_FLT_LAR_Rep2_F2', 'TMS_FLT_LAR_Rep3_F4', 'TMS_FLT_LAR_Rep4_F5', 'TMS_FLT_LAR_Rep7_F8', 'TMS_BSL_ISS-T_Rep2_B2', 'TMS_GC_ISS-T_Rep4_G4', 'TMS_FLT_ISS-T_Rep2_F2', 'TMS_FLT_ISS-T_Rep4_F4', 'TMS_FLT_ISS-T_Rep8_F8']
+                                   sym  log2FoldChange   padj  ratio  lfc_excl  padj_excl
+ENSMUSG00000098371  ENSMUSG00000098371         -27.458  0.000  1.000   -31.854      0.003
+ENSMUSG00000096002             Vmn2r53          -3.921  0.000  0.624    -3.934      0.013
+ENSMUSG00000079017            Ifi27l2a           2.756  0.000  2.743     2.806      0.007
+ENSMUSG00000047953                 Gp5           3.206  0.000  1.318     3.962        NaN
+ENSMUSG00000028859               Csf3r           1.832  0.000  1.754     2.082      0.004
+ENSMUSG00000021587               Pcsk1          -2.086  0.001  0.414    -2.129      0.003
+ENSMUSG00000022438               Parvb           2.782  0.001  2.869     3.177      0.003
+ENSMUSG00000034664              Itga2b           3.552  0.002  2.791     4.294        NaN
+ENSMUSG00000027589              Pcmtd2          -1.050  0.002  0.564    -0.808      0.140
+ENSMUSG00000048173              Or1aa2          -4.264  0.002  0.841    -3.895      0.080
+ENSMUSG00000026107               Nabp1          -1.505  0.002  0.452    -1.126      0.110
+ENSMUSG00000046463  ENSMUSG00000046463          -1.805  0.002  0.480    -1.171      0.132
+ENSMUSG00000045812               Or4d5          -4.464  0.003  0.790    -4.071      0.108
+ENSMUSG00000059246               Foxb1          -3.710  0.003  0.683    -2.607      0.074
+ENSMUSG00000085776       5430402O13Rik          -1.395  0.003  0.466    -0.944      0.231
+ENSMUSG00000064405             Gm23925         -26.721  0.003  1.000    -4.291        NaN
+ENSMUSG00000090619             Vmn2r60          -5.845  0.003  0.981    -5.503      0.125
+ENSMUSG00000099008             Gm17976          -2.956  0.003  0.767    -1.941      0.186
+ENSMUSG00000089756              Zfp966          -6.656  0.003  0.946    -5.665      0.154
+ENSMUSG00000120466  ENSMUSG00000120466          -4.653  0.003  0.914    -4.012      0.170
+ENSMUSG00000114419  ENSMUSG00000114419          -1.850  0.003  0.585    -1.416      0.194
+ENSMUSG00000117238  ENSMUSG00000117238          -3.168  0.003  0.775    -2.595      0.125
+ENSMUSG00000105549  ENSMUSG00000105549          -2.694  0.003  0.880    -2.318      0.140
+ENSMUSG00000112319  ENSMUSG00000112319          -2.928  0.004  0.743    -2.097      0.219
+ENSMUSG00000053310                Nrgn           3.137  0.004  1.478     3.888        NaN
+ENSMUSG00000040321              Zfp770          -1.308  0.004  0.409    -0.919      0.218
+ENSMUSG00000094747             Or4f14b          -3.275  0.004  0.746    -2.742      0.134
+ENSMUSG00000025245              Lztfl1          -1.302  0.004  0.451    -0.989      0.186
+ENSMUSG00000076822             Trav16n          -2.233  0.004  0.331    -1.476      0.116
+ENSMUSG00000037336              Mfsd2b           2.374  0.005  1.330     3.145        NaN
+
+##### X2-H_515_FvG_F7F8F9
+{'label': 'X2-H_515_FvG_F7F8F9', 'osd': 515, 'contrast': 'F_vs_G', 'n_sig_all': 4123, 'n_sig_excl': 368, 'n_lost': 3839, 'n_gained': 84, 'n_kept': 284, 'frac_lost_of_all': 0.931, 'sig_all_in_elevated_sig': 280, 'sig_all_in_depleted_sig': 380, 'lost_in_elevated': 280, 'lost_in_depleted': 307, 'kept_in_elevated': 0, 'kept_in_depleted': 73, 'n_elevated_signature': 556, 'n_depleted_signature': 1523, 'sig_all_up': 2883, 'sig_all_down': 1240, 'up_in_elevated': 280, 'down_in_depleted': 380, 'sign_agree_among_sig_all_tested_both': 0.838, 'corr_lfc_all_vs_excl': 0.429}
+excluded: ['RR23_TMS_FLT_F7', 'RR23_TMS_FLT_F8', 'RR23_TMS_FLT_F9']
+                                   sym  log2FoldChange  padj  ratio  lfc_excl  padj_excl
+ENSMUSG00000079003               Samd1          -1.267   0.0  0.340    -1.122      0.000
+ENSMUSG00000105987            AI506816          -0.898   0.0  0.405    -0.873      0.000
+ENSMUSG00000005667              Mthfd2          -1.047   0.0  0.550    -1.180      0.000
+ENSMUSG00000010554             Mettl16          -0.486   0.0  0.504    -0.537      0.000
+ENSMUSG00000035704                Alg8          -0.820   0.0  0.469    -0.806      0.000
+ENSMUSG00000006678               Pola1          -1.567   0.0  0.178    -1.212      0.000
+ENSMUSG00000040441            Slc26a10           1.777   0.0  1.852     1.341      0.002
+ENSMUSG00000028633               Ctps1          -0.854   0.0  0.407    -0.830      0.000
+ENSMUSG00000007646              Rad51c          -1.496   0.0  0.301    -1.114      0.000
+ENSMUSG00000120784  ENSMUSG00000120784          -1.927   0.0  0.499    -2.039      0.000
+ENSMUSG00000037974              Muc5ac           1.413   0.0  1.560     1.303      0.000
+ENSMUSG00000025001               Hells          -1.922   0.0  0.120    -1.504      0.000
+ENSMUSG00000017499                Cdc6          -2.206   0.0  0.104    -1.661      0.000
+ENSMUSG00000024691             Fam111a          -1.058   0.0  0.313    -0.917      0.000
+ENSMUSG00000083899             Gm12346          -1.216   0.0  0.371    -1.179      0.000
+ENSMUSG00000030865                Chp2           1.205   0.0  1.456     0.737      0.005
+ENSMUSG00000078521               Aunip          -2.176   0.0  0.184    -1.663      0.000
+ENSMUSG00000000028               Cdc45          -1.532   0.0  0.218    -1.197      0.001
+ENSMUSG00000033762              Recql4          -1.485   0.0  0.348    -1.153      0.000
+ENSMUSG00000039748                Exo1          -2.166   0.0  0.091    -1.584      0.000
+ENSMUSG00000042606              Hirip3          -1.224   0.0  0.287    -0.971      0.002
+ENSMUSG00000023004              Tuba1b          -1.160   0.0  0.282    -0.995      0.002
+ENSMUSG00000121490       C920006O11Rik           0.794   0.0  1.098     0.672      0.004
+ENSMUSG00000020137               Thap2          -0.630   0.0  0.423    -0.576      0.001
+ENSMUSG00000022453                Naga           0.793   0.0  1.075     0.547      0.013
+ENSMUSG00000099908  ENSMUSG00000099908          22.008   0.0  1.000    23.444        NaN
+ENSMUSG00000084989              Crocc2           3.965   0.0  5.442     1.585      0.278
+ENSMUSG00000030726               Pold3          -0.981   0.0  0.297    -0.728      0.002
+ENSMUSG00000028896                Rcc1          -1.256   0.0  0.240    -0.954      0.003
+ENSMUSG00000097431             Gm26782           0.662   0.0  0.992     0.537      0.008
+
+##### X2-H_515_FvG_5named
+{'label': 'X2-H_515_FvG_5named', 'osd': 515, 'contrast': 'F_vs_G', 'n_sig_all': 4123, 'n_sig_excl': 677, 'n_lost': 3573, 'n_gained': 127, 'n_kept': 550, 'frac_lost_of_all': 0.867, 'sig_all_in_elevated_sig': 209, 'sig_all_in_depleted_sig': 271, 'lost_in_elevated': 208, 'lost_in_depleted': 132, 'kept_in_elevated': 1, 'kept_in_depleted': 139, 'n_elevated_signature': 448, 'n_depleted_signature': 745, 'sig_all_up': 2883, 'sig_all_down': 1240, 'up_in_elevated': 209, 'down_in_depleted': 271, 'sign_agree_among_sig_all_tested_both': 0.887, 'corr_lfc_all_vs_excl': 0.538}
+excluded: ['RR23_TMS_FLT_F7', 'RR23_TMS_FLT_F8', 'RR23_TMS_FLT_F9', 'RR23_TMS_GC_G7', 'RR23_TMS_VIV_V9']
+                                   sym  log2FoldChange  padj  ratio  lfc_excl  padj_excl
+ENSMUSG00000079003               Samd1          -1.267   0.0  0.329    -1.210      0.000
+ENSMUSG00000105987            AI506816          -0.898   0.0  0.479    -0.932      0.000
+ENSMUSG00000005667              Mthfd2          -1.047   0.0  0.442    -1.266      0.000
+ENSMUSG00000010554             Mettl16          -0.486   0.0  0.620    -0.565      0.000
+ENSMUSG00000035704                Alg8          -0.820   0.0  0.475    -0.864      0.000
+ENSMUSG00000006678               Pola1          -1.567   0.0  0.188    -1.312      0.000
+ENSMUSG00000040441            Slc26a10           1.777   0.0  1.264     1.321      0.001
+ENSMUSG00000028633               Ctps1          -0.854   0.0  0.623    -0.873      0.000
+ENSMUSG00000007646              Rad51c          -1.496   0.0  0.271    -1.189      0.000
+ENSMUSG00000120784  ENSMUSG00000120784          -1.927   0.0  0.385    -2.162      0.000
+ENSMUSG00000037974              Muc5ac           1.413   0.0  1.546     1.274      0.000
+ENSMUSG00000025001               Hells          -1.922   0.0  0.130    -1.612      0.000
+ENSMUSG00000017499                Cdc6          -2.206   0.0  0.101    -1.786      0.000
+ENSMUSG00000024691             Fam111a          -1.058   0.0  0.326    -0.986      0.000
+ENSMUSG00000083899             Gm12346          -1.216   0.0  0.465    -1.233      0.000
+ENSMUSG00000030865                Chp2           1.205   0.0  1.452     0.792      0.000
+ENSMUSG00000078521               Aunip          -2.176   0.0  0.179    -1.762      0.000
+ENSMUSG00000000028               Cdc45          -1.532   0.0  0.220    -1.294      0.000
+ENSMUSG00000033762              Recql4          -1.485   0.0  0.265    -1.245      0.000
+ENSMUSG00000039748                Exo1          -2.166   0.0  0.099    -1.701      0.000
+ENSMUSG00000042606              Hirip3          -1.224   0.0  0.294    -1.051      0.000
+ENSMUSG00000023004              Tuba1b          -1.160   0.0  0.319    -1.056      0.000
+ENSMUSG00000121490       C920006O11Rik           0.794   0.0  0.891     0.662      0.004
+ENSMUSG00000020137               Thap2          -0.630   0.0  0.495    -0.619      0.000
+ENSMUSG00000022453                Naga           0.793   0.0  1.064     0.554      0.001
+ENSMUSG00000099908  ENSMUSG00000099908          22.008   0.0  1.000    23.304        NaN
+ENSMUSG00000084989              Crocc2           3.965   0.0  3.351     1.412      0.257
+ENSMUSG00000030726               Pold3          -0.981   0.0  0.311    -0.797      0.000
+ENSMUSG00000028896                Rcc1          -1.256   0.0  0.285    -1.043      0.000
+ENSMUSG00000097431             Gm26782           0.662   0.0  0.966     0.540      0.007
+
+##### X2-I 576 F_vs_G: all=2177 excl=4331 lost=1 gained=2155; gained genes where V1 is >10x below the study median: 110 ; >10x above: 57; genes overall V1 far below: 363
+                        sym  log2FoldChange  padj  padj_all
+ENSMUSG00000038506  Dcun1d2         -0.4372   0.0    0.2749
+ENSMUSG00000034842     Art3          0.7660   0.0    0.4392
+ENSMUSG00000035726   Supt16          0.3822   0.0    0.1553
+ENSMUSG00000007097   Atp1a2          0.5642   0.0    0.6021
+ENSMUSG00000053062     Jam2         -0.6947   0.0    0.1314
+ENSMUSG00000042961   Egflam         -0.8931   0.0    0.2216
+ENSMUSG00000028261  Ndufaf4         -0.4832   0.0    0.1438
+ENSMUSG00000042712   Tceal9         -0.5497   0.0    0.0929
+ENSMUSG00000025271   Pfkfb1          0.7431   0.0    0.1257
+ENSMUSG00000060913   Trim55         -0.4257   0.0    0.6418
+ENSMUSG00000019518    Ap4m1          0.4851   0.0    0.0928
+ENSMUSG00000031543     Ank1         -0.7495   0.0    0.2303
+ENSMUSG00000036052   Dnajb5         -0.4990   0.0    0.3815
+ENSMUSG00000025175     Fn3k         -0.4717   0.0    0.4336
+ENSMUSG00000085653  Gm15179         -0.5380   0.0    0.5233
+
+##### X2-I 576 F_vs_V: all=5195 excl=7256 lost=443 gained=2504; gained genes where V1 is >10x below the study median: 142 ; >10x above: 50; genes overall V1 far below: 363
+                         sym  log2FoldChange  padj  padj_all
+ENSMUSG00000060913    Trim55         -0.6672   0.0    0.4164
+ENSMUSG00000048728    Zfp454         -1.0848   0.0    0.0576
+ENSMUSG00000019518     Ap4m1          0.7344   0.0    0.1182
+ENSMUSG00000030255      Sspn         -0.5954   0.0    0.2364
+ENSMUSG00000026790      Odf2          0.7369   0.0    0.1816
+ENSMUSG00000027470     Mylk2          0.9813   0.0    0.0752
+ENSMUSG00000025175      Fn3k         -0.6902   0.0    0.2377
+ENSMUSG00000034842      Art3          0.9489   0.0    0.1082
+ENSMUSG00000035726    Supt16          0.4660   0.0    0.5151
+ENSMUSG00000053062      Jam2         -0.8455   0.0    0.0824
+ENSMUSG00000017264   Exosc10          0.4747   0.0    0.0780
+ENSMUSG00000035047      Kri1          0.6106   0.0    0.0995
+ENSMUSG00000062694      Cav3         -0.7606   0.0    0.3944
+ENSMUSG00000085218  BB218582         -0.8031   0.0    0.2163
+ENSMUSG00000069255    Dusp22         -0.5651   0.0    0.1155
+
+##### X2-I 576 G_vs_V: all=2877 excl=4412 lost=376 gained=1911; gained genes where V1 is >10x below the study median: 114 ; >10x above: 73; genes overall V1 far below: 363
+                                   sym  log2FoldChange  padj  padj_all
+ENSMUSG00000027470               Mylk2          0.9089   0.0    0.1266
+ENSMUSG00000019872             Smpdl3a          0.4095   0.0    0.2109
+ENSMUSG00000035275              Raver2         -1.2372   0.0    0.0550
+ENSMUSG00000056167              Cnot10          0.2910   0.0    0.1187
+ENSMUSG00000120803  ENSMUSG00000120803         -0.5510   0.0    0.4215
+ENSMUSG00000036854               Hspb6         -0.9675   0.0    0.1590
+ENSMUSG00000047407               Tgif1          1.8279   0.0    0.1640
+ENSMUSG00000044086               Lmod3         -1.0312   0.0    0.2008
+ENSMUSG00000021200                Asb2          0.7643   0.0    0.0803
+ENSMUSG00000069255              Dusp22         -0.4499   0.0    0.3184
+ENSMUSG00000032845               Alpk2          0.7760   0.0    0.0616
+ENSMUSG00000054752               Fsd1l         -0.7096   0.0    0.0529
+ENSMUSG00000024201               Kdm4b          0.4709   0.0    0.0592
+ENSMUSG00000015176               Nolc1          0.4627   0.0    0.0844
+ENSMUSG00000049038              Mterf2         -0.7836   0.0    0.0580

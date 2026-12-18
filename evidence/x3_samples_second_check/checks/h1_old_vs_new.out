@@ -1,0 +1,63 @@
+
+=================== OSD-588 (files carry GLDS-583)
+NEW SampleTable: n 64 groups: ['Ground.Control...y.w...Adult...uninfected', 'Ground.Control...y.w...Larva...uninfected', 'Ground.Control...y.w.hopTum.l.msn.Gal4..UAS.mCD8.GFP...Adult...uninfected', 'Ground.Control...y.w.hopTum.l.msn.Gal4..UAS.mCD8.GFP...Larva...Infected.with.Ground.Lb17', 'Ground.Control...y.w.hopTum.l.msn.Gal4..UAS.mCD8.GFP...Larva...Infected.with.Ground.Lh14', 'Ground.Control...y.w.hopTum.l.msn.Gal4..UAS.mCD8.GFP...Larva...Infected.with.Space.Lb17', 'Ground.Control...y.w.hopTum.l.msn.Gal4..UAS.mCD8.GFP...Larva...Infected.with.Space.Lh14', 'Ground.Control...y.w.hopTum.l.msn.Gal4..UAS.mCD8.GFP...Larva...uninfected'] ... n groups 16
+OLD GLDS-583_rna-seq_SampleTable.csv : n 64 ncol 1 groups ['G0.hop.tum', 'G0.yw', 'G0_Lb_infected_G1', 'G0_Lb_infected_S1', 'G0_Lh_infected_G1', 'G0_Lh_infected_S1'] n groups 16 | sample ids same as new: False | only-old 8 only-new 8
+NORM old GLDS-583_rna-seq_Normalized_Counts.csv cols 64 new cols 64 | same set False | only-old 8 only-new 8
+DE old GLDS-583_rna-seq_differential_expression.csv ncol 1066 new ncol 1066 | old-only cols 1000 new-only cols 1000
+    old-only examples ['Adj.p.value_(G0-hop-tum)v(G0-yw)', 'Adj.p.value_(G0-hop-tum)v(G0_Lb_infected_G1)', 'Adj.p.value_(G0-hop-tum)v(G0_Lb_infected_S1)']  new-only examples ['Adj.p.value_(Ground Control & y w & Adult & uninfected)v(Ground Control & y w & Larva & uninfected)', 'Adj.p.value_(Ground Control & y w & Adult & uninfected)v(Ground Control & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Adult & uninfected)', 'Adj.p.value_(Ground Control & y w & Adult & uninfected)v(Ground Control & y w hopTum-l msn-Gal4; UAS-mCD8-GFP & Larva & Infected with Ground Lb17)']
+    old prefix counts {'Log2fc': 240, 'Stat': 240, 'P.value': 240, 'Adj.p.value': 240, 'G0': 16, 'S0': 16, 'Uninfected': 16, 'Group.Mean': 16}
+    new prefix counts {'Log2fc': 240, 'Stat': 240, 'P.value': 240, 'Adj.p.value': 240, 'G0': 16, 'S0': 16, 'Uninfected': 16, 'Group.Mean': 16}
+contrasts old GLDS-583_rna-seq_contrasts.csv (2, 240) new (2, 240) | old contrast names  ['(G0_Lb_infected_G1)v(G0_Lb_infected_S1)', '(G0_Lb_infected_G1)v(G0_Lh_infected_G1)'] | new ['(Ground Control & y w & Adult & uninfected)v(Ground Control ', '(Ground Control & y w & Adult & uninfected)v(Ground Control '] | any shared names 0
+
+=================== OSD-758 (files carry GLDS-664)
+NEW SampleTable: n 35 groups: ['Ground.Control...1G.on.Earth', 'Space.Flight...0.33G.by.centrifugation', 'Space.Flight...0.66G.by.centrifugation', 'Space.Flight...1G.by.centrifugation', 'Space.Flight...uG'] ... n groups 5
+OLD GLDS-664_rna-seq_SampleTable.csv : n 35 ncol 1 groups ['FLT_0.33G', 'FLT_0.67G', 'FLT_0G', 'FLT_1G', 'HGC'] n groups 5 | sample ids same as new: True | only-old 0 only-new 0
+NORM old GLDS-664_rna-seq_Normalized_Counts.csv cols 35 new cols 35 | same set True | only-old 0 only-new 0
+DE old GLDS-664_rna-seq_differential_expression.csv ncol 135 new ncol 135 | old-only cols 90 new-only cols 90
+    old-only examples ['Adj.p.value_(FLT_0.33G)v(FLT_0.67G)', 'Adj.p.value_(FLT_0.33G)v(FLT_0G)', 'Adj.p.value_(FLT_0.33G)v(FLT_1G)']  new-only examples ['Adj.p.value_(Ground Control & 1G on Earth)v(Space Flight & 0.33G by centrifugation)', 'Adj.p.value_(Ground Control & 1G on Earth)v(Space Flight & 0.66G by centrifugation)', 'Adj.p.value_(Ground Control & 1G on Earth)v(Space Flight & 1G by centrifugation)']
+    old prefix counts {'MHU-8': 35, 'Log2fc': 20, 'Stat': 20, 'P.value': 20, 'Adj.p.value': 20, 'Group.Mean': 5, 'Group.Stdev': 5, 'STRING': 1}
+    new prefix counts {'MHU-8': 35, 'Log2fc': 20, 'Stat': 20, 'P.value': 20, 'Adj.p.value': 20, 'Group.Mean': 5, 'Group.Stdev': 5, 'STRING': 1}
+contrasts old GLDS-664_rna-seq_contrasts.csv (2, 20) new (2, 20) | old contrast names  ['(FLT_0.33G)v(FLT_0.67G)', '(FLT_0.33G)v(FLT_0G)'] | new ['(Ground Control & 1G on Earth)v(Space Flight & 0.33G by cent', '(Ground Control & 1G on Earth)v(Space Flight & 0.66G by cent'] | any shared names 0
+
+=================== OSD-759 (files carry GLDS-665)
+NEW SampleTable: n 35 groups: ['Ground.Control...1G.on.Earth', 'Space.Flight...0.33G.by.centrifugation', 'Space.Flight...0.66G.by.centrifugation', 'Space.Flight...1G.by.centrifugation', 'Space.Flight...uG'] ... n groups 5
+OLD GLDS-665_rna-seq_SampleTable.csv : n 35 ncol 1 groups ['FLT_0.33G', 'FLT_0.67G', 'FLT_0G', 'FLT_1G', 'HGC'] n groups 5 | sample ids same as new: True | only-old 0 only-new 0
+NORM old GLDS-665_rna-seq_Normalized_Counts.csv cols 35 new cols 35 | same set True | only-old 0 only-new 0
+DE old GLDS-665_rna-seq_differential_expression.csv ncol 135 new ncol 135 | old-only cols 90 new-only cols 90
+    old-only examples ['Adj.p.value_(FLT_0.33G)v(FLT_0.67G)', 'Adj.p.value_(FLT_0.33G)v(FLT_0G)', 'Adj.p.value_(FLT_0.33G)v(FLT_1G)']  new-only examples ['Adj.p.value_(Ground Control & 1G on Earth)v(Space Flight & 0.33G by centrifugation)', 'Adj.p.value_(Ground Control & 1G on Earth)v(Space Flight & 0.66G by centrifugation)', 'Adj.p.value_(Ground Control & 1G on Earth)v(Space Flight & 1G by centrifugation)']
+    old prefix counts {'MHU-8': 35, 'Log2fc': 20, 'Stat': 20, 'P.value': 20, 'Adj.p.value': 20, 'Group.Mean': 5, 'Group.Stdev': 5, 'STRING': 1}
+    new prefix counts {'MHU-8': 35, 'Log2fc': 20, 'Stat': 20, 'P.value': 20, 'Adj.p.value': 20, 'Group.Mean': 5, 'Group.Stdev': 5, 'STRING': 1}
+contrasts old GLDS-665_rna-seq_contrasts.csv (2, 20) new (2, 20) | old contrast names  ['(FLT_0.33G)v(FLT_0.67G)', '(FLT_0.33G)v(FLT_0G)'] | new ['(Ground Control & 1G on Earth)v(Space Flight & 0.33G by cent', '(Ground Control & 1G on Earth)v(Space Flight & 0.66G by cent'] | any shared names 0
+
+=================== OSD-514 (files carry GLDS-514)
+NEW SampleTable: n 24 groups: ['female...Ground.Control...1G', 'female...Space.Flight...1G.in.centrifuge', 'female...Space.Flight...uG', 'male...Ground.Control...1G', 'male...Space.Flight...1G.in.centrifuge', 'male...Space.Flight...uG'] ... n groups 6
+OLD GLDS-514_rna-seq_SampleTable.csv : n 24 ncol 1 groups ['AGC...F', 'AGC...M', 's_1g...F', 's_1g...M', 'ug...F', 'ug...M'] n groups 6 | sample ids same as new: False | only-old 24 only-new 24
+NORM old GLDS-514_rna-seq_Normalized_Counts.csv cols 24 new cols 24 | same set False | only-old 24 only-new 24
+DE old GLDS-514_rna-seq_differential_expression.csv ncol 136 new ncol 166 | old-only cols 126 new-only cols 156
+    old-only examples ['AGC_F1_CRRA190004246-1a_HV3NWDSXX_L4', 'AGC_F2_CRRA190004247-1a_HV3NWDSXX_L4', 'AGC_F3_CRRA190004248-1a_HV3NWDSXX_L4']  new-only examples ['Adj.p.value_(female & Ground Control & 1G)v(female & Space Flight & 1G in centrifuge)', 'Adj.p.value_(female & Ground Control & 1G)v(female & Space Flight & uG)', 'Adj.p.value_(female & Ground Control & 1G)v(male & Ground Control & 1G)']
+    old prefix counts {'Log2fc': 30, 'P.value': 30, 'Adj.p.value': 30, 'ug': 8, 'AGC': 8, 's': 8, 'Group.Mean': 6, 'Group.Stdev': 6}
+    new prefix counts {'Log2fc': 30, 'Stat': 30, 'P.value': 30, 'Adj.p.value': 30, 'Earth': 8, 'SFug': 8, 'SF1g': 8, 'Group.Mean': 6}
+contrasts old GLDS-514_rna-seq_contrasts.csv (2, 30) new (2, 30) | old contrast names  ['(AGC & F)v(AGC & M)', '(AGC & F)v(s_1g & F)'] | new ['(female & Ground Control & 1G)v(female & Space Flight & 1G i', '(female & Ground Control & 1G)v(female & Space Flight & uG)'] | any shared names 0
+
+=================== OSD-577 (files carry GLDS-571)
+NEW SampleTable: n 37 groups: ['Not.Applicable...control.for.miR.2392.mimic...Mature.Model', 'Not.Applicable...miR.2392.mimic...Mature.Model', 'mixed.radiation...Antagomir.Treatment...Angiogenesis.Model', 'mixed.radiation...Antagomir.Treatment...Mature.Model', 'mixed.radiation...No.treatment...Angiogenesis.Model', 'mixed.radiation...No.treatment...Mature.Model', 'sham.irradiated...No.treatment...Angiogenesis.Model', 'sham.irradiated...No.treatment...Mature.Model'] ... n groups 8
+OLD GLDS-571_rna-seq_NOmiR_DEV_v_MAT_SampleTable.csv : n 29 ncol 1 groups ['DEV', 'MAT'] n groups 2 | sample ids same as new: False | only-old 0 only-new 8
+OLD GLDS-571_rna-seq_NOmiR_SampleTable.csv : n 29 ncol 1 groups ['D_0.0Gy_NOantag', 'D_0.5Gy_NOantag', 'D_0.5Gy_antag', 'M_0.0Gy_NOantag', 'M_0.5Gy_NOantag', 'M_0.5Gy_antag'] n groups 6 | sample ids same as new: False | only-old 0 only-new 8
+OLD GLDS-571_rna-seq_miR_SampleTable.csv : n 8 ncol 1 groups ['miR_2392_control', 'miR_2392_mimic'] n groups 2 | sample ids same as new: False | only-old 0 only-new 29
+NORM old GLDS-571_rna-seq_NOmiR_Normalized_Counts.csv cols 29 new cols 37 | same set False | only-old 0 only-new 8
+NORM old GLDS-571_rna-seq_miR_Normalized_Counts.csv cols 8 new cols 37 | same set False | only-old 0 only-new 29
+DE old GLDS-571_rna-seq_NOmiR_DEV_v_MAT_differential_expression.csv ncol 51 new ncol 287 | old-only cols 13 new-only cols 249
+    old-only examples ['Adj.p.value_(DEV)v(MAT)', 'Adj.p.value_(MAT)v(DEV)', 'GOSLIM_IDs']  new-only examples ['ABPG_2392-1_HUVECcells', 'ABPG_2392-2_HUVECcells', 'ABPG_2392-3_HUVECcells']
+    old prefix counts {'ABPG': 29, 'Log2fc': 2, 'Stat': 2, 'P.value': 2, 'Adj.p.value': 2, 'Group.Mean': 2, 'Group.Stdev': 2, 'STRING': 1}
+    new prefix counts {'Log2fc': 56, 'Stat': 56, 'P.value': 56, 'Adj.p.value': 56, 'ABPG': 37, 'Group.Mean': 8, 'Group.Stdev': 8, 'STRING': 1}
+DE old GLDS-571_rna-seq_NOmiR_differential_expression.csv ncol 171 new ncol 287 | old-only cols 133 new-only cols 249
+    old-only examples ['Adj.p.value_(D_0.0Gy_NOantag)v(D_0.5Gy_NOantag)', 'Adj.p.value_(D_0.0Gy_NOantag)v(D_0.5Gy_antag)', 'Adj.p.value_(D_0.0Gy_NOantag)v(M_0.0Gy_NOantag)']  new-only examples ['ABPG_2392-1_HUVECcells', 'ABPG_2392-2_HUVECcells', 'ABPG_2392-3_HUVECcells']
+    old prefix counts {'Log2fc': 30, 'Stat': 30, 'P.value': 30, 'Adj.p.value': 30, 'ABPG': 29, 'Group.Mean': 6, 'Group.Stdev': 6, 'STRING': 1}
+    new prefix counts {'Log2fc': 56, 'Stat': 56, 'P.value': 56, 'Adj.p.value': 56, 'ABPG': 37, 'Group.Mean': 8, 'Group.Stdev': 8, 'STRING': 1}
+DE old GLDS-571_rna-seq_miR_differential_expression.csv ncol 30 new ncol 287 | old-only cols 13 new-only cols 270
+    old-only examples ['Adj.p.value_(miR_2392_control)v(miR_2392_mimic)', 'Adj.p.value_(miR_2392_mimic)v(miR_2392_control)', 'GOSLIM_IDs']  new-only examples ['ABPG_10_HUVECcells', 'ABPG_11_HUVECcells', 'ABPG_12_HUVECcells']
+    old prefix counts {'ABPG': 8, 'Log2fc': 2, 'Stat': 2, 'P.value': 2, 'Adj.p.value': 2, 'Group.Mean': 2, 'Group.Stdev': 2, 'STRING': 1}
+    new prefix counts {'Log2fc': 56, 'Stat': 56, 'P.value': 56, 'Adj.p.value': 56, 'ABPG': 37, 'Group.Mean': 8, 'Group.Stdev': 8, 'STRING': 1}
+contrasts old GLDS-571_rna-seq_NOmiR_DEV_v_MAT_contrasts.csv (2, 2) new (2, 56) | old contrast names  ['(DEV)v(MAT)', '(MAT)v(DEV)'] | new ['(Not Applicable & control for miR-2392 mimic & Mature Model)', '(Not Applicable & control for miR-2392 mimic & Mature Model)'] | any shared names 0
+contrasts old GLDS-571_rna-seq_NOmiR_contrasts.csv (2, 30) new (2, 56) | old contrast names  ['(D_0.0Gy_NOantag)v(D_0.5Gy_antag)', '(D_0.0Gy_NOantag)v(D_0.5Gy_NOantag)'] | new ['(Not Applicable & control for miR-2392 mimic & Mature Model)', '(Not Applicable & control for miR-2392 mimic & Mature Model)'] | any shared names 0
+contrasts old GLDS-571_rna-seq_miR_contrasts.csv (2, 2) new (2, 56) | old contrast names  ['(miR_2392_control)v(miR_2392_mimic)', '(miR_2392_mimic)v(miR_2392_control)'] | new ['(Not Applicable & control for miR-2392 mimic & Mature Model)', '(Not Applicable & control for miR-2392 mimic & Mature Model)'] | any shared names 0

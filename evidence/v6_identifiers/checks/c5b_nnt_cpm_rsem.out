@@ -1,0 +1,19 @@
+    osd            tissue                     substrain_label   n  median_cpm  min_cpm  max_cpm
+0   463             liver                 6J (RR-23, Jackson)  31       12.83     5.92    24.39
+1   242             liver                  6J (RR-9, Jackson)  23       15.63     8.55    41.04
+2    48             liver  6J (RR-1 NASA validation, Jackson)  14       28.71    15.30    67.30
+3    47             liver         6NTac (RR-1 CASIS, Taconic)   9      107.17    76.90   155.80
+4   294             liver  6NCrl (record says; Charles River)  30      111.78    49.89   168.33
+5   513            kidney                          6J (RR-23)  30       36.34    18.14    59.21
+6   771            kidney                      6NTac (RRRM-2)  80      177.15   110.92   254.87
+7   421            thymus                           6J (RR-9)  20       13.35     4.18    26.55
+8   244            thymus                 6NTac (record says)  57       63.71    28.61   105.80
+9   515            thymus                          6J (RR-23)  30       21.29     7.39    41.44
+10  457   Liver Wild Type                MHU-3 (record 6NCrl)  12       57.94    27.52    72.02
+11  457      Liver Nrf2KO                MHU-3 (record 6NCrl)  12      140.33   102.36   198.70
+12  457  Kidney Wild Type                MHU-3 (record 6NCrl)   6       40.42    37.90    47.65
+13  457     Kidney Nrf2KO                MHU-3 (record 6NCrl)   6      107.23    93.84   115.07
+14  457  thymus Wild Type                MHU-3 (record 6NCrl)  12       40.60    29.94    54.58
+15  457     thymus Nrf2KO                MHU-3 (record 6NCrl)  12       63.40    50.99    90.33
+16  457  Spleen Wild Type                MHU-3 (record 6NCrl)  12       10.78    10.16    20.89
+17  457     Spleen Nrf2KO                MHU-3 (record 6NCrl)  12       28.06    23.40    48.16

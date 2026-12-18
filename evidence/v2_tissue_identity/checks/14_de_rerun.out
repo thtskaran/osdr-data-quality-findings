@@ -1,0 +1,127 @@
+<project>/research_notes/NASA record verification/v2_tissue_identity/checks/14_de_rerun.py:90: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j=allr.join(wo,lsuffix='_all',rsuffix='_wo',how='inner')
+<project>/research_notes/NASA record verification/v2_tissue_identity/checks/14_de_rerun.py:90: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j=allr.join(wo,lsuffix='_all',rsuffix='_wo',how='inner')
+<project>/research_notes/NASA record verification/v2_tissue_identity/checks/14_de_rerun.py:90: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j=allr.join(wo,lsuffix='_all',rsuffix='_wo',how='inner')
+<project>/research_notes/NASA record verification/v2_tissue_identity/checks/14_de_rerun.py:90: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j=allr.join(wo,lsuffix='_all',rsuffix='_wo',how='inner')
+<project>/research_notes/NASA record verification/v2_tissue_identity/checks/14_de_rerun.py:90: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j=allr.join(wo,lsuffix='_all',rsuffix='_wo',how='inner')
+<project>/research_notes/NASA record verification/v2_tissue_identity/checks/14_de_rerun.py:90: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j=allr.join(wo,lsuffix='_all',rsuffix='_wo',how='inner')
+<project>/research_notes/NASA record verification/v2_tissue_identity/checks/14_de_rerun.py:90: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j=allr.join(wo,lsuffix='_all',rsuffix='_wo',how='inner')
+<project>/research_notes/NASA record verification/v2_tissue_identity/checks/14_de_rerun.py:90: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j=allr.join(wo,lsuffix='_all',rsuffix='_wo',how='inner')
+<project>/research_notes/NASA record verification/v2_tissue_identity/checks/14_de_rerun.py:90: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j=allr.join(wo,lsuffix='_all',rsuffix='_wo',how='inner')
+<project>/research_notes/NASA record verification/v2_tissue_identity/checks/14_de_rerun.py:90: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j=allr.join(wo,lsuffix='_all',rsuffix='_wo',how='inner')
+<project>/research_notes/NASA record verification/v2_tissue_identity/checks/14_de_rerun.py:90: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j=allr.join(wo,lsuffix='_all',rsuffix='_wo',how='inner')
+<project>/research_notes/NASA record verification/v2_tissue_identity/checks/14_de_rerun.py:90: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j=allr.join(wo,lsuffix='_all',rsuffix='_wo',how='inner')
+<project>/research_notes/NASA record verification/v2_tissue_identity/checks/14_de_rerun.py:90: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j=allr.join(wo,lsuffix='_all',rsuffix='_wo',how='inner')
+<project>/research_notes/NASA record verification/v2_tissue_identity/checks/14_de_rerun.py:90: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  j=allr.join(wo,lsuffix='_all',rsuffix='_wo',how='inner')
+
+### OSD-244 [claimed samples only] FLT ISS 60d vs GC 60d
+samples in counts but not in NASA SampleTable (not used by NASA): ['Mmus_C57-6T_TMS_GC_LAR_Rep7_G8', 'Mmus_C57-6T_TMS_FLT_LAR_Rep1_F1', 'Mmus_C57-6T_TMS_FLT_LAR_Rep8_F9']
+n flight-like 10 n ground-like 10 ; flagged samples inside these groups: ['Mmus_C57-6T_TMS_FLT_ISS-T_Rep8_F8']
+residual df all/without: 48 47
+{'study': 'OSD-244', 'contrast': '[claimed samples only] FLT ISS 60d vs GC 60d', 'n_flight': 10, 'n_ground': 10, 'n_dropped': 1, 'genes_tested': 20803, 'sig_all': 577, 'sig_without': 71, 'lost': 506, 'gained': 0, 'both': 71, 'direction_flips': 0, 'nasa_sig': 1878, 'nasa_overlap_with_my_all': 490}
+
+### OSD-244 [claimed samples only] FLT 30d vs GC 30d
+samples in counts but not in NASA SampleTable (not used by NASA): ['Mmus_C57-6T_TMS_GC_LAR_Rep7_G8', 'Mmus_C57-6T_TMS_FLT_LAR_Rep1_F1', 'Mmus_C57-6T_TMS_FLT_LAR_Rep8_F9']
+n flight-like 7 n ground-like 8 ; flagged samples inside these groups: ['Mmus_C57-6T_TMS_FLT_LAR_Rep3_F4', 'Mmus_C57-6T_TMS_FLT_LAR_Rep7_F8']
+residual df all/without: 48 46
+{'study': 'OSD-244', 'contrast': '[claimed samples only] FLT 30d vs GC 30d', 'n_flight': 7, 'n_ground': 8, 'n_dropped': 2, 'genes_tested': 20773, 'sig_all': 5853, 'sig_without': 13, 'lost': 5840, 'gained': 0, 'both': 13, 'direction_flips': 0, 'nasa_sig': 5027, 'nasa_overlap_with_my_all': 3813}
+
+### OSD-515 [F7-F9 only] FLT vs VIV (thymus, RR23)
+samples in counts but not in NASA SampleTable (not used by NASA): ['RR23_TMS_FLT_F2', 'RR23_TMS_FLT_F6_techrep1', 'RR23_TMS_FLT_F6_techrep2', 'RR23_TMS_GC_G1_techrep2', 'RR23_TMS_VIV_V1_techrep2']
+n flight-like 7 n ground-like 9 ; flagged samples inside these groups: ['RR23_TMS_FLT_F7', 'RR23_TMS_FLT_F8', 'RR23_TMS_FLT_F9']
+residual df all/without: 22 19
+{'study': 'OSD-515', 'contrast': '[F7-F9 only] FLT vs VIV (thymus, RR23)', 'n_flight': 7, 'n_ground': 9, 'n_dropped': 3, 'genes_tested': 19763, 'sig_all': 991, 'sig_without': 928, 'lost': 587, 'gained': 524, 'both': 404, 'direction_flips': 0, 'nasa_sig': 1693, 'nasa_overlap_with_my_all': 903}
+
+### OSD-949 AMPK mKO female HU vs normally loaded, soleus
+samples in counts but not in NASA SampleTable (not used by NASA): []
+n flight-like 5 n ground-like 2 ; flagged samples inside these groups: ['GSM7711936']
+residual df all/without: 22 21
+{'study': 'OSD-949', 'contrast': 'AMPK mKO female HU vs normally loaded, soleus', 'n_flight': 5, 'n_ground': 2, 'n_dropped': 1, 'genes_tested': 15553, 'sig_all': 61, 'sig_without': 19, 'lost': 60, 'gained': 18, 'both': 1, 'direction_flips': 0, 'nasa_sig': None, 'nasa_overlap_with_my_all': None}
+
+### OSD-244 FLT ISS 60d carcass vs GC 60d carcass
+samples in counts but not in NASA SampleTable (not used by NASA): ['Mmus_C57-6T_TMS_GC_LAR_Rep7_G8', 'Mmus_C57-6T_TMS_FLT_LAR_Rep1_F1', 'Mmus_C57-6T_TMS_FLT_LAR_Rep8_F9']
+n flight-like 10 n ground-like 10 ; flagged samples inside these groups: ['Mmus_C57-6T_TMS_FLT_ISS-T_Rep8_F8', 'Mmus_C57-6T_TMS_FLT_ISS-T_Rep4_F4', 'Mmus_C57-6T_TMS_GC_ISS-T_Rep4_G4']
+residual df all/without: 48 44
+{'study': 'OSD-244', 'contrast': 'FLT ISS 60d carcass vs GC 60d carcass', 'n_flight': 10, 'n_ground': 10, 'n_dropped': 3, 'genes_tested': 20709, 'sig_all': 561, 'sig_without': 170, 'lost': 392, 'gained': 1, 'both': 169, 'direction_flips': 0, 'nasa_sig': 1878, 'nasa_overlap_with_my_all': 475}
+
+### OSD-244 FLT 30d (live return) vs GC 30d
+samples in counts but not in NASA SampleTable (not used by NASA): ['Mmus_C57-6T_TMS_GC_LAR_Rep7_G8', 'Mmus_C57-6T_TMS_FLT_LAR_Rep1_F1', 'Mmus_C57-6T_TMS_FLT_LAR_Rep8_F9']
+n flight-like 7 n ground-like 8 ; flagged samples inside these groups: ['Mmus_C57-6T_TMS_FLT_LAR_Rep3_F4', 'Mmus_C57-6T_TMS_FLT_LAR_Rep7_F8', 'Mmus_C57-6T_TMS_FLT_LAR_Rep4_F5', 'Mmus_C57-6T_TMS_FLT_LAR_Rep2_F2']
+residual df all/without: 48 44
+{'study': 'OSD-244', 'contrast': 'FLT 30d (live return) vs GC 30d', 'n_flight': 7, 'n_ground': 8, 'n_dropped': 4, 'genes_tested': 20674, 'sig_all': 5843, 'sig_without': 9, 'lost': 5834, 'gained': 0, 'both': 9, 'direction_flips': 0, 'nasa_sig': 5027, 'nasa_overlap_with_my_all': 3807}
+
+### OSD-248 FLT ISS 60d carcass vs GC 60d carcass (lung)
+samples in counts but not in NASA SampleTable (not used by NASA): []
+n flight-like 10 n ground-like 10 ; flagged samples inside these groups: ['Mmus_C57-6T_LNG_GC_ISS-T_Rep4_G4', 'Mmus_C57-6T_LNG_GC_ISS-T_Rep6_G6']
+residual df all/without: 52 50
+{'study': 'OSD-248', 'contrast': 'FLT ISS 60d carcass vs GC 60d carcass (lung)', 'n_flight': 10, 'n_ground': 10, 'n_dropped': 2, 'genes_tested': 20562, 'sig_all': 83, 'sig_without': 68, 'lost': 32, 'gained': 17, 'both': 51, 'direction_flips': 0, 'nasa_sig': 366, 'nasa_overlap_with_my_all': 55}
+
+### OSD-576 FLT vs VIV (tibialis anterior)
+samples in counts but not in NASA SampleTable (not used by NASA): []
+n flight-like 9 n ground-like 9 ; flagged samples inside these groups: ['RR23_R-TA_VIV_V1']
+residual df all/without: 24 23
+{'study': 'OSD-576', 'contrast': 'FLT vs VIV (tibialis anterior)', 'n_flight': 9, 'n_ground': 9, 'n_dropped': 1, 'genes_tested': 16276, 'sig_all': 3398, 'sig_without': 6226, 'lost': 19, 'gained': 2847, 'both': 3379, 'direction_flips': 0, 'nasa_sig': 4811, 'nasa_overlap_with_my_all': 3114}
+
+### OSD-576 GC vs VIV (tibialis anterior)
+samples in counts but not in NASA SampleTable (not used by NASA): []
+n flight-like 9 n ground-like 9 ; flagged samples inside these groups: ['RR23_R-TA_VIV_V1']
+residual df all/without: 24 23
+{'study': 'OSD-576', 'contrast': 'GC vs VIV (tibialis anterior)', 'n_flight': 9, 'n_ground': 9, 'n_dropped': 1, 'genes_tested': 16276, 'sig_all': 1410, 'sig_without': 3554, 'lost': 0, 'gained': 2144, 'both': 1410, 'direction_flips': 0, 'nasa_sig': 2584, 'nasa_overlap_with_my_all': 1244}
+
+### OSD-515 FLT vs GC (thymus, RR23)
+samples in counts but not in NASA SampleTable (not used by NASA): ['RR23_TMS_FLT_F2', 'RR23_TMS_FLT_F6_techrep1', 'RR23_TMS_FLT_F6_techrep2', 'RR23_TMS_GC_G1_techrep2', 'RR23_TMS_VIV_V1_techrep2']
+n flight-like 7 n ground-like 9 ; flagged samples inside these groups: ['RR23_TMS_FLT_F7', 'RR23_TMS_FLT_F8', 'RR23_TMS_FLT_F9']
+residual df all/without: 22 19
+{'study': 'OSD-515', 'contrast': 'FLT vs GC (thymus, RR23)', 'n_flight': 7, 'n_ground': 9, 'n_dropped': 3, 'genes_tested': 19763, 'sig_all': 1333, 'sig_without': 118, 'lost': 1237, 'gained': 22, 'both': 96, 'direction_flips': 0, 'nasa_sig': 3947, 'nasa_overlap_with_my_all': 1181}
+
+### OSD-515 FLT vs VIV (thymus, RR23)
+samples in counts but not in NASA SampleTable (not used by NASA): ['RR23_TMS_FLT_F2', 'RR23_TMS_FLT_F6_techrep1', 'RR23_TMS_FLT_F6_techrep2', 'RR23_TMS_GC_G1_techrep2', 'RR23_TMS_VIV_V1_techrep2']
+n flight-like 7 n ground-like 9 ; flagged samples inside these groups: ['RR23_TMS_FLT_F7', 'RR23_TMS_FLT_F8', 'RR23_TMS_FLT_F9', 'RR23_TMS_VIV_V7', 'RR23_TMS_VIV_V9']
+residual df all/without: 22 17
+{'study': 'OSD-515', 'contrast': 'FLT vs VIV (thymus, RR23)', 'n_flight': 7, 'n_ground': 9, 'n_dropped': 5, 'genes_tested': 19552, 'sig_all': 988, 'sig_without': 705, 'lost': 558, 'gained': 275, 'both': 430, 'direction_flips': 0, 'nasa_sig': 1693, 'nasa_overlap_with_my_all': 900}
+
+### OSD-379 FLT vs GC LAR young 40d (liver)
+samples in counts but not in NASA SampleTable (not used by NASA): []
+n flight-like 8 n ground-like 8 ; flagged samples inside these groups: ['RR8_LVR_GC_LAR_YNG_GL5']
+residual df all/without: 125 124
+{'study': 'OSD-379', 'contrast': 'FLT vs GC LAR young 40d (liver)', 'n_flight': 8, 'n_ground': 8, 'n_dropped': 1, 'genes_tested': 15203, 'sig_all': 49, 'sig_without': 31, 'lost': 25, 'gained': 7, 'both': 24, 'direction_flips': 0, 'nasa_sig': 163, 'nasa_overlap_with_my_all': 30}
+
+### OSD-273 whole carcass cryochiller vs whole carcass LN2 (liver preservation)
+samples in counts but not in NASA SampleTable (not used by NASA): []
+n flight-like 15 n ground-like 4 ; flagged samples inside these groups: ['Mmus_C57-6J_LVR_WCar_CryoC_FirstSet_Rep4_M83']
+residual df all/without: 46 45
+{'study': 'OSD-273', 'contrast': 'whole carcass cryochiller vs whole carcass LN2 (liver preservation)', 'n_flight': 15, 'n_ground': 4, 'n_dropped': 1, 'genes_tested': 16749, 'sig_all': 0, 'sig_without': 16, 'lost': 0, 'gained': 16, 'both': 0, 'direction_flips': 0, 'nasa_sig': None, 'nasa_overlap_with_my_all': None}
+
+### OSD-563 FLT vs GC (cerebellum)
+samples in counts but not in NASA SampleTable (not used by NASA): []
+n flight-like 5 n ground-like 5 ; flagged samples inside these groups: ['RR10_Cb_FLT_WT_F1']
+residual df all/without: 8 7
+{'study': 'OSD-563', 'contrast': 'FLT vs GC (cerebellum)', 'n_flight': 5, 'n_ground': 5, 'n_dropped': 1, 'genes_tested': 18555, 'sig_all': 15, 'sig_without': 13, 'lost': 3, 'gained': 1, 'both': 12, 'direction_flips': 0, 'nasa_sig': 3, 'nasa_overlap_with_my_all': 1}
+      study                                                             contrast  n_flight  n_ground  n_dropped  genes_tested  sig_all  sig_without  lost  gained  both  direction_flips  nasa_sig  nasa_overlap_with_my_all
+0   OSD-244                         [claimed samples only] FLT ISS 60d vs GC 60d        10        10          1         20803      577           71   506       0    71                0    1878.0                     490.0
+1   OSD-244                             [claimed samples only] FLT 30d vs GC 30d         7         8          2         20773     5853           13  5840       0    13                0    5027.0                    3813.0
+2   OSD-515                               [F7-F9 only] FLT vs VIV (thymus, RR23)         7         9          3         19763      991          928   587     524   404                0    1693.0                     903.0
+3   OSD-949                        AMPK mKO female HU vs normally loaded, soleus         5         2          1         15553       61           19    60      18     1                0       NaN                       NaN
+4   OSD-244                                FLT ISS 60d carcass vs GC 60d carcass        10        10          3         20709      561          170   392       1   169                0    1878.0                     475.0
+5   OSD-244                                      FLT 30d (live return) vs GC 30d         7         8          4         20674     5843            9  5834       0     9                0    5027.0                    3807.0
+6   OSD-248                         FLT ISS 60d carcass vs GC 60d carcass (lung)        10        10          2         20562       83           68    32      17    51                0     366.0                      55.0
+7   OSD-576                                       FLT vs VIV (tibialis anterior)         9         9          1         16276     3398         6226    19    2847  3379                0    4811.0                    3114.0
+8   OSD-576                                        GC vs VIV (tibialis anterior)         9         9          1         16276     1410         3554     0    2144  1410                0    2584.0                    1244.0
+9   OSD-515                                             FLT vs GC (thymus, RR23)         7         9          3         19763     1333          118  1237      22    96                0    3947.0                    1181.0
+10  OSD-515                                            FLT vs VIV (thymus, RR23)         7         9          5         19552      988          705   558     275   430                0    1693.0                     900.0
+11  OSD-379                                      FLT vs GC LAR young 40d (liver)         8         8          1         15203       49           31    25       7    24                0     163.0                      30.0
+12  OSD-273  whole carcass cryochiller vs whole carcass LN2 (liver preservation)        15         4          1         16749        0           16     0      16     0                0       NaN                       NaN
+13  OSD-563                                               FLT vs GC (cerebellum)         5         5          1         18555       15           13     3       1    12                0       3.0                       1.0

@@ -1,0 +1,138 @@
+
+============================== OSD970_WAT samples: ground 8 flight 8 rows 89
+symbols not genes (controls etc): []
+HK present: ['Actb', 'B2m', 'Gapdh', 'Gusb', 'Hsp90ab1'] ; undetermined/NaN cells: 3 of 1424
+NaN by gene (genes with any NaN): {'Dkk1': 2, 'Wnt5b': 1}
+
+HK genes per group (mean Ct, flight - ground, Welch p):
+          nG  nF     CtG     CtF  dCt_F_minus_G  p_welch  isHK
+gene                                                          
+Actb       8   8  22.194  24.459          2.264    0.027  True
+B2m        8   8  20.661  22.611          1.950    0.061  True
+Gapdh      8   8  22.205  22.985          0.780    0.320  True
+Gusb       8   8  27.605  29.328          1.724    0.013  True
+Hsp90ab1   8   8  22.834  24.668          1.834    0.015  True
+
+All non-HK genes (n=84): median dCt(F-G)=1.101, mean=0.958, IQR=[0.501, 1.660]
+fraction of non-HK genes with later Ct in flight: 0.869
+percentile rank of each HK shift within the non-HK distribution: {'Actb': 0.99, 'B2m': 0.9, 'Gapdh': 0.39, 'Gusb': 0.79, 'Hsp90ab1': 0.83}
+
+Per-sample:
+               group  HK_mean_all5  Gusb_Actb  median_other_genes  mean_other_genes  n_nan
+Ground ctl #33     G         22.24      24.24               27.32             26.95      0
+Ground ctl #34     G         21.56      23.19               26.71             27.08      0
+Ground ctl #35     G         22.82      24.58               28.38             28.29      0
+Ground ctl #36     G         26.20      27.98               30.61             30.39      1
+Ground ctl #37     G         22.03      23.96               27.19             27.19      0
+Ground ctl #38     G         23.28      25.14               28.48             28.18      0
+Ground ctl #39     G         24.18      25.96               29.11             28.99      0
+Ground ctl #40     G         22.49      24.14               27.33             27.58      1
+Flight #23         F         24.97      26.99               29.36             28.93      0
+Flight #24         F         23.62      25.86               28.68             28.09      0
+Flight #25         F         27.27      29.37               30.17             29.78      0
+Flight #26         F         24.46      26.96               29.52             29.28      0
+Flight #27         F         24.09      25.92               29.14             28.72      0
+Flight #28         F         23.62      25.67               28.79             28.76      1
+Flight #29         F         23.43      25.42               28.28             27.66      0
+Flight #30         F         27.04      28.94               31.61             31.14      0
+HK_mean_all5         ground 23.10 +/- 1.49  flight 24.81 +/- 1.53  diff 1.71  Welch p=0.0401  MWU p=0.0207  perm p=0.0430
+Gusb_Actb            ground 24.90 +/- 1.49  flight 26.89 +/- 1.51  diff 1.99  Welch p=0.0189  MWU p=0.0207  perm p=0.0196
+median_other_genes   ground 28.14 +/- 1.28  flight 29.44 +/- 1.05  diff 1.30  Welch p=0.0435  MWU p=0.0379  perm p=0.0423
+mean_other_genes     ground 28.08 +/- 1.17  flight 29.05 +/- 1.07  diff 0.96  Welch p=0.1074  MWU p=0.1049  perm p=0.1085
+HK mean minus median other genes (per-sample): ground -5.04 flight -4.63  Welch p=0.1924
+Gusb/Actb mean minus median other genes: ground -3.24 flight -2.55  Welch p=0.0419
+
+Normalisation sensitivity (flight vs ground, genes excl. HK):
+                     normalisation  n_genes  median_log2FC  frac_up  n_FC>1.5  n_FC<-1.5  n_p<.05  n_p<.05_up  n_p<.05_down
+0                A_paper_Gusb+Actb       84          0.893    0.929        54          0       40          40             0
+1                         B_all5HK       84          0.609    0.774        44          1       24          24             0
+2  C_median_all_genes(nonHK,Ct<35)       84          0.199    0.571        29         12       20          18             2
+3          D_mean_all_genes(nonHK)       84         -0.139    0.429        16         24       27           9            18
+4                   E_none(raw Ct)       84         -1.101    0.131         5         59       30           1            29
+
+Paper Table 2 genes parsed: 84; matched to my reproduction: 84
+Spearman(paper FC, mine) = 0.957 ; Pearson on signed log = 0.956 ; median |mine/paper| ratio = 1.126
+          paper_FC  A_paper_Gusb+Actb  B_all5HK  C_median_all_genes(nonHK,Ct<35)  D_mean_all_genes(nonHK)  E_none(raw Ct)
+Ucp1          29.3              48.64     39.95                            30.08                    23.80           12.21
+Cdkn1a         3.0               3.23      2.65                             1.99                     1.58           -1.24
+Dio2           5.5               7.15      5.87                             4.42                     3.50            1.79
+Fasn           2.5               2.87      2.36                             1.78                     1.41           -1.39
+Slc2a4         2.2               2.58      2.12                             1.59                     1.26           -1.54
+Srebf1         2.5               2.68      2.20                             1.65                     1.31           -1.49
+Acacb          4.0               4.34      3.56                             2.68                     2.12            1.09
+Gata3          4.5               4.69      3.85                             2.90                     2.30            1.18
+Shh            5.0              16.81     13.81                            10.39                     8.22            4.22
+Cfd            2.3               2.39      1.96                             1.48                     1.17           -1.67
+Ppargc1a       2.1               3.11      2.55                             1.92                     1.52           -1.28
+Cdk4           1.2               1.06     -1.15                            -1.53                    -1.93           -3.76
+Adipoq        -1.1              -1.19     -1.44                            -1.92                    -2.42           -4.73
+Bmp2           2.9               2.96      2.43                             1.83                     1.45           -1.34
+
+============================== OSD969_BAT samples: ground 8 flight 8 rows 89
+symbols not genes (controls etc): []
+HK present: ['Actb', 'B2m', 'Gapdh', 'Gusb', 'Hsp90ab1'] ; undetermined/NaN cells: 1 of 1424
+NaN by gene (genes with any NaN): {'Dkk1': 1}
+
+HK genes per group (mean Ct, flight - ground, Welch p):
+          nG  nF     CtG     CtF  dCt_F_minus_G  p_welch  isHK
+gene                                                          
+Actb       8   8  20.598  21.196          0.598    0.134  True
+B2m        8   8  19.361  20.177          0.816    0.020  True
+Gapdh      8   8  18.077  18.688          0.611    0.262  True
+Gusb       8   8  25.599  26.161          0.563    0.130  True
+Hsp90ab1   8   8  19.535  20.541          1.006    0.010  True
+
+All non-HK genes (n=84): median dCt(F-G)=0.668, mean=0.675, IQR=[0.477, 0.916]
+fraction of non-HK genes with later Ct in flight: 0.940
+percentile rank of each HK shift within the non-HK distribution: {'Actb': 0.38, 'B2m': 0.63, 'Gapdh': 0.42, 'Gusb': 0.33, 'Hsp90ab1': 0.82}
+
+Per-sample:
+               group  HK_mean_all5  Gusb_Actb  median_other_genes  mean_other_genes  n_nan
+Ground ctl #31     G         21.03      23.27               25.57             25.62      0
+Ground ctl #32     G         20.69      23.15               25.49             25.47      0
+Ground ctl #34     G         20.96      23.50               25.92             25.80      0
+Ground ctl #35     G         20.03      22.52               24.78             24.68      0
+Ground ctl #36     G         20.62      23.19               25.56             25.58      0
+Ground ctl #37     G         20.32      22.83               25.22             24.99      0
+Ground ctl #38     G         20.67      23.29               25.50             25.33      0
+Ground ctl #39     G         20.76      23.05               26.29             26.19      0
+Flight #21         F         22.25      24.50               26.88             27.06      0
+Flight #22         F         22.65      24.93               27.64             27.49      0
+Flight #23         F         20.91      23.31               25.59             25.71      0
+Flight #25         F         20.66      23.01               25.83             25.43      0
+Flight #27         F         20.26      22.52               25.09             25.16      0
+Flight #28         F         22.30      24.59               26.94             26.84      0
+Flight #29         F         21.15      23.47               25.99             25.79      0
+Flight #30         F         20.64      23.10               25.67             25.46      1
+HK_mean_all5         ground 20.63 +/- 0.33  flight 21.35 +/- 0.91  diff 0.72  Welch p=0.0657  MWU p=0.1949  perm p=0.0646
+Gusb_Actb            ground 23.10 +/- 0.30  flight 23.68 +/- 0.88  diff 0.58  Welch p=0.1117  MWU p=0.2345  perm p=0.1085
+median_other_genes   ground 25.54 +/- 0.45  flight 26.20 +/- 0.86  diff 0.66  Welch p=0.0805  MWU p=0.0650  perm p=0.0730
+mean_other_genes     ground 25.46 +/- 0.47  flight 26.12 +/- 0.88  diff 0.66  Welch p=0.0877  MWU p=0.2345  perm p=0.0858
+HK mean minus median other genes (per-sample): ground -4.91 flight -4.85  Welch p=0.6507
+Gusb/Actb mean minus median other genes: ground -2.44 flight -2.52  Welch p=0.5572
+
+Normalisation sensitivity (flight vs ground, genes excl. HK):
+                     normalisation  n_genes  median_log2FC  frac_up  n_FC>1.5  n_FC<-1.5  n_p<.05  n_p<.05_up  n_p<.05_down
+0                A_paper_Gusb+Actb       84         -0.087    0.333         5          7       11           5             6
+1                         B_all5HK       84          0.051    0.560         6          5       11           8             3
+2  C_median_all_genes(nonHK,Ct<35)       84          0.002    0.512         6          5       11           7             4
+3          D_mean_all_genes(nonHK)       84         -0.006    0.488         6          5       10           6             4
+4                   E_none(raw Ct)       84         -0.668    0.060         1         56       15           0            15
+
+Paper Table 1 genes parsed: 84; matched to my reproduction: 84
+Spearman(paper FC, mine) = 0.995 ; Pearson on signed log = 0.992 ; median |mine/paper| ratio = 1.007
+          paper_FC  A_paper_Gusb+Actb  B_all5HK  C_median_all_genes(nonHK,Ct<35)  D_mean_all_genes(nonHK)  E_none(raw Ct)
+Ucp1           1.5               1.47      1.62                             1.56                     1.55           -1.02
+Cdkn1a         2.4               2.44      2.69                             2.60                     2.58            1.63
+Dio2          -1.2              -1.24     -1.12                            -1.16                    -1.17           -1.85
+Fasn          -1.1              -1.06      1.03                            -1.00                    -1.01           -1.59
+Slc2a4         1.1               1.07      1.18                             1.14                     1.13           -1.40
+Srebf1         1.2               1.18      1.30                             1.26                     1.25           -1.27
+Acacb         -1.2              -1.15     -1.05                            -1.09                    -1.09           -1.73
+Gata3         -1.3              -1.25     -1.14                            -1.18                    -1.19           -1.87
+Shh           -1.4              -1.40     -1.27                            -1.31                    -1.32           -2.09
+Cfd            2.2               2.18      2.40                             2.32                     2.30            1.46
+Ppargc1a      -2.0              -2.00     -1.82                            -1.88                    -1.89           -2.99
+Cdk4          -1.5              -1.48     -1.34                            -1.39                    -1.40           -2.21
+Adipoq        -1.4              -1.41     -1.28                            -1.33                    -1.34           -2.11
+Bmp2          -1.2              -1.18     -1.07                            -1.11                    -1.11           -1.76

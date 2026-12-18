@@ -1,0 +1,26 @@
+== raw fastq md5 (from each study's raw_md5sum tsv)
+313 18 files; 314 17 files
+same filename in both: 6 ; identical md5 among them: 0
+files of 313 whose md5 occurs in 314 : 0
+== STAR_Unnormalized_Counts_GLbulkRNAseq.csv: A (32833, 18) B (32833, 17) shared samples 6 shared genes 32833
+identical (maxabs==0): 6 of 6 ; min pearson 0.9999999999999998 ; min frac equal 1.0
+== RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: A (32833, 18) B (32833, 17) shared samples 6 shared genes 32833
+identical (maxabs==0): 6 of 6 ; min pearson 1.0 ; min frac equal 1.0
+== Normalized_Counts_GLbulkRNAseq.csv: A (24004, 18) B (24039, 17) shared samples 6 shared genes 23704
+identical (maxabs==0): 0 of 6 ; min pearson 0.9999839883346312 ; min frac equal 0.026366857914276072
+                      sample        maxabs   pearson  frac_equal
+0   21H5_WT_RED_Col0_1g_Rep1  28281.585904  0.999996    0.031050
+1   22A6_WT_RED_Col0_1g_Rep2  19267.160946  0.999993    0.028265
+2   23B6_WT_RED_Col0_1g_Rep3  19145.337296  0.999993    0.026367
+3  30H7_WT_DARK_Col0_1g_Rep1  19036.992196  0.999986    0.033201
+4  31A8_WT_DARK_Col0_1g_Rep2  26467.167635  0.999992    0.036998
+5  32B8_WT_DARK_Col0_1g_Rep3  14658.924012  0.999984    0.034340
+== VST_Counts_GLbulkRNAseq.csv: A (24004, 18) B (24039, 17) shared samples 6 shared genes 23704
+identical (maxabs==0): 0 of 6 ; min pearson 0.9997560768662741 ; min frac equal 0.0
+                      sample    maxabs   pearson  frac_equal
+0   21H5_WT_RED_Col0_1g_Rep1  0.340620  0.999765         0.0
+1   22A6_WT_RED_Col0_1g_Rep2  0.336198  0.999762         0.0
+2   23B6_WT_RED_Col0_1g_Rep3  0.339465  0.999766         0.0
+3  30H7_WT_DARK_Col0_1g_Rep1  0.339828  0.999774         0.0
+4  31A8_WT_DARK_Col0_1g_Rep2  0.330733  0.999756         0.0
+5  32B8_WT_DARK_Col0_1g_Rep3  0.335391  0.999766         0.0

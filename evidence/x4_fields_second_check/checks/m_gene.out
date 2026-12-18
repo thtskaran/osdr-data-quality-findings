@@ -1,0 +1,13 @@
+{'sheet': 'FP1', 'comparison': '(R+1) vs (L-92, L-44, L-3)', 'stated_positive': 'R+1', 'featureCounts': (9164, np.float64(0.256), 0, nan), 'salmon': (9561, np.float64(0.871), 1016, np.float64(0.999))}
+{'sheet': 'FP2', 'comparison': '(R+1, R+45, R+82) vs (L-92, L-44, L-3)', 'stated_positive': 'R+1, R+45, R+82', 'featureCounts': (9848, np.float64(0.2), 0, nan), 'salmon': (10155, np.float64(0.838), 61, np.float64(1.0))}
+{'sheet': 'FP3', 'comparison': '(R+1, R+45, R+82, R+194) vs (L-92, L-44, L-3)', 'stated_positive': 'R+1, R+45, R+82, R+194', 'featureCounts': (10048, np.float64(0.198), 0, nan), 'salmon': (10337, np.float64(0.834), 47, np.float64(1.0))}
+{'sheet': 'RP1', 'comparison': '(R+45) vs (R+1)', 'stated_positive': 'R+45', 'featureCounts': (7341, np.float64(-0.898), 10, np.float64(0.0)), 'salmon': (7591, np.float64(-0.887), 1769, np.float64(0.031))}
+{'sheet': 'RP2', 'comparison': '(R+82) vs (R+1)', 'stated_positive': 'R+82', 'featureCounts': (6296, np.float64(-0.937), 48, np.float64(0.0)), 'salmon': (6682, np.float64(-0.961), 2276, np.float64(0.01))}
+{'sheet': 'RP4', 'comparison': '(R+194) vs (R+1)', 'stated_positive': 'R+194', 'featureCounts': (6645, np.float64(-0.556), 0, nan), 'salmon': (7071, np.float64(-0.935), 1348, np.float64(0.0))}
+{'sheet': 'RP5', 'comparison': '(R+82, R+194) vs (R+1)', 'stated_positive': 'R+82, R+194', 'featureCounts': (7150, np.float64(-0.908), 48, np.float64(0.0)), 'salmon': (7577, np.float64(-0.928), 1687, np.float64(0.001))}
+{'sheet': 'RP6', 'comparison': '(R+45, R+82, R+194) vs (R+1)', 'stated_positive': 'R+45, R+82, R+194', 'featureCounts': (8260, np.float64(-0.896), 40, np.float64(0.0)), 'salmon': (8580, np.float64(-0.894), 1579, np.float64(0.001))}
+{'sheet': 'LP1', 'comparison': '(R+45) vs (L-92, L-44, L-3)', 'stated_positive': 'R+45', 'featureCounts': (8991, np.float64(0.884), 0, nan), 'salmon': (9242, np.float64(0.929), 1116, np.float64(1.0))}
+{'sheet': 'LP2', 'comparison': '(R+82) vs (L-92, L-44, L-3)', 'stated_positive': 'R+82', 'featureCounts': (8499, np.float64(0.918), 0, nan), 'salmon': (8827, np.float64(0.965), 2360, np.float64(1.0))}
+{'sheet': 'LP4', 'comparison': '(R+194) vs (L-92, L-44, L-3)', 'stated_positive': 'R+194', 'featureCounts': (8643, np.float64(0.188), 0, nan), 'salmon': (8984, np.float64(0.896), 404, np.float64(1.0))}
+{'sheet': 'LP5', 'comparison': '(R+82, R+194) vs (L-92, L-44, L-3)', 'stated_positive': 'R+82, R+194', 'featureCounts': (8875, np.float64(0.874), 0, nan), 'salmon': (9210, np.float64(0.917), 376, np.float64(1.0))}
+{'sheet': 'LP6', 'comparison': '(R+45, R+82, R+194) vs (L-92, L-44, L-3)', 'stated_positive': 'R+45, R+82, R+194', 'featureCounts': (9479, np.float64(0.354), 0, nan), 'salmon': (9742, np.float64(0.881), 200, np.float64(0.995))}

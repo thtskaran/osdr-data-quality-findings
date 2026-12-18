@@ -1,0 +1,7 @@
+flight samples: ['TMS_FLT_LAR_Rep2_F2', 'TMS_FLT_LAR_Rep3_F4', 'TMS_FLT_LAR_Rep4_F5', 'TMS_FLT_LAR_Rep5_F6', 'TMS_FLT_LAR_Rep6_F7', 'TMS_FLT_LAR_Rep7_F8', 'TMS_FLT_LAR_Rep9_F10'] named: ['TMS_FLT_LAR_Rep3_F4', 'TMS_FLT_LAR_Rep7_F8'] n combos 6
+{'osd': 244, 'removed': 'TMS_FLT_LAR_Rep5_F6;TMS_FLT_LAR_Rep9_F10', 'n_flight_left': 5, 'sig_padj05': 6878, 'sig_padj10': 10421, 'sig_p05': 11724}
+{'osd': 244, 'removed': 'TMS_FLT_LAR_Rep2_F2;TMS_FLT_LAR_Rep9_F10', 'n_flight_left': 5, 'sig_padj05': 3497, 'sig_padj10': 6725, 'sig_p05': 9479}
+{'osd': 244, 'removed': 'TMS_FLT_LAR_Rep2_F2;TMS_FLT_LAR_Rep5_F6', 'n_flight_left': 5, 'sig_padj05': 34, 'sig_padj10': 2130, 'sig_p05': 7262}
+{'osd': 244, 'removed': 'TMS_FLT_LAR_Rep4_F5;TMS_FLT_LAR_Rep5_F6', 'n_flight_left': 5, 'sig_padj05': 10, 'sig_padj10': 2961, 'sig_p05': 7716}
+{'osd': 244, 'removed': 'TMS_FLT_LAR_Rep5_F6;TMS_FLT_LAR_Rep6_F7', 'n_flight_left': 5, 'sig_padj05': 7746, 'sig_padj10': 10787, 'sig_p05': 11925}
+{'osd': 244, 'removed': 'TMS_FLT_LAR_Rep2_F2;TMS_FLT_LAR_Rep4_F5', 'n_flight_left': 5, 'sig_padj05': 1, 'sig_padj10': 587, 'sig_p05': 6065}

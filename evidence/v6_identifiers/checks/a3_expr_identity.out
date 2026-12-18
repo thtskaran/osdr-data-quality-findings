@@ -1,0 +1,143 @@
+LVR (23245, 27) []
+LNG (28288, 26) ['G9']
+SPL (31394, 24) ['G5', 'V1', 'V9']
+ADR (27338, 27) []
+KDN (24900, 27) []
+TMS (29882, 25) ['F2', 'F6']
+Cb (27033, 26) ['V4']
+TA (25452, 27) []
+EDL (24440, 27) []
+Quad (24496, 27) []
+SLS (30934, 27) []
+
+=== demean within group: True
+           diag       off       acc
+edl                                
+False  0.041294 -0.001689  0.106264
+True   0.060694 -0.002339  0.231777
+            diag    off    acc
+a    b                        
+ADR  EDL   0.068 -0.003  0.148
+Cb   EDL   0.016 -0.001  0.000
+EDL  ADR   0.068 -0.003  0.222
+     Cb    0.016 -0.001  0.115
+     KDN   0.027 -0.001  0.111
+     LNG   0.033 -0.001  0.154
+     LVR   0.025 -0.001  0.111
+     Quad  0.184 -0.007  0.556
+     SLS   0.128 -0.005  0.444
+     SPL  -0.013  0.001  0.042
+     TA    0.129 -0.005  0.444
+     TMS   0.010 -0.000  0.080
+KDN  EDL   0.027 -0.001  0.185
+LNG  EDL   0.033 -0.001  0.115
+LVR  EDL   0.025 -0.001  0.148
+Quad EDL   0.184 -0.007  0.556
+SLS  EDL   0.128 -0.005  0.444
+SPL  EDL  -0.013  0.001  0.083
+TA   EDL   0.129 -0.005  0.556
+TMS  EDL   0.010 -0.000  0.120
+EDL sample -> best match animal (argmax), Hungarian assignment
+F1 V6 V1
+F2 V2 V5
+F3 G6 F3
+F4 F4 F4
+F5 G6 F1
+F6 F6 F6
+F7 F7 F7
+F8 F2 F8
+F9 F2 F9
+G1 G1 G1
+G2 G2 G2
+G3 F4 G3
+G4 G4 G4
+G5 G6 G6
+G6 F2 G5
+G7 G7 G7
+G8 G8 G8
+G9 G8 G9
+V1 F2 F2
+V2 V2 V2
+V3 V3 V3
+V4 F1 V4
+V5 G1 V6
+V6 G1 V8
+V7 V7 V7
+V8 F5 F5
+V9 V9 V9
+argmax accuracy 0.4444444444444444 Hungarian 0.6666666666666666
+lag -4 mean S -0.016
+lag -3 mean S -0.0186
+lag -2 mean S -0.0061
+lag -1 mean S 0.0155
+lag 0 mean S 0.0613
+lag 1 mean S 0.0123
+lag 2 mean S -0.0004
+lag 3 mean S -0.0096
+lag 4 mean S -0.0201
+
+=== demean within group: False
+              diag          off       acc
+edl                                      
+False   934.856183   934.790405  0.041703
+True   1349.051891  1348.951399  0.041933
+               diag       off    acc
+a    b                              
+ADR  EDL   1655.280  1655.191  0.037
+Cb   EDL   1874.932  1874.887  0.038
+EDL  ADR   1655.280  1655.191  0.037
+     Cb    1874.932  1874.887  0.038
+     KDN   1426.949  1426.886  0.037
+     LNG   1300.260  1300.204  0.038
+     LVR   1269.690  1269.636  0.037
+     Quad  1552.229  1551.951  0.037
+     SLS   1044.556  1044.388  0.037
+     SPL   1161.451  1161.441  0.042
+     TA    1277.736  1277.520  0.037
+     TMS    927.435   927.408  0.040
+KDN  EDL   1426.949  1426.886  0.037
+LNG  EDL   1300.260  1300.204  0.038
+LVR  EDL   1269.690  1269.636  0.037
+Quad EDL   1552.229  1551.951  0.037
+SLS  EDL   1044.556  1044.388  0.074
+SPL  EDL   1161.451  1161.441  0.042
+TA   EDL   1277.736  1277.520  0.037
+TMS  EDL    927.435   927.408  0.080
+EDL sample -> best match animal (argmax), Hungarian assignment
+F1 F6 F3
+F2 F6 F2
+F3 F6 F6
+F4 F6 F4
+F5 F6 F1
+F6 F6 F5
+F7 F6 F7
+F8 F6 F8
+F9 F6 F9
+G1 F6 G1
+G2 F6 G2
+G3 F6 G3
+G4 F6 G4
+G5 F6 G6
+G6 F6 G5
+G7 F6 G7
+G8 F6 G8
+G9 F6 G9
+V1 F6 V4
+V2 F6 V2
+V3 F6 V3
+V4 F6 V1
+V5 F6 V6
+V6 F6 V8
+V7 F6 V7
+V8 F6 V5
+V9 F6 V9
+argmax accuracy 0.037037037037037035 Hungarian 0.5925925925925926
+lag -4 mean S 1352.508
+lag -3 mean S 1352.4126
+lag -2 mean S 1352.2555
+lag -1 mean S 1352.1979
+lag 0 mean S 1352.8491
+lag 1 mean S 1352.9171
+lag 2 mean S 1351.3673
+lag 3 mean S 1351.5951
+lag 4 mean S 1351.6539

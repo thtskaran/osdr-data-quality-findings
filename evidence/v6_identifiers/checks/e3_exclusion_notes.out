@@ -1,0 +1,76 @@
+
+#### OSD-207: sentences in ISA investigation file mentioning exclusion/techrep (1)
+   - Note that since greater than 60% of the reads in sample KCNQ97 Female Space Flown-24 were classified as unalignable to the transcriptome by RSEM, it was excluded from count normalization and differential expression analysis.
+   GLDS-207_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: counted-fraction (RSEM total counts / raw read count): median 0.84, min 0.25
+      KCNQ97_Female_Space_Flown-24: 0.245  (rank 1 of 32 from lowest)
+
+#### OSD-235: sentences in ISA investigation file mentioning exclusion/techrep (1)
+   - Note that since greater than 60% of the reads in sample Mmus_C57-6J_LVR_CO2_C_DI_ext1_Rep1_M31 were classified as unalignable to the transcriptome by RSEM, it was excluded from count normalization and differential expression analysis.
+   GLDS-235_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: counted-fraction (RSEM total counts / raw read count): median 0.73, min 0.10
+      Mmus_C57-6J_LVR_CO2_C_DI_ext1_Rep1_M31: 0.102  (rank 1 of 75 from lowest)
+
+#### OSD-244: sentences in ISA investigation file mentioning exclusion/techrep (1)
+   - Note that since greater than 60% of the reads in samples Mmus_C57-6T_TMS_FLT_LAR_Rep1_F1, Mmus_C57-6T_TMS_FLT_LAR_Rep8_F9, and Mmus_C57-6T_TMS_GC_LAR_Rep7_G8 were classified as unalignable to the transcriptome by RSEM, they were excluded from count normalization and differential expression analysis.
+   GLDS-244_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: counted-fraction (RSEM total counts / raw read count): median 0.47, min 0.07
+      Mmus_C57-6T_TMS_GC_LAR_Rep7_G8: 0.082  (rank 2 of 57 from lowest)
+      Mmus_C57-6T_TMS_FLT_LAR_Rep1_F1: 0.125  (rank 3 of 57 from lowest)
+      Mmus_C57-6T_TMS_FLT_LAR_Rep8_F9: 0.071  (rank 1 of 57 from lowest)
+
+#### OSD-246: sentences in ISA investigation file mentioning exclusion/techrep (1)
+   - Note that since greater than 60% of the reads in sample Mmus_C57-6T_SPL_FLT_LAR_Rep5_F7 were classified as unalignable to the transcriptome by RSEM, it was excluded from count normalization and differential expression analysis.
+   GLDS-246_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: counted-fraction (RSEM total counts / raw read count): median 0.43, min 0.13
+      Mmus_C57-6T_SPL_FLT_LAR_Rep5_F7: 0.126  (rank 1 of 44 from lowest)
+
+#### OSD-323: sentences in ISA investigation file mentioning exclusion/techrep (1)
+   - For samples with technical replicates, only the first replicate was used for count normalization and differential expression analysis.
+   GLDS-323_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: counted-fraction (RSEM total counts / raw read count): median 0.08, min 0.07
+      Flight_Infected_1-2: 0.074  (rank 1 of 8 from lowest)
+
+#### OSD-506: sentences in ISA investigation file mentioning exclusion/techrep (3)
+   - Libraries from sample RR23_SPL_GC_G6 were made using two aliquots of same RNA of 500ng each and sequenced, making up technical replicates 1 and 2.
+   - Note that since greater than 60% of the reads in samples RR23_SPL_GC_G5, RR23_SPL_VIV_V1, and RR23_SPL_VIV_V9 were classified as unalignable to the transcriptome by RSEM, they were excluded from count normalization and differential expression analysis.
+   - For samples with technical replicates, only the first replicate was used for count normalization and differential expression analysis.
+   GLDS-506_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: counted-fraction (RSEM total counts / raw read count): median 0.60, min 0.03
+      RR23_SPL_GC_G5: 0.067  (rank 3 of 28 from lowest)
+      RR23_SPL_GC_G6_techrep2: 0.615  (rank 21 of 28 from lowest)
+      RR23_SPL_VIV_V1: 0.033  (rank 1 of 28 from lowest)
+      RR23_SPL_VIV_V9: 0.040  (rank 2 of 28 from lowest)
+
+#### OSD-515: sentences in ISA investigation file mentioning exclusion/techrep (4)
+   - A technical replicate is included for one sample in each group.
+   - Two separate libraries were made from the same extracted RNA for samples RR23_TMS_GC_G1, RR23_TMS_VIV_V1 and RR23_TMS_FLT_F6, to give technical replicates 1 and 2 for each sample.
+   - Note that since greater than 60% of the reads in samples RR23_TMS_FLT_F2, RR23_TMS_FLT_F6_techrep1, and RR23_TMS_FLT_F6_techrep2 were classified as unalignable to the transcriptome by RSEM, they were excluded from count normalization and differential expression analysis.
+   - For samples with technical replicates, only the first replicate was used for count normalization and differential expression analysis.
+   GLDS-515_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: counted-fraction (RSEM total counts / raw read count): median 0.61, min 0.04
+      RR23_TMS_FLT_F2: 0.120  (rank 3 of 30 from lowest)
+      RR23_TMS_FLT_F6_techrep1: 0.044  (rank 2 of 30 from lowest)
+      RR23_TMS_FLT_F6_techrep2: 0.044  (rank 1 of 30 from lowest)
+      RR23_TMS_GC_G1_techrep2: 0.556  (rank 9 of 30 from lowest)
+      RR23_TMS_VIV_V1_techrep2: 0.613  (rank 15 of 30 from lowest)
+
+#### OSD-611: sentences in ISA investigation file mentioning exclusion/techrep (1)
+   - Note that since greater than 60% of the reads in samples Mouse hippocampus 2 and Mouse hippocampus 5 were classified as unalignable to the transcriptome by RSEM, they were excluded from count normalization and differential expression analysis.
+   GLDS-592_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv: counted-fraction (RSEM total counts / raw read count): median 0.59, min 0.00
+      Mouse_hippocampus_2: 0.004  (rank 1 of 12 from lowest)
+      Mouse_hippocampus_5: 0.058  (rank 2 of 12 from lowest)
+
+#### OSD-936: sentences in ISA investigation file mentioning exclusion/techrep (2)
+   - Note that since greater than 60% of the reads in sample 1g_2 were classified as unalignable to the transcriptome by RSEM, it was excluded from count normalization and differential expression analysis.
+   - Note that since greater than 60% of the reads in sample 1g_48h_ISS_2 were classified as unalignable to the transcriptome by RSEM, it was excluded from count normalization and differential expression analysis.
+   GLDS-764_rna_seq_RSEM_Unnormalized_Counts_FLT_GLbulkRNAseq.csv: counted-fraction (RSEM total counts / raw read count): median 0.16, min 0.08
+      1g_48h_ISS_2: 0.084  (rank 1 of 8 from lowest)
+   GLDS-764_rna_seq_RSEM_Unnormalized_Counts_Ground_GLbulkRNAseq.csv: counted-fraction (RSEM total counts / raw read count): median 0.60, min 0.06
+      1g_2: 0.058  (rank 1 of 8 from lowest)
+
+#### OSD-462: sentences in ISA investigation file mentioning exclusion/techrep (4)
+   - For one sample, RR10_KDN_WT_FLT_F5, extracted RNA was aliquoted in to 5 separate Cell ID wells, samples labeled techrep 1-5.
+   - For samples with technical replicates, only the first replicate was used for count normalization and differential expression analysis.
+   - For samples with technical replicates, only the first replicate was used for count normalization and differential expression analysis.
+   - For samples with technical replicates, only the first replicate was used for count normalization and differential expression analysis.
+   GLDS-462_rna_seq_RSEM_Unnormalized_Counts_mRNA_GLbulkRNAseq.csv: counted-fraction (RSEM total counts / raw read count): median 0.79, min 0.70
+      RR10_KDN_WT_FLT_F1_mRNA_techrep2: 0.788  (rank 21 of 46 from lowest)
+      RR10_KDN_WT_GC_G3_mRNA_techrep2: 0.797  (rank 30 of 46 from lowest)
+   GLDS-462_rna_seq_RSEM_Unnormalized_Counts_totRNA_GLbulkRNAseq.csv: counted-fraction (RSEM total counts / raw read count): median 0.81, min 0.72
+      RR10_KDN_WT_BSL_B1_totRNA_techrep2: 0.818  (rank 37 of 49 from lowest)
+   GLDS-462_rna_seq_RSEM_Unnormalized_Counts_UPX_GLbulkRNAseq.csv: counted-fraction (RSEM total counts / raw read count): median 0.52, min 0.44
+      RR10_KDN_WT_FLT_F5_UPX_techrep2: 0.519  (rank 25 of 46 from lowest)

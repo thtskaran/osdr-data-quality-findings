@@ -1,0 +1,18 @@
+
+=== OSD-421  n=20  thymocyte median CPM-sum=1589
+{'clean': 16, 'T3': 4}
+                 thymocyte  thym_pct_of_median  rho_vs_core foreign_list  foreign_n_x0.5  foreign_n_x2.0 tier
+RR9_TMS_FLT_F3     1157.36               72.85         0.82          fat               1               1   T3
+RR9_TMS_FLT_F7     1361.83               85.72         0.86          fat               1               0   T3
+RR9_TMS_FLT_F10    1427.13               89.83         0.83          fat               1               0   T3
+RR9_TMS_GC_G2      1943.50              122.34         0.91          fat               1               0   T3
+clean samples: rho_vs_core min/median: 0.801 0.899
+flagged samples rho_vs_core: {'min': 0.818, '50%': 0.843, 'max': 0.909}
+
+=== OSD-289  n=18  thymocyte median CPM-sum=8522
+{'clean': 18}
+Empty DataFrame
+Columns: [thymocyte, thym_pct_of_median, rho_vs_core, foreign_list, foreign_n_x0.5, foreign_n_x2.0, tier]
+Index: []
+clean samples: rho_vs_core min/median: 0.953 0.984
+flagged samples rho_vs_core: {'min': nan, '50%': nan, 'max': nan}

@@ -1,0 +1,45 @@
+=== OSD-714: every file on disk, count of '1.6G' and '1/6G'
+  GLDS-638_rna_seq_SampleTable_GLbulkRNAseq.csv                          '1.6G' x6    '1/6G' x0    
+  GLDS-638_rna_seq_bulkRNASeq_v2_runsheet.csv                            '1.6G' x0    '1/6G' x6    
+  GLDS-638_rna_seq_contrasts_GLbulkRNAseq.csv                            '1.6G' x24   '1/6G' x24   
+  GLDS-638_rna_seq_differential_expression_GLbulkRNAseq.csv              '1.6G' x0    '1/6G' x100  (header line only)
+  GLDS-638_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv       '1.6G' x0    '1/6G' x100  (header line only)
+  OSD-714_metadata_OSD-714-ISA/s_OSD-714.txt                             '1.6G' x0    '1/6G' x6    
+  SampleTable rows:
+    "","condition"
+    "DRS284030","Mouse.Habitat.Unit.1..MHU.1....Ground.Control...1G.on.Earth"
+    "DRS284031","Mouse.Habitat.Unit.1..MHU.1....Ground.Control...1G.on.Earth"
+    "DRS284032","Mouse.Habitat.Unit.1..MHU.1....Ground.Control...1G.on.Earth"
+
+=== OSD-665 vs OSD-463 (same mission): tag number and body weight per animal, live records
+  fields: []
+  source names 665: ['RR-23_F1', 'RR-23_F2', 'RR-23_F3', 'RR-23_F4'] ... n = 27 | 463: ['RR-23_F1', 'RR-23_F2', 'RR-23_F3', 'RR-23_F4'] ... n = 27
+  animals matched by source name: 27
+  animal | 
+    RR-23_F1
+    RR-23_F2
+    RR-23_F3
+    RR-23_F4
+    RR-23_F5
+    RR-23_F6
+    RR-23_F7
+    RR-23_F8
+    RR-23_F9
+    RR-23_GC1
+    RR-23_GC2
+    RR-23_GC3
+    RR-23_GC4
+    RR-23_GC5
+    RR-23_GC6
+    RR-23_GC7
+    RR-23_GC8
+    RR-23_GC9
+    RR-23_V1
+    RR-23_V2
+    RR-23_V3
+    RR-23_V4
+    RR-23_V5
+    RR-23_V6
+    RR-23_V7
+    RR-23_V8
+    RR-23_V9

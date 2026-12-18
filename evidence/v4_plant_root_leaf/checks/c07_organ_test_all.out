@@ -1,0 +1,119 @@
+====================================================================================================
+OSD-134 organs: {'shoot': np.int64(18), 'root': np.int64(15)} 
+ table: None
+====================================================================================================
+OSD-16 organs: {'plant roots': np.int64(6), 'plant leaves': np.int64(2)} 
+ table: None
+====================================================================================================
+OSD-217 organs: {'root': np.int64(12), 'leaf': np.int64(12)} 
+ table: ./data/OSD-217/GLDS-217_rna_seq_Unnormalized_Counts.csv
+  panel genes found: leaf 20/20, root 16/16; matched samples 12/24
+  score by organ label (min / median / max):
+       count   min  median    max
+organ                            
+leaf       6 -0.19    5.62  10.94
+root       6 -0.48    5.38  11.00
+  GREEN-ROOT median gap 0.24; perfect separation: False; samples on wrong side of midpoint 5.50: 6
+                      organ    cls  score
+Atha_Ws_root_FLT_Rep1  root   ROOT  10.98
+Atha_Ws_root_FLT_Rep2  root   ROOT  10.98
+Atha_Ws_root_FLT_Rep3  root   ROOT  11.00
+Atha_Ws_leaf_GC_Rep1   leaf  GREEN   0.32
+Atha_Ws_leaf_GC_Rep2   leaf  GREEN   0.85
+Atha_Ws_leaf_GC_Rep3   leaf  GREEN  -0.19
+====================================================================================================
+OSD-223 organs: {'root': np.int64(20), 'shoot': np.int64(20)} 
+ table: ./data/OSD-223/GLDS-223_rna_seq_RSEM_Unnormalized_Counts.csv
+  panel genes found: leaf 20/20, root 16/16; matched samples 40/40
+  score by organ label (min / median / max):
+       count   min  median    max
+organ                            
+root      20 -4.97   -3.52  -1.26
+shoot     20  8.28    9.72  11.14
+  GREEN-ROOT median gap 13.23; perfect separation: True; samples on wrong side of midpoint 3.10: 0
+====================================================================================================
+OSD-411 organs: {'root tip': np.int64(16), 'mature root': np.int64(16), 'hypocotyl': np.int64(16), 'cotyledon': np.int64(16)} 
+ table: ./data/OSD-411/GLDS-411_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv
+  panel genes found: leaf 20/20, root 16/16; matched samples 64/64
+  score by organ label (min / median / max):
+             count   min  median    max
+organ                                  
+cotyledon       16  7.18   10.64  11.36
+hypocotyl       16  6.55    8.11   9.12
+mature root     16  0.93    2.42   3.69
+root tip        16 -1.81   -0.89  -0.31
+  GREEN-ROOT median gap 10.33; perfect separation: True; samples on wrong side of midpoint 5.48: 0
+====================================================================================================
+OSD-416 organs: {'leaf': np.int64(28), 'plant roots': np.int64(20)} 
+ table: None
+====================================================================================================
+OSD-427 organs: {'leaf': np.int64(24), 'root': np.int64(24)} 
+ table: ./data/OSD-427/GLDS-427_rna_seq_RSEM_Unnormalized_Counts.csv
+  panel genes found: leaf 20/20, root 16/16; matched samples 48/48
+  score by organ label (min / median / max):
+       count   min  median    max
+organ                            
+leaf      24  9.99   10.74  11.01
+root      24 -1.16   -0.48   0.31
+  GREEN-ROOT median gap 11.21; perfect separation: True; samples on wrong side of midpoint 5.13: 0
+====================================================================================================
+OSD-480 organs: {'cotyledon': np.int64(102), 'hypocotyl': np.int64(102), 'mature root': np.int64(102), 'root tip': np.int64(102)} 
+ table: None
+====================================================================================================
+OSD-522 organs: {'plant shoots': np.int64(24), 'plant roots': np.int64(12)} 
+ table: ./data/OSD-522/GLDS-522_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv
+  table holds only {'plant shoots': np.int64(12)} - organ test not applicable; scores: {'min': 8.77, '50%': 8.98, 'max': 9.27}
+====================================================================================================
+OSD-565 organs: {'plant roots': np.int64(30), 'plant leaves': np.int64(15)} 
+ table: ./data/OSD-565/GLDS-558_rna_seq_RSEM_Unnormalized_Counts.csv
+  panel genes found: leaf 20/20, root 16/16; matched samples 45/45
+  score by organ label (min / median / max):
+              count   min  median    max
+organ                                   
+plant leaves     15  8.83   10.45  10.77
+plant roots      30 -3.11   -2.16  -0.07
+  GREEN-ROOT median gap 12.61; perfect separation: True; samples on wrong side of midpoint 4.14: 0
+====================================================================================================
+OSD-624 organs: {'plant roots': np.int64(18), 'plant leaves': np.int64(18)} 
+ table: ./data/OSD-624/GLDS-611_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv
+  panel genes found: leaf 20/20, root 16/16; matched samples 36/36
+  score by organ label (min / median / max):
+              count   min  median    max
+organ                                   
+plant leaves     18  9.95   10.38  10.92
+plant roots      18 -3.03    0.77   2.42
+  GREEN-ROOT median gap 9.61; perfect separation: True; samples on wrong side of midpoint 5.57: 0
+====================================================================================================
+OSD-7 organs: {'plant shoots': np.int64(10), 'hypocotyl': np.int64(10), 'plant roots': np.int64(10), 'whole organism': np.int64(6)} 
+ table: ./data/OSD-7/GLDS-7_array_normalized_expression_probeset_GLmicroarray.csv
+  panel genes found: leaf 11/20, root 14/16; matched samples 36/36
+  score by organ label (min / median / max):
+                count   min  median   max
+organ                                    
+hypocotyl          10  5.33    5.79  6.14
+plant roots        10 -0.55    0.82  1.66
+plant shoots       10  7.94    8.17  8.35
+whole organism      6  5.05    5.62  6.53
+  GREEN-ROOT median gap 7.34; perfect separation: True; samples on wrong side of midpoint 4.50: 0
+====================================================================================================
+OSD-948 organs: {'roots': np.int64(48), 'leaves': np.int64(47)} 
+ table: None
+====================================================================================================
+OSD-971 organs: {'plant roots': np.int64(36), 'plant shoots': np.int64(36)} 
+ table: None
+
+SUMMARY (study, verdict, median gap, perfect separation, wrong-side samples)
+   OSD-134 | no table on disk |  |  | 
+   OSD-16 | no table on disk |  |  | 
+   OSD-217 | FAIL | 0.24 | False | 6/12
+   OSD-223 | PASS | 13.23 | True | 0/40
+   OSD-411 | PASS | 10.33 | True | 0/48
+   OSD-416 | no table on disk |  |  | 
+   OSD-427 | PASS | 11.21 | True | 0/48
+   OSD-480 | no table on disk |  |  | 
+   OSD-522 | N/A: one organ in table (plant shoots) |  |  | 
+   OSD-565 | PASS | 12.61 | True | 0/45
+   OSD-624 | PASS | 9.61 | True | 0/36
+   OSD-7 | PASS | 7.34 | True | 0/20
+   OSD-948 | no table on disk |  |  | 
+   OSD-971 | no table on disk |  |  | 

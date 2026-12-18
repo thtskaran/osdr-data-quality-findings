@@ -1,0 +1,74 @@
+== 463 s_OSD-463.txt ['Factor Value[Spaceflight]']
+Factor Value[Spaceflight]  Comment[Euthanasia Date]
+Ground Control             17-Jan-2021                 10
+Space Flight               14-Jan-2021                 12
+Vivarium Control           20-Jan-2021                  9
+dtype: int64
+== 464 s_OSD-464.txt ['Factor Value[Spaceflight]']
+Factor Value[Spaceflight]  Comment[Euthanasia Date]
+Ground Control             17-Jan-2021                  9
+Space Flight               14-Jan-2021                 10
+Vivarium Control           20-Jan-2021                  9
+dtype: int64
+== 465 s_OSD-465.txt ['Factor Value[Spaceflight]']
+Factor Value[Spaceflight]  Comment[Euthanasia Date]
+Ground Control             17-Jan-2021                 9
+Space Flight               14-Jan-2021                 9
+Vivarium Control           20-Jan-2021                 9
+dtype: int64
+== 506 s_OSD-506.txt ['Factor Value[Spaceflight]']
+Factor Value[Spaceflight]  Comment[Euthanasia Date]
+Ground Control             17-Jan-2021                 10
+Space Flight               14-Jan-2021                  9
+Vivarium Control           20-Jan-2021                  9
+dtype: int64
+== 512 s_OSD-512.txt ['Factor Value[Spaceflight]']
+Factor Value[Spaceflight]  Comment[Euthanasia Date]
+Ground Control             17-Jan-2021                 10
+Space Flight               14-Jan-2021                 10
+Vivarium Control           20-Jan-2021                 10
+dtype: int64
+== 513 s_OSD-513.txt ['Factor Value[Spaceflight]']
+Factor Value[Spaceflight]  Comment[Euthanasia Date]
+Ground Control             17-Jan-2021                 10
+Space Flight               14-Jan-2021                 10
+Vivarium Control           20-Jan-2021                 10
+dtype: int64
+== 515 s_OSD-515.txt ['Factor Value[Spaceflight]']
+Factor Value[Spaceflight]  Comment[Euthanasia Date]
+Ground Control             17-Jan-2021                 10
+Space Flight               14-Jan-2021                 10
+Vivarium Control           20-Jan-2021                 10
+dtype: int64
+== 525 s_OSD-525.txt ['Factor Value[Spaceflight]']
+Factor Value[Spaceflight]  Comment[Euthanasia Date]
+Ground Control             17-Jan-2021                 10
+Space Flight               14-Jan-2021                 10
+Vivarium Control           17-Jan-2021                  9
+dtype: int64
+== 576 s_OSD-576.txt ['Factor Value[Spaceflight]']
+Factor Value[Spaceflight]  Parameter Value[Euthanasia Date]
+Ground Control             14-Jan-2021                         9
+Space Flight               14-Jan-2021                         9
+Vivarium Control           20-Jan-2021                         9
+dtype: int64
+== 665 s_OSD-665.txt ['Factor Value[Spaceflight]']
+Factor Value[Spaceflight]  Comment[Euthanasia Date]
+Ground Control             14-Jan-2021                  1
+                           17-Jan-2021                  9
+Space Flight               14-Jan-2021                 10
+Vivarium Control           17-Jan-2021                  2
+                           20-Jan-2021                  8
+dtype: int64
+== 666 s_OSD-666.txt ['Factor Value[Spaceflight]']
+Factor Value[Spaceflight]  Comment[Euthanasia Date]
+Ground Control             17-Jan-2021                 10
+Space Flight               14-Jan-2021                 10
+Vivarium Control           20-Jan-2021                  9
+dtype: int64
+== 770 s_OSD-770.txt ['Factor Value[Spaceflight]']
+Factor Value[Spaceflight]  Comment[Euthanasia Date]
+Ground Control             17-Jan-2021                 10
+Space Flight               14-Jan-2021                 10
+Vivarium Control           20-Jan-2021                 10
+dtype: int64

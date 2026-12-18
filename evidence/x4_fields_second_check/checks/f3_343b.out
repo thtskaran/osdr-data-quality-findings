@@ -1,0 +1,89 @@
+Factor Value[Spaceflight]  Ground Control  Space Flight
+srcgrp                                                 
+F                                       0            40
+GC                                     39             1
+   Source Name  ... Factor Value[Tissue]
+64         GC2  ...   Quadriceps femoris
+
+[1 rows x 5 columns]
+     n mode Source Name Comment[Animal ID] Factor Value[Spaceflight] Factor Value[Tissue]
+49   5  POS         GC8                GC8            Ground Control   Quadriceps femoris
+40   5  NEG         GC8                GC8            Ground Control   Quadriceps femoris
+59   6  NEG         F10                F10              Space Flight   Quadriceps femoris
+70   6  POS         F10                F10              Space Flight   Quadriceps femoris
+20   7  NEG          F3                 F3              Space Flight        Gastrocnemius
+30   7  POS          F3                 F3              Space Flight        Gastrocnemius
+50   8  POS         GC4                GC4            Ground Control   Quadriceps femoris
+41   8  NEG         GC4                GC4            Ground Control   Quadriceps femoris
+31   9  POS          F8                 F8              Space Flight        Gastrocnemius
+21   9  NEG          F8                 F8              Space Flight        Gastrocnemius
+42  10  NEG         GC3                GC3            Ground Control   Quadriceps femoris
+51  10  POS         GC3                GC3            Ground Control   Quadriceps femoris
+52  11  POS         GC1                GC1            Ground Control   Quadriceps femoris
+43  11  NEG         GC1                GC1            Ground Control   Quadriceps femoris
+32  12  POS          F7                 F7              Space Flight        Gastrocnemius
+22  12  NEG          F7                 F7              Space Flight        Gastrocnemius
+33  13  POS         F10                F10              Space Flight        Gastrocnemius
+23  13  NEG         F10                F10              Space Flight        Gastrocnemius
+71  14  POS          F6                 F6              Space Flight   Quadriceps femoris
+60  14  NEG          F6                 F6              Space Flight   Quadriceps femoris
+24  16  NEG          F9                 F9              Space Flight        Gastrocnemius
+34  16  POS          F9                 F9              Space Flight        Gastrocnemius
+61  17  NEG          F2                 F2              Space Flight   Quadriceps femoris
+72  17  POS          F2                 F2              Space Flight   Quadriceps femoris
+10  18  POS         GC4                GC4            Ground Control        Gastrocnemius
+0   18  NEG         GC4                GC4            Ground Control        Gastrocnemius
+73  19  POS          F1                 F1              Space Flight   Quadriceps femoris
+62  19  NEG          F1                 F1              Space Flight   Quadriceps femoris
+1   20  NEG         GC2                GC2            Ground Control        Gastrocnemius
+11  20  POS         GC2                GC2            Ground Control        Gastrocnemius
+63  21  NEG          F7                 F7              Space Flight   Quadriceps femoris
+74  21  POS          F7                 F7              Space Flight   Quadriceps femoris
+64  22  NEG         GC2                GC2              Space Flight   Quadriceps femoris
+53  22  POS         GC2                GC2            Ground Control   Quadriceps femoris
+65  23  NEG          F3                 F3              Space Flight   Quadriceps femoris
+75  23  POS          F3                 F3              Space Flight   Quadriceps femoris
+35  24  POS          F1                 F1              Space Flight        Gastrocnemius
+25  24  NEG          F1                 F1              Space Flight        Gastrocnemius
+66  25  NEG          F9                 F9              Space Flight   Quadriceps femoris
+76  25  POS          F9                 F9              Space Flight   Quadriceps femoris
+26  27  NEG          F6                 F6              Space Flight        Gastrocnemius
+36  27  POS          F6                 F6              Space Flight        Gastrocnemius
+27  28  NEG          F2                 F2              Space Flight        Gastrocnemius
+37  28  POS          F2                 F2              Space Flight        Gastrocnemius
+38  29  POS          F4                 F4              Space Flight        Gastrocnemius
+28  29  NEG          F4                 F4              Space Flight        Gastrocnemius
+2   30  NEG         GC8                GC8            Ground Control        Gastrocnemius
+12  30  POS         GC8                GC8            Ground Control        Gastrocnemius
+77  31  POS          F5                 F5              Space Flight   Quadriceps femoris
+67  31  NEG          F5                 F5              Space Flight   Quadriceps femoris
+13  32  POS         GC1                GC1            Ground Control        Gastrocnemius
+3   32  NEG         GC1                GC1            Ground Control        Gastrocnemius
+29  33  NEG          F5                 F5              Space Flight        Gastrocnemius
+39  33  POS          F5                 F5              Space Flight        Gastrocnemius
+68  34  NEG          F8                 F8              Space Flight   Quadriceps femoris
+78  34  POS          F8                 F8              Space Flight   Quadriceps femoris
+79  35  POS          F4                 F4              Space Flight   Quadriceps femoris
+69  35  NEG          F4                 F4              Space Flight   Quadriceps femoris
+14  36  POS         GC3                GC3            Ground Control        Gastrocnemius
+4   36  NEG         GC3                GC3            Ground Control        Gastrocnemius
+5   38  NEG        GC10               GC10            Ground Control        Gastrocnemius
+15  38  POS        GC10               GC10            Ground Control        Gastrocnemius
+6   39  NEG         GC5                GC5            Ground Control        Gastrocnemius
+16  39  POS         GC5                GC5            Ground Control        Gastrocnemius
+44  40  NEG         GC5                GC5            Ground Control   Quadriceps femoris
+54  40  POS         GC5                GC5            Ground Control   Quadriceps femoris
+55  41  POS        GC10               GC10            Ground Control   Quadriceps femoris
+45  41  NEG        GC10               GC10            Ground Control   Quadriceps femoris
+46  42  NEG         GC6                GC6            Ground Control   Quadriceps femoris
+56  42  POS         GC6                GC6            Ground Control   Quadriceps femoris
+7   43  NEG         GC9                GC9            Ground Control        Gastrocnemius
+17  43  POS         GC9                GC9            Ground Control        Gastrocnemius
+18  44  POS         GC6                GC6            Ground Control        Gastrocnemius
+8   44  NEG         GC6                GC6            Ground Control        Gastrocnemius
+57  45  POS         GC9                GC9            Ground Control   Quadriceps femoris
+47  45  NEG         GC9                GC9            Ground Control   Quadriceps femoris
+58  46  POS         GC7                GC7            Ground Control   Quadriceps femoris
+48  46  NEG         GC7                GC7            Ground Control   Quadriceps femoris
+9   47  NEG         GC7                GC7            Ground Control        Gastrocnemius
+19  47  POS         GC7                GC7            Ground Control        Gastrocnemius

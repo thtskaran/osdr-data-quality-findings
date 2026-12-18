@@ -1,0 +1,16 @@
+cls                    label                       
+REAL                   CLAIM V6-A                       54
+                       CLAIM V6-B                        2
+                       CLAIM V6-C                       24
+                       CLAIM V6-D                       16
+                       NEW                              44
+                       NEW (+V6-A rows for OSD-665)     25
+REAL (unresolved)      NEW                              32
+cohort name collision  CLAIM V6-C                       16
+formatting             CLAIM V6-B                        4
+                       NEW                             523
+dtype: int64
+Empty DataFrame
+Columns: [mission, animal, field, studies_and_values]
+Index: []
+short-tag rows by study: {'OSD-478': 4, 'OSD-513': 3, 'OSD-515': 3, 'OSD-463': 2, 'OSD-464': 2, 'OSD-512': 2, 'OSD-525': 2}

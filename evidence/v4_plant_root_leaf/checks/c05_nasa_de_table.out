@@ -1,0 +1,57 @@
+DE table rows: 23251  genes in normalised table: 23251
+Sample columns in DE table identical to normalised table: False
+Sample columns in DE table == normalised table + 1 (pseudocount): True
+  Group.Mean_(leaf & Ground Control) == mean of sample-table columns ['leaf_GC_Rep1', 'leaf_GC_Rep2', 'leaf_GC_Rep3']: True
+  Group.Mean_(leaf & Space Flight) == mean of sample-table columns ['leaf_FLT_Rep1', 'leaf_FLT_Rep2', 'leaf_FLT_Rep3']: True
+  Group.Mean_(root & Ground Control) == mean of sample-table columns ['root_GC_Rep1', 'root_GC_Rep2', 'root_GC_Rep3']: True
+  Group.Mean_(root & Space Flight) == mean of sample-table columns ['root_FLT_Rep1', 'root_FLT_Rep2', 'root_FLT_Rep3']: True
+
+Genes with adjusted p < 0.05 (and also |log2FC| >= 1) per contrast (NASA labels):
+  (leaf & Ground Control)v(leaf & Space Flight)           padj<0.05:  15193   +|LFC|>=1:   9069   tested: 23240
+  (leaf & Ground Control)v(root & Ground Control)         padj<0.05:    140   +|LFC|>=1:     58   tested: 20990
+  (leaf & Ground Control)v(root & Space Flight)           padj<0.05:  15378   +|LFC|>=1:   9169   tested: 23240
+  (leaf & Space Flight)v(root & Ground Control)           padj<0.05:  15428   +|LFC|>=1:   9151   tested: 23240
+  (leaf & Space Flight)v(root & Space Flight)             padj<0.05:   3487   +|LFC|>=1:   1029   tested: 21887
+  (root & Ground Control)v(root & Space Flight)           padj<0.05:  15324   +|LFC|>=1:   9206   tested: 23240
+  (leaf & Space Flight)v(leaf & Ground Control)           padj<0.05:  15193   +|LFC|>=1:   9069   tested: 23240
+  (root & Ground Control)v(leaf & Ground Control)         padj<0.05:    140   +|LFC|>=1:     58   tested: 20990
+  (root & Space Flight)v(leaf & Ground Control)           padj<0.05:  15378   +|LFC|>=1:   9169   tested: 23240
+  (root & Ground Control)v(leaf & Space Flight)           padj<0.05:  15428   +|LFC|>=1:   9151   tested: 23240
+  (root & Space Flight)v(leaf & Space Flight)             padj<0.05:   3487   +|LFC|>=1:   1029   tested: 21887
+  (root & Space Flight)v(root & Ground Control)           padj<0.05:  15324   +|LFC|>=1:   9206   tested: 23240
+
+What NASA's labelled groups actually contain (from C03):
+  NASA 'root & Ground Control' = true GC root (GSM2516794-796)
+  NASA 'root & Space Flight' = true GC LEAF (GSM2516797-799)
+  NASA 'leaf & Ground Control' = true FLIGHT ROOT (GSM2516800-802)
+  NASA 'leaf & Space Flight' = true FLIGHT leaf (GSM2516803-805)
+
+Marker log2FC in NASA's two 'flight vs ground' contrasts:
+  AT1G67090 RBCS1A       root FLTvGC    7.35   leaf FLTvGC    6.67
+  AT5G38430 RBCS1B       root FLTvGC    9.77   leaf FLTvGC    9.27
+  AT5G38420 RBCS2B       root FLTvGC   10.80   leaf FLTvGC   10.35
+  AT5G38410 RBCS3B       root FLTvGC    9.46   leaf FLTvGC    8.93
+  AT1G29920 LHCB1.1/CAB2 root FLTvGC   10.41   leaf FLTvGC    9.62
+  AT1G29910 LHCB1.2/CAB3 root FLTvGC    7.82   leaf FLTvGC    6.19
+  AT1G12560 EXPA7        root FLTvGC   -8.38   leaf FLTvGC   -6.97
+  AT1G62980 EXPA18       root FLTvGC   -9.55   leaf FLTvGC   -7.96
+  AT3G62680 PRP3         root FLTvGC   -8.50   leaf FLTvGC   -7.88
+  AT5G49270 COBL9        root FLTvGC   -6.58   leaf FLTvGC   -6.73
+  AT1G12040 LRX1         root FLTvGC   -9.80   leaf FLTvGC   -7.99
+  AT2G36100 CASP1        root FLTvGC   -9.24   leaf FLTvGC   -7.20
+
+Authors' ROOTFT.vs.ROOTGC: 65 rows, 65 genes; Qval max 0.0482; |logFC| min 1.00; up 42 down 23
+
+Authors' LEAFFT.vs.LEAFGC: 608 rows, 608 genes; Qval max 0.0479; |logFC| min 1.00; up 446 down 162
+
+ROOT: NASA contrast '(leaf & Ground Control)v(root & Ground Control)' (= true flight vs ground root under corrected identities)
+  NASA padj<0.05: 140   authors' DEGs: 65   authors' DEGs found in NASA table: 63
+  Pearson r of authors' logFC (FT vs GC) with NASA log2FC of this contrast: 0.993; sign agreement 100.0%
+  of authors' DEGs, NASA padj<0.05 in this contrast: 37
+  vs NASA's labelled '(root & Space Flight)v(root & Ground Control)': r=0.505; sign agreement 77.8%
+
+LEAF: NASA contrast '(leaf & Space Flight)v(root & Space Flight)' (= true flight vs ground leaf under corrected identities)
+  NASA padj<0.05: 3487   authors' DEGs: 608   authors' DEGs found in NASA table: 602
+  Pearson r of authors' logFC (FT vs GC) with NASA log2FC of this contrast: 0.995; sign agreement 99.7%
+  of authors' DEGs, NASA padj<0.05 in this contrast: 574
+  vs NASA's labelled '(leaf & Space Flight)v(leaf & Ground Control)': r=0.107; sign agreement 59.3%

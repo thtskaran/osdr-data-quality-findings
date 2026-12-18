@@ -1,0 +1,20 @@
+OSD-155 sex: label vs genes
+sex_by_genes  female  male
+sex                       
+female            47     0
+male               0    48
+gaps: Y score 2.22 XIST 5.6
+RECONSTRUCTION (label-free): donor ARI 1.0 purity 1.0 | dose accuracy 1.0
+dose_inf  0.0  0.1  0.5  2.0
+dose                        
+0.0        24    0    0    0
+0.1         0   24    0    0
+0.5         0    0   24    0
+2.0         0    0    0   23
+arrays whose (donor,dose) both recovered: 95 of 95
+0 none (labels as deposited, control)                   changed   0 | detected   0 | missed   0 | false alarms   0 of 95 unchanged
+S1 all sex labels inverted                              changed  95 | detected  95 | missed   0 | false alarms   0 of 0 unchanged
+S2 positional labels from arbitrary file order          changed  95 | detected  88 | missed   7 | false alarms   0 of 0 unchanged
+S3 cyclic dose shift within 6 of 24 donors              changed  24 | detected  24 | missed   0 | false alarms   0 of 71 unchanged
+S4 ten random within-donor dose swaps                   changed  18 | detected  18 | missed   0 | false alarms   0 of 77 unchanged
+S5 20 arrays carry another array's donor+dose+sex labels changed  20 | detected  20 | missed   0 | false alarms   0 of 75 unchanged

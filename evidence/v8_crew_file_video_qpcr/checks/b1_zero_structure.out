@@ -1,0 +1,83 @@
+===== I4-FP1 genes 61852 samples 16
+lfc exact zero: all 0.9946 ; among p non-NA (n=19161) 0.9827 ; among p NA (n=42691) 1.0000
+padj non-NA genes: 3419 zero among them 0.9064
+genes with all-zero counts: 42689 ; lfc zero among them 1.0 ; p NA among them 1.0
+non-zero lfc: n=332  |lfc| quantiles [0.001, 0.001, 0.001, 0.001, 0.00169, 0.002]
+mean-count quantiles of zero-lfc tested genes: [0.06, 1.5, 20.38, 168.6]
+mean-count quantiles of non-zero-lfc tested genes: [19.16, 60.91, 379.39, 2323.84]
+                          n    zero  absmed
+bin                                        
+[0.0, 0.1)             2946  1.0000     0.0
+[0.1, 0.5)             3868  1.0000     0.0
+[0.5, 1.0)             1589  1.0000     0.0
+[1.0, 2.0)             1749  1.0000     0.0
+[2.0, 5.0)             2701  1.0000     0.0
+[5.0, 10.0)            2349  0.9983     0.0
+[10.0, 20.0)           1735  0.9798     0.0
+[20.0, 50.0)           1337  0.9252     0.0
+[50.0, 100.0)           454  0.8150     0.0
+[100.0, 1000000000.0)   433  0.7483     0.0
+p-value among zero-lfc tested genes quantiles [0.148, 0.767, 0.968] ; nonzero [0.0003, 0.0254, 0.1582]
+pipeline lfc exact zero 0 nonNA 19361
+===== I4-RP1 genes 61852 samples 8
+lfc exact zero: all 0.7344 ; among p non-NA (n=17348) 0.0530 ; among p NA (n=44504) 1.0000
+padj non-NA genes: 3384 zero among them 0.0446
+genes with all-zero counts: 44504 ; lfc zero among them 1.0 ; p NA among them 1.0
+non-zero lfc: n=16428  |lfc| quantiles [0.001, 0.001, 0.004, 0.019, 0.17073, 1.978]
+mean-count quantiles of zero-lfc tested genes: [0.25, 1.12, 22.0, 132.54]
+mean-count quantiles of non-zero-lfc tested genes: [0.12, 2.38, 26.88, 288.21]
+                          n    zero  absmed
+bin                                        
+[0.1, 0.5)             4730  0.0628   0.001
+[0.5, 1.0)             1657  0.0869   0.003
+[1.0, 2.0)             1754  0.0433   0.005
+[2.0, 5.0)             2751  0.0389   0.007
+[5.0, 10.0)            2342  0.0465   0.007
+[10.0, 20.0)           1835  0.0458   0.007
+[20.0, 50.0)           1365  0.0454   0.006
+[50.0, 100.0)           476  0.0567   0.007
+[100.0, 1000000000.0)   438  0.0320   0.007
+p-value among zero-lfc tested genes quantiles [0.957, 0.982, 0.998] ; nonzero [0.1241, 0.718, 0.9381]
+pipeline lfc exact zero 0 nonNA 17432
+===== I4-LP4 genes 61852 samples 16
+lfc exact zero: all 0.9969 ; among p non-NA (n=18558) 0.9898 ; among p NA (n=43294) 1.0000
+padj non-NA genes: 18558 zero among them 0.9898
+genes with all-zero counts: 43292 ; lfc zero among them 1.0 ; p NA among them 1.0
+non-zero lfc: n=190  |lfc| quantiles [0.001, 0.001, 0.001, 0.001, 0.002, 0.002]
+mean-count quantiles of zero-lfc tested genes: [0.06, 1.38, 18.14, 158.71]
+mean-count quantiles of non-zero-lfc tested genes: [17.56, 64.88, 406.39, 1489.77]
+                          n    zero  absmed
+bin                                        
+[0.0, 0.1)             2878  1.0000     0.0
+[0.1, 0.5)             3792  1.0000     0.0
+[0.5, 1.0)             1648  1.0000     0.0
+[1.0, 2.0)             1774  1.0000     0.0
+[2.0, 5.0)             2877  0.9997     0.0
+[5.0, 10.0)            2234  0.9991     0.0
+[10.0, 20.0)           1543  0.9864     0.0
+[20.0, 50.0)           1063  0.9501     0.0
+[50.0, 100.0)           383  0.8930     0.0
+[100.0, 1000000000.0)   366  0.8033     0.0
+p-value among zero-lfc tested genes quantiles [0.153, 0.747, 0.973] ; nonzero [0.0008, 0.0384, 0.2259]
+pipeline lfc exact zero 0 nonNA 18692
+===== I4-FP2 genes 61852 samples 24
+lfc exact zero: all 0.9956 ; among p non-NA (n=19987) 0.9863 ; among p NA (n=41865) 1.0000
+padj non-NA genes: 19987 zero among them 0.9863
+genes with all-zero counts: 41863 ; lfc zero among them 1.0 ; p NA among them 1.0
+non-zero lfc: n=273  |lfc| quantiles [0.001, 0.001, 0.001, 0.001, 0.001, 0.001]
+mean-count quantiles of zero-lfc tested genes: [0.04, 1.08, 17.71, 176.94]
+mean-count quantiles of non-zero-lfc tested genes: [9.65, 26.71, 147.93, 736.06]
+                          n    zero  absmed
+bin                                        
+[0.0, 0.1)             4425  1.0000     0.0
+[0.1, 0.5)             3556  1.0000     0.0
+[0.5, 1.0)             1606  1.0000     0.0
+[1.0, 2.0)             1752  1.0000     0.0
+[2.0, 5.0)             2839  0.9996     0.0
+[5.0, 10.0)            2296  0.9874     0.0
+[10.0, 20.0)           1609  0.9559     0.0
+[20.0, 50.0)           1131  0.9169     0.0
+[50.0, 100.0)           390  0.8974     0.0
+[100.0, 1000000000.0)   383  0.9008     0.0
+p-value among zero-lfc tested genes quantiles [0.177, 0.786, 0.973] ; nonzero [0.0095, 0.0737, 0.2387]
+pipeline lfc exact zero 0 nonNA 20164

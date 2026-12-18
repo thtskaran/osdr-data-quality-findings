@@ -1,0 +1,113 @@
+(26, 36)
+['Source Name', 'Sample Name', 'Characteristics[Organism]', 'Characteristics[Cell Line]', 'Characteristics[Material Type]', 'Factor Value[Altered Gravity]', 'Factor Value[Treatment]', 'Comment[Original Submitted Sample Name]', 'Protocol REF', 'Protocol REF.1', 'Parameter Value[duration]', 'Parameter Value[Growth Temperature]', 'Protocol REF.2', 'Parameter Value[Sample Preservation Method]', 'Parameter Value[Sample St
+-- Characteristics[Organism] {'Homo sapiens': 26}
+-- Characteristics[Cell Line] {'U937 Cells': 26}
+-- Characteristics[Material Type] {'Cells': 26}
+-- Factor Value[Altered Gravity] {'uG by parabolic flight': 11, '1G on Earth': 10, '13.5G by parabolic flight': 5}
+-- Factor Value[Treatment] {'without inhibitor SKF96365': 18, 'with inhibitor SKF96365': 8}
+-- Comment[Original Submitted Sample Name] {'GSM2700787': 1, 'GSM2700788': 1, 'GSM2700789': 1, 'GSM2700790': 1, 'GSM2700791': 1, 'GSM2700792': 1, 'GSM2700793': 1, 'GSM2700794': 1, 'GSM2700795': 1, 'GSM2700796': 1, 'GSM2700797': 1, 'GSM2700798': 1, 'GSM2700799': 1, 'GSM2700800': 1, 'GSM2700801': 1, 'GSM2700802': 1, 'GSM2700803': 1, 'GSM2700804': 1, 'GSM2700805': 1, 'GSM2700806': 1, 'GSM2700807': 1, 'GSM2700808': 1, 'G
+-- Protocol REF {'growth': 26}
+-- Protocol REF.1 {'treatment': 26}
+-- Parameter Value[duration] {'300': 21, '75': 5}
+-- Parameter Value[Growth Temperature] {'36.5': 26}
+-- Protocol REF.2 {'sample collection': 26}
+-- Parameter Value[Sample Preservation Method] {'RLT Buffer': 26}
+-- Parameter Value[Sample Storage Temperature] {'4': 26}
+                             Sample Name Factor Value[Altered Gravity]     Factor Value[Treatment] Parameter Value[duration]
+0      Hsap_U937_Cells_FLT_uG_noSKF_Rep1        uG by parabolic flight  without inhibitor SKF96365                       300
+1      Hsap_U937_Cells_FLT_uG_noSKF_Rep2        uG by parabolic flight  without inhibitor SKF96365                       300
+2      Hsap_U937_Cells_FLT_uG_noSKF_Rep3        uG by parabolic flight  without inhibitor SKF96365                       300
+3      Hsap_U937_Cells_FLT_uG_noSKF_Rep4        uG by parabolic flight  without inhibitor SKF96365                       300
+4      Hsap_U937_Cells_FLT_uG_noSKF_Rep5        uG by parabolic flight  without inhibitor SKF96365                       300
+5      Hsap_U937_Cells_FLT_uG_noSKF_Rep6        uG by parabolic flight  without inhibitor SKF96365                       300
+6      Hsap_U937_Cells_FLT_uG_noSKF_Rep7        uG by parabolic flight  without inhibitor SKF96365                       300
+7        Hsap_U937_Cells_FLT_uG_SKF_Rep1        uG by parabolic flight     with inhibitor SKF96365                       300
+8        Hsap_U937_Cells_FLT_uG_SKF_Rep2        uG by parabolic flight     with inhibitor SKF96365                       300
+9        Hsap_U937_Cells_FLT_uG_SKF_Rep3        uG by parabolic flight     with inhibitor SKF96365                       300
+10       Hsap_U937_Cells_FLT_uG_SKF_Rep4        uG by parabolic flight     with inhibitor SKF96365                       300
+11  Hsap_U937_Cells_FLT_13.5G_noSKF_Rep1     13.5G by parabolic flight  without inhibitor SKF96365                        75
+12  Hsap_U937_Cells_FLT_13.5G_noSKF_Rep2     13.5G by parabolic flight  without inhibitor SKF96365                        75
+13  Hsap_U937_Cells_FLT_13.5G_noSKF_Rep3     13.5G by parabolic flight  without inhibitor SKF96365                        75
+14  Hsap_U937_Cells_FLT_13.5G_noSKF_Rep4     13.5G by parabolic flight  without inhibitor SKF96365                        75
+15  Hsap_U937_Cells_FLT_13.5G_noSKF_Rep5     13.5G by parabolic flight  without inhibitor SKF96365                        75
+16      Hsap_U937_Cells_GC_1G_noSKF_Rep1                   1G on Earth  without inhibitor SKF96365                       300
+17      Hsap_U937_Cells_GC_1G_noSKF_Rep2                   1G on Earth  without inhibitor SKF96365                       300
+18      Hsap_U937_Cells_GC_1G_noSKF_Rep3                   1G on Earth  without inhibitor SKF96365                       300
+19      Hsap_U937_Cells_GC_1G_noSKF_Rep4                   1G on Earth  without inhibitor SKF96365                       300
+20      Hsap_U937_Cells_GC_1G_noSKF_Rep5                   1G on Earth  without inhibitor SKF96365                       300
+21      Hsap_U937_Cells_GC_1G_noSKF_Rep6                   1G on Earth  without inhibitor SKF96365                       300
+22        Hsap_U937_Cells_GC_1G_SKF_Rep1                   1G on Earth     with inhibitor SKF96365                       300
+23        Hsap_U937_Cells_GC_1G_SKF_Rep2                   1G on Earth     with inhibitor SKF96365                       300
+24        Hsap_U937_Cells_GC_1G_SKF_Rep3                   1G on Earth     with inhibitor SKF96365                       300
+25        Hsap_U937_Cells_GC_1G_SKF_Rep4                   1G on Earth     with inhibitor SKF96365                       300
+!Series_title	"Dynamic gene expression response to altered gravity in human myelomonocytic U937 cells [sounding rocket]"
+!Series_geo_accession	"GSE101299"
+!Series_status	"Public on Oct 16 2018"
+!Series_submission_date	"Jul 12 2017"
+!Series_last_update_date	"Feb 14 2019"
+!Series_pubmed_id	"30669540"
+!Series_pubmed_id	"30185876"
+!Series_pubmed_id	"30231541"
+!Series_summary	"We investigated differentially regulated genes in human myelomonocytic U937 cells in 20s and 5min microgravity and in hypergravity and compared expression profiles to identify potential gravity-regulated genes and adaptation processes."
+!Series_overall_design	"Human myelomonocytic U937 cells  were exposed to altered gravity during a sounding rocket mission."
+!Series_type	"Expression profiling by array"
+!Series_contributor	"Cora,S,Thiel"
+!Series_contributor	"Svantje,,Tauber"
+!Series_contributor	"Swantje,,Hauschild"
+!Series_contributor	"Andreas,,Huge"
+!Series_contributor	"Beatrice,A,Lauber"
+!Series_contributor	"Jennifer,,Polzer"
+!Series_contributor	"Katrin,,Paulsen"
+!Series_contributor	"Hartwin,,Lier"
+!Series_contributor	"Frank,,Engelmann"
+!Series_contributor	"Burkhard,,Schmitz"
+!Series_contributor	"Andreas,,Schütte"
+!Series_contributor	"Liliana,E,Layer"
+!Series_contributor	"Oliver,,Ullrich"
+!Series_sample_id	"GSM2700787 GSM2700788 GSM2700789 GSM2700790 GSM2700791 GSM2700792 GSM2700793 GSM2700794 GSM2700795 GSM2700796 GSM2700797 GSM2700798 GSM2700799 GSM2700800 GSM2700801 GSM2700802 GSM2700803 GSM2700804 GSM2700805 GSM2700806 GSM2700807 GSM2700808 GSM2700809 GSM2700810 GSM2700811 GSM2700812 "
+!Series_contact_name	"Cora,S.,Thiel"
+!Series_contact_email	"<email in the public record>"
+!Series_contact_department	"Institute of Anatomy"
+!Series_contact_institute	"University of Zurich"
+!Series_contact_address	"Winterthurerstrasse 190"
+!Series_contact_city	"Zurich"
+!Series_contact_zip/postal_code	"8057"
+!Series_contact_country	"Switzerland"
+!Series_supplementary_file	"ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE101nnn/GSE101299/suppl/GSE101299_RAW.tar"
+!Series_platform_id	"GPL18943"
+!Series_platform_taxid	"9606"
+!Series_sample_taxid	"9606"
+!Series_relation	"SubSeries of: GSE101309"
+!Series_relation	"BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA393991"
+!Sample_title	"U937 300s microgravity rep1"	"U937 300s microgravity rep2"	"U937 300s microgravity rep3"	"U937 300s microgravity rep4"	"U937 300s microgravity rep5"	"U937 300s microgravity rep6"	"U937 300s microgravity rep7"	"U937 300s microgravity plus inhibitor SKF96365 rep1"	"U937 300s microgravity plus inhibitor SKF96365 rep2"	"U937 300s microgravity plus inhibitor SKF96365 rep3"	"U937 300s mic
+!Sample_geo_accession	"GSM2700787"	"GSM2700788"	"GSM2700789"	"GSM2700790"	"GSM2700791"	"GSM2700792"	"GSM2700793"	"GSM2700794"	"GSM2700795"	"GSM2700796"	"GSM2700797"	"GSM2700798"	"GSM2700799"	"GSM2700800"	"GSM2700801"	"GSM2700802"	"GSM2700803"	"GSM2700804"	"GSM2700805"	"GSM2700806"	"GSM2700807"	"GSM2700808"	"GSM2700809"	"GSM2700810"	"GSM2700811"	"GSM2700812"
+!Sample_status	"Public on Oct 16 2018"	"Public on Oct 16 2018"	"Public on Oct 16 2018"	"Public on Oct 16 2018"	"Public on Oct 16 2018"	"Public on Oct 16 2018"	"Public on Oct 16 2018"	"Public on Oct 16 2018"	"Public on Oct 16 2018"	"Public on Oct 16 2018"	"Public on Oct 16 2018"	"Public on Oct 16 2018"	"Public on Oct 16 2018"	"Public on Oct 16 2018"	"Public on Oct 16 2018"	"Public on Oct 16 2018"	"
+!Sample_submission_date	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"	"Jul 12 2017"
+!Sample_last_update_date	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"	"Oct 16 2018"
+!Sample_type	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"	"RNA"
+!Sample_channel_count	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"	"1"
+!Sample_source_name_ch1	"U937 cells (ATCC CRL1593.2)"	"U937 cells (ATCC CRL1593.2)"	"U937 cells (ATCC CRL1593.2)"	"U937 cells (ATCC CRL1593.2)"	"U937 cells (ATCC CRL1593.2)"	"U937 cells (ATCC CRL1593.2)"	"U937 cells (ATCC CRL1593.2)"	"U937 cells (ATCC CRL1593.2)"	"U937 cells (ATCC CRL1593.2)"	"U937 cells (ATCC CRL1593.2)"	"U937 cells (ATCC CRL1593.2)"	"U937 cells (ATCC CRL1593.2)"	"U937 cells (ATC
+!Sample_organism_ch1	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Homo sapiens"	"Hom
+!Sample_characteristics_ch1	"tissue: Pleura/pleural effusion, lymphocyte, myeloid, monocyte"	"tissue: Pleura/pleural effusion, lymphocyte, myeloid, monocyte"	"tissue: Pleura/pleural effusion, lymphocyte, myeloid, monocyte"	"tissue: Pleura/pleural effusion, lymphocyte, myeloid, monocyte"	"tissue: Pleura/pleural effusion, lymphocyte, myeloid, monocyte"	"tissue: Pleura/pleural effusion, lymphocyte, m
+!Sample_characteristics_ch1	"altered gravity condition: microgravity"	"altered gravity condition: microgravity"	"altered gravity condition: microgravity"	"altered gravity condition: microgravity"	"altered gravity condition: microgravity"	"altered gravity condition: microgravity"	"altered gravity condition: microgravity"	"altered gravity condition: microgravity plus inhibitor SKF96365"	"altered gra
+!Sample_treatment_protocol_ch1	"Human U937 cells were exposed to altered gravity conditions during a sounding rocket flight."	"Human U937 cells were exposed to altered gravity conditions during a sounding rocket flight."	"Human U937 cells were exposed to altered gravity conditions during a sounding rocket flight."	"Human U937 cells were exposed to altered gravity conditions during a sounding rocke
+!Sample_growth_protocol_ch1	"U937 cells were cultured in RPMI 1640 medium (Biochrom/MerckMillipore, Germany), supplemented with 10% fetal bovine serum (FBS Superior; Biochrom/Merck Millipore, Germany), 2mM glutamine (Gibco/Life Technologies, Germany), and 100U/mL penicillin as well as 100 ug/mL streptomycin (Gibco/Life Technologies, Germany). Cells were seeded with a density of 0.2 × 10e6 cells/mL
+!Sample_molecule_ch1	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"	"total RNA"
+!Sample_extract_protocol_ch1	"Total RNA was extracted using the RNeasy Midi and Maxi kit (Qiagen, Germany). The RNA quality and concentration  integrity was measured using an Agilent 2100 Bioanalyzer (Agilent Technologies, USA)."	"Total RNA was extracted using the RNeasy Midi and Maxi kit (Qiagen, Germany). The RNA quality and concentration  integrity was measured using an Agilent 2100 Bioanalyzer
+!Sample_label_ch1	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"	"Cy3"
+!Sample_label_protocol_ch1	"Cy3-labeling with the “Low RNA Input Linear Amplification Kit, PLUS, One-Color” (Agilent Technologies)"	"Cy3-labeling with the “Low RNA Input Linear Amplification Kit, PLUS, One-Color” (Agilent Technologies)"	"Cy3-labeling with the “Low RNA Input Linear Amplification Kit, PLUS, One-Color” (Agilent Technologies)"	"Cy3-labeling with the “Low RNA Input Linear Amplification
+!Sample_taxid_ch1	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"	"9606"
+!Sample_hyb_protocol	"Hybridization for 17.5 h to a NimbleGen expression microarray (12 × 135,000 features) employing the “Gene Expression Hybridization Kit” (Agilent Technologies)"	"Hybridization for 17.5 h to a NimbleGen expression microarray (12 × 135,000 features) employing the “Gene Expression Hybridization Kit” (Agilent Technologies)"	"Hybridization for 17.5 h to a NimbleGen expression micro
+!Sample_scan_protocol	"Scanning was performed using the Microarray Scanner G2505B (Agilent Technologies)"	"Scanning was performed using the Microarray Scanner G2505B (Agilent Technologies)"	"Scanning was performed using the Microarray Scanner G2505B (Agilent Technologies)"	"Scanning was performed using the Microarray Scanner G2505B (Agilent Technologies)"	"Scanning was performed using the Microarr
+!Sample_description	"ug"	"ug"	"ug"	"ug"	"ug"	"ug"	"ug"	"ug + SKF"	"ug + SKF"	"ug + SKF"	"ug + SKF"	"BL-TX hyp-g"	"BL-TX hyp-g"	"BL-TX hyp-g"	"BL-TX hyp-g"	"BL-TX hyp-g"	"H/W 1g GC"	"H/W 1g GC"	"H/W 1g GC"	"H/W 1g GC"	"H/W 1g GC"	"H/W 1g GC"	"H/W 1g GC + SKF"	"H/W 1g GC + SKF"	"H/W 1g GC + SKF"	"H/W 1g GC + SKF"
+!Sample_data_processing	"The image files of the scanner were analyzed with the NimbleScan Software 2.6 using the robustmultiarray analysis (RMA) with the default parameters. RMA, a probe-level summarization method, identifies probes that are outliers in the overall behavior of the expression measured for a given gene. The contribution of outlier probes is reduced in the reported gene expression le
+!Sample_platform_id	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"	"GPL18943"
+!Sample_contact_name	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Thiel"	"Cora,S.,Th
+!Sample_contact_email	"<email in the public record>"	"<email in the public record>"	"<email in the public record>"	"<email in the public record>"	"<email in the public record>"	"<email in the public record>"	"<email in the public record>"	"<email in the public record>"	"<email in the public record>"	"<email in the public record>"	"<email in the public record>"	"<email in the public record>"	"<email in the public record>"	"<email in the public record>"	"<email in the public record>"	"<email in the public record>"	"<email in the public record>"	"<email in the public record>"	"<email in the public record>
+!Sample_contact_department	"Institute of Anatomy"	"Institute of Anatomy"	"Institute of Anatomy"	"Institute of Anatomy"	"Institute of Anatomy"	"Institute of Anatomy"	"Institute of Anatomy"	"Institute of Anatomy"	"Institute of Anatomy"	"Institute of Anatomy"	"Institute of Anatomy"	"Institute of Anatomy"	"Institute of Anatomy"	"Institute of Anatomy"	"Institute of Anatomy"	"Institute of Anatomy"	"Inst
+!Sample_contact_institute	"University of Zurich"	"University of Zurich"	"University of Zurich"	"University of Zurich"	"University of Zurich"	"University of Zurich"	"University of Zurich"	"University of Zurich"	"University of Zurich"	"University of Zurich"	"University of Zurich"	"University of Zurich"	"University of Zurich"	"University of Zurich"	"University of Zurich"	"University of Zurich"	"Unive
+!Sample_contact_address	"Winterthurerstrasse 190"	"Winterthurerstrasse 190"	"Winterthurerstrasse 190"	"Winterthurerstrasse 190"	"Winterthurerstrasse 190"	"Winterthurerstrasse 190"	"Winterthurerstrasse 190"	"Winterthurerstrasse 190"	"Winterthurerstrasse 190"	"Winterthurerstrasse 190"	"Winterthurerstrasse 190"	"Winterthurerstrasse 190"	"Winterthurerstrasse 190"	"Winterthurerstrasse 190"	"Winterthure
+!Sample_contact_city	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"	"Zurich"
+!Sample_contact_zip/postal_code	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"	"8057"
+!Sample_contact_country	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"	"Switzerland"
+!Sample_supplementary_file	"ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2700nnn/GSM2700787/suppl/GSM2700787_513186A05_13-01_Area1_2um_532.pair.gz"	"ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2700nnn/GSM2700788/suppl/GSM2700788_513186A06_13-01_Area1_2um_532.pair.gz"	"ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2700nnn/GSM2700789/suppl/GSM2700789_513186A07_13-01_Area1_2um_532.pair.gz"	"ftp://ftp.ncbi.nlm

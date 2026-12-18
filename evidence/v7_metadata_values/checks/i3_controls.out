@@ -1,0 +1,16 @@
+OSD-714
+contrast | n strong | agree (genuine) | agree (negated = positive control for detection) | agree (wrong contrast = mislabel control)
+Log2fc_(Mouse Habitat Unit 1 (MHU-1) & Ground Control & 1G o | 253 | 1.0 | 0.0 | 0.1304
+Log2fc_(Mouse Habitat Unit 1 (MHU-1) & Ground Control & 1G o | 2476 | 1.0 | 0.0 | 0.7544
+Log2fc_(Mouse Habitat Unit 1 (MHU-1) & Ground Control & 1G o | 517 | 1.0 | 0.0 | 0.6712
+Log2fc_(Mouse Habitat Unit 1 (MHU-1) & Ground Control & 1G o | 1629 | 1.0 | 0.0 | 0.9417
+Log2fc_(Mouse Habitat Unit 1 (MHU-1) & Ground Control & 1G o | 277 | 1.0 | 0.0 | 0.4332
+Log2fc_(Mouse Habitat Unit 1 (MHU-1) & Ground Control & 1G o | 1775 | 1.0 | 0.0 | 0.2794
+OSD-3
+contrast | n strong | agree (genuine) | agree (negated = positive control for detection) | agree (wrong contrast = mislabel control)
+Log2fc_(adult & Ground Control)v(adult & Space Flight) | 1208 | 1.0 | 0.0 | 0.3146
+Log2fc_(adult & Ground Control)v(third instar larva stage &  | 4164 | 1.0 | 0.0 | 0.0171
+Log2fc_(adult & Ground Control)v(third instar larva stage &  | 5708 | 1.0 | 0.0 | 0.1433
+Log2fc_(adult & Space Flight)v(third instar larva stage & Gr | 4341 | 1.0 | 0.0 | 0.026
+Log2fc_(adult & Space Flight)v(third instar larva stage & Sp | 5465 | 1.0 | 0.0 | 0.2472
+Log2fc_(third instar larva stage & Ground Control)v(third in | 1479 | 1.0 | 0.0 | 0.8242

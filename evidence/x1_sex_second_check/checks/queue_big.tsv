@@ -1,0 +1,6 @@
+202b_M57	mouse	2000000	90000000	https://osdr.nasa.gov/geode-py/ws/studies/OSD-202/download?source=datamanager&file=GLDS-202_rna_seq_Mmus_C57-6J_BRN_HLU_IR_1mon_Rep2_M57_R1_raw.fastq.gz
+202b_M58	mouse	2000000	90000000	https://osdr.nasa.gov/geode-py/ws/studies/OSD-202/download?source=datamanager&file=GLDS-202_rna_seq_Mmus_C57-6J_BRN_HLU_IR_1mon_Rep3_M58_R1_raw.fastq.gz
+720b_F38	mouse	2000000	90000000	https://osdr.nasa.gov/geode-py/ws/studies/OSD-720/download?source=datamanager&file=GLDS-699_rna-seq_SRS21984570_R1_raw.fastq.gz
+720b_Fctl	mouse	2000000	90000000	https://osdr.nasa.gov/geode-py/ws/studies/OSD-720/download?source=datamanager&file=GLDS-699_rna-seq_SRS21984560_R1_raw.fastq.gz
+881b_F39	mouse	2000000	90000000	https://osdr.nasa.gov/geode-py/ws/studies/OSD-881/download?source=datamanager&file=GLDS-725_rna-seq_SRX29234031_R1_raw.fastq.gz
+881b_Fctl	mouse	2000000	90000000	https://osdr.nasa.gov/geode-py/ws/studies/OSD-881/download?source=datamanager&file=GLDS-725_rna-seq_SRX29234020_R1_raw.fastq.gz

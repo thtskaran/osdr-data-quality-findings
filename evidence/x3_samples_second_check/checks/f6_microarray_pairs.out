@@ -1,0 +1,11 @@
+147/205 shared GSM files downloaded: 10 byte-identical: 10
+14/15 shared GSM files downloaded: 2 byte-identical: 2
+
+55 zip members 24 sample members: [('GSM503038', ('GSM503038.txt', '755a34fe71239c3d50157d4fa982e75f')), ('GSM503036', ('GSM503036.txt', '1a439507fcb8fd3f6c00ecf6d083c4c4'))]
+128 tar members 73 [('GSM502089', ('GSM502089.txt', '177eec40a1ba4d238e275d985b8f97a7')), ('GSM502090', ('GSM502090.txt', '843510aac84b35a59631ff86d9a1b1ac'))]
+shared GSM in both archives: 24 byte-identical (after gunzip): 24
+GSMs in 55 zip not in 128 tar: 0
+
+56 zip members 10 [('GSM506116', ('GSM506116.txt', 22255238, '3c0db717c1ba1f6ee0a1b57f5d4ebf60')), ('GSM506115', ('GSM506115.txt', 22251816, '0d32cce304d0993796681dbb64c38ea2'))]
+129 files 20
+shared GSM: 10 ['GSM506089', 'GSM506090', 'GSM506093', 'GSM506094', 'GSM506097', 'GSM506098', 'GSM506101', 'GSM506104', 'GSM506115', 'GSM506116']  identical content: 10

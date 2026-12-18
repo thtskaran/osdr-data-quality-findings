@@ -1,0 +1,23 @@
+Blocks: {'A': ['Atha_Ws_root_GC_Rep1', 'Atha_Ws_root_GC_Rep2', 'Atha_Ws_root_GC_Rep3'], 'B': ['Atha_Ws_root_FLT_Rep1', 'Atha_Ws_root_FLT_Rep2', 'Atha_Ws_root_FLT_Rep3'], 'C': ['Atha_Ws_leaf_GC_Rep1', 'Atha_Ws_leaf_GC_Rep2', 'Atha_Ws_leaf_GC_Rep3'], 'D': ['Atha_Ws_leaf_FLT_Rep1', 'Atha_Ws_leaf_FLT_Rep2', 'Atha_Ws_leaf_FLT_Rep3']}
+
+leaf: OSD-217 (block D - block B) vs OSD-427 WT leaf (flight - ground); 12843 expressed genes
+  Spearman all genes: +0.237;  top 300 OSD-427 responders: +0.267; sign agreement on top 300: 68.3%
+
+root: OSD-217 (block C - block A) vs OSD-427 WT root (flight - ground); 14268 expressed genes
+  Spearman all genes: +0.248;  top 300 OSD-427 responders: +0.513; sign agreement on top 300: 74.3%
+
+If the flight labels inside an organ pair were the other way round, every coefficient above changes sign.
+
+Null (within-block replicate differences vs OSD-427 flight effect, same genes rule):
+  leaf block D rep1-rep2: Spearman all -0.393, top300 -0.404
+  leaf block D rep1-rep3: Spearman all -0.432, top300 -0.446
+  leaf block D rep2-rep3: Spearman all -0.221, top300 -0.221
+  leaf block B rep1-rep2: Spearman all -0.003, top300 -0.052
+  leaf block B rep1-rep3: Spearman all -0.199, top300 -0.392
+  leaf block B rep2-rep3: Spearman all -0.212, top300 -0.345
+  root block C rep1-rep2: Spearman all -0.129, top300 -0.245
+  root block C rep1-rep3: Spearman all +0.122, top300 +0.232
+  root block C rep2-rep3: Spearman all +0.256, top300 +0.397
+  root block A rep1-rep2: Spearman all -0.004, top300 -0.131
+  root block A rep1-rep3: Spearman all -0.221, top300 -0.277
+  root block A rep2-rep3: Spearman all -0.172, top300 -0.129

@@ -1,0 +1,49 @@
+=== OSD-26: dates
+  title = Microbiomes of the Dust Particles Collected from the International Space Station and Spacecraft Assembly Facilities
+  publicReleaseDate = 01-Dec-2012
+  submissionDate = 01-Dec-2012
+    /studies[0]/comments[11]/value = SpaceX-5
+    /studies[0]/publicReleaseDate = 01-Dec-2012
+    /studies[0]/submissionDate = 01-Dec-2012
+
+=== OSD-46 vs OSD-320
+  title: 46='Gamma radiation and HZE treatment of seedlings in Arabidopsis'
+         320='Gamma radiation and HZE treatment of seedlings in Arabidopsis'
+  publicReleaseDate: 46='18-Sep-2014'
+                     320='18-Sep-2014'
+  submissionDate: 46='17-Sep-2014'
+                  320='17-Sep-2014'
+  descriptions identical: False | length 2608
+  comment 'Acknowledgments': 46='None' | 320='Experimental design and analysis by Anne B. Britt, Phillip A. Conklin,'
+  comment 'DOI': 46='10.26030/gvz9-3b88' | 320='10.26030/ks24-9880'
+  comment 'Data Source Accession': 46='E-GEOD-61484' | 320='GSE61484'
+  comment 'Data Source Link': 46='http://www.ebi.ac.uk/arrayexpress/experiments/E-GEOD-61484/' | 320='https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE61484'
+  comment 'Funding': 46='NASA #NNA04CL13G, DOE #FG02-05ER15668, NSF #1158443, NHAES #NH00543' | 320='This work was funded by grants to Anne B. Britt from NASA Fundamental '
+  comment 'Managing NASA Center': 46='Ames Research Center (ARC)' | 320='None'
+  comment 'Project Identifier': 46='Heavy_Ion_HZE_Irradiation, High_LET_Irradiation, Low_LET_Irradiation, ' | 320='Gamma_Irradiation, High_Dose_Irradiation, Heavy_Ion_HZE_Irradiation, M'
+  comment 'Project Link': 46='https://lsda.jsc.nasa.gov/scripts/experiment/exper.aspx?exp_index=2068' | 320='None'
+  comment 'Project Title': 46='Arabidopsis as a Model for the Study of DNA Double Strand Break (DSB) ' | 320='None'
+  comment 'Space Program': 46='NASA' | 320='None'
+  comment 'Study Funding Agency': 46='NASA, DOE, NSF, NH Agricultural Experiment Station' | 320='None'
+  comment 'Study Grant Number': 46='NASA #NNA04CL13G, DOE #FG02-05ER15668, NSF #1158443, NHAES #NH00543' | 320='NNA04CL13G, FG02-05ER15668, 1158443, NH00543'
+  sample names: 46 has 44 | 320 has 44 | identical sets: False | first: ['GSM1506014 1', 'GSM1506015 1'] ['GSM1506014', 'GSM1506015']
+  GSM ids mentioned: 46: 44 ['GSM1506014'] ['GSM1506057'] | 320: 44 ['GSM1506014'] ['GSM1506057'] | identical: True
+  publications 46: ['10.3389/fpls.2014.00364', '10.3389/fpls.2016.01753'] | 320: ['10.3389/fpls.2014.00364']
+  files: 46 has 56 | 320 has 57
+  file sizes in common: 1 of 54 and 57
+     OSD-46_metadata_OSD-46-ISA.zip 76123 Study Metadata Files
+     GLDS-46_array_software_versions_GLmicroarray.md 1937 GeneLab Processed Microarray Data Files
+     GLDS-46_array_nextflow_processing_info_GLmicroarray.txt 2619 GeneLab Processed Microarray Data Files
+     OSD-320_metadata_OSD-320-ISA.zip 94834 Study Metadata Files
+     GLDS-320_array_software_versions_GLmicroarray.md 2051 GeneLab Processed Microarray Data Files
+     GLDS-320_array_nextflow_processing_info_GLmicroarray.txt 2412 GeneLab Processed Microarray Data Files
+
+=== OSD-714: is one-sixth gravity written as 1.6G?
+  live metadata values mentioning gravity: ['1/6G with centrifugation', '1G on Earth', '1G with centrifugation', 'UFlyobR93AqFHdHx3Xjo2uGaAaocNz4koY1GKqBK', 'uG']
+   file: GLDS-638_rna_seq_contrasts_GLbulkRNAseq.csv 10991 updated 1756262692.235
+   file: GLDS-638_rna_seq_SampleTable_GLbulkRNAseq.csv 1629 updated 1756262692.243
+   file: GLDS-638_rna_seq_bulkRNASeq_v2_runsheet.csv 7961 updated 1756262692.505
+  local GLDS-638_rna_seq_SampleTable_GLbulkRNAseq.csv -> ['Mouse.Habitat.Unit.4..MHU.4....Space.Flight...1.6G.with.centrifugation', 'Mouse.Habitat.Unit.5..MHU.5....Space.Flight...1.6G.with.centrifugation']
+  local GLDS-638_rna_seq_bulkRNASeq_v2_runsheet.csv -> ['1/6G with centrifugation']
+  local GLDS-638_rna_seq_bulkRNASeq_v2_runsheet.csv -> ['1/6G with centrifugation']
+  local GLDS-638_rna_seq_contrasts_GLbulkRNAseq.csv -> ['(Mouse Habitat Unit 1 (MHU-1) & Ground Control & 1G on Earth)v(Mouse Habitat Unit 4 (MHU-4) & Space Flight & 1/6G with centrifugation)', '(Mouse Habitat Unit 1 (MHU-1) & Ground Control & 1G on Earth)v(Mouse Habitat Unit 5 (MHU-5) & Space Flight & 1/6G with centrifugation)', '(Mouse Habitat Unit 1 (MHU-1) & Space Flight & 1G with centrifugation)v(Mouse Habitat Unit 4 (MHU-4) & Space Flight & 1/6G with centrifugation)', '(Mouse Habitat Unit 1 (MHU-1) & Space Flight & 1G with centrifugation)v(Mouse Habitat Unit 5 (MHU-5) & Space Flight & 1/6G with centrifugation)', '(Mouse Habitat Unit 1 (MHU-1) & Space Flight & uG)v(Mouse Habitat Unit 4 (MHU-4) & Space Flight & 1/6G with centrifugation)', '(Mouse Habitat Unit 1 (MHU-1) & Space Flight & uG)v(Mouse Habitat Unit 5 (MHU-5) & Space Flight & 1/6G with centrifugation)']

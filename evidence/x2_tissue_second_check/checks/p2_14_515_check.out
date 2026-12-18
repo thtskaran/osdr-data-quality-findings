@@ -1,0 +1,6 @@
+[]
+Cdc6 NASA normalised counts: F7,F8,F9 = [np.float64(97.3), np.float64(112.3), np.float64(123.9)] | F1,F3,F4,F5 = [np.float64(411.0), np.float64(435.9), np.float64(499.5), np.float64(221.7)] | ground median 1206.5
+Exo1 NASA normalised counts: F7,F8,F9 = [np.float64(54.3), np.float64(48.8), np.float64(60.9)] | F1,F3,F4,F5 = [np.float64(282.7), np.float64(372.4), np.float64(213.7), np.float64(144.3)] | ground median 736.1
+Hells NASA normalised counts: F7,F8,F9 = [np.float64(415.6), np.float64(238.8), np.float64(234.9)] | F1,F3,F4,F5 = [np.float64(767.8), np.float64(998.6), np.float64(606.9), np.float64(560.8)] | ground median 1855.2
+Hba-a1 NASA normalised counts: F7,F8,F9 = [np.float64(167385.3), np.float64(221022.8), np.float64(67708.7)] | F1,F3,F4,F5 = [np.float64(23998.9), np.float64(13916.1), np.float64(27132.6), np.float64(9317.4)] | ground median 8748.7
+Acta1 NASA normalised counts: F7,F8,F9 = [np.float64(26743.7), np.float64(69734.7), np.float64(42531.8)] | F1,F3,F4,F5 = [np.float64(62.0), np.float64(15.4), np.float64(91.1), np.float64(339.9)] | ground median 60.9

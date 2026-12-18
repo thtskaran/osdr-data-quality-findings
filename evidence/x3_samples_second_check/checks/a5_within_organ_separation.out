@@ -1,0 +1,22 @@
+leaf-type libraries (labelled root_FLT + leaf_FLT)
+  number of genes with p<0.001 for each of the 10 possible 3-v-3 splits (descending): [138, 46, 27, 14, 13, 10, 10, 9, 8, 7]
+  the labelled split (the two original triplets) gives 138 ; rank 1 of 10
+  PC1/PC2 scores within these six libraries:
+                        PC1   PC2
+Atha_Ws_root_FLT_Rep1 -36.3  15.4
+Atha_Ws_root_FLT_Rep2 -18.5  -9.5
+Atha_Ws_root_FLT_Rep3 -25.3  -0.9
+Atha_Ws_leaf_FLT_Rep1  17.1 -31.1
+Atha_Ws_leaf_FLT_Rep2  24.1   8.1
+Atha_Ws_leaf_FLT_Rep3  38.8  18.0
+root-type libraries (labelled root_GC + leaf_GC)
+  number of genes with p<0.001 for each of the 10 possible 3-v-3 splits (descending): [65, 34, 22, 19, 17, 12, 12, 7, 7, 5]
+  the labelled split (the two original triplets) gives 65 ; rank 1 of 10
+  PC1/PC2 scores within these six libraries:
+                       PC1   PC2
+Atha_Ws_root_GC_Rep1 -16.5   4.5
+Atha_Ws_root_GC_Rep2 -18.3 -18.0
+Atha_Ws_root_GC_Rep3  -6.8   7.9
+Atha_Ws_leaf_GC_Rep1  16.9 -10.6
+Atha_Ws_leaf_GC_Rep2  21.7  -3.7
+Atha_Ws_leaf_GC_Rep3   2.9  19.9

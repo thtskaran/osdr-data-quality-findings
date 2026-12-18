@@ -1,0 +1,21 @@
+STAR_Unnormalized_Counts shape (32833, 18) (32833, 17) shared genes 32833 shared sample names 6
+   21H5_WT_RED_Col0_1g_Rep1 identical
+   22A6_WT_RED_Col0_1g_Rep2 identical
+   23B6_WT_RED_Col0_1g_Rep3 identical
+   30H7_WT_DARK_Col0_1g_Rep1 identical
+   31A8_WT_DARK_Col0_1g_Rep2 identical
+   32B8_WT_DARK_Col0_1g_Rep3 identical
+RSEM_Unnormalized_Counts shape (32833, 18) (32833, 17) shared genes 32833 shared sample names 6
+   21H5_WT_RED_Col0_1g_Rep1 identical
+   22A6_WT_RED_Col0_1g_Rep2 identical
+   23B6_WT_RED_Col0_1g_Rep3 identical
+   30H7_WT_DARK_Col0_1g_Rep1 identical
+   31A8_WT_DARK_Col0_1g_Rep2 identical
+   32B8_WT_DARK_Col0_1g_Rep3 identical
+Normalized_Counts shape (24004, 18) (24039, 17) shared genes 23704 shared sample names 6
+   21H5_WT_RED_Col0_1g_Rep1 max abs diff 28281.586; genes differing 22968; total A 25790249 B 26965120
+   22A6_WT_RED_Col0_1g_Rep2 max abs diff 19267.161; genes differing 23034; total A 24992110 B 26212059
+   23B6_WT_RED_Col0_1g_Rep3 max abs diff 19145.337; genes differing 23079; total A 24571370 B 25712821
+   30H7_WT_DARK_Col0_1g_Rep1 max abs diff 19036.992; genes differing 22917; total A 27249121 B 28511569
+   31A8_WT_DARK_Col0_1g_Rep2 max abs diff 26467.168; genes differing 22827; total A 26862982 B 28282920
+   32B8_WT_DARK_Col0_1g_Rep3 max abs diff 14658.924; genes differing 22890; total A 26442413 B 27750092

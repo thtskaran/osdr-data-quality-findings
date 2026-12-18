@@ -1,0 +1,6 @@
+OSD-720 GSM8394999 F38 Left ventricle libM 16.5 Xist 0.12 Ys [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)]
+  n female peers 29 Xist median 121 ; n male peers 30 Xist median 0.21
+  escapee ratio vs XX peers {'Kdm6a': np.float64(0.59), 'Kdm5c': np.float64(0.67), 'Eif2s3x': np.float64(0.67), 'Ddx3x': np.float64(0.8)}  male/XX {'Kdm6a': np.float64(0.51), 'Kdm5c': np.float64(0.58), 'Eif2s3x': np.float64(0.58), 'Ddx3x': np.float64(0.67)}
+OSD-881 GSM9055417 F39 Right ventricle libM 20.1 Xist 1.15 Ys [np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.0)]
+  n female peers 37 Xist median 121 ; n male peers 38 Xist median 0.06
+  escapee ratio vs XX peers {'Kdm6a': np.float64(0.35), 'Kdm5c': np.float64(0.25), 'Eif2s3x': np.float64(0.4), 'Ddx3x': np.float64(0.52)}  male/XX {'Kdm6a': np.float64(0.47), 'Kdm5c': np.float64(0.55), 'Eif2s3x': np.float64(0.4), 'Ddx3x': np.float64(0.53)}

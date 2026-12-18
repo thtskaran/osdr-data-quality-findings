@@ -1,0 +1,63 @@
+OSD-155 rank-based dose (true donor groups): accuracy 0.979
+index sigma 58.373
+              size   mean
+bin                      
+[0.7, 0.8)       2  1.000
+[0.8, 0.9)       8  1.000
+[0.9, 0.95)     14  1.000
+[0.95, 0.99)    18  0.944
+[0.99, 1.0)     53  0.981
+a-priori 23-gene score only (true donor groups): accuracy 0.979
+OSD-152 index sigma 22.739
+OSD-152: rank-based vs profile-based agree on 46 of 50 arrays; deposit label equals rank-based on 29
+           expr_donor  dose_label  dose_rank  dose_rank_support  dose_profile  agree
+GSM226011           0         2.0        0.0              1.000           0.0   True
+GSM226014           0         0.0        5.0              0.996           5.0   True
+GSM226013           0         8.0        2.0              1.000           2.0   True
+GSM226012           0         5.0        0.5              1.000           0.5   True
+GSM226025           0         0.5        8.0              0.996           8.0   True
+GSM226015           1         0.5        0.0              1.000           0.0   True
+GSM226016           1         2.0        0.5              1.000           0.5   True
+GSM226018           1         8.0        5.0              0.994           8.0  False
+GSM226017           1         5.0        2.0              1.000           2.0   True
+GSM226024           1         0.0        8.0              0.994           5.0  False
+GSM226006           2         2.0        0.0              1.000           0.0   True
+GSM226008           2         8.0        2.0              1.000           2.0   True
+GSM226009           2         0.0        5.0              1.000           5.0   True
+GSM226007           2         5.0        0.5              1.000           0.5   True
+GSM226010           2         0.5        8.0              1.000           8.0   True
+GSM225984           3         0.0        0.0              1.000           0.0   True
+GSM225988           3         8.0        8.0              0.999           8.0   True
+GSM225987           3         5.0        5.0              0.999           5.0   True
+GSM225986           3         2.0        2.0              1.000           2.0   True
+GSM225985           3         0.5        0.5              1.000           0.5   True
+GSM225995           4         0.5        0.5              1.000           0.5   True
+GSM225994           4         0.0        0.0              1.000           0.0   True
+GSM225996           4         2.0        2.0              1.000           2.0   True
+GSM225997           4         5.0        5.0              1.000           8.0  False
+GSM225998           4         8.0        8.0              1.000           5.0  False
+GSM226031           5         2.0        2.0              1.000           2.0   True
+GSM226030           5         0.5        0.5              1.000           0.5   True
+GSM226029           5         0.0        0.0              1.000           0.0   True
+GSM226032           5         5.0        5.0              1.000           5.0   True
+GSM226033           5         8.0        8.0              1.000           8.0   True
+GSM226002           6         5.0        5.0              1.000           5.0   True
+GSM225999           6         0.0        0.0              1.000           0.0   True
+GSM226000           6         0.5        0.5              1.000           0.5   True
+GSM226001           6         2.0        2.0              1.000           2.0   True
+GSM226003           6         8.0        8.0              1.000           8.0   True
+GSM226023           7         8.0        8.0              0.999           8.0   True
+GSM226019           7         0.0        0.0              1.000           0.0   True
+GSM226020           7         0.5        0.5              1.000           0.5   True
+GSM226021           7         2.0        2.0              1.000           2.0   True
+GSM226022           7         5.0        5.0              0.999           5.0   True
+GSM226028           8         8.0        8.0              0.957           8.0   True
+GSM226027           8         5.0        2.0              1.000           2.0   True
+GSM226004           8         0.0        0.5              1.000           0.5   True
+GSM226026           8         2.0        0.0              1.000           0.0   True
+GSM226005           8         0.5        5.0              0.957           5.0   True
+GSM225993           9         8.0        8.0              1.000           8.0   True
+GSM225992           9         5.0        0.5              1.000           0.5   True
+GSM225989           9         0.0        0.0              1.000           0.0   True
+GSM225991           9         2.0        2.0              1.000           2.0   True
+GSM225990           9         0.5        5.0              1.000           5.0   True

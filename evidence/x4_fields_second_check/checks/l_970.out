@@ -1,0 +1,76 @@
+== s 970 s_OSD-970.txt 16
+['Source Name', 'Sample Name', 'Characteristics[Organism]', 'Characteristics[Strain]', 'Characteristics[Animal Source]', 'Characteristics[Genotype]', 'Characteristics[Sex]', 'Characteristics[Age at Launch]', 'Factor Value[Spaceflight]', 'Characteristics[Material Type]', 'Protocol REF', 'Parameter Va
+    Source Name     Sample Name
+0    RR1_GC_M33  Ground ctl #33
+1    RR1_GC_M34  Ground ctl #34
+2    RR1_GC_M35  Ground ctl #35
+3    RR1_GC_M36  Ground ctl #36
+4    RR1_GC_M37  Ground ctl #37
+5    RR1_GC_M38  Ground ctl #38
+6    RR1_GC_M39  Ground ctl #39
+7    RR1_GC_M40  Ground ctl #40
+8   RR1_FLT_M23      Flight #23
+9   RR1_FLT_M24      Flight #24
+10  RR1_FLT_M25      Flight #25
+11  RR1_FLT_M26      Flight #26
+12  RR1_FLT_M27      Flight #27
+13  RR1_FLT_M28      Flight #28
+14  RR1_FLT_M29      Flight #29
+15  RR1_FLT_M30      Flight #30
+== a 970 a_OSD-970_transcription-profiling_real-time-pcr_Applied Biosystems 7900HT Fast Real-Time PCR System.txt 16
+['Sample Name', 'Protocol REF', 'Extract Name', 'Parameter Value[QA Instrument]', 'Parameter Value[QA Score]', 'Unit', 'Term Source REF', 'Term Accession Number', 'Protocol REF.1', 'Protocol REF.2', 'Parameter Value[Assay Panel]', 'Assay Name', 'Raw Data File']
+       Sample Name    Extract Name Assay Name                      Raw Data File
+0   Ground ctl #33  Ground ctl #31     RT-PCR  GLDS-790_RT-PCR_WAT_Ct-values.csv
+1   Ground ctl #34  Ground ctl #32     RT-PCR  GLDS-790_RT-PCR_WAT_Ct-values.csv
+2   Ground ctl #35  Ground ctl #34     RT-PCR  GLDS-790_RT-PCR_WAT_Ct-values.csv
+3   Ground ctl #36  Ground ctl #35     RT-PCR  GLDS-790_RT-PCR_WAT_Ct-values.csv
+4   Ground ctl #37  Ground ctl #36     RT-PCR  GLDS-790_RT-PCR_WAT_Ct-values.csv
+5   Ground ctl #38  Ground ctl #37     RT-PCR  GLDS-790_RT-PCR_WAT_Ct-values.csv
+6   Ground ctl #39  Ground ctl #38     RT-PCR  GLDS-790_RT-PCR_WAT_Ct-values.csv
+7   Ground ctl #40  Ground ctl #39     RT-PCR  GLDS-790_RT-PCR_WAT_Ct-values.csv
+8       Flight #23      Flight #21     RT-PCR  GLDS-790_RT-PCR_WAT_Ct-values.csv
+9       Flight #24      Flight #22     RT-PCR  GLDS-790_RT-PCR_WAT_Ct-values.csv
+10      Flight #25      Flight #23     RT-PCR  GLDS-790_RT-PCR_WAT_Ct-values.csv
+11      Flight #26      Flight #25     RT-PCR  GLDS-790_RT-PCR_WAT_Ct-values.csv
+12      Flight #27      Flight #27     RT-PCR  GLDS-790_RT-PCR_WAT_Ct-values.csv
+13      Flight #28      Flight #28     RT-PCR  GLDS-790_RT-PCR_WAT_Ct-values.csv
+14      Flight #29      Flight #29     RT-PCR  GLDS-790_RT-PCR_WAT_Ct-values.csv
+15      Flight #30      Flight #30     RT-PCR  GLDS-790_RT-PCR_WAT_Ct-values.csv
+== s 969 s_OSD-969.txt 16
+['Source Name', 'Sample Name', 'Characteristics[Organism]', 'Characteristics[Strain]', 'Characteristics[Animal Source]', 'Characteristics[Genotype]', 'Characteristics[Sex]', 'Characteristics[Age at Launch]', 'Factor Value[Spaceflight]', 'Characteristics[Material Type]', 'Protocol REF', 'Parameter Va
+    Source Name     Sample Name
+0    RR1_GC_M31  Ground ctl #31
+1    RR1_GC_M32  Ground ctl #32
+2    RR1_GC_M34  Ground ctl #34
+3    RR1_GC_M35  Ground ctl #35
+4    RR1_GC_M36  Ground ctl #36
+5    RR1_GC_M37  Ground ctl #37
+6    RR1_GC_M38  Ground ctl #38
+7    RR1_GC_M39  Ground ctl #39
+8   RR1_FLT_M21      Flight #21
+9   RR1_FLT_M22      Flight #22
+10  RR1_FLT_M23      Flight #23
+11  RR1_FLT_M25      Flight #25
+12  RR1_FLT_M27      Flight #27
+13  RR1_FLT_M28      Flight #28
+14  RR1_FLT_M29      Flight #29
+15  RR1_FLT_M30      Flight #30
+== a 969 a_OSD-969_transcription-profiling_real-time-pcr_Applied Biosystems 7900HT Fast Real-Time PCR System.txt 16
+['Sample Name', 'Protocol REF', 'Extract Name', 'Parameter Value[QA Instrument]', 'Parameter Value[QA Score]', 'Unit', 'Term Source REF', 'Term Accession Number', 'Protocol REF.1', 'Protocol REF.2', 'Parameter Value[Assay Panel]', 'Assay Name', 'Raw Data File']
+       Sample Name    Extract Name Assay Name                      Raw Data File
+0   Ground ctl #31  Ground ctl #31     RT-PCR  GLDS-789_RT-PCR_BAT_Ct-values.csv
+1   Ground ctl #32  Ground ctl #32     RT-PCR  GLDS-789_RT-PCR_BAT_Ct-values.csv
+2   Ground ctl #34  Ground ctl #34     RT-PCR  GLDS-789_RT-PCR_BAT_Ct-values.csv
+3   Ground ctl #35  Ground ctl #35     RT-PCR  GLDS-789_RT-PCR_BAT_Ct-values.csv
+4   Ground ctl #36  Ground ctl #36     RT-PCR  GLDS-789_RT-PCR_BAT_Ct-values.csv
+5   Ground ctl #37  Ground ctl #37     RT-PCR  GLDS-789_RT-PCR_BAT_Ct-values.csv
+6   Ground ctl #38  Ground ctl #38     RT-PCR  GLDS-789_RT-PCR_BAT_Ct-values.csv
+7   Ground ctl #39  Ground ctl #39     RT-PCR  GLDS-789_RT-PCR_BAT_Ct-values.csv
+8       Flight #21      Flight #21     RT-PCR  GLDS-789_RT-PCR_BAT_Ct-values.csv
+9       Flight #22      Flight #22     RT-PCR  GLDS-789_RT-PCR_BAT_Ct-values.csv
+10      Flight #23      Flight #23     RT-PCR  GLDS-789_RT-PCR_BAT_Ct-values.csv
+11      Flight #25      Flight #25     RT-PCR  GLDS-789_RT-PCR_BAT_Ct-values.csv
+12      Flight #27      Flight #27     RT-PCR  GLDS-789_RT-PCR_BAT_Ct-values.csv
+13      Flight #28      Flight #28     RT-PCR  GLDS-789_RT-PCR_BAT_Ct-values.csv
+14      Flight #29      Flight #29     RT-PCR  GLDS-789_RT-PCR_BAT_Ct-values.csv
+15      Flight #30      Flight #30     RT-PCR  GLDS-789_RT-PCR_BAT_Ct-values.csv

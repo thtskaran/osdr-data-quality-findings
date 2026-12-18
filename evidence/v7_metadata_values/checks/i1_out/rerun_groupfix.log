@@ -1,0 +1,10 @@
+OSD-577 GLDS-571_rna-seq_NOmiR_differential_expression.csv 30 contrasts 1.3 s
+OSD-577 GLDS-571_rna-seq_miR_differential_expression.csv 2 contrasts 0.6 s
+OSD-577 GLDS-571_rna_seq_differential_expression_GLbulkRNAseq.csv 56 contrasts 1.7 s
+OSD-577 GLDS-571_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv 56 contrasts 1.8 s
+OSD-758 GLDS-664_rna-seq_differential_expression.csv 20 contrasts 1.5 s
+OSD-758 GLDS-664_rna_seq_differential_expression_GLbulkRNAseq.csv 20 contrasts 1.3 s
+OSD-758 GLDS-664_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv 20 contrasts 1.3 s
+OSD-759 GLDS-665_rna-seq_differential_expression.csv 20 contrasts 1.5 s
+OSD-759 GLDS-665_rna_seq_differential_expression_GLbulkRNAseq.csv 20 contrasts 1.5 s
+OSD-759 GLDS-665_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv 20 contrasts 1.4 s

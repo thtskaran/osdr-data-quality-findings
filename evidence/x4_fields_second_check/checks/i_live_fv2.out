@@ -1,0 +1,7 @@
+== OSD 92 (live meta JSON, sample factorValues, grouped by category id)
+  0uwpnq {(None, 'hour'): 27}
+  NjFkif {(None, 'gray'): 18, (None, 'centigray'): 9}
+  Gsv9Z6 {('non-irradiated', None): 9, ('proton', None): 18}
+== OSD 74 (live meta JSON, sample factorValues, grouped by category id)
+  sPTrPP {(None, 'centigray'): 27, (None, 'gray'): 18}
+  YlCzAN {('Si-28 ion radiation', None): 27, ('sham-irradiated', None): 18}

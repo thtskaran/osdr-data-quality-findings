@@ -1,0 +1,4 @@
+{'contrast_files': 265, 'studies_with_contrasts': 0, 'groups_total': 1585, 'groups_changed': 1514}
+changed rows 1514 collisions 0
+[('space', 1498), ('ampersand', 1286), ('hyphen', 582), ('paren', 77), ('other:~', 64), ('slash', 53), ('semicolon', 12), ('comma', 11), ('percent', 7), ('+', 3), ('other:#', 2)]
+studies with any changed group: 244

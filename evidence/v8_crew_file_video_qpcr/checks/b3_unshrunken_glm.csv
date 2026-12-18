@@ -1,0 +1,7 @@
+sheet,comparison,n_genes,rho_my_lfc_vs_sheet_edgeR,rho_my_lfc_vs_sheet_DESeq2,rho_my_p_vs_sheet_DESeq2_p,median_abs_my_lfc,median_abs_sheet_DESeq2_lfc,frac_sheet_lfc_zero_in_these_genes,n_myP_lt_0_01,n_myP_lt_0_01_sheet_zero,my_unshrunk_abs_lfc_where_sheet_zero_median
+I4-FP1,"(R+1) vs (L-92, L-44, L-3)",2967,0.924,0.476,0.949,0.212,0.0,0.896,89,10,0.184
+I4-FP2,"(R+1, R+45, R+82) vs (L-92, L-44, L-3)",2971,0.862,0.404,0.957,0.115,0.0,0.926,25,2,0.106
+I4-LP4,"(R+194) vs (L-92, L-44, L-3)",2964,0.897,0.364,0.957,0.208,0.0,0.94,85,17,0.196
+I4-RP1,(R+45) vs (R+1),2961,-0.868,-0.986,0.861,0.312,0.006,0.044,321,0,0.036
+I4-RP2,(R+82) vs (R+1),2950,-0.946,-0.976,0.936,0.406,0.095,0.003,477,0,0.068
+I4-RP4,(R+194) vs (R+1),2953,-0.957,-0.816,0.92,0.274,0.0,0.609,242,0,0.159

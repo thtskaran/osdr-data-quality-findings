@@ -1,0 +1,119 @@
+
+OSD 217 live sample rows 24
+   GSM2517005 {'Source Name': 'GSM2517005'}
+   Atha_Ws_root_FLT_Rep1 {'Source Name': 'Atha_Ws_root_FLT_Rep1'}
+   Atha_Ws_leaf_GC_Rep1 {'Source Name': 'Atha_Ws_leaf_GC_Rep1'}
+
+OSD 416 live sample rows 48
+   GSM3330770 {'Source Name': 'Ground control, Col-0, Roots, replicate 1'}
+
+OSD 44 live sample rows 12
+   Atha_Col-0_wo_WT_GC_Rep1 {'Source Name': 'Sample 1'}
+
+OSD-44 live assay a_OSD-44_transcription-profiling_dna-microarray_affymetrix-txt row0: {'Sample Name': 'Atha_Col-0_wo_WT_GC_Rep1', 'Extract Name': 'GSM360125 extract 1', 'Labeled Extract Name': 'GSM360125 LE 1', 'Hybridization Assay Name': 'GSM360125', 'Scan Name': 'GSM360125', 'Array Data File': 'GLDS-44_microarray_4_Ground_WT_Col_4_052510.CEL'}
+
+OSD 217 live files 414
+    OSD-217_metadata_OSD-217-ISA.zip 87442 2024-06-26
+    GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep1_GSM2516803_R1_raw_fastqc.zip 341001 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep1_GSM2516803_R2_raw_fastqc.zip 363238 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep2_GSM2516804_R1_raw_fastqc.zip 335490 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep2_GSM2516804_R2_raw_fastqc.zip 359631 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep3_GSM2516805_R1_raw_fastqc.zip 336801 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep3_GSM2516805_R2_raw_fastqc.zip 359777 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep1_GSM2516800_R1_raw_fastqc.zip 334097 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep1_GSM2516800_R2_raw_fastqc.zip 356572 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep2_GSM2516801_R1_raw_fastqc.zip 341789 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep2_GSM2516801_R2_raw_fastqc.zip 355916 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep3_GSM2516802_R1_raw_fastqc.zip 339874 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep3_GSM2516802_R2_raw_fastqc.zip 360484 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep1_GSM2516797_R1_raw_fastqc.zip 334513 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep1_GSM2516797_R2_raw_fastqc.zip 362132 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep2_GSM2516798_R1_raw_fastqc.zip 338481 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep2_GSM2516798_R2_raw_fastqc.zip 359725 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep3_GSM2516799_R1_raw_fastqc.zip 336662 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep3_GSM2516799_R2_raw_fastqc.zip 360832 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_GC_Rep1_GSM2516794_R1_raw_fastqc.zip 339158 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_GC_Rep1_GSM2516794_R2_raw_fastqc.zip 359882 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_GC_Rep2_GSM2516795_R1_raw_fastqc.zip 339100 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_GC_Rep2_GSM2516795_R2_raw_fastqc.zip 358684 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_GC_Rep3_GSM2516796_R1_raw_fastqc.zip 339377 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_GC_Rep3_GSM2516796_R2_raw_fastqc.zip 354954 2022-03-01
+    GLDS-217_rna_seq_raw_multiqc_data.zip 124070 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep1_GSM2516803_R1_trimmed_fastqc.zip 340963 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep1_GSM2516803_R2_trimmed_fastqc.zip 362027 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep2_GSM2516804_R1_trimmed_fastqc.zip 338490 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep2_GSM2516804_R2_trimmed_fastqc.zip 356842 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep3_GSM2516805_R1_trimmed_fastqc.zip 340046 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep3_GSM2516805_R2_trimmed_fastqc.zip 354865 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep1_GSM2516800_R1_trimmed_fastqc.zip 340257 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep1_GSM2516800_R2_trimmed_fastqc.zip 354997 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep2_GSM2516801_R1_trimmed_fastqc.zip 334968 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep2_GSM2516801_R2_trimmed_fastqc.zip 359582 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep3_GSM2516802_R1_trimmed_fastqc.zip 343610 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep3_GSM2516802_R2_trimmed_fastqc.zip 357364 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep1_GSM2516797_R1_trimmed_fastqc.zip 340485 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep1_GSM2516797_R2_trimmed_fastqc.zip 360484 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep2_GSM2516798_R1_trimmed_fastqc.zip 339791 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep2_GSM2516798_R2_trimmed_fastqc.zip 358155 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep3_GSM2516799_R1_trimmed_fastqc.zip 338671 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep3_GSM2516799_R2_trimmed_fastqc.zip 357916 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_GC_Rep1_GSM2516794_R1_trimmed_fastqc.zip 345004 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_GC_Rep1_GSM2516794_R2_trimmed_fastqc.zip 363141 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_GC_Rep2_GSM2516795_R1_trimmed_fastqc.zip 339828 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_GC_Rep2_GSM2516795_R2_trimmed_fastqc.zip 359084 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_GC_Rep3_GSM2516796_R1_trimmed_fastqc.zip 341481 2022-03-01
+    GLDS-217_rna_seq_Atha_Ws_root_GC_Rep3_GSM2516796_R2_trimmed_fastqc.zip 361350 2022-03-01
+    GLDS-217_rna_seq_trimmed_multiqc_data.zip 117197 2022-03-01
+    GLDS-217_rna_seq_infer_exp_multiqc_report.zip 358569 2022-03-01
+
+OSD 416 live files 97
+
+OSD 44 live files 24
+    GLDS-44_array_software_versions_GLmicroarray.md 1937 2024-08-05
+    GLDS-44_array_nextflow_processing_info_GLmicroarray.txt 2411 2024-08-05
+    GLDS-44_array_microarray_v0_runsheet.csv 5263 2024-08-05
+    GLDS-44_array_NF_MAAffymetrix_v1.0.5_GLmicroarray.html 40033107 2024-08-05
+    GLDS-44_array_raw_intensities_probe_GLmicroarray.csv 127948532 2024-08-05
+    GLDS-44_array_normalized_intensities_probe_GLmicroarray.csv 127911072 2024-08-05
+    GLDS-44_array_normalized_expression_probeset_GLmicroarray.csv 11466298 2024-08-05
+    GLDS-44_array_differential_expression_GLmicroarray.csv 36367188 2024-08-05
+    GLDS-44_array_contrasts_GLmicroarray.csv 1307 2024-08-05
+    GLDS-44_array_SampleTable_GLmicroarray.csv 713 2024-08-05
+    GLDS-44_array_processed_md5sum_GLmicroarray.tsv 654 2024-08-05
+    GLDS-44_microarray_9_Flight_WT_Col_1_052710.CEL 5071444 2024-06-22
+    GLDS-44_microarray_8_Ground_Act2_4_052510.CEL 5071166 2024-06-22
+    GLDS-44_microarray_7_Ground_Act2_3_052510.CEL 5070762 2024-06-22
+    GLDS-44_microarray_6_Ground_Act2_2_052510.CEL 5070742 2024-06-22
+    GLDS-44_microarray_4_Ground_WT_Col_4_052510.CEL 5070692 2024-06-22
+    GLDS-44_microarray_3_Ground_WT_Col_3_052510.CEL 5070792 2024-06-22
+    GLDS-44_microarray_2_Ground_WT_Col_2_052510.CEL 5070756 2024-06-22
+    GLDS-44_microarray_16_Flight_Act2_4_052710.CEL 5071083 2024-06-22
+    GLDS-44_microarray_14_Flight_Act2_2_052710.CEL 5071011 2024-06-22
+    GLDS-44_microarray_13_Flight_Act2_1_052510.CEL 5070815 2024-06-22
+    GLDS-44_microarray_12_Flight_WT_Col_4_052710.CEL 5071097 2024-06-22
+    GLDS-44_microarray_11_Flight_WT_Col_3_052510.CEL 5070841 2024-06-22
+
+OSD 418 live files 108
+    GLDS-418_rna_seq_MM_GST_PWB40_571577_raw.fastq.gz 3299521265 2023-07-17
+    GLDS-418_rna_seq_MM_GST_PWB100_571576_raw.fastq.gz 3299521265 2023-07-17
+    GLDS-418_rna-seq_MM_GST_PWB100_571576_R1_raw.fastq.gz 3299521265 2021-12-17
+    GLDS-418_rna-seq_MM_GST_PWB40_571577_R1_raw.fastq.gz 3702200831 2021-12-17
+
+OSD 246 live files 739
+    GLDS-246_rna_seq_Normalized_Counts_rRNArm_GLbulkRNAseq.csv 21815470 2025-07-18
+    GLDS-246_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv 113635941 2025-07-18
+
+OSD 588 live files 1714
+    legacy-named table files still listed: 5 ['GLDS-583_rna-seq_Unnormalized_Counts.csv', 'GLDS-583_rna-seq_Normalized_Counts.csv', 'GLDS-583_rna-seq_differential_expression.csv', 'GLDS-583_rna-seq_contrasts.csv']
+
+OSD 758 live files 601
+    legacy-named table files still listed: 5 ['GLDS-664_rna-seq_RSEM_Unnormalized_Counts.csv', 'GLDS-664_rna-seq_Normalized_Counts.csv', 'GLDS-664_rna-seq_differential_expression.csv', 'GLDS-664_rna-seq_contrasts.csv']
+
+OSD 759 live files 601
+    legacy-named table files still listed: 5 ['GLDS-665_rna-seq_RSEM_Unnormalized_Counts.csv', 'GLDS-665_rna-seq_Normalized_Counts.csv', 'GLDS-665_rna-seq_differential_expression.csv', 'GLDS-665_rna-seq_contrasts.csv']
+
+OSD 514 live files 717
+    legacy-named table files still listed: 5 ['GLDS-514_rna-seq_SampleTable.csv', 'GLDS-514_rna-seq_differential_expression.csv', 'GLDS-514_rna-seq_contrasts.csv', 'GLDS-514_rna-seq_Unnormalized_Counts.csv']
+
+OSD 577 live files 1132
+    legacy-named table files still listed: 14 ['GLDS-571_rna-seq_STAR_Unnormalized_Counts.csv', 'GLDS-571_rna-seq_miR_RSEM_Unnormalized_Counts.csv', 'GLDS-571_rna-seq_NOmiR_RSEM_Unnormalized_Counts.csv', 'GLDS-571_rna-seq_miR_Normalized_Counts.csv']

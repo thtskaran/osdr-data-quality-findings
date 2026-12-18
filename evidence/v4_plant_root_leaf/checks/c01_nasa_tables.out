@@ -1,0 +1,183 @@
+Sample table:
+                                    condition
+Atha_Ws_root_GC_Rep1   root...Ground.Control
+Atha_Ws_root_GC_Rep2   root...Ground.Control
+Atha_Ws_root_GC_Rep3   root...Ground.Control
+Atha_Ws_root_FLT_Rep1    root...Space.Flight
+Atha_Ws_root_FLT_Rep2    root...Space.Flight
+Atha_Ws_root_FLT_Rep3    root...Space.Flight
+Atha_Ws_leaf_GC_Rep1   leaf...Ground.Control
+Atha_Ws_leaf_GC_Rep2   leaf...Ground.Control
+Atha_Ws_leaf_GC_Rep3   leaf...Ground.Control
+Atha_Ws_leaf_FLT_Rep1    leaf...Space.Flight
+Atha_Ws_leaf_FLT_Rep2    leaf...Space.Flight
+Atha_Ws_leaf_FLT_Rep3    leaf...Space.Flight
+
+Column order raw == sample table: True
+Column order norm == sample table: True
+
+Genes raw / norm: (32833, 12) (23251, 12)
+
+Library sizes (sum of raw counts):
+ Atha_Ws_root_GC_Rep1     31326466
+Atha_Ws_root_GC_Rep2     30436793
+Atha_Ws_root_GC_Rep3     33960017
+Atha_Ws_root_FLT_Rep1    37297009
+Atha_Ws_root_FLT_Rep2    34386649
+Atha_Ws_root_FLT_Rep3    36371638
+Atha_Ws_leaf_GC_Rep1     28860967
+Atha_Ws_leaf_GC_Rep2     30942791
+Atha_Ws_leaf_GC_Rep3     40433091
+Atha_Ws_leaf_FLT_Rep1    30024827
+Atha_Ws_leaf_FLT_Rep2    38268898
+Atha_Ws_leaf_FLT_Rep3    31758328
+dtype: int64
+
+LEAF markers (CPM from raw counts)
+                        root_GC_Rep1  root_GC_Rep2  root_GC_Rep3  root_FLT_Rep1  root_FLT_Rep2  root_FLT_Rep3  leaf_GC_Rep1  leaf_GC_Rep2  leaf_GC_Rep3  leaf_FLT_Rep1  leaf_FLT_Rep2  leaf_FLT_Rep3
+AT1G67090 RBCS1A               124.3         134.5         174.8        16180.9        14642.8        14569.3         203.1         298.6         134.9        14772.8        14373.9        14852.0
+AT5G38430 RBCS1B                 3.2           5.2           7.3         3271.8         2699.8         2913.3           6.1           9.7           4.2         2984.0         2653.9         2720.1
+AT5G38420 RBCS2B                 3.5           4.3           4.0         5343.9         4238.4         4014.5           7.3           4.9           4.1         5281.9         4399.4         4765.8
+AT5G38410 RBCS3B                15.3          19.6          25.5        10553.3         8749.9         8897.9          27.6          41.9          17.9         9098.3         9798.0         9746.7
+AT1G29920 LHCB1.1/CAB2           2.3           3.4           3.7         2686.3         3178.3         2571.8           4.1           5.6           3.7         1126.9         2893.0         2985.6
+AT1G29910 LHCB1.2/CAB3          46.3          44.2          39.3         5282.9         7479.8         6531.6          85.3         133.4          58.2         2489.6         5616.1         5363.5
+AT1G29930 LHCB1.3/CAB1         233.4         250.2         279.6        12189.3        16597.3        16175.9         404.9         642.1         298.3         7917.5        13458.2        13552.4
+AT2G34430 LHCB1.4                0.7           1.1           1.0          562.6         1556.6         1253.9           1.6           1.0           1.5          409.0          963.2          669.8
+AT2G05070 LHCB2.2               15.6          11.7          10.9         1817.4         2130.9         2003.0          28.7          43.5          15.8          496.7         1495.8         1248.3
+AT5G54270 LHCB3                 33.6          33.0          33.7         3025.7         3667.4         3274.5          61.3          80.5          38.5         1194.2         2882.0         2864.5
+AT3G54890 LHCA1                 30.1          28.8          30.2         3549.7         4508.4         4210.9          45.1          60.8          30.2         1419.5         3072.5         2959.2
+AT1G61520 LHCA3                 27.3          28.5          28.4         2362.1         2774.5         2825.8          43.9          57.0          31.0         1082.5         2303.0         2135.5
+AT5G66570 PSBO1                 86.2          82.6          95.1         3970.7         3809.2         4076.0         121.7         159.3          85.8         2823.2         3689.0         3525.2
+AT3G01500 CA1                    1.7           3.3           3.5         4257.7         2661.8         2778.9           5.0           3.3           2.4         3313.8         3454.2         3567.1
+AT2G39730 RCA                   74.4          74.8         103.9        15631.4        10512.2        10920.2         121.7         176.0          79.5        11976.6        14345.7        14248.1
+AT3G26650 GAPA1                 32.8          36.4          49.6         3266.2         2481.1         2356.6          63.1          84.3          43.8         3101.2         2748.8         2898.5
+AT1G42970 GAPB                  36.4          31.2          43.7         3381.2         2590.7         2697.2          61.7          67.2          39.8         3555.3         2999.6         3192.3
+AT4G38970 FBA2                  48.2          46.2          66.1         4966.2         3621.3         3607.3          77.6         107.2          45.5         3974.7         4406.6         4474.1
+AT3G55800 SBPASE                10.1          11.1          14.3         1315.2          934.3          977.4          14.8          20.1          12.1         1123.1         1086.3         1107.3
+AT4G27440 PORB                  31.6          33.4          31.5          216.8          361.0          587.5          38.5          95.4          50.5          459.0          507.4          428.1
+
+ROOT markers (CPM from raw counts)
+                  root_GC_Rep1  root_GC_Rep2  root_GC_Rep3  root_FLT_Rep1  root_FLT_Rep2  root_FLT_Rep3  leaf_GC_Rep1  leaf_GC_Rep2  leaf_GC_Rep3  leaf_FLT_Rep1  leaf_FLT_Rep2  leaf_FLT_Rep3
+AT1G12560 EXPA7           17.0          18.6          21.0            0.0            0.0            0.1          18.6          16.0          21.1            0.1            0.0            0.2
+AT1G62980 EXPA18          29.6          30.7          34.9            0.0            0.1            0.0          33.5          21.1          33.8            0.0            0.1            0.2
+AT3G62680 PRP3           143.8         115.6         170.2            0.2            0.2            0.4         152.6         108.0         180.5            0.4            0.3            0.6
+AT5G49270 COBL9           40.6          38.6          38.3            0.3            0.3            0.1          29.5          27.9          32.7            0.2            0.1            0.3
+AT1G12040 LRX1            84.6          73.9         105.5            0.0            0.1            0.1          75.6          58.6          92.2            0.1            0.2            0.3
+AT2G36100 CASP1          126.8         135.0         124.4            0.2            0.1            0.1          93.1          88.3         105.5            0.7            0.2            0.4
+AT5G57620 MYB36           18.9          22.6          16.9            0.2            0.1            0.0          17.2          19.4          18.8            0.1            0.0            0.3
+AT3G54220 SCR             39.3          39.0          42.0           46.8           36.8           34.3          26.1          33.2          37.8           32.8           35.3           34.2
+AT4G37650 SHR             42.5          44.2          42.7           17.0           18.3           15.3          42.3          46.8          46.6           21.8           16.9           15.1
+AT3G20840 PLT1            16.8          14.6          14.9            0.0            0.0            0.0          11.2          12.5          17.0            0.0            0.0            0.1
+AT1G51190 PLT2             8.1           6.8           8.7            0.0            0.0            0.0           5.5           5.7           8.3            0.0            0.0            0.0
+AT3G11260 WOX5             1.1           1.3           1.2            0.2            0.1            0.2           1.4           1.0           1.5            0.2            0.0            0.1
+AT5G43350 PHT1;1         181.2         171.0         181.4            0.4            0.2            0.8         153.2         167.1         147.9            0.4            0.8            0.5
+AT4G19690 IRT1            13.2          11.1           8.9            0.0            0.0            0.0          35.0          11.7           4.5            0.0            0.0            0.0
+AT1G08090 NRT2.1           4.1           2.5           3.6            0.0            0.1            0.1           4.7           4.5           4.5            0.2            0.3            0.5
+AT5G51060 RHD2            79.1          76.7          80.8            0.3            1.3            0.8          66.4          71.6          74.1            0.6            0.6            0.6
+
+HOUSEKEEPING (CPM from raw counts)
+                  root_GC_Rep1  root_GC_Rep2  root_GC_Rep3  root_FLT_Rep1  root_FLT_Rep2  root_FLT_Rep3  leaf_GC_Rep1  leaf_GC_Rep2  leaf_GC_Rep3  leaf_FLT_Rep1  leaf_FLT_Rep2  leaf_FLT_Rep3
+AT1G13320 PP2AA3         100.9          89.7          93.2           66.6           61.9           67.8          87.9          95.1          97.1           71.2           75.2           64.6
+AT4G05320 UBQ10         1569.8        1625.7        1651.8         1599.3         1434.1         1789.6        2129.0        2109.2        1794.1         1470.9         1709.7         1644.1
+AT3G18780 ACT2           909.0         851.2         829.2          581.8          523.9          541.3         827.3         751.3         778.6          645.5          609.8          583.0
+AT4G34270 TIP41           45.7          44.2          42.8           23.2           25.3           25.3          46.8          46.1          46.2           28.9           27.3           24.7
+AT5G25760 UBC21           27.1          26.3          28.2           16.1           20.7           19.6          28.2          25.2          26.3           23.3           16.4           16.6
+AT2G28390 SAND            57.0          55.8          59.0           39.5           35.4           38.1          60.6          57.6          59.0           35.6           34.2           35.3
+AT5G60390 EF1a          4114.1        3538.0        3771.8         2406.4         2469.0         2494.3        3222.1        3496.0        4029.7         2949.2         2406.0         2209.8
+
+Organ score = mean log2(CPM+1) of leaf panel - mean of root panel
+                      label_organ  score  leaf_mean  root_mean  RBCS1A_cpm  LHCB1.3_cpm
+Atha_Ws_root_GC_Rep1         root  -0.48       4.43       4.91       124.0        233.0
+Atha_Ws_root_GC_Rep2         root  -0.29       4.55       4.84       135.0        250.0
+Atha_Ws_root_GC_Rep3         root  -0.21       4.72       4.93       175.0        280.0
+Atha_Ws_root_FLT_Rep1        root  10.98      11.75       0.77     16181.0      12189.0
+Atha_Ws_root_FLT_Rep2        root  10.98      11.77       0.79     14643.0      16597.0
+Atha_Ws_root_FLT_Rep3        root  11.00      11.76       0.77     14569.0      16176.0
+Atha_Ws_leaf_GC_Rep1         leaf   0.32       5.15       4.84       203.0        405.0
+Atha_Ws_leaf_GC_Rep2         leaf   0.85       5.53       4.67       299.0        642.0
+Atha_Ws_leaf_GC_Rep3         leaf  -0.19       4.67       4.86       135.0        298.0
+Atha_Ws_leaf_FLT_Rep1        leaf  10.40      11.24       0.84     14773.0       7918.0
+Atha_Ws_leaf_FLT_Rep2        leaf  10.94      11.72       0.78     14374.0      13458.0
+Atha_Ws_leaf_FLT_Rep3        leaf  10.82      11.68       0.87     14852.0      13552.0
+
+log2 fold (labelled leaf mean / labelled root mean), CPM:
+  AT1G67090 RBCS1A           -0.04
+  AT5G38430 RBCS1B           -0.09
+  AT5G38420 RBCS2B            0.09
+  AT5G38410 RBCS3B            0.02
+  AT1G29920 LHCB1.1/CAB2     -0.27
+  AT1G29910 LHCB1.2/CAB3     -0.50
+  AT1G29930 LHCB1.3/CAB1     -0.33
+  AT2G34430 LHCB1.4          -0.72
+  AT2G05070 LHCB2.2          -0.85
+  AT5G54270 LHCB3            -0.50
+  AT3G54890 LHCA1            -0.70
+  AT1G61520 LHCA3            -0.51
+  AT5G66570 PSBO1            -0.22
+  AT3G01500 CA1               0.09
+  AT2G39730 RCA               0.13
+  AT3G26650 GAPA1             0.12
+  AT1G42970 GAPB              0.18
+  AT4G38970 FBA2              0.08
+  AT3G55800 SBPASE            0.04
+  AT4G27440 PORB              0.32
+  AT1G12560 EXPA7            -0.02
+  AT1G62980 EXPA18           -0.10
+  AT3G62680 PRP3              0.04
+  AT5G49270 COBL9            -0.36
+  AT1G12040 LRX1             -0.21
+  AT2G36100 CASP1            -0.42
+  AT5G57620 MYB36            -0.07
+  AT3G54220 SCR              -0.25
+  AT4G37650 SHR               0.07
+  AT3G20840 PLT1             -0.16
+  AT1G51190 PLT2             -0.21
+  AT3G11260 WOX5              0.01
+  AT5G43350 PHT1;1           -0.19
+  AT4G19690 IRT1              0.54
+  AT1G08090 NRT2.1            0.33
+  AT5G51060 RHD2             -0.15
+
+Pearson correlation, log2 CPM, top 2000 variable genes (of 20201 expressed):
+               root_GC_Re  root_GC_Re  root_GC_Re  root_FLT_R  root_FLT_R  root_FLT_R  leaf_GC_Re  leaf_GC_Re  leaf_GC_Re  leaf_FLT_R  leaf_FLT_R  leaf_FLT_R
+root_GC_Rep1        1.000       0.994       0.995      -0.302      -0.299      -0.295       0.986       0.975       0.990      -0.290      -0.293      -0.288
+root_GC_Rep2        0.994       1.000       0.992      -0.304      -0.299      -0.296       0.986       0.977       0.989      -0.288      -0.293      -0.288
+root_GC_Rep3        0.995       0.992       1.000      -0.275      -0.273      -0.268       0.989       0.983       0.991      -0.263      -0.268      -0.262
+root_FLT_Rep1      -0.302      -0.304      -0.275       1.000       0.993       0.993      -0.247      -0.191      -0.291       0.983       0.986       0.979
+root_FLT_Rep2      -0.299      -0.299      -0.273       0.993       1.000       0.995      -0.242      -0.185      -0.286       0.986       0.989       0.981
+root_FLT_Rep3      -0.295      -0.296      -0.268       0.993       0.995       1.000      -0.238      -0.180      -0.282       0.986       0.989       0.981
+leaf_GC_Rep1        0.986       0.986       0.989      -0.247      -0.242      -0.238       1.000       0.989       0.989      -0.233      -0.236      -0.231
+leaf_GC_Rep2        0.975       0.977       0.983      -0.191      -0.185      -0.180       0.989       1.000       0.982      -0.174      -0.176      -0.172
+leaf_GC_Rep3        0.990       0.989       0.991      -0.291      -0.286      -0.282       0.989       0.982       1.000      -0.276      -0.280      -0.274
+leaf_FLT_Rep1      -0.290      -0.288      -0.263       0.983       0.986       0.986      -0.233      -0.174      -0.276       1.000       0.992       0.988
+leaf_FLT_Rep2      -0.293      -0.293      -0.268       0.986       0.989       0.989      -0.236      -0.176      -0.280       0.992       1.000       0.995
+leaf_FLT_Rep3      -0.288      -0.288      -0.262       0.979       0.981       0.981      -0.231      -0.172      -0.274       0.988       0.995       1.000
+
+PCA on top 2000 variable genes: variance explained [98.4  0.6  0.2  0.2]
+                 PC1   PC2   PC3
+root_GC_Rep1  -101.6  -2.0   7.4
+root_GC_Rep2  -102.0  -0.2   5.7
+root_GC_Rep3   -99.4  -1.7   3.4
+root_FLT_Rep1  102.1 -12.9   0.9
+root_FLT_Rep2  100.0  -9.1  -1.1
+root_FLT_Rep3   99.3  -9.6  -2.4
+leaf_GC_Rep1   -96.9   0.8  -6.6
+leaf_GC_Rep2   -91.4   2.8 -11.4
+leaf_GC_Rep3  -100.0  -0.1   0.7
+leaf_FLT_Rep1   95.7   8.2   2.3
+leaf_FLT_Rep2   98.1   8.3  -0.3
+leaf_FLT_Rep3   96.1  15.7   1.4
+
+Median norm/raw ratio per column (DESeq2 size factor ~ 1/ratio):
+ Atha_Ws_root_GC_Rep1     0.8755
+Atha_Ws_root_GC_Rep2     0.9097
+Atha_Ws_root_GC_Rep3     0.8180
+Atha_Ws_root_FLT_Rep1    1.1893
+Atha_Ws_root_FLT_Rep2    1.1883
+Atha_Ws_root_FLT_Rep3    1.1332
+Atha_Ws_leaf_GC_Rep1     0.9502
+Atha_Ws_leaf_GC_Rep2     0.8721
+Atha_Ws_leaf_GC_Rep3     0.6604
+Atha_Ws_leaf_FLT_Rep1    1.2459
+Atha_Ws_leaf_FLT_Rep2    1.0813
+Atha_Ws_leaf_FLT_Rep3    1.2994

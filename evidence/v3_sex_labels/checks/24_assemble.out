@@ -1,0 +1,295 @@
+samples in table 6435 studies 214
+with recorded sex: 5035 in 154 studies
+status
+agree               4132
+undeterminable       392
+weak_agree           387
+DISAGREE              51
+atypical_pattern      45
+weak_DISAGREE         28
+Name: count, dtype: int64
+status    DISAGREE  agree  atypical_pattern  undeterminable  weak_DISAGREE  weak_agree                      datatypes     recorded_in
+study                                                                                                                                
+OSD-100          0     12                 0               0              0           0                        RNA-seq  characteristic
+OSD-1003         0     29                 0               0              0           0                        RNA-seq  characteristic
+OSD-101          0     12                 0               0              0           0                        RNA-seq  characteristic
+OSD-1015         0      0                 0               0              0          12  microarray(GEO series matrix)  characteristic
+OSD-102          0     12                 0               0              0           0                        RNA-seq  characteristic
+OSD-103          0     12                 0               0              0           0                        RNA-seq  characteristic
+OSD-104          0     12                 0               0              0           0                        RNA-seq  characteristic
+OSD-105          0     12                 0               0              0           0                        RNA-seq  characteristic
+OSD-109          0     15                 0               0              0           0                     microarray  characteristic
+OSD-111          0     18                 0               0              0           0                     microarray  characteristic
+OSD-114          0      0                 0               3              0          12  microarray(GEO series matrix)  characteristic
+OSD-117          0     15                 0               0              0           0                     microarray  characteristic
+OSD-135          0     23                 0               0              0           0                     microarray  characteristic
+OSD-137          0     18                 0               0              0           0                        RNA-seq  characteristic
+OSD-141          0      5                 0               0              0           0                        RNA-seq  characteristic
+OSD-148          1     38                 0               2              0           0  microarray(GEO series matrix)          factor
+OSD-152         39      9                 0               2              0           0                     microarray  characteristic
+OSD-153          0     17                 0               0              0           0                     microarray  characteristic
+OSD-155          0     95                 0               0              0           0                     microarray  characteristic
+OSD-156          0      0                 0               1              0          17  microarray(GEO series matrix)  characteristic
+OSD-160          1     11                 0               0              0           0                     microarray  characteristic
+OSD-161          0     15                 0               0              0           0                        RNA-seq  characteristic
+OSD-162          0     15                 0               0              0           0                        RNA-seq  characteristic
+OSD-163          0     18                 0               0              0           0                        RNA-seq  characteristic
+OSD-164          0     12                 0               0              0           0                        RNA-seq  characteristic
+OSD-168          0     52                 0               0              0           0                        RNA-seq  characteristic
+OSD-173          0      6                 0               0              0           0                        RNA-seq  characteristic
+OSD-194          0     13                 0               0              0           0                        RNA-seq  characteristic
+OSD-195          0      0                 0               0              0          24  microarray(GEO series matrix)  characteristic
+OSD-201          0     32                 0               0              0           0                        RNA-seq  characteristic
+OSD-202          0     39                 1               0              0           0                        RNA-seq  characteristic
+OSD-203          0     59                 0               0              0           0                        RNA-seq  characteristic
+OSD-21           0     23                 0               0              0           0                     microarray  characteristic
+OSD-211          0     21                 0               0              0           0                        RNA-seq  characteristic
+OSD-214          0     24                 0               0              0           0                        RNA-seq  characteristic
+OSD-227          0     20                 0               0              0           0                     microarray  characteristic
+OSD-235          0     75                 0               0              0           0                        RNA-seq  characteristic
+OSD-236          0     63                 0               0              0           0                        RNA-seq  characteristic
+OSD-237          0     21                 0               0              0           0                        RNA-seq  characteristic
+OSD-238          0     24                 0               0              0           0                        RNA-seq  characteristic
+OSD-239          0     23                 0               0              0           0                        RNA-seq  characteristic
+OSD-240          0     18                 2               0              0           0                        RNA-seq  characteristic
+OSD-241          0     18                 1               0              0           0                        RNA-seq  characteristic
+OSD-242          0     23                 0               0              0           0                        RNA-seq  characteristic
+OSD-243          0     52                 1               0              0           0                        RNA-seq  characteristic
+OSD-244          0     56                 1               0              0           0                        RNA-seq  characteristic
+OSD-245          0     58                 1               0              0           0                        RNA-seq  characteristic
+OSD-246          0     43                 1               0              0           0                        RNA-seq  characteristic
+OSD-247          0     53                 1               0              0           0                        RNA-seq  characteristic
+OSD-248          0     57                 1               0              0           0                        RNA-seq  characteristic
+OSD-25           0     17                 0               0              0           0                     microarray  characteristic
+OSD-253          0    110                 2               0              0           0                        RNA-seq  characteristic
+OSD-254          0     80                 0               0              0           0                        RNA-seq  characteristic
+OSD-255          0     16                 0               0              0           0                        RNA-seq  characteristic
+OSD-270          0      5                 0               0              0           0                        RNA-seq  characteristic
+OSD-271          0      0                 0              19              0           0                     microarray  characteristic
+OSD-272          0     56                 2               0              0           0                        RNA-seq  characteristic
+OSD-273          0     60                 2               0              0           0                        RNA-seq  characteristic
+OSD-274          0     39                 2               0              0           0                        RNA-seq  characteristic
+OSD-288          0      9                 0               0              0           0                        RNA-seq  characteristic
+OSD-289          0     18                 0               0              0           0                        RNA-seq  characteristic
+OSD-294          0     30                 0               0              0           0                        RNA-seq  characteristic
+OSD-295          0     36                 0               0              0           0                        RNA-seq  characteristic
+OSD-304          0      0                 0               0              0          24                     microarray  characteristic
+OSD-32           0      0                 0               8              0           0  microarray(GEO series matrix)  characteristic
+OSD-322          0     52                 0               8              0           0                        RNA-seq  characteristic
+OSD-326          0      8                 0               0              0           0                        RNA-seq  characteristic
+OSD-352          0      6                 0               0              0           0                        RNA-seq  characteristic
+OSD-370          0     60                 0               0              0           0                     microarray  characteristic
+OSD-374          0      7                 1               0              0           0                        RNA-seq  characteristic
+OSD-379          0    140                 1               0              0           0                        RNA-seq  characteristic
+OSD-396          0      0                 0               1              0          14  microarray(GEO series matrix)  characteristic
+OSD-397          0     16                 0               0              0           0                        RNA-seq  characteristic
+OSD-4            0      8                 0               0              0           0                     microarray  characteristic
+OSD-401          0     12                 0               0              0           0                        RNA-seq  characteristic
+OSD-418          0      0                 0               0              0           8                        RNA-seq  characteristic
+OSD-419          0      0                 1              11              0           0                        RNA-seq  characteristic
+OSD-420          0     20                 0               0              0           0                        RNA-seq  characteristic
+OSD-421          0     20                 0               0              0           0                        RNA-seq  characteristic
+OSD-422          0      9                 0               3              0           0                        RNA-seq  characteristic
+OSD-423          0     20                 0               0              0           0                        RNA-seq  characteristic
+OSD-455          0      0                 0               3              0         245                     microarray  characteristic
+OSD-457          0    192                 0               0              0           0                        RNA-seq  characteristic
+OSD-462          0    141                 0               0              0           0                        RNA-seq  characteristic
+OSD-463          0     31                 0               0              0           0                        RNA-seq  characteristic
+OSD-464          0     28                 0               0              0           0                        RNA-seq  characteristic
+OSD-467          0     16                 0               0              0           0                        RNA-seq  characteristic
+OSD-47           0      9                 0               0              0           0                        RNA-seq  characteristic
+OSD-48           0     14                 0               0              0           0                        RNA-seq  characteristic
+OSD-49           0      9                 0               0              0           0                        RNA-seq  characteristic
+OSD-506          0     26                 0               2              0           0                        RNA-seq  characteristic
+OSD-51           0      0                 0             137              0           0  microarray(GEO series matrix)  characteristic
+OSD-511          0     43                 0               0              0           0                        RNA-seq  characteristic
+OSD-512          0     30                 0               0              0           0                        RNA-seq  characteristic
+OSD-513          0     30                 0               0              0           0                        RNA-seq  characteristic
+OSD-515          0     29                 0               1              0           0                        RNA-seq  characteristic
+OSD-516          2     72                 0               3              0           0                        RNA-seq          factor
+OSD-525          0     29                 0               0              0           0                        RNA-seq  characteristic
+OSD-539          3     15                 0               0              0           0                        RNA-seq          factor
+OSD-540          0     31                 0               0              0           0                        RNA-seq  characteristic
+OSD-542          0      0                 0              30              0           0                     microarray  characteristic
+OSD-548          0      0                 0               0              0           6                     microarray  characteristic
+OSD-561          0     25                 0               1              0           0                        RNA-seq  characteristic
+OSD-562          0     26                 0               1              0           0                        RNA-seq  characteristic
+OSD-563          0     10                 0               0              0           0                        RNA-seq  characteristic
+OSD-564          0     10                 0               0              0           0                        RNA-seq  characteristic
+OSD-566          0     10                 2               0              0           0                        RNA-seq          factor
+OSD-576          0     26                 1               0              0           0                        RNA-seq  characteristic
+OSD-580          0     75                 0               3              0           0                        RNA-seq  characteristic
+OSD-599          0      6                 0               0              0           0                        RNA-seq  characteristic
+OSD-61           0      6                 0               0              0           0                     microarray  characteristic
+OSD-611          0     10                 0               2              0           0                        RNA-seq  characteristic
+OSD-612          0      9                 0               0              0           0                        RNA-seq  characteristic
+OSD-613          0     18                 0               0              0           0                        RNA-seq  characteristic
+OSD-63           0      0                 0              72              0           0                     microarray  characteristic
+OSD-665          0     30                 0               0              0           0                        RNA-seq  characteristic
+OSD-666          0     29                 0               0              0           0                        RNA-seq  characteristic
+OSD-667          0     39                 0               0              0           0                        RNA-seq  characteristic
+OSD-684          0     12                 0               0              0           0                        RNA-seq  characteristic
+OSD-686          0      9                 0               0              0           0                        RNA-seq  characteristic
+OSD-689          0     12                 0               0              0           0                        RNA-seq          factor
+OSD-690          0     24                 0               0              0           0                        RNA-seq  characteristic
+OSD-714          0     21                 0               0              0           0                        RNA-seq  characteristic
+OSD-719          5      7                 0               0              0           0                        RNA-seq          factor
+OSD-720          0     59                 1               0              0           0                        RNA-seq          factor
+OSD-758          0     70                 0               0              0           0                        RNA-seq  characteristic
+OSD-759          0     68                 2               0              0           0                        RNA-seq  characteristic
+OSD-770          0     30                 0               0              0           0                        RNA-seq  characteristic
+OSD-771          0     80                 0               0              0           0                        RNA-seq  characteristic
+OSD-783          0     18                 0               2              0           0                        RNA-seq  characteristic
+OSD-784          0     18                 0               2              0           0                        RNA-seq  characteristic
+OSD-787          0      8                 0               0              0           0                        RNA-seq          factor
+OSD-792          0      0                12               0              0           0                        RNA-seq  characteristic
+OSD-80           0     36                 0               1              0           0                     microarray  characteristic
+OSD-825          0     40                 0               0              0           0                        RNA-seq          factor
+OSD-863          0      8                 5               6              0           0                        RNA-seq  characteristic
+OSD-87           0      6                 0               0              0           0                     microarray  characteristic
+OSD-871          0     23                 0               0              0           0                        RNA-seq  characteristic
+OSD-876          0      9                 0               0              0           0                        RNA-seq  characteristic
+OSD-880          0     18                 0               0              0           0                        RNA-seq  characteristic
+OSD-881          0     75                 1               0              0           0                        RNA-seq          factor
+OSD-89           0     34                 0               4              0           0  microarray(GEO series matrix)  characteristic
+OSD-899          0     64                 0               0              0           0                        RNA-seq  characteristic
+OSD-900          0     42                 0               0              0           0                        RNA-seq  characteristic
+OSD-935          0     20                 0               0              0           0                        RNA-seq  characteristic
+OSD-937          0     30                 0               0              0           0                        RNA-seq  characteristic
+OSD-942          0      0                 0              37              0           7  microarray(GEO series matrix)  characteristic
+OSD-949          0     29                 0               1              0           0                        RNA-seq          factor
+OSD-955          0     13                 0               0              0           0                        RNA-seq  characteristic
+OSD-972          0      0                 0              20             28           0  microarray(GEO series matrix)  characteristic
+OSD-973          0      0                 0               2              0          10  microarray(GEO series matrix)  characteristic
+OSD-974          0      0                 0               4              0           8  microarray(GEO series matrix)  characteristic
+OSD-98           0     11                 0               0              0           0                        RNA-seq  characteristic
+OSD-99           0     12                 0               0              0           0                        RNA-seq  characteristic
+
+studies with DISAGREE: ['OSD-148', 'OSD-152', 'OSD-160', 'OSD-516', 'OSD-539', 'OSD-719']
+studies with weak_DISAGREE: ['OSD-972']
+studies atypical: ['OSD-202', 'OSD-240', 'OSD-241', 'OSD-243', 'OSD-244', 'OSD-245', 'OSD-246', 'OSD-247', 'OSD-248', 'OSD-253', 'OSD-272', 'OSD-273', 'OSD-274', 'OSD-374', 'OSD-379', 'OSD-419', 'OSD-566', 'OSD-576', 'OSD-720', 'OSD-759', 'OSD-792', 'OSD-863', 'OSD-881']
+        study                                        sample                                  source recorded_sex         rec_src called_sex                       datatype                    material
+318   OSD-202          Mmus_C57-6J_BRN_HLU_IR_1mon_Rep2_M57                                      57       female  characteristic  no_signal                        RNA-seq                       brain
+645   OSD-240                 Mmus_BAL-TAL_DSKN_FLT_Rep8_F8                                  F8-LAR       female  characteristic      mixed                        RNA-seq                 dorsal skin
+648   OSD-240                  Mmus_BAL-TAL_DSKN_GC_Rep1_G1                                 GC1-LAR       female  characteristic  no_signal                        RNA-seq                 dorsal skin
+667   OSD-241                  Mmus_BAL-TAL_FSKN_GC_Rep1_G1                                 GC1-LAR       female  characteristic  no_signal                        RNA-seq        femoral lateral skin
+750   OSD-243               Mmus_C57-6T_DSKN_GC_LAR_Rep8_G9                                LAR GC 9       female  characteristic  no_signal                        RNA-seq                 dorsal skin
+807   OSD-244                Mmus_C57-6T_TMS_GC_LAR_Rep8_G9                                LAR GC 9       female  characteristic  no_signal                        RNA-seq                      Thymus
+865   OSD-245                Mmus_C57-6T_LVR_GC_LAR_Rep7_G9                                LAR GC 9       female  characteristic  no_signal                        RNA-seq                       Liver
+909   OSD-246                Mmus_C57-6T_SPL_GC_LAR_Rep7_G9                               LAR GC 9        female  characteristic  no_signal                        RNA-seq                      Spleen
+964   OSD-247                Mmus_C57-6T_CLN_GC_LAR_Rep7_G9                                LAR GC 9       female  characteristic  no_signal                        RNA-seq            descending colon
+1022  OSD-248                Mmus_C57-6T_LNG_GC_LAR_Rep8_G9                                LAR GC 9       female  characteristic  no_signal                        RNA-seq                   Left Lung
+1112  OSD-253        RR7_KDN_GCrerun_25days_White_Rep3_GR19                              GCRerun_19       female  characteristic  no_signal                        RNA-seq                 Left kidney
+1117  OSD-253        RR7_KDN_GCrerun_25days_White_Rep5_GR36                              GCRerun_36       female  characteristic  no_signal                        RNA-seq                 Left kidney
+1287  OSD-272  Mmus_C57-6J_SPL_WCar_CryoC_ThirdSet_Rep3_M46                                     M46       female  characteristic  no_signal                        RNA-seq                      Spleen
+1290  OSD-272      Mmus_C57-6J_SPL_WCar_DI_CTRLSet_Rep3_M54                                     M54       female  characteristic  no_signal                        RNA-seq                      Spleen
+1346  OSD-273  Mmus_C57-6J_LVR_WCar_CryoC_ThirdSet_Rep2_M46                                     M46       female  characteristic  no_signal                        RNA-seq                       Liver
+1350  OSD-273      Mmus_C57-6J_LVR_WCar_DI_CTRLSet_Rep3_M54                                     M54       female  characteristic  no_signal                        RNA-seq                       Liver
+1388  OSD-274  Mmus_C57-6J_SLS_WCar_CryoC_ThirdSet_Rep3_M46                                     M46       female  characteristic  no_signal                        RNA-seq                      Soleus
+1392  OSD-274      Mmus_C57-6J_SLS_WCar_DI_CTRLSet_Rep3_M54                                     M54       female  characteristic  no_signal                        RNA-seq                      Soleus
+1594  OSD-374                         Mouse_hippocampus_7-8                                 Mouse 7         male  characteristic  no_signal                        RNA-seq                 Hippocampus
+1611  OSD-379                    RR8_LVR_BSL_ISS-T_YNG_BI17                               BL_ISS_17       female  characteristic  no_signal                        RNA-seq      Left Lobe of the Liver
+1770  OSD-419                              RR1_GST-R_GC_M34                              RR1_GC_M34       female  characteristic  no_signal                        RNA-seq         Right gastrocnemius
+2538  OSD-566                                             1                                       1       female          factor      mixed                        RNA-seq               adrenal gland
+2548  OSD-566                                             8                                       8         male          factor      mixed                        RNA-seq               adrenal gland
+2568  OSD-576                              RR23_R-TA_VIV_V1                                RR-23_V1         male  characteristic      mixed                        RNA-seq     Right tibialis anterior
+2855  OSD-719                                            15                                      15         male          factor     female                        RNA-seq                       Blood
+2856  OSD-719                                            16                                      16         male          factor     female                        RNA-seq                       Blood
+2857  OSD-719                                            17                                      17         male          factor     female                        RNA-seq                       Blood
+2859  OSD-719                                            19                                      19       female          factor       male                        RNA-seq                       Blood
+2860  OSD-719                                            20                                      20       female          factor       male                        RNA-seq                       Blood
+2921  OSD-720                                    GSM8394999                                     F38       female          factor  no_signal                        RNA-seq              Left ventricle
+3052  OSD-759                            MHU-8_ON_HGC_HGC07                             MHU-8_HGC07         male  characteristic      mixed                        RNA-seq           Right optic nerve
+3053  OSD-759                            MHU-8_ON_HGC_HGC07                             MHU-8_HGC07         male  characteristic      mixed                        RNA-seq           Right optic nerve
+3174  OSD-792                               N38_1Gy_Nday3_1                         N38_1Gy_Nday3_1         male  characteristic  no_signal                        RNA-seq                       Cells
+3175  OSD-792                               N38_1Gy_Nday3_2                         N38_1Gy_Nday3_2         male  characteristic  no_signal                        RNA-seq                       Cells
+3176  OSD-792                               N38_1Gy_Nday3_3                         N38_1Gy_Nday3_3         male  characteristic  no_signal                        RNA-seq                       Cells
+3177  OSD-792                                N38_1Gy_SMd3_1                          N38_1Gy_SMd3_1         male  characteristic  no_signal                        RNA-seq                       Cells
+3178  OSD-792                                N38_1Gy_SMd3_2                          N38_1Gy_SMd3_2         male  characteristic  no_signal                        RNA-seq                       Cells
+3179  OSD-792                                N38_1Gy_SMd3_3                          N38_1Gy_SMd3_3         male  characteristic  no_signal                        RNA-seq                       Cells
+3180  OSD-792                                N38_Non_day3_1                          N38_Non_day3_1         male  characteristic  no_signal                        RNA-seq                       Cells
+3181  OSD-792                                N38_Non_day3_2                          N38_Non_day3_2         male  characteristic  no_signal                        RNA-seq                       Cells
+3182  OSD-792                                N38_Non_day3_3                          N38_Non_day3_3         male  characteristic  no_signal                        RNA-seq                       Cells
+3183  OSD-792                                  N38_SMday3_1                            N38_SMday3_1         male  characteristic  no_signal                        RNA-seq                       Cells
+3184  OSD-792                                  N38_SMday3_2                            N38_SMday3_2         male  characteristic  no_signal                        RNA-seq                       Cells
+3185  OSD-792                                  N38_SMday3_3                            N38_SMday3_3         male  characteristic  no_signal                        RNA-seq                       Cells
+3357  OSD-881                                    GSM9055417                                     F39       female          factor  no_signal                        RNA-seq             Right ventricle
+3735  OSD-516                                        367477                                      79         male          factor     female                        RNA-seq                primary cell
+3736  OSD-516                                        367478                                      80         male          factor     female                        RNA-seq                primary cell
+3746  OSD-539                                    GSM6238903                             ScADR4a_S36       female          factor       male                        RNA-seq  human engineered cartilage
+3747  OSD-539                                    GSM6238904                             ScADR4b_S37       female          factor       male                        RNA-seq  human engineered cartilage
+3748  OSD-539                                    GSM6238905                             ScADR4c_S38       female          factor       male                        RNA-seq  human engineered cartilage
+3954  OSD-863                                    GSM8115894                               Subject 1       female  characteristic  no_signal                        RNA-seq             Cells, Cultured
+3955  OSD-863                                    GSM8115895                               Subject 1       female  characteristic  no_signal                        RNA-seq             Cells, Cultured
+3956  OSD-863                                    GSM8115896                               Subject 1       female  characteristic  no_signal                        RNA-seq             Cells, Cultured
+3957  OSD-863                                    GSM8115897                               Subject 1       female  characteristic  no_signal                        RNA-seq             Cells, Cultured
+3962  OSD-863                                    GSM8115902                               Subject 1       female  characteristic  no_signal                        RNA-seq             Cells, Cultured
+4229  OSD-152                    GSM225984_Cyanine-3_sample                     GSM225984_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4230  OSD-152                    GSM225985_Cyanine-3_sample                     GSM225985_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4231  OSD-152                    GSM225986_Cyanine-3_sample                     GSM225986_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4232  OSD-152                    GSM225987_Cyanine-3_sample                     GSM225987_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4233  OSD-152                    GSM225988_Cyanine-3_sample                     GSM225988_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4234  OSD-152                    GSM225989_Cyanine-3_sample                     GSM225989_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4235  OSD-152                    GSM225990_Cyanine-3_sample                     GSM225990_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4236  OSD-152                    GSM225991_Cyanine-3_sample                     GSM225991_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4237  OSD-152                    GSM225992_Cyanine-3_sample                     GSM225992_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4238  OSD-152                    GSM225993_Cyanine-3_sample                     GSM225993_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4239  OSD-152                    GSM225994_Cyanine-3_sample                     GSM225994_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4240  OSD-152                    GSM225995_Cyanine-3_sample                     GSM225995_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4241  OSD-152                    GSM225996_Cyanine-3_sample                     GSM225996_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4242  OSD-152                    GSM225997_Cyanine-3_sample                     GSM225997_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4243  OSD-152                    GSM225998_Cyanine-3_sample                     GSM225998_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4244  OSD-152                    GSM225999_Cyanine-3_sample                     GSM225999_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4245  OSD-152                    GSM226000_Cyanine-3_sample                     GSM226000_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4246  OSD-152                    GSM226001_Cyanine-3_sample                     GSM226001_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4247  OSD-152                    GSM226002_Cyanine-3_sample                     GSM226002_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4248  OSD-152                    GSM226003_Cyanine-3_sample                     GSM226003_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4249  OSD-152                    GSM226004_Cyanine-3_sample                     GSM226004_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4250  OSD-152                    GSM226005_Cyanine-3_sample                     GSM226005_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4254  OSD-152                    GSM226009_Cyanine-3_sample                     GSM226009_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4255  OSD-152                    GSM226010_Cyanine-3_sample                     GSM226010_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4256  OSD-152                    GSM226011_Cyanine-3_sample                     GSM226011_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4257  OSD-152                    GSM226012_Cyanine-3_sample                     GSM226012_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4258  OSD-152                    GSM226013_Cyanine-3_sample                     GSM226013_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4259  OSD-152                    GSM226014_Cyanine-3_sample                     GSM226014_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4260  OSD-152                    GSM226015_Cyanine-3_sample                     GSM226015_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4261  OSD-152                    GSM226016_Cyanine-3_sample                     GSM226016_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4262  OSD-152                    GSM226017_Cyanine-3_sample                     GSM226017_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4263  OSD-152                    GSM226018_Cyanine-3_sample                     GSM226018_Cyanine-3         male  characteristic     female                     microarray       Peripheral blood cell
+4271  OSD-152                    GSM226026_Cyanine-3_sample                     GSM226026_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4272  OSD-152                    GSM226027_Cyanine-3_sample                     GSM226027_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4273  OSD-152                    GSM226028_Cyanine-3_sample                     GSM226028_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4274  OSD-152                    GSM226029_Cyanine-3_sample                     GSM226029_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4275  OSD-152                    GSM226030_Cyanine-3_sample                     GSM226030_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4276  OSD-152                    GSM226031_Cyanine-3_sample                     GSM226031_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4277  OSD-152                    GSM226032_Cyanine-3_sample                     GSM226032_Cyanine-3       female  characteristic       male                     microarray       Peripheral blood cell
+4430  OSD-160    Mmus_BAL-TAL_4T1-Tumor_shamIR_IsoCTRL_Rep1                            GSM1499565 1       female  characteristic       male                     microarray                   4T1 tumor
+5576  OSD-972                                    GSM2790227   Whole Blood 24hr after 0Gy dose rep 3       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5577  OSD-972                                    GSM2790228   Whole Blood 24hr after 2Gy dose rep 1       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5580  OSD-972                                    GSM2790231   Whole Blood 24hr after 4Gy dose rep 1       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5581  OSD-972                                    GSM2790232   Whole Blood 24hr after 4Gy dose rep 2       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5582  OSD-972                                    GSM2790233   Whole Blood 24hr after 4Gy dose rep 3       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5586  OSD-972                                    GSM2790237   Whole Blood 48hr after 0Gy dose rep 1       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5587  OSD-972                                    GSM2790238   Whole Blood 48hr after 0Gy dose rep 2       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5590  OSD-972                                    GSM2790241   Whole Blood 48hr after 2Gy dose rep 2       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5591  OSD-972                                    GSM2790242   Whole Blood 48hr after 2Gy dose rep 3       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5592  OSD-972                                    GSM2790243   Whole Blood 48hr after 4Gy dose rep 1       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5593  OSD-972                                    GSM2790244   Whole Blood 48hr after 4Gy dose rep 2       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5594  OSD-972                                    GSM2790245   Whole Blood 48hr after 4Gy dose rep 3       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5596  OSD-972                                    GSM2790247   Whole Blood 48hr after 8Gy dose rep 2       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5597  OSD-972                                    GSM2790248   Whole Blood 48hr after 8Gy dose rep 3       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5598  OSD-972                                    GSM2790249    Whole Blood 6hr after 0Gy dose rep 1       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5601  OSD-972                                    GSM2790252    Whole Blood 6hr after 4Gy dose rep 1       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5602  OSD-972                                    GSM2790253    Whole Blood 6hr after 4Gy dose rep 2       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5603  OSD-972                                    GSM2790254    Whole Blood 6hr after 4Gy dose rep 3       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5604  OSD-972                                    GSM2790255   Whole Blood 16hr after 0Gy dose rep 1       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5605  OSD-972                                    GSM2790256   Whole Blood 16hr after 0Gy dose rep 2       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5608  OSD-972                                    GSM2790259   Whole Blood 16hr after 1Gy dose rep 2       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5610  OSD-972                                    GSM2790261   Whole Blood 16hr after 2Gy dose rep 1       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5611  OSD-972                                    GSM2790262   Whole Blood 16hr after 2Gy dose rep 2       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5612  OSD-972                                    GSM2790263   Whole Blood 16hr after 2Gy dose rep 3       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5613  OSD-972                                    GSM2790264   Whole Blood 16hr after 4Gy dose rep 1       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5617  OSD-972                                    GSM2790268   Whole Blood 16hr after 8Gy dose rep 2       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5618  OSD-972                                    GSM2790269   Whole Blood 16hr after 8Gy dose rep 3       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+5621  OSD-972                                    GSM2790272  Whole Blood 16hr after 12Gy dose rep 3       female  characteristic      male?  microarray(GEO series matrix)                 Whole Blood
+6158  OSD-148                                    GSM1036010                            GSM1036010 1       female          factor       male  microarray(GEO series matrix)                   Left Lung

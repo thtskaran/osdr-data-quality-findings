@@ -1,0 +1,13 @@
+import pandas as pd, numpy as np
+S=pd.read_csv('external/verification/v3_sex_labels/rnaseq_calls_raw.csv')
+isa=pd.read_csv('external/verification/v3_sex_labels/isa_samples.csv')
+isa['rec']=isa.sex_raw.fillna('').str.lower().replace({'':'none','not applicable':'NA','not available':'NA'})
+m=S.merge(isa[['study','sample','source','rec','material']],on=['study','sample'],how='left')
+print('unmatched samples by study:')
+um=m[m.rec.isna()].groupby('study').size(); tot=m.groupby('study').size()
+print((um/tot).dropna().round(2).to_dict())
+m['rec']=m.rec.fillna('unmatched')
+ct=pd.crosstab([m.study],[m.rec,m.called])
+pd.set_option('display.width',250,'display.max_rows',500,'display.max_columns',50)
+print(ct.to_string())
+m.to_csv('external/verification/v3_sex_labels/rnaseq_calls_merged.csv',index=False)

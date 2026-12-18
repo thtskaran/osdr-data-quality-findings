@@ -1,0 +1,24 @@
+sample-table day == calendar days since 27-Sep-2014: 1.0
+behaviour-table day == calendar days: 0.9830508474576272  mismatches: ['291_11-37-00_1389_Feeder_2', '292_11-37-00_1389_Feeder_2', '292_11-37-00_1389_Feeder_1']
+protocol rule (06:00-18:00 light) vs sample-table cycle: disagree 18 of 177
+protocol rule vs behaviour-table phase: disagree 8 of 177
+                           sample cycle_s Light Cycle Phase
+109  298_03-07-50_5002_Feeder_1.1   Light              Dark
+110  298_03-07-50_5002_Feeder_2.1   Light              Dark
+111  298_03-19-05_5002-Feeder_1.1   Light              Dark
+112  298_03-19-05_5002_Feeder_2.1   Light              Dark
+118  299_02-37-46_5002_Feeder_1.1   Light              Dark
+119  299_02-37-46_5002_Feeder_2.1   Light              Dark
+125  300_03-00-37_5002_Feeder_1.1   Light              Dark
+126  300_03-00-37_5002_Feeder_2.1   Light              Dark
+129  301_02-21-39_5002_Feeder_1.1   Light              Dark
+130  301_02-21-39_5002_Feeder_2.1   Light              Dark
+151    278_05-56-58_5002_feeder_1   Light             Light
+152    278_05-56-58_5002_feeder_2   Light             Light
+159    279_05-43-25_5002_Feeder_1   Light             Light
+160    279_05-43-25_5002_Feeder_2   Light             Light
+163    272_05-54-27_1389_Feeder_1   Light             Light
+164    272_05-54-27_1389_Feeder_2   Light             Light
+174    282_05-53-12_5002_Feeder_1   Light             Light
+175    282_05-53-12_5002_Feeder_2   Light             Light
+clock-before-noon rule vs sample-table cycle: disagree 0

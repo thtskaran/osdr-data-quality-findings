@@ -1,0 +1,44 @@
+<project>/scripts/research_venv/lib64/python3.14/site-packages/scipy/stats/_axis_nan_policy.py:644: RuntimeWarning: Precision loss occurred in moment calculation due to catastrophic cancellation. This occurs when the data are nearly identical. Results may be unreliable.
+  res = hypotest_fun_out(*samples, axis=axis, **kwds)
+<project>/scripts/research_venv/lib64/python3.14/site-packages/scipy/stats/_axis_nan_policy.py:644: RuntimeWarning: Precision loss occurred in moment calculation due to catastrophic cancellation. This occurs when the data are nearly identical. Results may be unreliable.
+  res = hypotest_fun_out(*samples, axis=axis, **kwds)
+<project>/scripts/research_venv/lib64/python3.14/site-packages/scipy/stats/_axis_nan_policy.py:644: RuntimeWarning: Precision loss occurred in moment calculation due to catastrophic cancellation. This occurs when the data are nearly identical. Results may be unreliable.
+  res = hypotest_fun_out(*samples, axis=axis, **kwds)
+<project>/scripts/research_venv/lib64/python3.14/site-packages/scipy/stats/_axis_nan_policy.py:644: RuntimeWarning: Precision loss occurred in moment calculation due to catastrophic cancellation. This occurs when the data are nearly identical. Results may be unreliable.
+  res = hypotest_fun_out(*samples, axis=axis, **kwds)
+<project>/scripts/research_venv/lib64/python3.14/site-packages/scipy/stats/_axis_nan_policy.py:644: RuntimeWarning: Precision loss occurred in moment calculation due to catastrophic cancellation. This occurs when the data are nearly identical. Results may be unreliable.
+  res = hypotest_fun_out(*samples, axis=axis, **kwds)
+<project>/research_notes/NASA record verification/v1_blood_labels/checks/12_time_robustness_152.py:70: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  ref=X155.loc[names[idx]].astype(float).mean(1).values
+set-centroid correlation (dose-residualised, 3000 most variable probes):
+       P1    P2    P3    P4    P5    P6    P7    P8    P9   P10
+P1   1.00  0.63  0.24  0.42 -0.44 -0.63 -0.51 -0.60  0.20 -0.47
+P2   0.63  1.00  0.18  0.57 -0.49 -0.65 -0.61 -0.59  0.34 -0.42
+P3   0.24  0.18  1.00 -0.00 -0.34 -0.35 -0.47 -0.43 -0.23 -0.39
+P4   0.42  0.57 -0.00  1.00 -0.52 -0.60 -0.47 -0.42  0.45 -0.30
+P5  -0.44 -0.49 -0.34 -0.52  1.00  0.39  0.40  0.26 -0.31  0.32
+P6  -0.63 -0.65 -0.35 -0.60  0.39  1.00  0.50  0.43 -0.37  0.30
+P7  -0.51 -0.61 -0.47 -0.47  0.40  0.50  1.00  0.39 -0.34  0.36
+P8  -0.60 -0.59 -0.43 -0.42  0.26  0.43  0.39  1.00 -0.09  0.36
+P9   0.20  0.34 -0.23  0.45 -0.31 -0.37 -0.34 -0.09  1.00 -0.31
+P10 -0.47 -0.42 -0.39 -0.30  0.32  0.30  0.36  0.36 -0.31  1.00
+average-linkage merge order (set indices into ['P1', 'P2', 'P3', 'P4', 'P5', 'P6', 'P7', 'P8', 'P9', 'P10'] ):
+[[ 0.     1.     0.367]
+ [ 5.     6.     0.498]
+ [ 3.    10.     0.504]
+ [ 7.    11.     0.59 ]
+ [ 4.    13.     0.648]
+ [ 9.    14.     0.666]
+ [ 8.    12.     0.671]
+ [ 2.    16.     0.955]
+ [15.    17.     1.445]]
+time-gene candidates (|t_time|>6): 2276 ; of these with |t_batch(Jan vs Dec)|<2: 1541
+all time genes | n genes 2276
+  set mean score (-1=6h centroid, +1=24h centroid): {'P1': -0.53, 'P2': -0.44, 'P3': -0.64, 'P4': -0.39, 'P5': 0.4, 'P6': 0.61, 'P7': 0.55, 'P8': 0.52, 'P9': -0.11, 'P10': 0.32}
+batch-robust time genes (no Dec/Jan difference) | n genes 1541
+  set mean score (-1=6h centroid, +1=24h centroid): {'P1': -0.53, 'P2': -0.43, 'P3': -0.66, 'P4': -0.37, 'P5': 0.41, 'P6': 0.62, 'P7': 0.54, 'P8': 0.53, 'P9': -0.11, 'P10': 0.31}
+strict batch-robust | n genes 857
+  set mean score (-1=6h centroid, +1=24h centroid): {'P1': -0.55, 'P2': -0.43, 'P3': -0.66, 'P4': -0.36, 'P5': 0.41, 'P6': 0.62, 'P7': 0.55, 'P8': 0.52, 'P9': -0.11, 'P10': 0.31}
+LOSO with batch-robust genes (fraction of arrays called 24h): [('P1', 182, 0.0, '6'), ('P2', 195, 0.0, '6'), ('P3', 161, 0.0, '6'), ('P4', 212, 0.0, '6'), ('P6', 194, 1.0, '24'), ('P7', 195, 1.0, '24'), ('P8', 193, 1.0, '24'), ('P10', 201, 1.0, '24')]
+time genes |t|>6 projection of control profile onto 6h->24h axis (0=6h centroid, 1=24h centroid): {'P1': -0.03, 'P2': 0.1, 'P3': -0.16, 'P4': 0.1, 'P5': 0.83, 'P6': 1.11, 'P7': 1.05, 'P8': 1.04, 'P9': 0.36, 'P10': 0.8, 'OSD155_6h_ctrl': 0.67}
+batch-robust projection of control profile onto 6h->24h axis (0=6h centroid, 1=24h centroid): {'P1': -0.02, 'P2': 0.13, 'P3': -0.21, 'P4': 0.1, 'P5': 0.83, 'P6': 1.13, 'P7': 1.06, 'P8': 1.03, 'P9': 0.36, 'P10': 0.78, 'OSD155_6h_ctrl': 0.69}

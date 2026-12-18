@@ -1,0 +1,14 @@
+12 contrasts
+contrast | genes adj.p<0.05 and |log2FC|>1 | median |log2FC| of those
+(leaf & Ground Control)v(leaf & Space Flight) | 9069 | 2.80  <-- NASA "flight vs ground within organ" contrast
+(leaf & Ground Control)v(root & Ground Control) | 58 | 1.49
+(leaf & Ground Control)v(root & Space Flight) | 9169 | 2.87
+(leaf & Space Flight)v(root & Ground Control) | 9151 | 2.81
+(leaf & Space Flight)v(root & Space Flight) | 1029 | 1.59
+(root & Ground Control)v(root & Space Flight) | 9206 | 2.86  <-- NASA "flight vs ground within organ" contrast
+(leaf & Space Flight)v(leaf & Ground Control) | 9069 | 2.80  <-- NASA "flight vs ground within organ" contrast
+(root & Ground Control)v(leaf & Ground Control) | 58 | 1.49
+(root & Space Flight)v(leaf & Ground Control) | 9169 | 2.87
+(root & Ground Control)v(leaf & Space Flight) | 9151 | 2.81
+(root & Space Flight)v(leaf & Space Flight) | 1029 | 1.59
+(root & Space Flight)v(root & Ground Control) | 9206 | 2.86  <-- NASA "flight vs ground within organ" contrast

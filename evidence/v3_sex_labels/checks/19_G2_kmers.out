@@ -1,0 +1,9 @@
+file <scratch>/G2_part.gz reads parsed 153704
+top barcodes overall [('CTAGGTGA+GTGGATAG', 149361), ('CTAGGGGA+GTGGATAG', 1897), ('CTAGGTGA+GTGGATAT', 326), ('CTAGGTGA+GTGGATAA', 203)] distinct 93
+Ddx3y reads 29 per million 188.7
+Eif2s3y reads 21 per million 136.6
+Kdm5d reads 388 per million 2524.3
+Uty reads 548 per million 3565.3
+Zfy1 reads 0 per million 0.0
+Xist reads 142 per million 923.9
+barcodes of Y-specific reads: [('CTAGGTGA+GTGGATAG', 954), ('CTAGGGGA+GTGGATAG', 15), ('NTAGGTGA+GTGGATAG', 3), ('CTAGGTAA+GTGGATAG', 3), ('CTAGGTGC+GTGGATAG', 2), ('CTAGGTGA+GGGGATAG', 1), ('TTAGGTGA+GTGGATAG', 1), ('CTAGGTGA+GTGGTTAG', 1)]

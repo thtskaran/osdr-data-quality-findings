@@ -1,0 +1,6 @@
+OSD-240 Mmus_BAL-TAL_DSKN_FLT_Rep8_F8 rec=F Xist=1203.2 Y=35.6 Ydet=4 | same-study F Xist median 1736 (min 0), F Y max 0.3 | M Y median nan, M Xist max nan
+OSD-576 RR23_R-TA_VIV_V1 rec=M Xist=269.5 Y=67.2 Ydet=5 | same-study F Xist median nan (min nan), F Y max nan | M Y median 151, M Xist max 0.1
+OSD-759 MHU-8_ON_HGC_HGC07 rec=M Xist=21.4 Y=278.2 Ydet=4 | same-study F Xist median nan (min nan), F Y max nan | M Y median 229, M Xist max 1.9
+OSD-783 GSM8380509 rec=M Xist=8.4 Y=211.3 Ydet=7 | same-study F Xist median nan (min nan), F Y max nan | M Y median 235, M Xist max 4.9
+OSD-784 GSM8380510 rec=M Xist=9.4 Y=210.3 Ydet=7 | same-study F Xist median nan (min nan), F Y max nan | M Y median 234, M Xist max 8.9
+OSD-784 GSM8380512 rec=M Xist=8.9 Y=255.3 Ydet=7 | same-study F Xist median nan (min nan), F Y max nan | M Y median 232, M Xist max 9.4

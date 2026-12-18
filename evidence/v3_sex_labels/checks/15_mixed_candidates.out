@@ -1,0 +1,43 @@
+Y-positive samples with Xist >=5 CPM and robust z>4 vs same study+tissue Y+ peers
+     study                    sample                source   rec                 material  Xist_CPM  peer_median     z  libM  Ylog2  n_peers
+0  OSD-506           RR23_SPL_VIV_V1              RR-23_V1  male                   Spleen       8.7         0.32   9.6   3.0   6.34       28
+1  OSD-506           RR23_SPL_VIV_V9              RR-23_V9  male                   Spleen       6.2         0.32   8.2   3.4   5.75       28
+2  OSD-515  RR23_TMS_FLT_F6_techrep1              RR-23_F6  male                   thymus       6.5         0.11   9.2   3.4   6.89       30
+3  OSD-515  RR23_TMS_FLT_F6_techrep2              RR-23_F6  male                   thymus       5.5         0.11   8.5   4.0   6.79       30
+4  OSD-566                         1                     1  none            adrenal gland     202.8         0.45  23.8  30.7   5.59        7
+5  OSD-566                         8                     8  none            adrenal gland     420.8         0.45  27.3  21.0   4.73        7
+6  OSD-576          RR23_R-TA_VIV_V1              RR-23_V1  male  Right tibialis anterior     269.5         0.03  26.8  73.1   4.02       27
+7  OSD-759        MHU-8_ON_HGC_HGC07           MHU-8_HGC07  male        Right optic nerve      19.3         0.30  13.2  40.4   6.11       70
+8  OSD-759        MHU-8_ON_HGC_HGC07           MHU-8_HGC07  male        Right optic nerve      21.4         0.30  13.7  47.8   6.13       70
+9  OSD-949                GSM7711944  20900X19 HU Ctrl 17c  none                   Soleus       7.4         0.27   6.6  20.9   5.18       15
+
+Y-positive samples with Y score >4 MAD below peers
+     study                    sample        source   rec                 material  Ylog2  peer_median    z  Xist_CPM
+0  OSD-463  RR23_LVR_FLT_F8_techrep3      RR-23_F8  male   Left Lobe of the Liver   3.87         5.02 -5.5       0.0
+1  OSD-566                         8             8  none            adrenal gland   4.73         6.01 -6.4     420.8
+2  OSD-576          RR23_R-TA_VIV_V1      RR-23_V1  male  Right tibialis anterior   4.02         4.94 -4.6     269.5
+3  OSD-611       Mouse_hippocampus_2       Mouse 2  male              Hippocampus   2.48         4.31 -9.2       0.0
+4  OSD-719                        22            22  none                    Blood   3.20         4.47 -6.3       0.0
+5  OSD-955              control_8w_1  control_8w_1  male                   Soleus   3.13         3.94 -4.0       0.2
+
+Y-negative samples with any Y gene >=0.5 CPM
+      study                                        sample              source     rec                  material     Xist  Ddx3y  Eif2s3y  Kdm5d   Uty  libM
+0   OSD-162                  Mmus_BAL-TAL_EYE_FLT_Rep1_F1          RR3_FLT_F1  female                       eye   1263.6   0.65     0.09   0.16  0.12  57.3
+1   OSD-244               Mmus_C57-6T_TMS_FLT_LAR_Rep1_F1        LAR Flight 1  female                    Thymus  10653.6   0.00     0.00   0.25  0.51  11.8
+2   OSD-244                Mmus_C57-6T_TMS_GC_LAR_Rep7_G8            LAR GC 8  female                    Thymus   2653.3   0.00     0.00   0.12  0.58   8.6
+3   OSD-273         Mmus_C57-6J_LVR_I_GF_FirstSet_Rep2_M3                  M3  female                     Liver    637.1   1.78     0.45   0.79  0.72  77.5
+4   OSD-274  Mmus_C57-6J_SLS_WCar_CryoC_ThirdSet_Rep2_M41                 M41  female                    Soleus     77.0   1.21     0.42   0.56  0.22  85.5
+5   OSD-318                                    GSM3688559  A1402_1FR - SHAM21    none  Trp53 null Mammary Tumor   1058.4   2.34     1.62   0.00  0.36   5.5
+6   OSD-318                                    GSM3688560  A1402_1JR - SHAM22    none  Trp53 null Mammary Tumor    507.2   3.83     1.00   0.67  0.67   6.0
+7   OSD-374                         Mouse_hippocampus_7-8             Mouse 7    male               Hippocampus      0.0   2.48     0.80   1.79  0.45  46.4
+8   OSD-401                                    GSM5398358            GC2-ISST  female             Gastrocnemius    667.8   0.00     0.00   0.60  0.00  25.3
+9   OSD-401                                    GSM5398362            F12-ISST  female             Gastrocnemius    637.7   0.00     0.00   0.50  0.00  26.1
+10  OSD-401                                    GSM5398368            F12-ISST  female        Quadriceps femoris    617.8   0.00     0.00   0.58  0.00  26.0
+11  OSD-426                                         EU236               EU236    none                     Cells     73.7   1.09     2.19   1.82  0.00   5.5
+12  OSD-462                        RR10_KDN_WT_BSL_B3_UPX         RR-10_BL-03  female               Left kidney     58.0   1.11     0.00   0.00  0.00   6.3
+13  OSD-462               RR10_KDN_WT_FLT_F5_UPX_techrep1         RR-10_FL-05  female               Left kidney    146.1   0.71     0.00   0.00  0.00  11.3
+14  OSD-462               RR10_KDN_WT_FLT_F5_UPX_techrep2         RR-10_FL-05  female               Left kidney     92.6   0.00     1.44   0.00  1.11   9.0
+15  OSD-462                         RR10_KDN_WT_GC_G9_UPX         RR-10_GC-09  female               Left kidney     54.9   0.93     0.00   0.00  0.26   7.6
+16  OSD-462               RR10_KDN_WT_VIV_V1_UPX_techrep1        RR-10_VIV-01  female               Left kidney     89.9   0.00     0.00   0.00  1.33   6.7
+17  OSD-667                            RR10_CLN_GC_KO_G11         RR-10_GC-11  female                     Colon   2035.1   1.36     0.38   0.14  0.17  42.0
+18  OSD-813                                    GSM8372078                  B4    none                  Placenta    595.2   1.04     0.59   0.56  0.11  27.0

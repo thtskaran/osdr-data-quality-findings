@@ -1,0 +1,7 @@
+OSD-758 retina n= 35
+muscle panel CPM min/median/max: 8.2 19.3 2177.2
+Acta1 CPM min/median/max 0.37 1.31 230.13 | Myh13 0.03 | Rho median 42864.0
+
+OSD-759 muscle fraction (TA ref) FLT n=23 median 0.344 ; HGC n=12 median 0.285 ; Mann-Whitney p=0.848
+samples with myelin panel <500 CPM: 4 -> ['MHU-8_ON_FLT_FLT18', 'MHU-8_ON_FLT_FLT21', 'MHU-8_ON_FLT_FLT03', 'MHU-8_ON_FLT_FLT04']
+Mbp CPM min/median/max: 52.0 1784.0 11135.0

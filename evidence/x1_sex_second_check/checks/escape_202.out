@@ -1,0 +1,14 @@
+n F=39 n M=0
+   gene role  F_mean  F_sd  M_mean  M_sd  Mmus_C57-6J_BRN_HLU_IR_1mon_Rep2_M57
+   Zfy2    Y     0.0   0.0     NaN   NaN                                   0.0
+  Ddx3x Xhom   317.5  41.8     NaN   NaN                                 324.0
+  Kdm5c Xhom    60.6   6.5     NaN   NaN                                  51.0
+Eif2s3x Xhom   146.4  28.7     NaN   NaN                                 118.7
+  Kdm6a Xhom    33.0   4.3     NaN   NaN                                  22.8
+   Zfy1    Y     0.0   0.0     NaN   NaN                                   0.0
+  Kdm5d    Y     0.0   0.1     NaN   NaN                                   0.0
+    Uty    Y     0.0   0.0     NaN   NaN                                   0.0
+  Ddx3y    Y     0.0   0.0     NaN   NaN                                   0.0
+Eif2s3y    Y     0.0   0.0     NaN   NaN                                   0.0
+    Zfx Xhom    22.8   3.8     NaN   NaN                                  30.0
+   Xist    X   513.3 147.9     NaN   NaN                                   0.9

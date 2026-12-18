@@ -1,0 +1,4 @@
+<project>/research_notes/NASA record verification/v1_blood_labels/checks/28_osd155_isa_vs_geo_labels.py:5: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  J=G.join(N,rsuffix='_nasa')
+arrays 95 | donor equal 95 | sex equal 95 | age equal 95 | dose equal 95
+arrays per donor (GEO): {4: 23, 3: 1} ; donor with 3 arrays: ['FSm6'] ; doses present for it: [0.0, 0.1, 0.5]

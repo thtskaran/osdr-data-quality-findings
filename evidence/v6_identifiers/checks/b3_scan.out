@@ -1,0 +1,22 @@
+records 20281 studies 79 missions {'RR9': 3591, 'RR23': 3542, 'RR1': 3465, 'RRRM2': 2664, 'RR10': 2384, 'MHU3': 1320, 'RR3': 1307, 'MHU8': 1014, 'MHU2': 475, 'MHU1': 255, 'RR4': 138, 'RR12': 42, 'MHU4': 42, 'MHU5': 42}
+kind                    field                 
+across_or_within_study  age_euth                   72
+                        age_factor                 16
+                        age_launch                 35
+                        animal_source              74
+                        body_weight_euthanasia     26
+                        carcass_weight              5
+                        dissection_date            14
+                        euth_date                  26
+                        group                      10
+                        strain                     29
+                        subject_id                 14
+                        tag                        27
+formatting_only         age_euth                   65
+                        age_launch                 65
+                        carcass_weight              4
+                        euth_date                 108
+                        group                      30
+                        sex                       101
+                        tag                         1
+dtype: int64

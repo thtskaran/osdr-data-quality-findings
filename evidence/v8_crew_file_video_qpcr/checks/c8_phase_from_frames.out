@@ -1,0 +1,36 @@
+controls: frames 964 clips 17 {'dark': 8, 'light': 9}
+best threshold frac_spread_gt10 > 0.0150  frame-level accuracy 0.927
+AUC (frame level) frac_spread_gt10: 0.836 ; mean_spread: 0.798 ; brightness: 0.466
+clip-level control accuracy: 0.941 (n=17)
+                                name   ctrl  frac_spread_gt10
+3   270_18-02-15_1389_Feeder_1.1.mp4   dark          0.000000
+16    292_11-37-00_1389_Feeder_2.mp4  light          0.003436
+9   274_19-20-21_5002_Feeder_1.1.mp4   dark          0.005131
+0   269_18-02-15_1389_Feeder_1.1.mp4   dark          0.007090
+10  275_18-44-51_5002_Feeder_1.1.mp4   dark          0.007330
+8   274_18-04-30_1389_Feeder_1.1.mp4   dark          0.007562
+14  277_19-08-52_1389_Feeder_1.1.mp4   dark          0.007601
+12  276_19-00-00_1389_Feeder_1.1.mp4   dark          0.007687
+6   271_18-02-00_1389_Feeder_1.1.mp4   dark          0.010348
+13    277_06-43-28_5002_feeder_2.mp4  light          0.037206
+7     273_10-28-15_1389_Filter_2.mp4  light          0.038666
+4     271_06-23-06_1389_Feeder_1.mp4  light          0.042729
+11    276_06-01-18_5002_feeder_2.mp4  light          0.045590
+15    279_06-54-24_5002_Feeder_1.mp4  light          0.045616
+5     271_06-23-06_1389_Feeder_2.mp4  light          0.045889
+1     270_06-02-15_1389_Feeder_2.mp4  light          0.048873
+2     270_06-28-15_1389_Feeder_2.mp4  light          0.087174
+frame-level: P(pred light | dark ctrl) = 0.000 ; P(pred dark | light ctrl) = 0.210
+
+=== clips with clock < 06:00 and the 06:00:0x clips: fraction of frames predicted light, by 60-s bins of time in clip ===
+272_05-54-27_1389_Feeder_1.mp4 clip frac light 0.96 (n=99)  bins(min:light/n): 0:0.9/30 1:1.0/20 2:1.0/23 3:1.0/13 4:1.0/12 5:1.0/1
+272_05-54-27_1389_Feeder_2.mp4 clip frac light 1.00 (n=7)  bins(min:light/n): 0:1.0/1 1:1.0/6
+274_06-00-06_5002_Feeder_2.mp4 clip frac light 0.00 (n=10)  bins(min:light/n): 0:0.0/10
+275_06-00-10_5002_feeder_2.mp4 clip frac light 1.00 (n=222)  bins(min:light/n): 0:1.0/49 1:1.0/34 2:1.0/32 3:1.0/20 4:1.0/22 5:1.0/49 6:1.0/16
+277_06-00-13_5002_feeder_2.mp4 clip frac light 0.96 (n=91)  bins(min:light/n): 0:1.0/38 1:0.9/35 2:0.9/17 3:1.0/1
+278_05-56-58_5002_feeder_2.mp4 clip frac light 0.42 (n=89)  bins(min:light/n): 0:0.0/19 1:0.0/21 2:0.2/16 3:1.0/12 4:1.0/7 5:1.0/12 6:1.0/2
+279_05-43-25_5002_Feeder_1.mp4 clip frac light 0.38 (n=47)  bins(min:light/n): 0:0.4/41 1:0.5/6
+279_05-43-25_5002_Feeder_2.mp4 clip frac light 0.97 (n=75)  bins(min:light/n): 0:0.9/25 1:1.0/6 2:1.0/4 3:1.0/2 4:1.0/9 5:1.0/8 6:1.0/4 7:1.0/16 8:1.0/1
+280_06-00-00_1389_Feeder_2.mp4 clip frac light 0.94 (n=210)  bins(min:light/n): 0:0.9/63 1:0.9/37 2:0.9/8 3:1.0/13 4:1.0/7 5:1.0/18 6:1.0/21 7:1.0/7 8:1.0/23 9:0.5/8 10:0.8/5
+281_06-00-00_1389_Feeder_2.mp4 clip frac light 0.93 (n=111)  bins(min:light/n): 0:0.9/65 1:0.9/8 2:1.0/9 3:1.0/4 4:1.0/4 5:1.0/8 6:1.0/4 7:0.9/7 8:1.0/2
+282_05-53-12_5002_Feeder_2.mp4 clip frac light 0.98 (n=42)  bins(min:light/n): 0:1.0/6 1:0.7/3 2:1.0/7 3:1.0/3 4:1.0/6 5:1.0/6 6:1.0/7 7:1.0/4

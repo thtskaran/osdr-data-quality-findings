@@ -1,0 +1,337 @@
+recorded-sex studies scanned: 141
+status
+DISAGREE              69
+agree               4232
+atypical_pattern      47
+undeterminable       263
+n                   4611
+dtype: int64
+studies with any DISAGREE: ['OSD-152', 'OSD-160', 'OSD-271', 'OSD-516', 'OSD-539', 'OSD-719']
+studies with atypical: ['OSD-202', 'OSD-240', 'OSD-241', 'OSD-243', 'OSD-244', 'OSD-245', 'OSD-246', 'OSD-247', 'OSD-248', 'OSD-253', 'OSD-272', 'OSD-273', 'OSD-274', 'OSD-374', 'OSD-379', 'OSD-419', 'OSD-455', 'OSD-566', 'OSD-576', 'OSD-720', 'OSD-759', 'OSD-792', 'OSD-863', 'OSD-881']
+studies with undeterminable: ['OSD-152', 'OSD-304', 'OSD-322', 'OSD-419', 'OSD-422', 'OSD-455', 'OSD-506', 'OSD-515', 'OSD-516', 'OSD-542', 'OSD-561', 'OSD-562', 'OSD-580', 'OSD-611', 'OSD-783', 'OSD-784', 'OSD-80', 'OSD-863', 'OSD-949']
+status    DISAGREE  agree  atypical_pattern  undeterminable    recorded_src    n
+study                                                                           
+OSD-100          0     12                 0               0  characteristic   12
+OSD-1003         0     29                 0               0  characteristic   29
+OSD-101          0     12                 0               0  characteristic   12
+OSD-102          0     12                 0               0  characteristic   12
+OSD-103          0     12                 0               0  characteristic   12
+OSD-104          0     12                 0               0  characteristic   12
+OSD-105          0     12                 0               0  characteristic   12
+OSD-109          0     15                 0               0  characteristic   15
+OSD-111          0     18                 0               0  characteristic   18
+OSD-117          0     15                 0               0  characteristic   15
+OSD-135          0     23                 0               0  characteristic   23
+OSD-137          0     18                 0               0  characteristic   18
+OSD-141          0      5                 0               0  characteristic    5
+OSD-152         39      9                 0               2  characteristic   50
+OSD-153          0     17                 0               0  characteristic   17
+OSD-155          0     95                 0               0  characteristic   95
+OSD-160          1     11                 0               0  characteristic   12
+OSD-161          0     15                 0               0  characteristic   15
+OSD-162          0     15                 0               0  characteristic   15
+OSD-163          0     18                 0               0  characteristic   18
+OSD-164          0     12                 0               0  characteristic   12
+OSD-168          0     52                 0               0  characteristic   52
+OSD-173          0      6                 0               0  characteristic    6
+OSD-194          0     13                 0               0  characteristic   13
+OSD-201          0     32                 0               0  characteristic   32
+OSD-202          0     39                 1               0  characteristic   40
+OSD-203          0     59                 0               0  characteristic   59
+OSD-21           0     23                 0               0  characteristic   23
+OSD-211          0     21                 0               0  characteristic   21
+OSD-214          0     24                 0               0  characteristic   24
+OSD-227          0     20                 0               0  characteristic   20
+OSD-235          0     75                 0               0  characteristic   75
+OSD-236          0     63                 0               0  characteristic   63
+OSD-237          0     21                 0               0  characteristic   21
+OSD-238          0     24                 0               0  characteristic   24
+OSD-239          0     23                 0               0  characteristic   23
+OSD-240          0     18                 2               0  characteristic   20
+OSD-241          0     18                 1               0  characteristic   19
+OSD-242          0     23                 0               0  characteristic   23
+OSD-243          0     52                 1               0  characteristic   53
+OSD-244          0     56                 1               0  characteristic   57
+OSD-245          0     58                 1               0  characteristic   59
+OSD-246          0     43                 1               0  characteristic   44
+OSD-247          0     53                 1               0  characteristic   54
+OSD-248          0     57                 1               0  characteristic   58
+OSD-25           0     17                 0               0  characteristic   17
+OSD-253          0    110                 2               0  characteristic  112
+OSD-254          0     80                 0               0  characteristic   80
+OSD-255          0     16                 0               0  characteristic   16
+OSD-270          0      5                 0               0  characteristic    5
+OSD-271         19      0                 0               0  characteristic   19
+OSD-272          0     56                 2               0  characteristic   58
+OSD-273          0     60                 2               0  characteristic   62
+OSD-274          0     39                 2               0  characteristic   41
+OSD-288          0      9                 0               0  characteristic    9
+OSD-289          0     18                 0               0  characteristic   18
+OSD-294          0     30                 0               0  characteristic   30
+OSD-295          0     36                 0               0  characteristic   36
+OSD-304          0      8                 0              16  characteristic   24
+OSD-322          0     52                 0               8  characteristic   60
+OSD-326          0      8                 0               0  characteristic    8
+OSD-352          0      6                 0               0  characteristic    6
+OSD-370          0     60                 0               0  characteristic   60
+OSD-374          0      7                 1               0  characteristic    8
+OSD-379          0    140                 1               0  characteristic  141
+OSD-397          0     16                 0               0  characteristic   16
+OSD-4            0      8                 0               0  characteristic    8
+OSD-401          0     12                 0               0  characteristic   12
+OSD-418          0      8                 0               0  characteristic    8
+OSD-419          0      0                 1              11  characteristic   12
+OSD-420          0     20                 0               0  characteristic   20
+OSD-421          0     20                 0               0  characteristic   20
+OSD-422          0      9                 0               3  characteristic   12
+OSD-423          0     20                 0               0  characteristic   20
+OSD-455          0     61                 2             185  characteristic  248
+OSD-457          0    192                 0               0  characteristic  192
+OSD-462          0    141                 0               0  characteristic  141
+OSD-463          0     31                 0               0  characteristic   31
+OSD-464          0     28                 0               0  characteristic   28
+OSD-467          0     16                 0               0  characteristic   16
+OSD-47           0      9                 0               0  characteristic    9
+OSD-48           0     14                 0               0  characteristic   14
+OSD-49           0      9                 0               0  characteristic    9
+OSD-506          0     26                 0               2  characteristic   28
+OSD-511          0     43                 0               0  characteristic   43
+OSD-512          0     30                 0               0  characteristic   30
+OSD-513          0     30                 0               0  characteristic   30
+OSD-515          0     29                 0               1  characteristic   30
+OSD-516          2     72                 0               3          factor   77
+OSD-525          0     29                 0               0  characteristic   29
+OSD-539          3     15                 0               0          factor   18
+OSD-540          0     31                 0               0  characteristic   31
+OSD-542          0     17                 0              13  characteristic   30
+OSD-548          0      6                 0               0  characteristic    6
+OSD-561          0     25                 0               1  characteristic   26
+OSD-562          0     26                 0               1  characteristic   27
+OSD-563          0     10                 0               0  characteristic   10
+OSD-564          0     10                 0               0  characteristic   10
+OSD-566          0     10                 2               0          factor   12
+OSD-576          0     26                 1               0  characteristic   27
+OSD-580          0     75                 0               3  characteristic   78
+OSD-599          0      6                 0               0  characteristic    6
+OSD-61           0      6                 0               0  characteristic    6
+OSD-611          0     10                 0               2  characteristic   12
+OSD-612          0      9                 0               0  characteristic    9
+OSD-613          0     18                 0               0  characteristic   18
+OSD-63           0     72                 0               0  characteristic   72
+OSD-665          0     30                 0               0  characteristic   30
+OSD-666          0     29                 0               0  characteristic   29
+OSD-667          0     39                 0               0  characteristic   39
+OSD-684          0     12                 0               0  characteristic   12
+OSD-686          0      9                 0               0  characteristic    9
+OSD-689          0     12                 0               0          factor   12
+OSD-690          0     24                 0               0  characteristic   24
+OSD-714          0     21                 0               0  characteristic   21
+OSD-719          5      7                 0               0          factor   12
+OSD-720          0     59                 1               0          factor   60
+OSD-758          0     70                 0               0  characteristic   70
+OSD-759          0     68                 2               0  characteristic   70
+OSD-770          0     30                 0               0  characteristic   30
+OSD-771          0     80                 0               0  characteristic   80
+OSD-783          0     18                 0               2  characteristic   20
+OSD-784          0     18                 0               2  characteristic   20
+OSD-787          0      8                 0               0          factor    8
+OSD-792          0      0                12               0  characteristic   12
+OSD-80           0     36                 0               1  characteristic   37
+OSD-825          0     40                 0               0          factor   40
+OSD-863          0      8                 5               6  characteristic   19
+OSD-87           0      6                 0               0  characteristic    6
+OSD-871          0     23                 0               0  characteristic   23
+OSD-876          0      9                 0               0  characteristic    9
+OSD-880          0     18                 0               0  characteristic   18
+OSD-881          0     75                 1               0          factor   76
+OSD-899          0     64                 0               0  characteristic   64
+OSD-900          0     42                 0               0  characteristic   42
+OSD-935          0     20                 0               0  characteristic   20
+OSD-937          0     30                 0               0  characteristic   30
+OSD-949          0     29                 0               1          factor   30
+OSD-955          0     13                 0               0  characteristic   13
+OSD-98           0     11                 0               0  characteristic   11
+OSD-99           0     12                 0               0  characteristic   12
+
+NO recorded sex (neither characteristic nor factor): studies 46
+called    ambiguous  female  female?  male  mixed  no_signal
+study                                                       
+OSD-1010          0      21        0     0      0          0
+OSD-124           5       0        0     1      0          0
+OSD-125           4       0        0     4      0          0
+OSD-127           0       0        0     0      0          6
+OSD-129           0       0        0    20      0          0
+OSD-13            2       7        0     0      0          0
+OSD-151           0       0        0    30      0          0
+OSD-154           0       0       30     0      0          0
+OSD-172           0       0        0    24      0          0
+OSD-178           0      72        0     0      0          0
+OSD-182           0      12        0     0      0          0
+OSD-183           0       0       50     0      0          0
+OSD-188          24       0        0    15      0          0
+OSD-189          17       0        0     7      0          0
+OSD-258           0       0        0    18      0          0
+OSD-29            0       8        0     0      0          0
+OSD-30            0       0        0     6      0          0
+OSD-318           1      22        0     0      0          0
+OSD-323           1       7        0     0      0          0
+OSD-331           0       0        0     2      0          0
+OSD-367           1       0        0    15      0          0
+OSD-368           0       0        0    12      0          0
+OSD-369           0       0        0     6      0          0
+OSD-426           0      18        0     0      0          0
+OSD-431           0       0        0     8      0          0
+OSD-50            0       0        0     0      4          0
+OSD-52            0       0        6     0      0          0
+OSD-546           0       0        0    13      0          0
+OSD-577           0       0        0     0     74          0
+OSD-6             6       0        0     0      0          0
+OSD-635           0       0        0     6      0          0
+OSD-71            0       0        4    12      0          0
+OSD-74            1      44        0     0      0          0
+OSD-78            0       0       15     0      0          0
+OSD-781           2       0        0     4      2          0
+OSD-79            0      56        0     0      0          0
+OSD-811           0       0        0     0      0          6
+OSD-813           3      15        0     2     10          0
+OSD-867           1       0        0    11      0          0
+OSD-901           0       0        0     6      0          0
+OSD-91            0       0        0     4      0          0
+OSD-92            1       0        0    26      0          0
+OSD-93            0     108        0     0      0          0
+OSD-936           0      16        0     0      0          0
+OSD-940           0       4        0     0      0          4
+OSD-993           0       0        0    21      0          0
+
+factor-recorded studies, agreement:
+status   DISAGREE  agree  atypical_pattern  undeterminable
+study                                                     
+OSD-516         2     72                 0               3
+OSD-539         3     15                 0               0
+OSD-566         0     10                 2               0
+OSD-689         0     12                 0               0
+OSD-719         5      7                 0               0
+OSD-720         0     59                 1               0
+OSD-787         0      8                 0               0
+OSD-825         0     40                 0               0
+OSD-881         0     75                 1               0
+OSD-949         0     29                 0               1
+
+DISAGREE / atypical rows:
+        study                                        sample                                       source     rec         rec_src     called                    material    datatype
+4229  OSD-152                    GSM225984_Cyanine-3_sample                          GSM225984_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4230  OSD-152                    GSM225985_Cyanine-3_sample                          GSM225985_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4231  OSD-152                    GSM225986_Cyanine-3_sample                          GSM225986_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4232  OSD-152                    GSM225987_Cyanine-3_sample                          GSM225987_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4233  OSD-152                    GSM225988_Cyanine-3_sample                          GSM225988_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4234  OSD-152                    GSM225989_Cyanine-3_sample                          GSM225989_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4235  OSD-152                    GSM225990_Cyanine-3_sample                          GSM225990_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4236  OSD-152                    GSM225991_Cyanine-3_sample                          GSM225991_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4237  OSD-152                    GSM225992_Cyanine-3_sample                          GSM225992_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4238  OSD-152                    GSM225993_Cyanine-3_sample                          GSM225993_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4239  OSD-152                    GSM225994_Cyanine-3_sample                          GSM225994_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4240  OSD-152                    GSM225995_Cyanine-3_sample                          GSM225995_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4241  OSD-152                    GSM225996_Cyanine-3_sample                          GSM225996_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4242  OSD-152                    GSM225997_Cyanine-3_sample                          GSM225997_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4243  OSD-152                    GSM225998_Cyanine-3_sample                          GSM225998_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4244  OSD-152                    GSM225999_Cyanine-3_sample                          GSM225999_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4245  OSD-152                    GSM226000_Cyanine-3_sample                          GSM226000_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4246  OSD-152                    GSM226001_Cyanine-3_sample                          GSM226001_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4247  OSD-152                    GSM226002_Cyanine-3_sample                          GSM226002_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4248  OSD-152                    GSM226003_Cyanine-3_sample                          GSM226003_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4249  OSD-152                    GSM226004_Cyanine-3_sample                          GSM226004_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4250  OSD-152                    GSM226005_Cyanine-3_sample                          GSM226005_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4254  OSD-152                    GSM226009_Cyanine-3_sample                          GSM226009_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4255  OSD-152                    GSM226010_Cyanine-3_sample                          GSM226010_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4256  OSD-152                    GSM226011_Cyanine-3_sample                          GSM226011_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4257  OSD-152                    GSM226012_Cyanine-3_sample                          GSM226012_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4258  OSD-152                    GSM226013_Cyanine-3_sample                          GSM226013_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4259  OSD-152                    GSM226014_Cyanine-3_sample                          GSM226014_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4260  OSD-152                    GSM226015_Cyanine-3_sample                          GSM226015_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4261  OSD-152                    GSM226016_Cyanine-3_sample                          GSM226016_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4262  OSD-152                    GSM226017_Cyanine-3_sample                          GSM226017_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4263  OSD-152                    GSM226018_Cyanine-3_sample                          GSM226018_Cyanine-3    male  characteristic     female       Peripheral blood cell  microarray
+4271  OSD-152                    GSM226026_Cyanine-3_sample                          GSM226026_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4272  OSD-152                    GSM226027_Cyanine-3_sample                          GSM226027_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4273  OSD-152                    GSM226028_Cyanine-3_sample                          GSM226028_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4274  OSD-152                    GSM226029_Cyanine-3_sample                          GSM226029_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4275  OSD-152                    GSM226030_Cyanine-3_sample                          GSM226030_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4276  OSD-152                    GSM226031_Cyanine-3_sample                          GSM226031_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4277  OSD-152                    GSM226032_Cyanine-3_sample                          GSM226032_Cyanine-3  female  characteristic       male       Peripheral blood cell  microarray
+4430  OSD-160    Mmus_BAL-TAL_4T1-Tumor_shamIR_IsoCTRL_Rep1                                 GSM1499565 1  female  characteristic       male                   4T1 tumor  microarray
+318   OSD-202          Mmus_C57-6J_BRN_HLU_IR_1mon_Rep2_M57                                           57  female  characteristic  no_signal                       brain     RNA-seq
+645   OSD-240                 Mmus_BAL-TAL_DSKN_FLT_Rep8_F8                                       F8-LAR  female  characteristic      mixed                 dorsal skin     RNA-seq
+648   OSD-240                  Mmus_BAL-TAL_DSKN_GC_Rep1_G1                                      GC1-LAR  female  characteristic  no_signal                 dorsal skin     RNA-seq
+667   OSD-241                  Mmus_BAL-TAL_FSKN_GC_Rep1_G1                                      GC1-LAR  female  characteristic  no_signal        femoral lateral skin     RNA-seq
+750   OSD-243               Mmus_C57-6T_DSKN_GC_LAR_Rep8_G9                                     LAR GC 9  female  characteristic  no_signal                 dorsal skin     RNA-seq
+807   OSD-244                Mmus_C57-6T_TMS_GC_LAR_Rep8_G9                                     LAR GC 9  female  characteristic  no_signal                      Thymus     RNA-seq
+865   OSD-245                Mmus_C57-6T_LVR_GC_LAR_Rep7_G9                                     LAR GC 9  female  characteristic  no_signal                       Liver     RNA-seq
+909   OSD-246                Mmus_C57-6T_SPL_GC_LAR_Rep7_G9                                    LAR GC 9   female  characteristic  no_signal                      Spleen     RNA-seq
+964   OSD-247                Mmus_C57-6T_CLN_GC_LAR_Rep7_G9                                     LAR GC 9  female  characteristic  no_signal            descending colon     RNA-seq
+1022  OSD-248                Mmus_C57-6T_LNG_GC_LAR_Rep8_G9                                     LAR GC 9  female  characteristic  no_signal                   Left Lung     RNA-seq
+1112  OSD-253        RR7_KDN_GCrerun_25days_White_Rep3_GR19                                   GCRerun_19  female  characteristic  no_signal                 Left kidney     RNA-seq
+1117  OSD-253        RR7_KDN_GCrerun_25days_White_Rep5_GR36                                   GCRerun_36  female  characteristic  no_signal                 Left kidney     RNA-seq
+4714  OSD-271                                    GSM2532938                     Normal mammary gland, #1  female  characteristic       male               mammary gland  microarray
+4715  OSD-271                                    GSM2532939                     Normal mammary gland, #2  female  characteristic       male               mammary gland  microarray
+4716  OSD-271                                    GSM2532940                     Normal mammary gland, #3  female  characteristic       male               mammary gland  microarray
+4717  OSD-271                                    GSM2532941                     Normal mammary gland, #4  female  characteristic       male               mammary gland  microarray
+4718  OSD-271                                    GSM2532942                     Normal mammary gland, #5  female  characteristic       male               mammary gland  microarray
+4719  OSD-271                                    GSM2532943                     Normal mammary gland, #6  female  characteristic       male               mammary gland  microarray
+4720  OSD-271                                    GSM2532944   Mammary carcinoma induced by radiation, #1  female  characteristic       male               mammary gland  microarray
+4721  OSD-271                                    GSM2532945   Mammary carcinoma induced by radiation, #2  female  characteristic       male               mammary gland  microarray
+4722  OSD-271                                    GSM2532946   Mammary carcinoma induced by radiation, #3  female  characteristic       male               mammary gland  microarray
+4723  OSD-271                                    GSM2532947   Mammary carcinoma induced by radiation, #4  female  characteristic       male               mammary gland  microarray
+4724  OSD-271                                    GSM2532948   Mammary carcinoma induced by radiation, #5  female  characteristic       male               mammary gland  microarray
+4725  OSD-271                                    GSM2532949   Mammary carcinoma induced by radiation, #6  female  characteristic       male               mammary gland  microarray
+4726  OSD-271                                    GSM2532950   Mammary carcinoma induced by radiation, #7  female  characteristic       male               mammary gland  microarray
+4727  OSD-271                                    GSM2532951   Mammary carcinoma induced by radiation, #8  female  characteristic       male               mammary gland  microarray
+4728  OSD-271                                    GSM2532952   Mammary carcinoma induced by radiation, #9  female  characteristic       male               mammary gland  microarray
+4729  OSD-271                                    GSM2532953  Mammary carcinoma induced by radiation, #10  female  characteristic       male               mammary gland  microarray
+4730  OSD-271                                    GSM2532954  Mammary carcinoma induced by radiation, #11  female  characteristic       male               mammary gland  microarray
+4731  OSD-271                                    GSM2532955  Mammary carcinoma induced by radiation, #12  female  characteristic       male               mammary gland  microarray
+4732  OSD-271                                    GSM2532956  Mammary carcinoma induced by radiation, #13  female  characteristic       male               mammary gland  microarray
+1287  OSD-272  Mmus_C57-6J_SPL_WCar_CryoC_ThirdSet_Rep3_M46                                          M46  female  characteristic  no_signal                      Spleen     RNA-seq
+1290  OSD-272      Mmus_C57-6J_SPL_WCar_DI_CTRLSet_Rep3_M54                                          M54  female  characteristic  no_signal                      Spleen     RNA-seq
+1346  OSD-273  Mmus_C57-6J_LVR_WCar_CryoC_ThirdSet_Rep2_M46                                          M46  female  characteristic  no_signal                       Liver     RNA-seq
+1350  OSD-273      Mmus_C57-6J_LVR_WCar_DI_CTRLSet_Rep3_M54                                          M54  female  characteristic  no_signal                       Liver     RNA-seq
+1388  OSD-274  Mmus_C57-6J_SLS_WCar_CryoC_ThirdSet_Rep3_M46                                          M46  female  characteristic  no_signal                      Soleus     RNA-seq
+1392  OSD-274      Mmus_C57-6J_SLS_WCar_DI_CTRLSet_Rep3_M54                                          M54  female  characteristic  no_signal                      Soleus     RNA-seq
+1594  OSD-374                         Mouse_hippocampus_7-8                                      Mouse 7    male  characteristic  no_signal                 Hippocampus     RNA-seq
+1611  OSD-379                    RR8_LVR_BSL_ISS-T_YNG_BI17                                    BL_ISS_17  female  characteristic  no_signal      Left Lobe of the Liver     RNA-seq
+1770  OSD-419                              RR1_GST-R_GC_M34                                   RR1_GC_M34  female  characteristic  no_signal         Right gastrocnemius     RNA-seq
+4905  OSD-455                                    GSM3537640                          Day 1 Control rep 9    male  characteristic  no_signal                 Whole Blood  microarray
+5077  OSD-455                                    GSM3537812                                Day7 6Gy rep9    male  characteristic  no_signal                 Whole Blood  microarray
+3735  OSD-516                                        367477                                           79    male          factor     female                primary cell     RNA-seq
+3736  OSD-516                                        367478                                           80    male          factor     female                primary cell     RNA-seq
+3746  OSD-539                                    GSM6238903                                  ScADR4a_S36  female          factor       male  human engineered cartilage     RNA-seq
+3747  OSD-539                                    GSM6238904                                  ScADR4b_S37  female          factor       male  human engineered cartilage     RNA-seq
+3748  OSD-539                                    GSM6238905                                  ScADR4c_S38  female          factor       male  human engineered cartilage     RNA-seq
+2538  OSD-566                                             1                                            1  female          factor      mixed               adrenal gland     RNA-seq
+2548  OSD-566                                             8                                            8    male          factor      mixed               adrenal gland     RNA-seq
+2568  OSD-576                              RR23_R-TA_VIV_V1                                     RR-23_V1    male  characteristic      mixed     Right tibialis anterior     RNA-seq
+2855  OSD-719                                            15                                           15    male          factor     female                       Blood     RNA-seq
+2856  OSD-719                                            16                                           16    male          factor     female                       Blood     RNA-seq
+2857  OSD-719                                            17                                           17    male          factor     female                       Blood     RNA-seq
+2859  OSD-719                                            19                                           19  female          factor       male                       Blood     RNA-seq
+2860  OSD-719                                            20                                           20  female          factor       male                       Blood     RNA-seq
+2921  OSD-720                                    GSM8394999                                          F38  female          factor  no_signal              Left ventricle     RNA-seq
+3052  OSD-759                            MHU-8_ON_HGC_HGC07                                  MHU-8_HGC07    male  characteristic      mixed           Right optic nerve     RNA-seq
+3053  OSD-759                            MHU-8_ON_HGC_HGC07                                  MHU-8_HGC07    male  characteristic      mixed           Right optic nerve     RNA-seq
+3174  OSD-792                               N38_1Gy_Nday3_1                              N38_1Gy_Nday3_1    male  characteristic  no_signal                       Cells     RNA-seq
+3175  OSD-792                               N38_1Gy_Nday3_2                              N38_1Gy_Nday3_2    male  characteristic  no_signal                       Cells     RNA-seq
+3176  OSD-792                               N38_1Gy_Nday3_3                              N38_1Gy_Nday3_3    male  characteristic  no_signal                       Cells     RNA-seq
+3177  OSD-792                                N38_1Gy_SMd3_1                               N38_1Gy_SMd3_1    male  characteristic  no_signal                       Cells     RNA-seq
+3178  OSD-792                                N38_1Gy_SMd3_2                               N38_1Gy_SMd3_2    male  characteristic  no_signal                       Cells     RNA-seq
+3179  OSD-792                                N38_1Gy_SMd3_3                               N38_1Gy_SMd3_3    male  characteristic  no_signal                       Cells     RNA-seq
+3180  OSD-792                                N38_Non_day3_1                               N38_Non_day3_1    male  characteristic  no_signal                       Cells     RNA-seq
+3181  OSD-792                                N38_Non_day3_2                               N38_Non_day3_2    male  characteristic  no_signal                       Cells     RNA-seq
+3182  OSD-792                                N38_Non_day3_3                               N38_Non_day3_3    male  characteristic  no_signal                       Cells     RNA-seq
+3183  OSD-792                                  N38_SMday3_1                                 N38_SMday3_1    male  characteristic  no_signal                       Cells     RNA-seq
+3184  OSD-792                                  N38_SMday3_2                                 N38_SMday3_2    male  characteristic  no_signal                       Cells     RNA-seq
+3185  OSD-792                                  N38_SMday3_3                                 N38_SMday3_3    male  characteristic  no_signal                       Cells     RNA-seq
+3954  OSD-863                                    GSM8115894                                    Subject 1  female  characteristic  no_signal             Cells, Cultured     RNA-seq
+3955  OSD-863                                    GSM8115895                                    Subject 1  female  characteristic  no_signal             Cells, Cultured     RNA-seq
+3956  OSD-863                                    GSM8115896                                    Subject 1  female  characteristic  no_signal             Cells, Cultured     RNA-seq
+3957  OSD-863                                    GSM8115897                                    Subject 1  female  characteristic  no_signal             Cells, Cultured     RNA-seq
+3962  OSD-863                                    GSM8115902                                    Subject 1  female  characteristic  no_signal             Cells, Cultured     RNA-seq
+3357  OSD-881                                    GSM9055417                                          F39  female          factor  no_signal             Right ventricle     RNA-seq

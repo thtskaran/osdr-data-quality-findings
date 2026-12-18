@@ -1,0 +1,10 @@
+      blood_share_nonjunk         ... junk_frac_of_reads       
+                   median    max  ...             median    max
+route                             ...                          
+ISS-T               0.037  0.427  ...              0.588  0.895
+LAR                 0.022  0.210  ...              0.436  0.679
+
+[2 rows x 6 columns]
+n samples >20% globin of non-junk reads, by route: {'ISS-T': 2, 'LAR': 1}
+VO12 ISS-T vs LAR: Spearman of counts 0.877 ; identical count vectors: False
+typicality-ish: Spearman log CPM 0.876

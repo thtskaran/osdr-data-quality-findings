@@ -1,0 +1,4 @@
+OSD-152 array -> OSD-157 array (identical processed data, r>0.999999): n = 50 unique targets 50
+NASA ISA labels equal for sex/age/dose/time: 50 50 50 50 of 50
+OSD-157 G4112A table has 50 arrays; G4112F 25
+OSD-157 arrays not in OSD-152:  25 (all 48 h, G4112F)

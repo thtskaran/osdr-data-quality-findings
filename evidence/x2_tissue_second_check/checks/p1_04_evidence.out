@@ -1,0 +1,151 @@
+
+##### X2-A OSD-248
+               sample      gene       raw     cpm  lib_total  others_median_cpm  others_min_cpm  others_max_cpm  rank_from_top
+LNG_FLT_ISS-T_Rep3_F3       Alb 1897717.0 29094.4 65226272.9               26.4             0.6         15786.2              1
+LNG_FLT_ISS-T_Rep3_F3     Apoa1   30140.0   462.1 65226272.9                0.5             0.0           397.5              1
+LNG_FLT_ISS-T_Rep3_F3     Apoa2   98969.0  1517.3 65226272.9                1.4             0.0           856.3              1
+LNG_FLT_ISS-T_Rep3_F3     Apoc3   39799.0   610.2 65226272.9                0.5             0.0           221.4              1
+LNG_FLT_ISS-T_Rep3_F3       Ttr   79755.0  1222.7 65226272.9                0.8             0.0           566.6              1
+LNG_FLT_ISS-T_Rep3_F3       Fgb   71429.0  1095.1 65226272.9                1.3             0.0           745.0              1
+LNG_FLT_ISS-T_Rep3_F3 Serpina1a   44586.8   683.6 65226272.9                1.0             0.0           627.6              1
+LNG_FLT_ISS-T_Rep3_F3     Sftpc  337135.0  5168.7 65226272.9             6050.6             4.7          9751.6             37
+LNG_FLT_ISS-T_Rep3_F3     Sftpb   41203.0   631.7 65226272.9             1207.2             1.0          2020.7             42
+LNG_FLT_ISS-T_Rep3_F3    Sftpa1   75762.0  1161.5 65226272.9             2376.8             2.7          4207.2             56
+LNG_FLT_ISS-T_Rep3_F3      Ager   29684.0   455.1 65226272.9              710.1             0.7          1238.4             40
+LNG_FLT_ISS-T_Rep3_F3     Napsa    7313.0   112.1 65226272.9              194.0            36.8           283.9             42
+
+##### X2-A OSD-248
+              sample   gene      raw    cpm  lib_total  others_median_cpm  others_min_cpm  others_max_cpm  rank_from_top
+LNG_GC_ISS-T_Rep6_G6  Sftpc  84387.0 1274.8 66197561.8             6050.6             4.7          9751.6             52
+LNG_GC_ISS-T_Rep6_G6  Sftpb  17865.0  269.9 66197561.8             1207.2             1.0          2020.7             52
+LNG_GC_ISS-T_Rep6_G6 Sftpa1  31997.0  483.4 66197561.8             2376.8             2.7          4207.2             57
+LNG_GC_ISS-T_Rep6_G6   Ager  12000.0  181.3 66197561.8              710.1             0.7          1238.4             45
+LNG_GC_ISS-T_Rep6_G6  Napsa   6136.0   92.7 66197561.8              194.0            36.8           283.9             44
+LNG_GC_ISS-T_Rep6_G6  Cd79a   6964.9  105.2 66197561.8               16.1             1.3           144.2              3
+LNG_GC_ISS-T_Rep6_G6   Igkc 150058.0 2266.8 66197561.8              185.5            23.0          3164.1              3
+LNG_GC_ISS-T_Rep6_G6  Ptprc  25089.0  379.0 66197561.8              317.9           142.6          1164.9             23
+LNG_GC_ISS-T_Rep6_G6   Cd3e    479.0    7.2 66197561.8                4.7             1.9            19.5             10
+LNG_GC_ISS-T_Rep6_G6   Ighm 296663.0 4481.5 66197561.8              256.3            47.6          5193.4              2
+LNG_GC_ISS-T_Rep6_G6 Adipoq  68592.0 1036.2 66197561.8               14.4             1.3          1310.8              2
+LNG_GC_ISS-T_Rep6_G6  Cidec  49700.0  750.8 66197561.8               12.6             2.1           903.0              2
+LNG_GC_ISS-T_Rep6_G6  Plin1  35812.0  541.0 66197561.8                4.6             0.6           565.1              2
+LNG_GC_ISS-T_Rep6_G6    Cfd  51067.0  771.4 66197561.8               19.2             0.7           560.4              1
+LNG_GC_ISS-T_Rep6_G6    Lep  21705.0  327.9 66197561.8                3.1             0.1           381.5              2
+
+##### X2-A OSD-248
+              sample   gene      raw    cpm  lib_total  others_median_cpm  others_min_cpm  others_max_cpm  rank_from_top
+LNG_GC_ISS-T_Rep9_G9  Acta1 141004.3 2552.5 55241904.8                0.6             0.0           417.4              1
+LNG_GC_ISS-T_Rep9_G9    Ckm  44633.0  808.0 55241904.8                5.9             0.2           129.4              1
+LNG_GC_ISS-T_Rep9_G9  Mylpf  26490.0  479.5 55241904.8                0.8             0.1           230.9              1
+LNG_GC_ISS-T_Rep9_G9   Myh4  13212.8  239.2 55241904.8                0.4             0.0           408.0              2
+LNG_GC_ISS-T_Rep9_G9   Myh1 108820.3 1969.9 55241904.8                0.7             0.1           560.3              1
+LNG_GC_ISS-T_Rep9_G9  Tnnt3  52254.0  945.9 55241904.8                2.8             0.6           618.8              1
+LNG_GC_ISS-T_Rep9_G9   Myl1  15891.4  287.7 55241904.8                5.3             0.8           485.6              2
+LNG_GC_ISS-T_Rep9_G9  Sftpc 423513.0 7666.5 55241904.8             6022.4             4.7          9751.6             19
+LNG_GC_ISS-T_Rep9_G9  Sftpb  98956.0 1791.3 55241904.8             1201.7             1.0          2020.7              5
+LNG_GC_ISS-T_Rep9_G9 Sftpa1 135454.0 2452.0 55241904.8             2352.1             2.7          4207.2             26
+LNG_GC_ISS-T_Rep9_G9   Ager  44867.0  812.2 55241904.8              706.1             0.7          1238.4             20
+LNG_GC_ISS-T_Rep9_G9  Napsa  12177.0  220.4 55241904.8              184.2            36.8           283.9             15
+
+##### X2-B OSD-379
+                    sample  gene       raw     cpm  lib_total  others_median_cpm  others_min_cpm  others_max_cpm  rank_from_top
+RR8_LVR_FLT_ISS-T_OLD_FI16 Acta1  132047.6  2921.5 45198802.3                0.2             0.0         10684.1              5
+RR8_LVR_FLT_ISS-T_OLD_FI16   Ckm   53359.0  1180.5 45198802.3                0.1             0.0          6590.4              6
+RR8_LVR_FLT_ISS-T_OLD_FI16 Mylpf   27484.0   608.1 45198802.3                0.3             0.0          2758.6              5
+RR8_LVR_FLT_ISS-T_OLD_FI16  Myh4   95470.6  2112.2 45198802.3                0.1             0.0          6897.6              3
+RR8_LVR_FLT_ISS-T_OLD_FI16  Myh1   27711.4   613.1 45198802.3                0.2             0.0          3960.3              9
+RR8_LVR_FLT_ISS-T_OLD_FI16 Tnnt3   31455.0   695.9 45198802.3                0.1             0.0          4622.9              8
+RR8_LVR_FLT_ISS-T_OLD_FI16  Myl1   12610.8   279.0 45198802.3                0.0             0.0          1678.1              4
+RR8_LVR_FLT_ISS-T_OLD_FI16   Alb 1280309.0 28326.2 45198802.3            54200.1         14383.9        106873.8            132
+RR8_LVR_FLT_ISS-T_OLD_FI16 Apoa1   79391.0  1756.5 45198802.3             3983.6          1302.4         10258.7            133
+RR8_LVR_FLT_ISS-T_OLD_FI17 Acta1  150877.3  3814.2 39557076.0                0.2             0.0         10684.1              2
+RR8_LVR_FLT_ISS-T_OLD_FI17   Ckm   72196.0  1825.1 39557076.0                0.1             0.0          6590.4              3
+RR8_LVR_FLT_ISS-T_OLD_FI17 Mylpf   41023.0  1037.1 39557076.0                0.3             0.0          2758.6              2
+RR8_LVR_FLT_ISS-T_OLD_FI17  Myh4  138367.4  3497.9 39557076.0                0.1             0.0          6897.6              2
+RR8_LVR_FLT_ISS-T_OLD_FI17  Myh1   89597.6  2265.0 39557076.0                0.2             0.0          3960.3              3
+RR8_LVR_FLT_ISS-T_OLD_FI17 Tnnt3   51637.0  1305.4 39557076.0                0.1             0.0          4622.9              3
+RR8_LVR_FLT_ISS-T_OLD_FI17  Myl1   16371.1   413.9 39557076.0                0.0             0.0          1678.1              2
+RR8_LVR_FLT_ISS-T_OLD_FI17   Alb 1641574.0 41498.9 39557076.0            54200.1         14383.9        106873.8            103
+RR8_LVR_FLT_ISS-T_OLD_FI17 Apoa1  106811.0  2700.2 39557076.0             3983.6          1302.4         10258.7            111
+RR8_LVR_VIV_ISS-T_OLD_VI14 Acta1  118713.8  3525.8 33670383.1                0.2             0.0         10684.1              3
+RR8_LVR_VIV_ISS-T_OLD_VI14   Ckm   55239.0  1640.6 33670383.1                0.1             0.0          6590.4              4
+RR8_LVR_VIV_ISS-T_OLD_VI14 Mylpf   21274.0   631.8 33670383.1                0.3             0.0          2758.6              4
+RR8_LVR_VIV_ISS-T_OLD_VI14  Myh4   38714.4  1149.8 33670383.1                0.1             0.0          6897.6              5
+RR8_LVR_VIV_ISS-T_OLD_VI14  Myh1   53006.4  1574.3 33670383.1                0.2             0.0          3960.3              4
+RR8_LVR_VIV_ISS-T_OLD_VI14 Tnnt3   30556.0   907.5 33670383.1                0.1             0.0          4622.9              5
+RR8_LVR_VIV_ISS-T_OLD_VI14  Myl1    8230.8   244.5 33670383.1                0.0             0.0          1678.1              6
+RR8_LVR_VIV_ISS-T_OLD_VI14   Alb 1448705.0 43026.1 33670383.1            54200.1         14383.9        106873.8            101
+RR8_LVR_VIV_ISS-T_OLD_VI14 Apoa1  102465.0  3043.2 33670383.1             3983.6          1302.4         10258.7             98
+
+##### X2-B OSD-245
+               sample  gene       raw     cpm  lib_total  others_median_cpm  others_min_cpm  others_max_cpm  rank_from_top
+LVR_BSL_ISS-T_Rep9_B8 Acta1  151739.2  1826.8 83064031.8                0.0             0.0           283.6              1
+LVR_BSL_ISS-T_Rep9_B8   Ckm   54114.0   651.5 83064031.8                0.0             0.0           104.4              1
+LVR_BSL_ISS-T_Rep9_B8 Mylpf   43462.0   523.2 83064031.8                0.3             0.0            52.1              1
+LVR_BSL_ISS-T_Rep9_B8  Myh4  133323.2  1605.1 83064031.8                0.0             0.0            88.4              1
+LVR_BSL_ISS-T_Rep9_B8  Myh1  126476.4  1522.6 83064031.8                0.0             0.0           172.8              1
+LVR_BSL_ISS-T_Rep9_B8 Tnnt3   75569.0   909.8 83064031.8                0.0             0.0           108.9              1
+LVR_BSL_ISS-T_Rep9_B8  Myl1   25015.3   301.2 83064031.8                0.0             0.0            32.2              1
+LVR_BSL_ISS-T_Rep9_B8   Alb 4786899.0 57629.0 83064031.8            44316.3         11229.0         63646.7              6
+LVR_BSL_ISS-T_Rep9_B8 Apoa1  145565.0  1752.4 83064031.8             1213.7           218.8          3526.1             22
+
+##### X2-B OSD-236
+                    sample      gene       raw     cpm  lib_total  others_median_cpm  others_min_cpm  others_max_cpm  rank_from_top
+Quad_Euth_I_RNAlat_Rep2_M2       Alb  607919.0  7305.7 83211528.2               35.7             0.1          2891.6              1
+Quad_Euth_I_RNAlat_Rep2_M2     Apoa1   34934.0   419.8 83211528.2                2.2             0.0           202.7              1
+Quad_Euth_I_RNAlat_Rep2_M2     Apoa2   51414.0   617.9 83211528.2                2.2             0.0           210.6              1
+Quad_Euth_I_RNAlat_Rep2_M2     Apoc3   20967.0   252.0 83211528.2                0.7             0.0            61.7              1
+Quad_Euth_I_RNAlat_Rep2_M2       Ttr   44141.0   530.5 83211528.2                1.6             0.0           175.4              1
+Quad_Euth_I_RNAlat_Rep2_M2       Fgb   30589.0   367.6 83211528.2                2.0             0.0           166.5              1
+Quad_Euth_I_RNAlat_Rep2_M2 Serpina1a   35053.9   421.3 83211528.2                1.9             0.0           170.7              1
+Quad_Euth_I_RNAlat_Rep2_M2     Acta1 2367518.7 28451.8 83211528.2            25404.5         19737.6         35370.1             15
+Quad_Euth_I_RNAlat_Rep2_M2       Ckm 1604284.0 19279.6 83211528.2            17811.8         10916.1         26630.4             18
+Quad_Euth_I_RNAlat_Rep2_M2     Mylpf  558563.0  6712.6 83211528.2             4810.3          3160.2          7426.9              3
+
+##### X2-C OSD-274
+                          sample      gene       raw     cpm  lib_total  others_median_cpm  others_min_cpm  others_max_cpm  rank_from_top
+SLS_WCar_CryoC_FirstSet_Rep3_M63       Alb  767568.0  9428.7 81407344.8                0.2             0.0          8718.5              1
+SLS_WCar_CryoC_FirstSet_Rep3_M63     Apoa1   49727.0   610.8 81407344.8                0.0             0.0           442.5              1
+SLS_WCar_CryoC_FirstSet_Rep3_M63     Apoa2   53830.0   661.2 81407344.8                0.1             0.0           725.4              2
+SLS_WCar_CryoC_FirstSet_Rep3_M63     Apoc3   17391.0   213.6 81407344.8                0.0             0.0           206.7              1
+SLS_WCar_CryoC_FirstSet_Rep3_M63       Ttr   41112.0   505.0 81407344.8                0.0             0.0           561.6              2
+SLS_WCar_CryoC_FirstSet_Rep3_M63       Fgb   41999.0   515.9 81407344.8                0.0             0.0           717.9              2
+SLS_WCar_CryoC_FirstSet_Rep3_M63 Serpina1a   39684.4   487.5 81407344.8                0.0             0.0           577.1              2
+SLS_WCar_CryoC_FirstSet_Rep3_M63     Acta1 1555498.6 19107.6 81407344.8            21696.7         17763.9         27586.1             35
+SLS_WCar_CryoC_FirstSet_Rep3_M63       Ckm  396410.0  4869.5 81407344.8             4838.7          3274.7          6953.8             20
+SLS_WCar_CryoC_FirstSet_Rep3_M63     Mylpf   72186.0   886.7 81407344.8              971.6           724.0          1250.7             32
+SLS_WCar_CryoC_ThirdSet_Rep2_M41       Alb  732893.0  8718.5 84061685.0                0.2             0.0          9428.7              2
+SLS_WCar_CryoC_ThirdSet_Rep2_M41     Apoa1   37195.0   442.5 84061685.0                0.0             0.0           610.8              2
+SLS_WCar_CryoC_ThirdSet_Rep2_M41     Apoa2   60979.0   725.4 84061685.0                0.1             0.0           661.2              1
+SLS_WCar_CryoC_ThirdSet_Rep2_M41     Apoc3   17374.0   206.7 84061685.0                0.0             0.0           213.6              2
+SLS_WCar_CryoC_ThirdSet_Rep2_M41       Ttr   47206.0   561.6 84061685.0                0.0             0.0           505.0              1
+SLS_WCar_CryoC_ThirdSet_Rep2_M41       Fgb   60352.0   717.9 84061685.0                0.0             0.0           515.9              1
+SLS_WCar_CryoC_ThirdSet_Rep2_M41 Serpina1a   48514.6   577.1 84061685.0                0.0             0.0           487.5              1
+SLS_WCar_CryoC_ThirdSet_Rep2_M41     Acta1 1493263.8 17763.9 84061685.0            21696.7         18362.5         27586.1             41
+SLS_WCar_CryoC_ThirdSet_Rep2_M41       Ckm  334849.0  3983.4 84061685.0             4859.2          3274.7          6953.8             37
+SLS_WCar_CryoC_ThirdSet_Rep2_M41     Mylpf   61056.0   726.3 84061685.0              971.6           724.0          1250.7             40
+
+##### X2-C OSD-274
+                      sample  gene       raw     cpm  lib_total  others_median_cpm  others_min_cpm  others_max_cpm  rank_from_top
+SLS_WCar_DI_CTRLSet_Rep1_M34  Myh6    1058.1    13.5 78361741.5               11.8             7.7            17.6              8
+SLS_WCar_DI_CTRLSet_Rep1_M34  Nppa       0.0     0.0 78361741.5                0.0             0.0             0.1              8
+SLS_WCar_DI_CTRLSet_Rep1_M34 Tnnt2     453.0     5.8 78361741.5                3.9             2.8             5.6              1
+SLS_WCar_DI_CTRLSet_Rep1_M34  Myl7       0.0     0.0 78361741.5                0.0             0.0             0.0              2
+SLS_WCar_DI_CTRLSet_Rep1_M34  Nppb       2.0     0.0 78361741.5                0.0             0.0             0.1              7
+SLS_WCar_DI_CTRLSet_Rep1_M34 Acta1 2161695.4 27586.1 78361741.5            21411.1         17763.9         27446.1              1
+SLS_WCar_DI_CTRLSet_Rep1_M34   Ckm  528941.0  6750.0 78361741.5             4838.7          3274.7          6953.8              2
+SLS_WCar_DI_CTRLSet_Rep1_M34 Mylpf   87424.0  1115.6 78361741.5              962.9           724.0          1250.7              8
+
+##### X2-D OSD-580
+                     sample          gene       raw     cpm  lib_total  others_median_cpm  others_min_cpm  others_max_cpm  rank_from_top
+RRRM2_HRT_FLT_ISS-T_YNG_FY7        Hba-a1   45650.7   709.5 64345417.8             1475.2           131.3         11700.8             68
+RRRM2_HRT_FLT_ISS-T_YNG_FY7        Hba-a2  104921.3  1630.6 64345417.8             2542.9           249.2         22931.7             63
+RRRM2_HRT_FLT_ISS-T_YNG_FY7        Hbb-bt  144853.6  2251.2 64345417.8             1210.4           107.1         13483.6             21
+RRRM2_HRT_FLT_ISS-T_YNG_FY7 Hbb-b1|Hbb-bs 2598347.4 40381.2 64345417.8             8190.2           665.9         75023.1              3
+RRRM2_HRT_FLT_ISS-T_YNG_FY7         Alas2     698.0    10.8 64345417.8               90.6            11.5          1274.8             78
+RRRM2_HRT_FLT_ISS-T_YNG_FY7        Slc4a1     121.0     1.9 64345417.8                5.5             0.5           133.0             63
+RRRM2_HRT_FLT_ISS-T_YNG_FY7          Myh6   19810.0   307.9 64345417.8            12375.6           294.4         22871.7             77
+RRRM2_HRT_FLT_ISS-T_YNG_FY7          Nppa    3832.0    59.6 64345417.8              660.4            35.7          3950.6             76
+RRRM2_HRT_FLT_ISS-T_YNG_FY7         Tnnt2    3734.0    58.0 64345417.8             2303.0            67.3          3461.9             78
+RRRM2_HRT_FLT_ISS-T_YNG_FY7          Myl7    3611.0    56.1 64345417.8              498.6            23.0          2554.0             76
+RRRM2_HRT_FLT_ISS-T_YNG_FY7          Nppb    7246.0   112.6 64345417.8               70.7             4.1           232.6             14

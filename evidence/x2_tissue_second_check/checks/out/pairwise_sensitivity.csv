@@ -1,0 +1,9 @@
+osd,label,n_num,n_den,sig_padj05,sig_padj10,sig_p05,n_tested
+244,244 F30vsG30 pairwise all,7,8,1524,6665,9842,27697
+244,244 F30vsG30 pairwise excl 2 named,5,8,75,141,6384,26450
+515,515 FvsG pairwise all,7,9,3419,5341,7359,24486
+515,515 FvsG pairwise excl F7F8F9,4,9,466,715,2610,20436
+576,576 SpacevVivar pairwise all,9,9,4302,5479,6725,21573
+576,576 SpacevVivar pairwise excl V1,9,8,6905,8262,8827,21812
+576,576 GrounvVivar pairwise all,9,9,2291,3386,5291,20542
+576,576 GrounvVivar pairwise excl V1,9,8,4783,6109,7181,20386

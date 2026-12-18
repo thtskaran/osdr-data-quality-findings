@@ -1,0 +1,19 @@
+43918 646
+sex_raw
+                  19128
+Male              11761
+Female            10693
+male               1550
+female              678
+Not Applicable       87
+Not Available        21
+Name: count, dtype: int64
+_merge
+both          43918
+left_only         0
+right_only        0
+Name: count, dtype: int64
+mismatch isa vs catalogue 0
+Empty DataFrame
+Columns: [study, sample, sex_raw, sex]
+Index: []

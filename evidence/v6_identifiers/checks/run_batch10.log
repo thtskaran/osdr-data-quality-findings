@@ -1,0 +1,3 @@
+research_notes/NASA record verification/v6_identifiers/checks/c6_nnt_sanity.py:10: DtypeWarning: Columns (4: ENTREZID, 5: STRING_id) have mixed types. Specify dtype option on import or set low_memory=False.
+  de=pd.read_csv('data/OSD-771/GLDS-674_rna_seq_differential_expression_GLbulkRNAseq.csv',usecols=['ENSEMBL','SYMBOL','BASEMEAN'] if False else None)
+finished checks/c6_nnt_sanity.py

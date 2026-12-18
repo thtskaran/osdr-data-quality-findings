@@ -1,0 +1,25 @@
+457 s_OSD-457.txt 192
+Characteristics[Strain] {'C57BL/6NCrl': 192}
+Characteristics[Animal Source] {'Charles River Laboratories': 192}
+Characteristics[Material Type] {'Temporal Bone': 24, 'Spleen': 24, 'Liver': 24, 'white adipose tissue': 24, 'brown adipose tissue': 24, 'thymus': 24, 'Cerebrum': 24, 'Mandible': 12, 'Kidney': 12}
+Factor Value[Genotype] {'Nrf2KO': 96, 'Wild Type': 96}
+Factor Value[Spaceflight] {'Space Flight': 96, 'Ground control': 96}
+Factor Value[Tissue] {'Temporal Bone': 24, 'Spleen': 24, 'Liver': 24, 'white adipose tissue': 24, 'brown adipose tissue': 24, 'thymus': 24, 'Cerebrum': 24, 'Mandibular bone': 12, 'Kidney': 12}
+690 s_OSD-690.txt 24
+Characteristics[Strain] {'C57BL/6J': 24}
+Characteristics[Animal Source] {'Charles River Laboratories': 24}
+Characteristics[Material Type] {'Bone Marrow': 24}
+Factor Value[Genotype] {'Wild Type': 12, 'Nrf2KO': 12}
+Factor Value[Spaceflight] {'Ground Control': 12, 'Space Flight': 12}
+1003 Impact of artificial gravity on spaceflight-induced skeletal deterioration in male mice | strain field: {'C57BL/6J'} | text: set()
+238 Transcriptomic analysis of dorsal skin from mice flown on the MHU-2 mission | strain field: {'C57BL/6J'} | text: {'C57BL/6J'}
+239 Transcriptomic analysis of femoral skin from mice flown on the MHU-2 mission | strain field: {'C57BL/6J'} | text: {'C57BL/6J'}
+288 Transcriptome analysis of murine spleen in space | strain field: {'C57BL/6J', 'C57BL/6NCrl'} | text: {'C57BL/6J'}
+289 Impact of spaceflight on gene expression in the thymus | strain field: {'C57BL/6J', 'C57BL/6NCrl'} | text: {'C57BL/6'}
+457 Expression profiles in multiple tissues of WT and Nrf2-knockout mouse under space flight | strain field: {'C57BL/6NCrl'} | text: {'C57BL/6J'}
+532 Space flight mouse plasma cell-free RNA sequencing in Mouse Habitat Unit-1 (MHU-1) | strain field: {'C57BL/6J', 'C57BL/6NCrl'} | text: {'C57BL/6J'}
+686 Impact of spaceflight and artificial gravity on sulfur metabolism in mouse liver: sulfur m | strain field: {'C57BL/6J'} | text: {'C57BL/6J'}
+690 Nrf2 alleviates spaceflight-induced immunosuppression and thrombotic microangiopathy in mi | strain field: {'C57BL/6J'} | text: {'C57BL/6J'}
+714 Lunar gravity prevents skeletal muscle atrophy but not myofiber type shift in mice | strain field: {'C57BL/6J', 'C57BL/6NCrl'} | text: {'C57BL/6'}
+758 Artificial Gravity Attenuates the Transcriptomic Response to Spaceflight in the Optic Nerv | strain field: {'C57BL/6J'} | text: {'C57BL/6'}
+759 Artificial Gravity Attenuates the Transcriptomic Response to Spaceflight in the Optic Nerv | strain field: {'C57BL/6J'} | text: {'C57BL/6'}

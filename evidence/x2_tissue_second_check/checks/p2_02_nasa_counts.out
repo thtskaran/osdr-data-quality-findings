@@ -1,0 +1,57 @@
+
+=== OSD-244  file GLDS-244_rna_seq_differential_expression_GLbulkRNAseq.csv  genes=36159
+groups: ['Basal.Control...1.day...On.Earth...Carcass', 'Basal.Control...1.day...On.Earth...Upon.euthanasia', 'Ground.Control....30.day...On.Earth...Upon.euthanasia', 'Ground.Control....60.day...On.Earth...Carcass', 'Space.Flight....30.day...On.Earth...Upon.euthanasia', 'Space.Flight....60.day...On.ISS...Carcass']
+{'Basal.Control...1.day...On.Earth...Upon.euthanasia': 10, 'Ground.Control....60.day...On.Earth...Carcass': 10, 'Space.Flight....60.day...On.ISS...Carcass': 10, 'Basal.Control...1.day...On.Earth...Carcass': 9, 'Ground.Control....30.day...On.Earth...Upon.euthanasia': 8, 'Space.Flight....30.day...On.Earth...Upon.euthanasia': 7}
+  (Basal Control & 1 day & On Earth & Carcass)v(Basal Control & 1 day & On Earth & Upon euthanasia)                                                      padj<0.05:   312  padj<0.1:   494  P<=0.05:  3284
+  (Basal Control & 1 day & On Earth & Carcass)v(Ground Control & ~30 day & On Earth & Upon euthanasia)                                                   padj<0.05:   179  padj<0.1:   257  P<=0.05:  2130
+  (Basal Control & 1 day & On Earth & Carcass)v(Ground Control & ~60 day & On Earth & Carcass)                                                           padj<0.05:    68  padj<0.1:   121  P<=0.05:  2352
+  (Basal Control & 1 day & On Earth & Carcass)v(Space Flight & ~30 day & On Earth & Upon euthanasia)                                                     padj<0.05:  6371  padj<0.1:  9268  P<=0.05: 10682
+  (Basal Control & 1 day & On Earth & Carcass)v(Space Flight & ~60 day & On ISS & Carcass)                                                               padj<0.05:  1003  padj<0.1:  1480  P<=0.05:  4401
+  (Basal Control & 1 day & On Earth & Upon euthanasia)v(Ground Control & ~30 day & On Earth & Upon euthanasia)                                           padj<0.05:    11  padj<0.1:    47  P<=0.05:  1949
+  (Basal Control & 1 day & On Earth & Upon euthanasia)v(Ground Control & ~60 day & On Earth & Carcass)                                                   padj<0.05:   559  padj<0.1:   837  P<=0.05:  3623
+  (Basal Control & 1 day & On Earth & Upon euthanasia)v(Space Flight & ~30 day & On Earth & Upon euthanasia)                                             padj<0.05:     4  padj<0.1:   728  P<=0.05:  5666
+  (Basal Control & 1 day & On Earth & Upon euthanasia)v(Space Flight & ~60 day & On ISS & Carcass)                                                       padj<0.05:   872  padj<0.1:  1253  P<=0.05:  3754
+  (Ground Control & ~30 day & On Earth & Upon euthanasia)v(Ground Control & ~60 day & On Earth & Carcass)                                                padj<0.05:   755  padj<0.1:  1375  P<=0.05:  4574
+  (Ground Control & ~30 day & On Earth & Upon euthanasia)v(Space Flight & ~30 day & On Earth & Upon euthanasia)                                          padj<0.05:  5027  padj<0.1:  8478  P<=0.05: 10541
+  (Ground Control & ~30 day & On Earth & Upon euthanasia)v(Space Flight & ~60 day & On ISS & Carcass)                                                    padj<0.05:  2027  padj<0.1:  3660  P<=0.05:  7267
+  (Ground Control & ~60 day & On Earth & Carcass)v(Space Flight & ~30 day & On Earth & Upon euthanasia)                                                  padj<0.05:  9547  padj<0.1: 12120  P<=0.05: 12733
+  (Ground Control & ~60 day & On Earth & Carcass)v(Space Flight & ~60 day & On ISS & Carcass)                                                            padj<0.05:  1878  padj<0.1:  3345  P<=0.05:  6664
+  (Space Flight & ~30 day & On Earth & Upon euthanasia)v(Space Flight & ~60 day & On ISS & Carcass)                                                      padj<0.05:   789  padj<0.1:  1287  P<=0.05:  4934
+
+=== OSD-515  file GLDS-515_rna_seq_differential_expression_GLbulkRNAseq.csv  genes=29882
+groups: ['Ground.Control', 'Space.Flight', 'Vivarium.Control']
+{'Ground.Control': 9, 'Vivarium.Control': 9, 'Space.Flight': 7}
+  (Ground Control)v(Space Flight)                                                                                                                        padj<0.05:  3947  padj<0.1:  5986  P<=0.05:  7870
+  (Ground Control)v(Vivarium Control)                                                                                                                    padj<0.05:   150  padj<0.1:   300  P<=0.05:  3228
+  (Space Flight)v(Vivarium Control)                                                                                                                      padj<0.05:  1693  padj<0.1:  2691  P<=0.05:  5402
+
+=== OSD-576  file GLDS-570_rna_seq_differential_expression_GLbulkRNAseq.csv  genes=25452
+groups: ['Ground.Control', 'Space.Flight', 'Vivarium.Control']
+{'Space.Flight': 9, 'Ground.Control': 9, 'Vivarium.Control': 9}
+  (Ground Control)v(Space Flight)                                                                                                                        padj<0.05:  1906  padj<0.1:  2613  P<=0.05:  4185
+  (Ground Control)v(Vivarium Control)                                                                                                                    padj<0.05:  2584  padj<0.1:  3793  P<=0.05:  5660
+  (Space Flight)v(Vivarium Control)                                                                                                                      padj<0.05:  4811  padj<0.1:  6178  P<=0.05:  7307
+
+=== OSD-289  file GLDS-289_rna_seq_differential_expression_GLbulkRNAseq.csv  genes=23353
+groups: ['MHU.1...Ground.Control...1G.on.Earth', 'MHU.1...Space.Flight...1G.by.centrifugation', 'MHU.1...Space.Flight...uG', 'MHU.2...Space.Flight...1G.by.centrifugation', 'MHU.2...Space.Flight...uG', 'MHU.2...Vivarium.Control...1G.on.Earth']
+{'MHU.1...Space.Flight...1G.by.centrifugation': 3, 'MHU.1...Space.Flight...uG': 3, 'MHU.1...Ground.Control...1G.on.Earth': 3, 'MHU.2...Space.Flight...1G.by.centrifugation': 3, 'MHU.2...Space.Flight...uG': 3, 'MHU.2...Vivarium.Control...1G.on.Earth': 3}
+  (MHU-1 & Ground Control & 1G on Earth)v(MHU-1 & Space Flight & 1G by centrifugation)                                                                   padj<0.05:   251  padj<0.1:   522  P<=0.05:  2386
+  (MHU-1 & Ground Control & 1G on Earth)v(MHU-1 & Space Flight & uG)                                                                                     padj<0.05:  2367  padj<0.1:  3181  P<=0.05:  4648
+  (MHU-1 & Ground Control & 1G on Earth)v(MHU-2 & Space Flight & 1G by centrifugation)                                                                   padj<0.05:  3230  padj<0.1:  4073  P<=0.05:  5227
+  (MHU-1 & Ground Control & 1G on Earth)v(MHU-2 & Space Flight & uG)                                                                                     padj<0.05:  1105  padj<0.1:  1676  P<=0.05:  3325
+  (MHU-1 & Ground Control & 1G on Earth)v(MHU-2 & Vivarium Control & 1G on Earth)                                                                        padj<0.05:    33  padj<0.1:    59  P<=0.05:  1144
+  (MHU-1 & Space Flight & 1G by centrifugation)v(MHU-1 & Space Flight & uG)                                                                              padj<0.05:   824  padj<0.1:  1338  P<=0.05:  3047
+  (MHU-1 & Space Flight & 1G by centrifugation)v(MHU-2 & Space Flight & 1G by centrifugation)                                                            padj<0.05:  2943  padj<0.1:  3880  P<=0.05:  5064
+  (MHU-1 & Space Flight & 1G by centrifugation)v(MHU-2 & Space Flight & uG)                                                                              padj<0.05:  1498  padj<0.1:  2202  P<=0.05:  3756
+  (MHU-1 & Space Flight & 1G by centrifugation)v(MHU-2 & Vivarium Control & 1G on Earth)                                                                 padj<0.05:    68  padj<0.1:   150  P<=0.05:  1671
+  (MHU-1 & Space Flight & uG)v(MHU-2 & Space Flight & 1G by centrifugation)                                                                              padj<0.05:  1769  padj<0.1:  2336  P<=0.05:  3668
+  (MHU-1 & Space Flight & uG)v(MHU-2 & Space Flight & uG)                                                                                                padj<0.05:  1384  padj<0.1:  2117  P<=0.05:  3715
+  (MHU-1 & Space Flight & uG)v(MHU-2 & Vivarium Control & 1G on Earth)                                                                                   padj<0.05:  2023  padj<0.1:  2833  P<=0.05:  4349
+  (MHU-2 & Space Flight & 1G by centrifugation)v(MHU-2 & Space Flight & uG)                                                                              padj<0.05:   579  padj<0.1:   747  P<=0.05:  1821
+  (MHU-2 & Space Flight & 1G by centrifugation)v(MHU-2 & Vivarium Control & 1G on Earth)                                                                 padj<0.05:  3178  padj<0.1:  4103  P<=0.05:  5200
+  (MHU-2 & Space Flight & uG)v(MHU-2 & Vivarium Control & 1G on Earth)                                                                                   padj<0.05:   986  padj<0.1:  1523  P<=0.05:  3212
+
+=== OSD-421  file GLDS-421_rna_seq_differential_expression_GLbulkRNAseq.csv  genes=22978
+groups: ['Ground.Control', 'Space.Flight']
+{'Space.Flight': 10, 'Ground.Control': 10}
+  (Ground Control)v(Space Flight)                                                                                                                        padj<0.05:  1340  padj<0.1:  1840  P<=0.05:  3337

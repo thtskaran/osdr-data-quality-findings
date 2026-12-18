@@ -1,0 +1,92 @@
+Files listed live: 414
+  GLDS-217_rna-seq_GSE95586_LEAFFT.vs.LEAFGC_diff_exp.xlsx                                              119123  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna-seq_GSE95586_ROOTFT.vs.ROOTGC_diff_exp.xlsx                                               24475  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep1_GSM2516803_R1_raw.fastq.gz                                 2602086282  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep1_GSM2516803_R2_raw.fastq.gz                                 3183447206  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep2_GSM2516804_R1_raw.fastq.gz                                 3181994423  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep2_GSM2516804_R2_raw.fastq.gz                                 3896790690  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep3_GSM2516805_R1_raw.fastq.gz                                 2655873163  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep3_GSM2516805_R2_raw.fastq.gz                                 3247850348  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep1_GSM2516800_R1_raw.fastq.gz                                  2642768023  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep1_GSM2516800_R2_raw.fastq.gz                                  3235320850  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep2_GSM2516801_R1_raw.fastq.gz                                  2733514240  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep2_GSM2516801_R2_raw.fastq.gz                                  3343274667  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep3_GSM2516802_R1_raw.fastq.gz                                  3533735703  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep3_GSM2516802_R2_raw.fastq.gz                                  4321569931  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep1_GSM2516797_R1_raw.fastq.gz                                 3169822140  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep1_GSM2516797_R2_raw.fastq.gz                                 3906495940  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep2_GSM2516798_R1_raw.fastq.gz                                 2918029927  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep2_GSM2516798_R2_raw.fastq.gz                                 3566807040  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep3_GSM2516799_R1_raw.fastq.gz                                 3091319054  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep3_GSM2516799_R2_raw.fastq.gz                                 3787541508  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_root_GC_Rep1_GSM2516794_R1_raw.fastq.gz                                  2910892835  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_root_GC_Rep1_GSM2516794_R2_raw.fastq.gz                                  3372446336  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_root_GC_Rep2_GSM2516795_R1_raw.fastq.gz                                  2670464402  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_root_GC_Rep2_GSM2516795_R2_raw.fastq.gz                                  3265262572  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_root_GC_Rep3_GSM2516796_R1_raw.fastq.gz                                  2961385703  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Atha_Ws_root_GC_Rep3_GSM2516796_R2_raw.fastq.gz                                  3638615812  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Normalized_Counts.csv                                                               4791239  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_SampleTable.csv                                                                         573  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_Unnormalized_Counts.csv                                                             1788499  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_contrasts.csv                                                                          1139  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_differential_expression.csv                                                        35323188  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_md5sum.txt                                                                             2400  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_raw_multiqc_data.zip                                                                 124070  created 2022-03-01 updated 2022-03-01
+  GLDS-217_rna_seq_raw_multiqc_report.html                                                             1456510  created 2022-03-01 updated 2022-03-01
+  OSD-217_metadata_OSD-217-ISA.zip                                                                       87442  created 2024-06-26 updated 2024-06-26
+
+Local vs live size:
+  GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep1_GSM2516803_R1_raw.fastq.gz_trimming_report.txt      local       4143 live       4143 SAME
+  GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep1_GSM2516803_R2_raw.fastq.gz_trimming_report.txt      local       4439 live       4439 SAME
+  GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep2_GSM2516804_R1_raw.fastq.gz_trimming_report.txt      local       4184 live       4184 SAME
+  GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep2_GSM2516804_R2_raw.fastq.gz_trimming_report.txt      local       4470 live       4470 SAME
+  GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep3_GSM2516805_R1_raw.fastq.gz_trimming_report.txt      local       4158 live       4158 SAME
+  GLDS-217_rna_seq_Atha_Ws_leaf_FLT_Rep3_GSM2516805_R2_raw.fastq.gz_trimming_report.txt      local       4452 live       4452 SAME
+  GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep1_GSM2516800_R1_raw.fastq.gz_trimming_report.txt       local       4129 live       4129 SAME
+  GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep1_GSM2516800_R2_raw.fastq.gz_trimming_report.txt       local       4425 live       4425 SAME
+  GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep2_GSM2516801_R1_raw.fastq.gz_trimming_report.txt       local       4130 live       4130 SAME
+  GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep2_GSM2516801_R2_raw.fastq.gz_trimming_report.txt       local       4431 live       4431 SAME
+  GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep3_GSM2516802_R1_raw.fastq.gz_trimming_report.txt       local       4161 live       4161 SAME
+  GLDS-217_rna_seq_Atha_Ws_leaf_GC_Rep3_GSM2516802_R2_raw.fastq.gz_trimming_report.txt       local       4446 live       4446 SAME
+  GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep1_GSM2516797_R1_raw.fastq.gz_trimming_report.txt      local       4189 live       4189 SAME
+  GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep1_GSM2516797_R2_raw.fastq.gz_trimming_report.txt      local       4466 live       4466 SAME
+  GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep2_GSM2516798_R1_raw.fastq.gz_trimming_report.txt      local       4169 live       4169 SAME
+  GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep2_GSM2516798_R2_raw.fastq.gz_trimming_report.txt      local       4455 live       4455 SAME
+  GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep3_GSM2516799_R1_raw.fastq.gz_trimming_report.txt      local       4177 live       4177 SAME
+  GLDS-217_rna_seq_Atha_Ws_root_FLT_Rep3_GSM2516799_R2_raw.fastq.gz_trimming_report.txt      local       4459 live       4459 SAME
+  GLDS-217_rna_seq_Atha_Ws_root_GC_Rep1_GSM2516794_R1_raw.fastq.gz_trimming_report.txt       local       4108 live       4108 SAME
+  GLDS-217_rna_seq_Atha_Ws_root_GC_Rep1_GSM2516794_R2_raw.fastq.gz_trimming_report.txt       local       4403 live       4403 SAME
+  GLDS-217_rna_seq_Atha_Ws_root_GC_Rep2_GSM2516795_R1_raw.fastq.gz_trimming_report.txt       local       4122 live       4122 SAME
+  GLDS-217_rna_seq_Atha_Ws_root_GC_Rep2_GSM2516795_R2_raw.fastq.gz_trimming_report.txt       local       4421 live       4421 SAME
+  GLDS-217_rna_seq_Atha_Ws_root_GC_Rep3_GSM2516796_R1_raw.fastq.gz_trimming_report.txt       local       4139 live       4139 SAME
+  GLDS-217_rna_seq_Atha_Ws_root_GC_Rep3_GSM2516796_R2_raw.fastq.gz_trimming_report.txt       local       4431 live       4431 SAME
+  GLDS-217_rna_seq_Unnormalized_Counts.csv                                                   local    1788499 live    1788499 SAME
+  GLDS-217_rna_seq_Normalized_Counts.csv                                                     local    4791239 live    4791239 SAME
+  GLDS-217_rna_seq_SampleTable.csv                                                           local        573 live        573 SAME
+  GLDS-217_rna_seq_contrasts.csv                                                             local       1139 live       1139 SAME
+  GLDS-217_rna_seq_differential_expression.csv                                               local   35323188 live   35323188 SAME
+  GLDS-217_rna_seq_md5sum.txt                                                                local       2400 live       2400 SAME
+  GLDS-217_rna-seq_GSE95586_LEAFFT.vs.LEAFGC_diff_exp.xlsx                                   local     119123 live     119123 SAME
+  GLDS-217_rna-seq_GSE95586_ROOTFT.vs.ROOTGC_diff_exp.xlsx                                   local      24475 live      24475 SAME
+
+Categories:
+   ('GeneLab Processed RNA-Seq Files', 'Aligned Sequence Data') 49
+   ('GeneLab Processed RNA-Seq Files', 'Differential Expression Analysis Data') 3
+   ('GeneLab Processed RNA-Seq Files', 'MD5 Checksum') 1
+   ('GeneLab Processed RNA-Seq Files', 'Merged Sequence Data') 74
+   ('GeneLab Processed RNA-Seq Files', 'Normalized Counts Data') 1
+   ('GeneLab Processed RNA-Seq Files', 'Raw Counts Data') 25
+   ('GeneLab Processed RNA-Seq Files', 'Trimmed Sequence Data') 98
+   ('RNA-Seq', 'Differential expression analysis data') 2
+   ('RNA-Seq', 'Raw sequence data') 72
+   ('Study Metadata Files', '') 1
+   ('Whole Genome Bisulfite Sequencing', 'DNA methylation profiling data') 16
+   ('Whole Genome Bisulfite Sequencing', 'Raw sequence data') 72
+
+Live metadata size 530360
+Atha_Ws_root_FLT_Rep1 occurrences: 69
+Atha_Ws_leaf_GC_Rep1 occurrences: 69
+
+Context of GSM2516797 : -217_rna_seq_Normalized_Counts.csv", "a100056termsourceref": "", "a100057termaccessionnumber": "", "a100058parametervaluedifferentialexpressionanalysisdatatransformation": "GLDS-217_rna_seq_contrasts.csv, GLDS-217_rna_seq_differential_expression.csv, GLDS-217_rna_seq_SampleTable.csv", "a100059termsourceref": "", "a100060termaccessionnumber": "", "a100061commentoriginalsubmittedsamplename": "GSM2516796"}, {"a100000samplename": "Atha_Ws_root_FLT_Rep1", "a100001protocolref": "RNA-Seq nucleic acid extraction", "a100002parametervalueqainstrument": "Agilent 2100 Bioanalyzer", "a100003extractname": "GSM2516797", "a100004protocolref": "RNA-Seq library construction", "a100005parametervaluelibraryselection": "cDNA", "a100006parametervaluelibrarylayout": "PAIRED", "a100007protocolref": "RNA-Seq nucle
+
+Context of GSM2516800 : S-217_rna_seq_Normalized_Counts.csv", "a100056termsourceref": "", "a100057termaccessionnumber": "", "a100058parametervaluedifferentialexpressionanalysisdatatransformation": "GLDS-217_rna_seq_contrasts.csv, GLDS-217_rna_seq_differential_expression.csv, GLDS-217_rna_seq_SampleTable.csv", "a100059termsourceref": "", "a100060termaccessionnumber": "", "a100061commentoriginalsubmittedsamplename": "GSM2516799"}, {"a100000samplename": "Atha_Ws_leaf_GC_Rep1", "a100001protocolref": "RNA-Seq nucleic acid extraction", "a100002parametervalueqainstrument": "Agilent 2100 Bioanalyzer", "a100003extractname": "GSM2516800", "a100004protocolref": "RNA-Seq library construction", "a100005parametervaluelibraryselection": "cDNA", "a100006parametervaluelibrarylayout": "PAIRED", "a100007protocolref": "RNA-Seq nucle

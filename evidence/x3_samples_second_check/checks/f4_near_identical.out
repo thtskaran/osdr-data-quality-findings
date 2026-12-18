@@ -1,0 +1,7 @@
+SAMN06465268 SAMN06468813 total counts 13322311 13322750 diff -439 genes differing 2193 max abs 57 rel total diff -3.3e-05
+  diff quantiles of nonzero: {'count': 2193.0, 'mean': -0.2, 'std': 2.4, 'min': -33.0, '25%': -1.0, '50%': -1.0, '75%': 1.0, 'max': 57.0}
+SAMN06465172 SAMN06468836 total counts 11843187 11851108 diff -7921 genes differing 2336 max abs 3928 rel total diff -0.000669
+  diff quantiles of nonzero: {'count': 2336.0, 'mean': -3.4, 'std': 81.7, 'min': -3928.0, '25%': -1.0, '50%': -1.0, '75%': 1.0, 'max': 74.0}
+RSEM SAMN06465268 SAMN06468813 max abs diff 187.98
+RSEM SAMN06465172 SAMN06468836 max abs diff 195.0
+RSEM SAMN06465160 SAMN06468829 max abs diff 0.0

@@ -1,0 +1,94 @@
+female best objective 22.912 fraction of restarts reaching it 1.0
+male best objective 21.325 fraction of restarts reaching it 1.0
+ARI expression-only donors vs scan/barcode sets: 1.0
+phys_set    P1  P10  P2  P3  P4  P5  P6  P7  P8  P9
+expr_donor                                         
+0            0    0   0   0   0   0   0   5   0   0
+1            0    0   0   0   0   0   5   0   0   0
+2            5    0   0   0   0   0   0   0   0   0
+3            0    0   0   5   0   0   0   0   0   0
+4            0    0   0   0   0   5   0   0   0   0
+5            0    0   0   0   5   0   0   0   0   0
+6            0    0   0   0   0   0   0   0   5   0
+7            0    5   0   0   0   0   0   0   0   0
+8            0    0   5   0   0   0   0   0   0   0
+9            0    0   0   0   0   0   0   0   0   5
+sets sex-homogeneous: True
+labelled time composition per expression donor:
+ expr_donor
+0          {24: 5}
+1          {24: 5}
+2           {6: 5}
+3           {6: 5}
+4    {6: 3, 24: 2}
+5           {6: 5}
+6          {24: 5}
+7          {24: 5}
+8           {6: 5}
+9    {24: 3, 6: 2}
+sets with a single labelled time: [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(5), np.int64(6), np.int64(7), np.int64(8)]
+leave-one-set-out time classification of labelled-consistent sets: array accuracy 1.0 n 40
+            n  mean_time_score  n24       labelled
+expr_donor                                        
+0           5          3277.78    5        {24: 5}
+1           5          3216.19    5        {24: 5}
+2           5         -3035.18    0         {6: 5}
+3           5         -3912.13    0         {6: 5}
+4           5          2291.90    5  {6: 3, 24: 2}
+5           5         -1812.82    0         {6: 5}
+6           5          3183.02    5        {24: 5}
+7           5          1936.91    5        {24: 5}
+8           5         -2747.80    0         {6: 5}
+9           5         -1583.67    0  {24: 3, 6: 2}
+           expr_donor sex_by_genes  time_label  time_set  dose_label  dose_inferred  dose_post_max  dose_score
+GSM225984           2       female           6         6         0.0            0.0            1.0      -1.492
+GSM225985           2       female           6         6         0.5            0.5            1.0      -0.431
+GSM225986           2       female           6         6         2.0            2.0            1.0       0.204
+GSM225987           2       female           6         6         5.0            5.0            1.0       0.515
+GSM225988           2       female           6         6         8.0            8.0            1.0       0.838
+GSM225989           8         male           6         6         0.0            0.0            1.0      -1.322
+GSM225990           8         male           6         6         0.5            5.0            1.0       0.584
+GSM225991           8         male           6         6         2.0            2.0            1.0       0.106
+GSM225992           8         male           6         6         5.0            0.5            1.0      -0.589
+GSM225993           8         male           6         6         8.0            8.0            1.0       0.735
+GSM225994           3       female           6         6         0.0            0.0            1.0      -1.218
+GSM225995           3       female           6         6         0.5            0.5            1.0      -0.378
+GSM225996           3       female           6         6         2.0            2.0            1.0      -0.235
+GSM225997           3       female           6         6         5.0            8.0            1.0       0.828
+GSM225998           3       female           6         6         8.0            5.0            1.0       0.656
+GSM225999           5         male           6         6         0.0            0.0            1.0      -1.293
+GSM226000           5         male           6         6         0.5            0.5            1.0      -0.335
+GSM226001           5         male           6         6         2.0            2.0            1.0       0.332
+GSM226002           5         male           6         6         5.0            5.0            1.0       0.806
+GSM226003           5         male           6         6         8.0            8.0            1.0       0.902
+GSM226004           9         male           6         6         0.0            0.5            1.0      -0.393
+GSM226005           9         male           6         6         0.5            5.0            1.0       0.583
+GSM226006           4       female           6        24         2.0            0.0            1.0      -1.314
+GSM226007           4       female           6        24         5.0            0.5            1.0       0.060
+GSM226008           4       female           6        24         8.0            2.0            1.0       0.340
+GSM226009           4       female          24        24         0.0            5.0            1.0       0.692
+GSM226010           4       female          24        24         0.5            8.0            1.0       0.880
+GSM226011           1       female          24        24         2.0            0.0            1.0      -1.210
+GSM226012           1       female          24        24         5.0            0.5            1.0      -0.342
+GSM226013           1       female          24        24         8.0            2.0            1.0       0.451
+GSM226014           1       female          24        24         0.0            5.0            1.0       0.642
+GSM226015           0       female          24        24         0.5            0.0            1.0      -1.308
+GSM226016           0       female          24        24         2.0            0.5            1.0      -0.305
+GSM226017           0       female          24        24         5.0            2.0            1.0       0.299
+GSM226018           0       female          24        24         8.0            8.0            1.0       0.623
+GSM226019           6         male          24        24         0.0            0.0            1.0      -1.521
+GSM226020           6         male          24        24         0.5            0.5            1.0      -0.305
+GSM226021           6         male          24        24         2.0            2.0            1.0       0.217
+GSM226022           6         male          24        24         5.0            5.0            1.0       0.356
+GSM226023           6         male          24        24         8.0            8.0            1.0       0.685
+GSM226024           0       female          24        24         0.0            5.0            1.0       0.561
+GSM226025           1       female          24        24         0.5            8.0            1.0       0.721
+GSM226026           9         male          24         6         2.0            0.0            1.0      -1.449
+GSM226027           9         male          24         6         5.0            2.0            1.0       0.215
+GSM226028           9         male          24         6         8.0            8.0            1.0       0.676
+GSM226029           7         male          24        24         0.0            0.0            1.0      -1.331
+GSM226030           7         male          24        24         0.5            0.5            1.0      -0.035
+GSM226031           7         male          24        24         2.0            2.0            1.0       0.516
+GSM226032           7         male          24        24         5.0            5.0            1.0       0.840
+GSM226033           7         male          24        24         8.0            8.0            1.0       0.945
+dose label equals inferred dose:  28 of 50

@@ -1,0 +1,28 @@
+OSD-576 RR23_R-TA_VIV_V1 ( muscle )
+  top genes: Rn7s1 265073, Rn7s2 132300, Rn7sk 114422, nan 20130, Malat1 18675, Eef1a1 14437, COX1 9424, Rmrp 5625, Actb 5391, Ahnak 5047, Lgals1 4543, nan 4518, nan 4223, Spp1 3714, Eef2 3529, nan 3445, Fn1 3214, Pkm 3178, Rpl23 3112, Ftl1 3110, Rpl37|Rpl37rt 3005, Rpsa 2967, Rps15 2778, Rpl31 2741, Rps23 2696
+  nearest samples: OSD-240:mus_BAL-TAL_DSKN_FLT_Rep8_F8 r=0.77 | OSD-792:N38_1Gy_Nday3_3 r=0.76 | OSD-792:N38_1Gy_Nday3_1 r=0.76 | OSD-792:N38_1Gy_Nday3_2 r=0.76 | OSD-792:N38_Non_day3_1 r=0.76 | OSD-792:N38_Non_day3_3 r=0.76 | OSD-792:N38_Non_day3_2 r=0.76 | OSD-792:N38_1Gy_SMd3_2 r=0.75
+  same-study nearest r: 0.39 0.39 0.37  (median same-study r=0.36)
+OSD-244 Mmus_C57-6T_TMS_FLT_LAR_Rep7_F8 ( thymus )
+  top genes: nan 248265, COX1 93613, nan 45208, nan 38088, Scd1 26779, nan 26720, Atp6-ps 18959, CYTB 13756, ND1 11707, nan 11370, Rn7sk 11218, Eef1a1 10809, Rn7s2 8525, COX3 8269, Rn7s1 7345, Ighm 5945, Malat1 5475, Car3 5257, ND4 5199, Fabp4 4478, Igkc 4295, ND3 3892, Fasn 3751, ND2 3643, B2m 3269
+  nearest samples: OSD-515:RR23_TMS_VIV_V2 r=0.87 | OSD-515:RR23_TMS_VIV_V9 r=0.87 | OSD-515:RR23_TMS_FLT_F7 r=0.87 | OSD-515:RR23_TMS_GC_G3 r=0.85 | OSD-515:RR23_TMS_VIV_V7 r=0.84 | OSD-511:RRRM1_MG_FLT_LAR_OLD_FL3 r=0.84 | OSD-515:RR23_TMS_GC_G7 r=0.84 | OSD-515:RR23_TMS_VIV_V8 r=0.84
+  same-study nearest r: 0.94 0.92 0.91  (median same-study r=0.83)
+OSD-248 Mmus_C57-6T_LNG_GC_ISS-T_Rep4_G4 ( lung )
+  top genes: Scd1 72763, nan 40795, COX1 31324, Rn7s2 19091, Alb 18920, Rn7s1 12821, Fasn 12809, nan 11908, nan 7888, Car3 7865, Hbb-b1|Hbb-bs 7231, Rn7sk 7156, Eef1a1 6997, Ahnak 6930, Acaca 5758, Atp6-ps 5695, Trf 5451, C3 5239, Fabp4 5027, CYTB 4992, Apob 4716, nan 4036, nan 3969, Rn18s|Rn18s-rs5 3913, Ighm 3898
+  nearest samples: OSD-244:C57-6T_TMS_FLT_ISS-T_Rep8_F8 r=0.96 | OSD-244:C57-6T_TMS_FLT_ISS-T_Rep4_F4 r=0.91 | OSD-244:C57-6T_TMS_FLT_ISS-T_Rep1_F1 r=0.85 | OSD-244:_C57-6T_TMS_GC_ISS-T_Rep4_G4 r=0.84 | OSD-244:C57-6T_TMS_FLT_ISS-T_Rep5_F5 r=0.83 | OSD-511:RRRM1_MG_FLT_LAR_OLD_FL11 r=0.82 | OSD-511:RRRM1_MG_GC_LAR_OLD_GL3 r=0.81 | OSD-512:RR23_ADR_GC_G9 r=0.81
+  same-study nearest r: 0.95 0.83 0.83  (median same-study r=0.66)
+OSD-949 GSM7711936 ( soleus )
+  top genes: Rn7s2 95212, Scd1 46786, Rn7s1 28528, Rn7sk 19594, Malat1 16149, Car3 12944, Gsn 12902, Fasn 12778, Ttn 12131, COX1 10378, Ahnak 9733, Rpph1 8200, Cfd 6518, Col3a1 3881, Lpl 3833, Eef1a1 3670, Lrp1 3475, Plin4 3411, Txnip 3083, Fabp4 2846, Tns1 2841, Sparc 2592, Glul 2437, Rn18s|Rn18s-rs5 2340, Dst 2307
+  nearest samples: OSD-511:RRRM1_MG_VIV_LAR_YNG_VL2 r=0.83 | OSD-511:RRRM1_MG_VIV_LAR_OLD_VL12 r=0.83 | OSD-511:RRRM1_MG_FLT_LAR_OLD_FL4 r=0.82 | OSD-511:RRRM1_MG_GC_LAR_OLD_GL8 r=0.82 | OSD-511:RRRM1_MG_GC_LAR_YNG_GL14 r=0.82 | OSD-511:RRRM1_MG_VIV_LAR_YNG_VL13 r=0.81 | OSD-714:DRS284046 r=0.81 | OSD-511:RRRM1_MG_FLT_LAR_OLD_FL8 r=0.81
+  same-study nearest r: 0.90 0.89 0.83  (median same-study r=0.78)
+OSD-273 Mmus_C57-6J_LVR_WCar_CryoC_FirstSet_Rep4_M83 ( liver )
+  top genes: Alb 27400, nan 23967, Rn7s2 22971, Rn7s1 19092, Rn7sk 15804, COX1 14881, Scd1 11116, Malat1 8517, Ahnak 6379, Trf 6259, Apoe 6099, C3 6023, Hbb-b1|Hbb-bs 5905, Apob 5834, nan 5651, Fasn 5173, Eef1a1 4553, nan 4243, nan 3887, Hba-a2 3708, Bhmt 3648, Actb 3551, Ass1 3375, Hba-a1 3359, Macf1 3140
+  nearest samples: OSD-248:C57-6T_LNG_FLT_ISS-T_Rep3_F3 r=0.95 | OSD-248:C57-6T_LNG_FLT_ISS-T_Rep1_F1 r=0.91 | OSD-248:C57-6T_LNG_BSL_ISS-T_Rep1_B2 r=0.87 | OSD-248:7-6T_LNG_FLT_ISS-T_Rep10_F10 r=0.86 | OSD-248:_C57-6T_LNG_GC_ISS-T_Rep8_G8 r=0.86 | OSD-248:C57-6T_LNG_BSL_ISS-T_Rep2_B3 r=0.85 | OSD-248:C57-6T_LNG_FLT_ISS-T_Rep4_F4 r=0.85 | OSD-248:57-6T_LNG_BSL_ISS-T_Rep9_B10 r=0.84
+  same-study nearest r: 0.81 0.81 0.81  (median same-study r=0.79)
+OSD-379 RR8_LVR_GC_LAR_YNG_GL5 ( liver )
+  top genes: nan 233024, Rn7s2 225765, COX1 78005, Rn7sk 64987, Ttn 38455, Alb 36603, nan 36569, nan 30138, Rn7s1 25004, nan 24058, Acta1 19763, Hbb-b1|Hbb-bs 13937, Myh4 12759, nan 12526, Ckm 12190, Apoe 11118, Trf 10900, Tnni2 9363, Tnnt3 8551, ND1 8475, Apoa2 8344, Neb 7529, Tnnc2 7467, Myh1 7326, Myh2 7229
+  nearest samples: OSD-274:WCar_CryoC_FirstSet_Rep3_M63 r=0.94 | OSD-274:WCar_CryoC_ThirdSet_Rep2_M41 r=0.93 | OSD-245:C57-6T_LVR_BSL_ISS-T_Rep9_B8 r=0.92 | OSD-236:J_Quad_Euth_I_RNAlat_Rep2_M2 r=0.89 | OSD-236:d_Ket-Xyl_C_DI_ext1_Rep1_M27 r=0.88 | OSD-48:mus_C57-6J_LVR_GC_I_Rep2_M32 r=0.86 | OSD-236:uad_Euth_C_LN2_ext1_Rep1_M15 r=0.85 | OSD-236:uad_Euth_C_LN2_ext1_Rep4_M18 r=0.84
+  same-study nearest r: 0.96 0.94 0.94  (median same-study r=0.71)
+OSD-515 RR23_TMS_FLT_F8 ( thymus )
+  top genes: Rn7s1 362393, nan 238682, Rn7s2 205105, Rn7sk 92833, Hbb-b1|Hbb-bs 48088, nan 45260, COX1 43176, Scd1 40927, Rpph1 24864, nan 16809, COX3 15072, nan 14914, Hba-a2 13446, Rmrp 11420, ATP6 8173, Eef1a1 7502, CYTB 7397, Fasn 6686, Fabp4 6475, Hbb-bt 6278, Atp6-ps 6216, Malat1 6152, Hba-a1 5796, ND1 5102, ND4 4884
+  nearest samples: OSD-244:s_C57-6T_TMS_FLT_LAR_Rep3_F4 r=0.92 | OSD-244:us_C57-6T_TMS_GC_LAR_Rep8_G9 r=0.91 | OSD-244:C57-6T_TMS_BSL_ISS-T_Rep3_B3 r=0.90 | OSD-244:s_C57-6T_TMS_BSL_LAR_Rep8_B8 r=0.89 | OSD-244:s_C57-6T_TMS_FLT_LAR_Rep4_F5 r=0.89 | OSD-244:s_C57-6T_TMS_FLT_LAR_Rep2_F2 r=0.88 | OSD-244:s_C57-6T_TMS_BSL_LAR_Rep4_B4 r=0.87 | OSD-244:C57-6T_TMS_FLT_ISS-T_Rep7_F7 r=0.84
+  same-study nearest r: 0.96 0.95 0.94  (median same-study r=0.79)

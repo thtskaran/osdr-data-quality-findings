@@ -1,0 +1,44 @@
+OSD-379 FAIL IncompleteRead(1163264 bytes read, 506038 more expected)
+{'both': 1607, 'right_only': 141, 'left_only': 0}
+differences live vs local: 141
+       study                      sample live_sex sex_raw      _merge   same
+860  OSD-379   RR8_LVR_BSL_ISS-T_OLD_BI1      NaN  female  right_only  False
+861  OSD-379   RR8_LVR_BSL_ISS-T_OLD_BI2      NaN  female  right_only  False
+862  OSD-379   RR8_LVR_BSL_ISS-T_OLD_BI3      NaN  female  right_only  False
+863  OSD-379   RR8_LVR_BSL_ISS-T_OLD_BI4      NaN  female  right_only  False
+864  OSD-379   RR8_LVR_BSL_ISS-T_OLD_BI5      NaN  female  right_only  False
+865  OSD-379   RR8_LVR_BSL_ISS-T_OLD_BI6      NaN  female  right_only  False
+866  OSD-379   RR8_LVR_BSL_ISS-T_OLD_BI7      NaN  female  right_only  False
+867  OSD-379   RR8_LVR_BSL_ISS-T_OLD_BI8      NaN  female  right_only  False
+868  OSD-379   RR8_LVR_BSL_ISS-T_OLD_BI9      NaN  female  right_only  False
+869  OSD-379  RR8_LVR_BSL_ISS-T_YNG_BI11      NaN  female  right_only  False
+870  OSD-379  RR8_LVR_BSL_ISS-T_YNG_BI12      NaN  female  right_only  False
+871  OSD-379  RR8_LVR_BSL_ISS-T_YNG_BI13      NaN  female  right_only  False
+872  OSD-379  RR8_LVR_BSL_ISS-T_YNG_BI14      NaN  female  right_only  False
+873  OSD-379  RR8_LVR_BSL_ISS-T_YNG_BI15      NaN  female  right_only  False
+874  OSD-379  RR8_LVR_BSL_ISS-T_YNG_BI16      NaN  female  right_only  False
+875  OSD-379  RR8_LVR_BSL_ISS-T_YNG_BI17      NaN  female  right_only  False
+876  OSD-379  RR8_LVR_BSL_ISS-T_YNG_BI18      NaN  female  right_only  False
+877  OSD-379  RR8_LVR_BSL_ISS-T_YNG_BI19      NaN  female  right_only  False
+878  OSD-379  RR8_LVR_BSL_ISS-T_YNG_BI20      NaN  female  right_only  False
+879  OSD-379    RR8_LVR_BSL_LAR_OLD_BL11      NaN  female  right_only  False
+880  OSD-379    RR8_LVR_BSL_LAR_OLD_BL12      NaN  female  right_only  False
+881  OSD-379    RR8_LVR_BSL_LAR_OLD_BL13      NaN  female  right_only  False
+882  OSD-379    RR8_LVR_BSL_LAR_OLD_BL14      NaN  female  right_only  False
+883  OSD-379    RR8_LVR_BSL_LAR_OLD_BL15      NaN  female  right_only  False
+884  OSD-379    RR8_LVR_BSL_LAR_OLD_BL16      NaN  female  right_only  False
+885  OSD-379    RR8_LVR_BSL_LAR_OLD_BL17      NaN  female  right_only  False
+886  OSD-379    RR8_LVR_BSL_LAR_OLD_BL18      NaN  female  right_only  False
+887  OSD-379    RR8_LVR_BSL_LAR_OLD_BL19      NaN  female  right_only  False
+888  OSD-379    RR8_LVR_BSL_LAR_OLD_BL20      NaN  female  right_only  False
+889  OSD-379     RR8_LVR_BSL_LAR_YNG_BL1      NaN  female  right_only  False
+890  OSD-379    RR8_LVR_BSL_LAR_YNG_BL10      NaN  female  right_only  False
+891  OSD-379     RR8_LVR_BSL_LAR_YNG_BL2      NaN  female  right_only  False
+892  OSD-379     RR8_LVR_BSL_LAR_YNG_BL4      NaN  female  right_only  False
+893  OSD-379     RR8_LVR_BSL_LAR_YNG_BL5      NaN  female  right_only  False
+894  OSD-379     RR8_LVR_BSL_LAR_YNG_BL6      NaN  female  right_only  False
+895  OSD-379     RR8_LVR_BSL_LAR_YNG_BL7      NaN  female  right_only  False
+896  OSD-379     RR8_LVR_BSL_LAR_YNG_BL8      NaN  female  right_only  False
+897  OSD-379     RR8_LVR_BSL_LAR_YNG_BL9      NaN  female  right_only  False
+898  OSD-379  RR8_LVR_FLT_ISS-T_OLD_FI11      NaN  female  right_only  False
+899  OSD-379  RR8_LVR_FLT_ISS-T_OLD_FI12      NaN  female  right_only  False

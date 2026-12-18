@@ -1,0 +1,47 @@
+<project>/research_notes/NASA record verification/v3_sex_labels/checks/23_osd160_80.py:7: DtypeWarning: Columns (0: ENSEMBL, 1: SYMBOL, 2: GENENAME, 3: REFSEQ, 4: ENTREZID, 5: STRING_id, 6: GOSLIM_IDS) have mixed types. Specify dtype option on import or set low_memory=False.
+  df=pd.read_csv(f)
+OSD-160 probe-level log2 values: odd sample vs median of others (min-max of others)
+                        odd  others_median  others_min  others_max
+SYMBOL  ProbesetID                                                
+Ddx3x   1416467_at    10.43          10.50       10.29       10.76
+        1423043_s_at  12.54          12.45       12.36       12.62
+        1423042_at    12.48          12.43       12.21       12.63
+Kdm5c   1426497_at     6.48           6.40        5.89        6.96
+        1444158_at     8.83           8.78        8.54        9.02
+        1441450_s_at   6.14           6.51        6.36        7.10
+        1444157_a_at   8.62           8.58        8.43        8.78
+        1441449_at     5.44           5.63        5.27        6.06
+        1426498_at     5.24           5.07        4.61        5.38
+Eif2s3x 1423744_x_at  11.92          12.27       12.04       12.39
+        1451090_a_at  11.96          12.25       11.97       12.38
+Kdm6a   1440524_at     4.87           5.25        4.98        5.45
+        1427672_a_at   8.85           8.98        8.58        9.13
+        1427235_at     8.83           8.80        8.26        9.31
+        1445198_at     4.83           4.87        4.65        5.32
+Kdm5d   1424903_at     6.26           3.41        3.27        3.68
+        1452563_a_at   4.25           4.11        3.82        4.39
+Uty     1422247_a_at   4.87           3.92        3.79        4.06
+        1426598_at     6.63           3.79        3.68        3.92
+Ddx3y   1426438_at     8.90           3.33        3.13        3.66
+        1426439_at     6.87           3.89        3.74        4.10
+        1452077_at     8.18           3.56        3.54        3.78
+Eif2s3y 1431642_at     3.62           3.66        3.35        3.82
+        1417210_at     8.22           3.46        3.35        3.62
+Tsix    1427596_at     3.84           4.13        3.99        4.65
+Xist    1427262_at     3.70           9.15        8.55        9.46
+        1436936_s_at   6.36          11.44       10.85       11.86
+mean r odd vs others 0.9854 ; mean r among others 0.9862; min r among others 0.9648
+sample-wise median / p90: {'Mmus_BAL-TAL_4T1-Tumor_shamIR_IsoCTRL_Rep1': 5.95} {'Mmus_BAL-TAL_4T1-Tumor_shamIR_IsoCTRL_Rep1': 10.21} others median of medians 5.97
+OSD-80 probe-level log2 values: odd sample vs median of others (min-max of others)
+                     odd  others_median  others_min  others_max
+SYMBOL  ProbesetID                                             
+Ddx3x   10598723    9.67           9.70        9.28        9.90
+Kdm5c   10602644    7.68           8.16        7.89        8.38
+Kdm6a   10598798    7.87           8.67        8.33        8.99
+Kdm5d   10607972    2.74           2.68        2.36        3.19
+Uty     10608107    2.22           2.32        1.86        2.99
+Ddx3y   10608138    2.65           2.57        2.27        2.85
+Eif2s3y 10608001    2.32           2.25        2.11        3.06
+Xist    10606178    6.63          11.39       11.00       11.59
+mean r odd vs others 0.9765 ; mean r among others 0.9770; min r among others 0.9477
+sample-wise median / p90: {'Mmus_BAL-JL_MG_Hi-LET_30cGy_12wk_Rep3': 5.11} {'Mmus_BAL-JL_MG_Hi-LET_30cGy_12wk_Rep3': 8.54} others median of medians 5.17

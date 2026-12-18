@@ -1,0 +1,40 @@
+===== random60
+studies 60 DE tables 107 contrast columns 5168
+unordered contrast pairs 2584
+{'counts': 4200, 'log': 968}
+status
+OK                        4814
+SOME_SIGN_DISAGREEMENT     354
+counts contrasts 4200 | strong gene-cells 5203658 agree 5198264 disagree 5310 frac 0.00102 | contrasts with any disagreement 354 | >5% 60 | >50% 0 | median r 0.9994 min r 0.6826 | median slope 1.0145
+log contrasts 968 | strong gene-cells 4674684 agree 4674684 disagree 0 frac 0.0 | contrasts with any disagreement 0 | >5% 0 | >50% 0 | median r 1.0 min r 1.0 | median slope 1.0
+significant & |lfc|>=1 cells 5205644 sign-disagree 236
+exact-zero LFC fraction: max 0.09316 contrasts>0.5 0 >0.05 472
+abs<1e-3 fraction: max 0.09505 contrasts>0.5 0
+frac significant >0.8: 0 ; all-significant (>0.99): 0 ; zero significant & lfc all zero: 0
+reverse-contrast max |sum| 0.0 ; duplicate columns flagged 0
+group A/B with 0 samples 0
+de-vs-norm sample column max diff (counts scale expected 1.0 = pseudocount; log scale 0): {'counts': 1553.417848, 'log': 1e-06}
+norm_row_coverage min 0.996
+align modes {'positional': 4526, 'keyed': 642}
+contrasts with >10% strong-gene disagreement by study: {'OSD-248': 20, 'OSD-240': 4, 'OSD-758': 4}
+===== all
+studies 244 DE tables 421 contrast columns 21736
+unordered contrast pairs 10868
+{'counts': 15874, 'log': 5862}
+status
+OK                        20430
+SOME_SIGN_DISAGREEMENT     1258
+MISSING_Stat                 30
+OVER80PCT_SIGNIFICANT        18
+counts contrasts 15874 | strong gene-cells 21659854 agree 21644142 disagree 15592 frac 0.00072 | contrasts with any disagreement 1258 | >5% 122 | >50% 0 | median r 0.9995 min r 0.6633 | median slope 1.0136
+log contrasts 5862 | strong gene-cells 33488110 agree 33488110 disagree 0 frac 0.0 | contrasts with any disagreement 0 | >5% 0 | >50% 0 | median r 1.0 min r 1.0 | median slope 1.0
+significant & |lfc|>=1 cells 22191104 sign-disagree 1642
+exact-zero LFC fraction: max 0.16691 contrasts>0.5 0 >0.05 1094
+abs<1e-3 fraction: max 0.16848 contrasts>0.5 0
+frac significant >0.8: 18 ; all-significant (>0.99): 0 ; zero significant & lfc all zero: 0
+reverse-contrast max |sum| 0.0 ; duplicate columns flagged 0
+group A/B with 0 samples 0
+de-vs-norm sample column max diff (counts scale expected 1.0 = pseudocount; log scale 0): {'counts': 1553.417848, 'log': 1e-06}
+norm_row_coverage min 0.996
+align modes {'positional': 21022, 'keyed': 714}
+contrasts with >10% strong-gene disagreement by study: {'OSD-248': 20, 'OSD-540': 8, 'OSD-245': 8, 'OSD-240': 4, 'OSD-241': 4, 'OSD-255': 4, 'OSD-512': 4, 'OSD-576': 4, 'OSD-758': 4}

@@ -1,0 +1,9 @@
+313 _seq_differential_expression_GLbulkRNAseq.csv | a_seq_Normalized_Counts_GLbulkRNAseq.csv | id col TAIR | rows common 24004 | diff DE-NC: min 1.0000 max 1.0000 median 1.0000
+    rRNArm: DE sample cols 1 vs NC cols 18 rows DE? 23989 NC 23989 | diff DE-NC: min 1.000 max 1.000 median 1.000 | n diff>1.0001: 0 of 143934
+314 _seq_differential_expression_GLbulkRNAseq.csv | a_seq_Normalized_Counts_GLbulkRNAseq.csv | id col TAIR | rows common 24039 | diff DE-NC: min 1.0000 max 1.0000 median 1.0000
+    rRNArm: DE sample cols 1 vs NC cols 17 rows DE? 24024 NC 24024 | diff DE-NC: min 1.000 max 1.000 median 1.000 | n diff>1.0001: 0 of 144144
+193 _seq_differential_expression_GLbulkRNAseq.csv | a_seq_Normalized_Counts_GLbulkRNAseq.csv | id col TAIR | rows common 24726 | diff DE-NC: min 1.0000 max 1.0000 median 1.0000
+    rRNArm: DE sample cols 32 vs NC cols 32 rows DE? 24711 NC 24711 | diff DE-NC: min 1.000 max 1.000 median 1.000 | n diff>1.0001: 0 of 148266
+281 _seq_differential_expression_GLbulkRNAseq.csv | a_seq_Normalized_Counts_GLbulkRNAseq.csv | id col TAIR | rows common 24787 | diff DE-NC: min 1.0000 max 1.0000 median 1.0000
+    rRNArm: DE sample cols 32 vs NC cols 32 rows DE? 24772 NC 24772 | diff DE-NC: min 1.000 max 1.000 median 1.000 | n diff>1.0001: 0 of 148632
+418 GLDS-418_rna_seq_differential_expression.csv | GLDS-418_rna_seq_Normalized_Counts.csv | id col ENSEMBL | rows common 13417 | diff DE-NC: min 1.0000 max 1.0000 median 1.0000

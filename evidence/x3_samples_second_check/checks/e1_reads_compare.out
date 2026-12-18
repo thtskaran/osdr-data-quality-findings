@@ -1,0 +1,12 @@
+GLDS-193_rna_seq_GSM2516735 vs GLDS-218_rna_seq_SAMN06465201: reads compared 90699; identical sequence 90699; identical quality 90699; identical header line 0
+   header A: @SRR5304367.1 1/1
+   header B: @SRR5285467.1 1 length=76
+GLDS-193_rna_seq_GSM2516751 vs GLDS-218_rna_seq_SAMN06465157: reads compared 91919; identical sequence 91919; identical quality 91919; identical header line 0
+   header A: @SRR5304687.1 1/1
+   header B: @SRR5285787.1 1 length=76
+GLDS-218_rna_seq_SAMN06465160 vs GLDS-281_rna_seq_SAMN06468829: reads compared 98185; identical sequence 98185; identical quality 98185; identical header line 0
+   header A: @SRR5285767.1 1 length=75
+   header B: @SRR5308909.1 1 length=75
+GLDS-218_rna_seq_SAMN06465172 vs GLDS-281_rna_seq_SAMN06468836: reads compared 97160; identical sequence 97160; identical quality 97160; identical header line 0
+   header A: @SRR5285667.1 1 length=76
+   header B: @SRR5308809.1 1 length=76

@@ -1,0 +1,47 @@
+OSD-665 columns found: {'src': ['Source Name'], 'rfid': ['Comment[RFID (last 4 digit)]'], 'bw': ['Parameter Value[Body Weight upon Euthanasia]']}
+
+agreement with OSD-463, per study (animals with the same tag number / same body weight):
+  OSD-463: tag 27 of 27, weight 27 of 27
+  OSD-464: tag 26 of 27, weight 26 of 27
+  OSD-506: tag 25 of 27, weight 27 of 27
+  OSD-512: tag 27 of 27, weight 27 of 27
+  OSD-513: tag 27 of 27, weight 27 of 27
+  OSD-515: tag 27 of 27, weight 27 of 27
+  OSD-525: tag 26 of 27, weight 26 of 27
+  OSD-576: tag 25 of 27, weight 27 of 27
+  OSD-665: tag 2 of 27, weight 2 of 27
+  OSD-666: tag 25 of 27, weight 27 of 27
+  OSD-770: tag 25 of 27, weight 27 of 27
+
+animal      tag 463      tag 665      weight 463  weight 665
+  RR-23_F1   4664         4664         35.9        35.9
+  RR-23_F2   4A2E         4664         33.5        35.9
+  RR-23_F3   5F2B         4A2E         27.3        33.5
+  RR-23_F4   274D         5F2B         33.9        27.3
+  RR-23_F5   0C08         274D         29.9        33.9
+  RR-23_F6   7512         0C08         29.1        29.9
+  RR-23_F7   5F76         7512         32.3        29.1
+  RR-23_F8   2F72         5F76         30.4        32.3
+  RR-23_F9   4534         2F72         32.9        30.4
+  RR-23_GC1  487E         487E         32.7        32.7
+  RR-23_GC2  4024         487E         30.9        32.7
+  RR-23_GC3  7F5B         487E         34.1        32.7
+  RR-23_GC4  566F         4024         33.7        30.9
+  RR-23_GC5  542A         7F5B         35.2        34.1
+  RR-23_GC6  2077         566F         37.9        33.7
+  RR-23_GC7  554D         542A         32.5        35.2
+  RR-23_GC8  777          2077         33.4        37.9
+  RR-23_GC9  5F3A         554D         30          32.5
+  RR-23_V1   162          5F3A         37.1        30
+  RR-23_V2   2D69         0162         41.8        37.1
+  RR-23_V3   635B         0162         35.7        37.1
+  RR-23_V4   055E         0162         41.6        37.1
+  RR-23_V5   2741         2D69         39.2        41.8
+  RR-23_V6   210E         635B         37.1        35.7
+  RR-23_V7   3205         055E         34.8        41.6
+  RR-23_V8   4C29         2741         43          39.2
+  RR-23_V9   6438         210E         33.8        37.1
+OSD-665's tag for an animal equals OSD-463's tag for the animal -2 rows away (in name order): 7 of 27
+OSD-665's tag for an animal equals OSD-463's tag for the animal -1 rows away (in name order): 10 of 27
+OSD-665's tag for an animal equals OSD-463's tag for the animal +1 rows away (in name order): 0 of 27
+OSD-665's tag for an animal equals OSD-463's tag for the animal +2 rows away (in name order): 0 of 27

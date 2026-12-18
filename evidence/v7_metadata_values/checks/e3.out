@@ -1,0 +1,24 @@
+73 Counter({('MIXED_UNITS_IN_ONE_COLUMN', 'nonzero_values_in_two_units(bare_number_ambiguous)'): 23, ('NUMERIC_VALUE_BLANK_UNIT', 'unit_missing'): 19, ('MIXED_UNITS_IN_ONE_COLUMN', 'other_mixed_units'): 13, ('MIXED_UNITS_IN_ONE_COLUMN', 'different_quantity_total_vs_per_nucleon_or_case'): 12, ('MIXED_UNITS_IN_ONE_COLUMN', 'zero_control_only_in_other_unit(harmless_numerically)'): 3, ('UNIT_OR_TEXT_INSIDE_VALUE', 'non_numeric_value'): 3})
+OSD-1012 Parameter Value[absorbed radiation dose rate] gray per hour | gray per minute
+OSD-172 Parameter Value[duration] minute | second
+OSD-202 Factor Value[Time of Sample Collection After Treatment] day | month
+OSD-203 Factor Value[Time of Sample Collection After Treatment] day | month
+OSD-27 Factor Value[Duration] day | hour
+OSD-277 Factor Value[Time] hour | minute
+OSD-283 Parameter Value[duration] minute | second
+OSD-285 Parameter Value[absorbed radiation dose rate] centigray per minute | microgray per minute
+OSD-285 Parameter Value[exposure duration] hour | minute
+OSD-316 Factor Value[Time] day | month
+OSD-329 Factor Value[Time of Sample Collection After Treatment] hour | minute
+OSD-351 Parameter Value[Volume Of Interest Size] micrometer | millimeter
+OSD-359 Factor Value[Time] day | month
+OSD-48 Characteristics[Age at Launch] 16 weeks and 8 months | month | week
+OSD-524 Parameter Value[Age at time of sample collection] days post-fertilization | hours post-fertilization
+OSD-654 Characteristics[Age at Experiment Start] month | week
+OSD-662 Characteristics[Age at Experiment Start] month | week
+OSD-663 Characteristics[Age at Experiment Start] month | week
+OSD-72 Factor Value[Age at Start of Experiment] day | week
+OSD-72 Parameter Value[exposure duration] day | minute
+OSD-728 Factor Value[Time] day | hour
+OSD-92 Factor Value[absorbed radiation dose] centigray | gray
+OSD-990 Factor Value[Hypergravity Duration] minute | second

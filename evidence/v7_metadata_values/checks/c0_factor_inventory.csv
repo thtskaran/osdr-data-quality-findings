@@ -1,0 +1,166 @@
+factor,n_studies,n_samples
+Spaceflight,339,14585
+Ionizing Radiation,120,19803
+Treatment,86,8292
+Time,76,6278
+Genotype,60,2744
+Altered Gravity,57,3203
+Age,53,2828
+Microgravity Simulation,47,1278
+Absorbed Radiation Dose,44,15727
+Hindlimb Unloading,38,3462
+Sex,33,5631
+Organism Part,32,2221
+Time of Sample Collection After Treatment,31,7968
+Dissection Condition,28,1692
+Euthanasia Location,28,1898
+Strain,27,9146
+Sample Location,19,1963
+Tissue,15,1147
+Duration,15,940
+Space Mission,8,374
+Bed Rest,7,626
+Diet,6,236
+Infection,5,174
+Radiation Distance,5,180
+Growth Environment,5,774
+Housing Condition,4,1142
+Ecotype,4,206
+Atmospheric Pressure,4,70
+Temperature,4,206
+Particle Charge,4,316
+Generation,4,144
+Hypergravity,4,112
+Treatment Pressure (ICP:IOP),4,153
+Optic Nerve Tilt,4,153
+Material Type,4,800
+Dose,3,87
+soil environment exposure,3,48
+Hindlimb Reloading Duration,3,703
+Growth Time,3,333
+Preservation Method,3,161
+Order of Preservation,3,161
+Developmental Stage,3,106
+Altered Gravity Simulator,3,161
+Housing Temperature,3,552
+Time of Sample Collection after Treatment,3,364
+Partial Weight Bearing,3,328
+absorbed radiation dose,3,649
+Payload,3,304
+Group ID,2,8826
+Time Post-Irradiation,2,3510
+Cell Line,2,38
+Freezing,2,67
+Altitude,2,59
+Dissection Timeline,2,20
+Light,2,53
+Intracranial Pressure,2,42
+Sample Preservation Method,2,46
+Seed Sanitization,2,200
+Harvest,2,244
+Carbon Dioxide Treatment,2,711
+Donor Age,2,42
+Relative Humidity,2,379
+Growth Medium,2,449
+light regimen,2,178
+Time of Sample Collection After Irradiation,2,174
+Donor Medical History,2,42
+Co-culture,2,42
+Growth Medium Provenance,2,54
+Treatment Group,2,27
+Ionizing radiation,1,21
+Culture Platform,1,21
+Co-Culture,1,21
+Batch Number,1,21
+Organoid Differentiation State,1,40
+generation,1,12
+Electromagnetic Fields,1,6
+Simulated Microgravity,1,72
+Sample Collection Protocol,1,5
+Cell cycle phase,1,24
+Number of Radiation Doses,1,42
+Culture Condition,1,6
+Smoking Status,1,95
+Spike-in Quality Control,1,52
+Micronucleus Index,1,50
+Light Cycle,1,12
+Animal Housing,1,12
+Food Deprivation,1,12
+Water Deprivation,1,12
+Experimental Campaign,1,68
+Sieve Size,1,15
+Hindlimb unloading,1,32
+tetanus toxoid,1,32
+vaccine adjuvant,1,32
+Tetanus Toxoid,1,24
+Vaccine Adjuvant,1,24
+Cultivar,1,32
+Euthanasia Method,1,75
+Carcass Preservation Method,1,75
+Tissue Preservation Method,1,75
+Tissue Homogenate Preservation Time at -80C in RLT Buffer,1,75
+UV Mutagenesis,1,38
+Growth Cycle,1,38
+Sample Storage,1,38
+Atmospheric Composition,1,12
+Study Subject,1,33
+Time of sample collection after treatment,1,44
+Cage,1,3
+Dry Immersion,1,46
+Accession,1,48
+Spacecraft,1,24
+Organism part,1,48
+Exposure Duration,1,44
+Parabola,1,32
+Sample Condition,1,42
+Time of Sample Collection After Euthanasia,1,10
+Sample Storage Time,1,10
+Tissue segment,1,8
+Tissue Model,1,37
+Culture Media,1,24
+zygosity,1,24
+generation number,1,24
+ionizing radiation device or source,1,5
+Label,1,158
+Age at sample harvest,1,11
+Gravity environment at imbibition,1,11
+duration,1,11
+Developmental Condition,1,72
+Substrate Type,1,83
+Hindlimb Unloading Duration,1,644
+Input Cell Count,1,42
+Histone Modification Target,1,42
+Vendor,1,42
+O2 Level,1,90
+Age at Start of Experiment,1,50
+Growth Medium Type,1,173
+Compost Percent,1,173
+Vermicompost non-autoclaved,1,173
+Vermicompost autoclaved,1,173
+Cleaning Treatment,1,207
+Disease State,1,8
+Magnetic Field,1,40
+Pre- or Post- Treatment,1,44
+Space Flight,1,16
+growth medium provenance,1,16
+Antibody,1,4
+Age at Sample Collection,1,76
+Organism Distribution,1,39
+Input DNA Mass,1,39
+Lambda Spike-In,1,39
+Light Treatment,1,19
+Nutrient Treatment,1,19
+strain,1,108
+ionizing radiation,1,108
+Altered Gravity Duration,1,16
+Coating,1,16
+Assay Time Post-Irradiation,1,899
+Collection Date,1,38
+suborbital space flight,1,95
+Mission Time,1,177
+Minimized Mechanical Stress,1,13
+Ploidy,1,912
+Growth Condition Design,1,912
+Hematopoietic Stem Cell Donor Strain,1,140
+Hypergravity Duration,1,60
+Total Incubation Time,1,60

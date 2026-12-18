@@ -1,0 +1,31 @@
+sample,animal,group,tag665,tag_consensus,tag_ok,tag665_belongs_to,wt665,wt_consensus,wt_ok,wt665_belongs_to,alsda665,alsda_cons,alsda_ok,eud665,eud_cons,eud_ok,sex_ok,strain_ok,group_ok
+RR23_R-EDL_FLT_F1_techrep1,RR-23_F1,Space Flight,4664,4664,True,RR-23_F1,35.9,35.9,True,['RR-23_F1'],741,741,True,14-Jan-2021,14-Jan-2021,True,True,True,True
+RR23_R-EDL_FLT_F1_techrep2,RR-23_F1,Space Flight,4664,4664,True,RR-23_F1,35.9,35.9,True,['RR-23_F1'],741,741,True,14-Jan-2021,14-Jan-2021,True,True,True,True
+RR23_R-EDL_FLT_F2,RR-23_F2,Space Flight,4664,4A2E,False,RR-23_F1,35.9,33.5,False,['RR-23_F1'],741,741,True,14-Jan-2021,14-Jan-2021,True,True,True,True
+RR23_R-EDL_FLT_F3,RR-23_F3,Space Flight,4A2E,5F2B,False,RR-23_F2,33.5,27.3,False,['RR-23_F2'],741,741,True,14-Jan-2021,14-Jan-2021,True,True,True,True
+RR23_R-EDL_FLT_F4,RR-23_F4,Space Flight,5F2B,274D,False,RR-23_F3,27.3,33.9,False,['RR-23_F3'],741,741,True,14-Jan-2021,14-Jan-2021,True,True,True,True
+RR23_R-EDL_FLT_F5,RR-23_F5,Space Flight,274D,C08,False,RR-23_F4,33.9,29.9,False,['RR-23_F4'],741,741,True,14-Jan-2021,14-Jan-2021,True,True,True,True
+RR23_R-EDL_FLT_F6,RR-23_F6,Space Flight,0C08,7512,False,RR-23_F5,29.9,29.1,False,['RR-23_F5'],741,741,True,14-Jan-2021,14-Jan-2021,True,True,True,True
+RR23_R-EDL_FLT_F7,RR-23_F7,Space Flight,7512,5F76,False,RR-23_F6,29.1,32.3,False,['RR-23_F6'],741,741,True,14-Jan-2021,14-Jan-2021,True,True,True,True
+RR23_R-EDL_FLT_F8,RR-23_F8,Space Flight,5F76,2F72,False,RR-23_F7,32.3,30.4,False,['RR-23_F7'],741,741,True,14-Jan-2021,14-Jan-2021,True,True,True,True
+RR23_R-EDL_FLT_F9,RR-23_F9,Space Flight,2F72,4534,False,RR-23_F8,30.4,32.9,False,['RR-23_F8'],741,741,True,14-Jan-2021,14-Jan-2021,True,True,True,True
+RR23_R-EDL_GC_G1_techrep1,RR-23_GC1,Ground Control,4534,487E,False,RR-23_F9,32.9,32.7,False,['RR-23_F9'],741,766,False,14-Jan-2021,17-Jan-2021,False,True,True,True
+RR23_R-EDL_GC_G1_techrep2,RR-23_GC1,Ground Control,487E,487E,True,RR-23_GC1,32.7,32.7,True,['RR-23_GC1'],766,766,True,17-Jan-2021,17-Jan-2021,True,True,True,True
+RR23_R-EDL_GC_G2,RR-23_GC2,Ground Control,487E,4024,False,RR-23_GC1,32.7,30.9,False,['RR-23_GC1'],766,766,True,17-Jan-2021,17-Jan-2021,True,True,True,True
+RR23_R-EDL_GC_G3,RR-23_GC3,Ground Control,487E,7F5B,False,RR-23_GC1,32.7,34.1,False,['RR-23_GC1'],766,766,True,17-Jan-2021,17-Jan-2021,True,True,True,True
+RR23_R-EDL_GC_G4,RR-23_GC4,Ground Control,4024,566F,False,RR-23_GC2,30.9,33.7,False,['RR-23_GC2'],766,766,True,17-Jan-2021,17-Jan-2021,True,True,True,True
+RR23_R-EDL_GC_G5,RR-23_GC5,Ground Control,7F5B,542A,False,RR-23_GC3,34.1,35.2,False,['RR-23_GC3'],766,766,True,17-Jan-2021,17-Jan-2021,True,True,True,True
+RR23_R-EDL_GC_G6,RR-23_GC6,Ground Control,566F,2077,False,RR-23_GC4,33.7,37.9,False,['RR-23_GC4'],766,766,True,17-Jan-2021,17-Jan-2021,True,True,True,True
+RR23_R-EDL_GC_G7,RR-23_GC7,Ground Control,542A,554D,False,RR-23_GC5,35.2,32.5,False,['RR-23_GC5'],766,766,True,17-Jan-2021,17-Jan-2021,True,True,True,True
+RR23_R-EDL_GC_G8,RR-23_GC8,Ground Control,2077,777,False,RR-23_GC6,37.9,33.4,False,['RR-23_GC6'],766,766,True,17-Jan-2021,17-Jan-2021,True,True,True,True
+RR23_R-EDL_GC_G9,RR-23_GC9,Ground Control,554D,5F3A,False,RR-23_GC7,32.5,30.0,False,['RR-23_GC7'],766,766,True,17-Jan-2021,17-Jan-2021,True,True,True,True
+RR23_R-EDL_VIV_V1_techrep1,RR-23_V1,Vivarium Control,0777,162,False,RR-23_GC8,33.4,37.1,False,['RR-23_GC8'],766,767,False,17-Jan-2021,20-Jan-2021,False,True,True,True
+RR23_R-EDL_VIV_V1_techrep2,RR-23_V1,Vivarium Control,5F3A,162,False,RR-23_GC9,30,37.1,False,['RR-23_GC9'],766,767,False,17-Jan-2021,20-Jan-2021,False,True,True,True
+RR23_R-EDL_VIV_V2,RR-23_V2,Vivarium Control,0162,2D69,False,RR-23_V1,37.1,41.8,False,"['RR-23_V1', 'RR-23_V6']",767,767,True,20-Jan-2021,20-Jan-2021,True,True,True,True
+RR23_R-EDL_VIV_V3,RR-23_V3,Vivarium Control,0162,635B,False,RR-23_V1,37.1,35.7,False,"['RR-23_V1', 'RR-23_V6']",767,767,True,20-Jan-2021,20-Jan-2021,True,True,True,True
+RR23_R-EDL_VIV_V4,RR-23_V4,Vivarium Control,0162,55E,False,RR-23_V1,37.1,41.6,False,"['RR-23_V1', 'RR-23_V6']",767,767,True,20-Jan-2021,20-Jan-2021,True,True,True,True
+RR23_R-EDL_VIV_V5,RR-23_V5,Vivarium Control,2D69,2741,False,RR-23_V2,41.8,39.2,False,['RR-23_V2'],767,767,True,20-Jan-2021,20-Jan-2021,True,True,True,True
+RR23_R-EDL_VIV_V6,RR-23_V6,Vivarium Control,635B,210E,False,RR-23_V3,35.7,37.1,False,['RR-23_V3'],767,767,True,20-Jan-2021,20-Jan-2021,True,True,True,True
+RR23_R-EDL_VIV_V7,RR-23_V7,Vivarium Control,055E,3205,False,RR-23_V4,41.6,34.8,False,['RR-23_V4'],767,767,True,20-Jan-2021,20-Jan-2021,True,True,True,True
+RR23_R-EDL_VIV_V8,RR-23_V8,Vivarium Control,2741,4C29,False,RR-23_V5,39.2,43.0,False,['RR-23_V5'],767,767,True,20-Jan-2021,20-Jan-2021,True,True,True,True
+RR23_R-EDL_VIV_V9,RR-23_V9,Vivarium Control,210E,6438,False,RR-23_V6,37.1,33.8,False,"['RR-23_V1', 'RR-23_V6']",767,767,True,20-Jan-2021,20-Jan-2021,True,True,True,True

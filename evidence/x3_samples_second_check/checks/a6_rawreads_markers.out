@@ -1,0 +1,24 @@
+k-mers leaf 9124 root 15010 overlap 0
+
+ ENA run 1, first ~55k reads
+library label (NASA name)	reads	leaf-marker reads	root-marker reads	leaf fraction of marker reads
+GSM2516794_SRR5305986_1.part.gz         	5448	2	1	0.667
+GSM2516796_SRR5305992_1.part.gz         	54873	33	23	0.589
+GSM2516797_SRR5305995_1.part.gz         	57213	3491	0	1.000
+GSM2516799_SRR5306001_1.part.gz         	59814	3790	1	1.000
+GSM2516805_SRR5306019_1.part.gz         	10210	596	0	1.000
+
+ NASA GLDS-217 raw R1, first part
+library label (NASA name)	reads	leaf-marker reads	root-marker reads	leaf fraction of marker reads
+leaf_FLT_Rep1_GSM2516803.part.gz        	137366	6211	1	1.000
+leaf_FLT_Rep2_GSM2516804.part.gz        	137513	8195	0	1.000
+leaf_FLT_Rep3_GSM2516805.part.gz        	137645	8163	0	1.000
+leaf_GC_Rep1_GSM2516800.part.gz         	136225	133	55	0.707
+leaf_GC_Rep2_GSM2516801.part.gz         	136779	178	39	0.820
+leaf_GC_Rep3_GSM2516802.part.gz         	136282	81	50	0.618
+root_FLT_Rep1_GSM2516797.part.gz        	136981	8371	0	1.000
+root_FLT_Rep2_GSM2516798.part.gz        	137520	8774	0	1.000
+root_FLT_Rep3_GSM2516799.part.gz        	137159	8722	1	1.000
+root_GC_Rep1_GSM2516794.part.gz         	122078	67	40	0.626
+root_GC_Rep2_GSM2516795.part.gz         	137431	67	48	0.583
+root_GC_Rep3_GSM2516796.part.gz         	137459	78	63	0.553

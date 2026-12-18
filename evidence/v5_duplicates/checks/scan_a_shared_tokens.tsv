@@ -1,0 +1,191 @@
+token	n_studies	studies	sources
+GSE295428	15	OSD-918;OSD-919;OSD-920;OSD-921;OSD-922;OSD-923;OSD-924;OSD-926;OSD-927;OSD-928;OSD-929;OSD-930;OSD-931;OSD-932;OSD-933	{"OSD-918": ["ISA_i", "source_accession"], "OSD-919": ["ISA_i", "source_accession"], "OSD-920": ["ISA_i", "source_accession"], "OSD-921": ["ISA_i", "source_accession"], "OSD-922": ["ISA_i", "source_accession"], "OSD-923": ["ISA_i", "source_accession"], "OSD-924": ["ISA_i", "source_accession"], "OSD-926": ["ISA_i", "source_accession"], "OSD-927": ["ISA_i", "source_accession"], "OSD-928": ["ISA_i", "source_accession"], "OSD-929": ["ISA_i", "source_accession"], "OSD-930": ["ISA_i", "source_accession"], "OSD-931": ["ISA_i", "source_accession"], "OSD-932": ["ISA_i", "source_accession"], "OSD-933": ["ISA_i", "source_accession"]}
+GSE239336	4	OSD-682;OSD-685;OSD-698;OSD-699	{"OSD-682": ["ISA_i", "source_accession"], "OSD-685": ["ISA_i", "source_accession"], "OSD-698": ["ISA_i", "source_accession"], "OSD-699": ["ISA_i", "source_accession"]}
+GSE14290	2	OSD-973;OSD-974	{"OSD-973": ["ISA_i", "source_accession"], "OSD-974": ["ISA_i", "source_accession"]}
+GSE221579	2	OSD-990;OSD-998	{"OSD-990": ["ISA_i", "source_accession"], "OSD-998": ["ISA_i", "source_accession"]}
+GSE238215	2	OSD-781;OSD-787	{"OSD-781": ["ISA_i", "source_accession"], "OSD-787": ["ISA_i", "source_accession"]}
+GSE259421	2	OSD-863;OSD-871	{"OSD-863": ["ISA_i", "source_accession"], "OSD-871": ["ISA_i", "source_accession"]}
+GSE271606	2	OSD-783;OSD-784	{"OSD-783": ["ISA_i", "source_accession"], "OSD-784": ["ISA_i", "source_accession"]}
+GSE271607	2	OSD-783;OSD-784	{"OSD-783": ["ISA_i", "description"], "OSD-784": ["ISA_i", "description"]}
+GSE272168	2	OSD-720;OSD-825	{"OSD-720": ["ISA_i", "source_accession"], "OSD-825": ["ISA_i", "source_accession"]}
+GSE309755	2	OSD-999;OSD-1000	{"OSD-999": ["ISA_i", "source_accession"], "OSD-1000": ["ISA_i", "source_accession"]}
+GSE61484	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_i", "ISA_s", "source_accession(E-GEOD)"], "OSD-320": ["ISA_i", "source_accession"]}
+GSE68875	2	OSD-109;OSD-117	{"OSD-109": ["ISA_a", "ISA_i"], "OSD-117": ["ISA_a", "ISA_i", "source_accession(E-GEOD)"]}
+GSE95373	2	OSD-218;OSD-219	{"OSD-218": ["ISA_i", "source_accession"], "OSD-219": ["ISA_i", "source_accession"]}
+GSM1506014	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506015	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506016	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506017	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506018	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506019	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506020	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506021	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506022	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506023	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506024	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506025	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506026	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506027	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506028	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506029	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506030	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506031	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506032	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506033	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506034	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506035	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506036	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506037	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506038	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506039	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506040	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506041	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506042	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506043	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506044	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506045	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506046	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506047	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506048	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506049	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506050	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506051	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506052	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506053	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506054	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506055	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506056	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM1506057	2	OSD-46;OSD-320	{"OSD-46": ["ISA_a", "ISA_s"], "OSD-320": ["ISA_a", "ISA_s"]}
+GSM2509415	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509416	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509417	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509418	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509419	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509420	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509421	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509422	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509423	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509424	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509425	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509426	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509427	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509428	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509429	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509430	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509431	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509432	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509433	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509434	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509435	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509436	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509437	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509438	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509439	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509440	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509441	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509442	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509443	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509444	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509445	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM2509446	2	OSD-218;OSD-219	{"OSD-218": ["ISA_s"], "OSD-219": ["ISA_s"]}
+GSM360120	2	OSD-40;OSD-44	{"OSD-40": ["ISA_a", "ISA_s"], "OSD-44": ["ISA_a"]}
+GSM360121	2	OSD-40;OSD-44	{"OSD-40": ["ISA_a", "ISA_s"], "OSD-44": ["ISA_a"]}
+GSM360122	2	OSD-40;OSD-44	{"OSD-40": ["ISA_a", "ISA_s"], "OSD-44": ["ISA_a"]}
+GSM360123	2	OSD-40;OSD-44	{"OSD-40": ["ISA_a", "ISA_s"], "OSD-44": ["ISA_a"]}
+GSM360124	2	OSD-40;OSD-44	{"OSD-40": ["ISA_a", "ISA_s"], "OSD-44": ["ISA_a"]}
+GSM360125	2	OSD-40;OSD-44	{"OSD-40": ["ISA_a", "ISA_s"], "OSD-44": ["ISA_a"]}
+GSM360126	2	OSD-40;OSD-44	{"OSD-40": ["ISA_a", "ISA_s"], "OSD-44": ["ISA_a"]}
+GSM360127	2	OSD-40;OSD-44	{"OSD-40": ["ISA_a", "ISA_s"], "OSD-44": ["ISA_a"]}
+GSM360128	2	OSD-40;OSD-44	{"OSD-40": ["ISA_a", "ISA_s"], "OSD-44": ["ISA_a"]}
+GSM360129	2	OSD-40;OSD-44	{"OSD-40": ["ISA_a", "ISA_s"], "OSD-44": ["ISA_a"]}
+GSM360130	2	OSD-40;OSD-44	{"OSD-40": ["ISA_a", "ISA_s"], "OSD-44": ["ISA_a"]}
+GSM360131	2	OSD-40;OSD-44	{"OSD-40": ["ISA_a", "ISA_s"], "OSD-44": ["ISA_a"]}
+GSM424832	2	OSD-14;OSD-15	{"OSD-14": ["ISA_a", "ISA_s"], "OSD-15": ["ISA_a", "ISA_s"]}
+GSM424833	2	OSD-14;OSD-15	{"OSD-14": ["ISA_a", "ISA_s"], "OSD-15": ["ISA_a", "ISA_s"]}
+GSM502114	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM502115	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM502349	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM502350	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM502389	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM502390	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM502985	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM502986	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM502991	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM502992	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM502997	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM502998	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM503003	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM503004	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM503009	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM503010	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM503015	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM503016	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM503021	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM503022	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM503028	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM503029	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM503036	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM503038	2	OSD-55;OSD-128	{"OSD-55": ["ISA_a", "ISA_s"], "OSD-128": ["ISA_a", "ISA_s"]}
+GSM506089	2	OSD-56;OSD-129	{"OSD-56": ["ISA_a", "ISA_s"], "OSD-129": ["ISA_a", "ISA_s"]}
+GSM506090	2	OSD-56;OSD-129	{"OSD-56": ["ISA_a", "ISA_s"], "OSD-129": ["ISA_a", "ISA_s"]}
+GSM506093	2	OSD-56;OSD-129	{"OSD-56": ["ISA_a", "ISA_s"], "OSD-129": ["ISA_a", "ISA_s"]}
+GSM506094	2	OSD-56;OSD-129	{"OSD-56": ["ISA_a", "ISA_s"], "OSD-129": ["ISA_a", "ISA_s"]}
+GSM506097	2	OSD-56;OSD-129	{"OSD-56": ["ISA_a", "ISA_s"], "OSD-129": ["ISA_a", "ISA_s"]}
+GSM506098	2	OSD-56;OSD-129	{"OSD-56": ["ISA_a", "ISA_s"], "OSD-129": ["ISA_a", "ISA_s"]}
+GSM506101	2	OSD-56;OSD-129	{"OSD-56": ["ISA_a", "ISA_s"], "OSD-129": ["ISA_a", "ISA_s"]}
+GSM506104	2	OSD-56;OSD-129	{"OSD-56": ["ISA_a", "ISA_s"], "OSD-129": ["ISA_a", "ISA_s"]}
+GSM506115	2	OSD-56;OSD-129	{"OSD-56": ["ISA_a", "ISA_s"], "OSD-129": ["ISA_a", "ISA_s"]}
+GSM506116	2	OSD-56;OSD-129	{"OSD-56": ["ISA_a", "ISA_s"], "OSD-129": ["ISA_a", "ISA_s"]}
+GSM8394927	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394928	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394929	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394930	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394931	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394947	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394948	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394949	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394950	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394951	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394967	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394968	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394969	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394970	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394971	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394987	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394988	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394989	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394990	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+GSM8394991	2	OSD-720;OSD-825	{"OSD-720": ["ISA_a", "ISA_s"], "OSD-825": ["ISA_a", "ISA_s"]}
+PRJNA635942	2	OSD-302;OSD-311	{"OSD-302": ["ISA_i", "source_accession"], "OSD-311": ["ISA_i", "source_accession"]}
+SAMN06465142	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465144	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465146	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465148	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465150	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465152	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465155	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465157	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465160	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465163	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465165	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465168	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465170	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465172	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465174	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465177	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465179	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465181	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465183	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465187	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465190	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465194	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465197	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465201	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465267	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465268	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465269	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465270	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465272	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465273	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465275	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}
+SAMN06465276	2	OSD-218;OSD-219	{"OSD-218": ["ISA_a", "ISA_s"], "OSD-219": ["ISA_a", "ISA_s"]}

@@ -1,0 +1,13 @@
+s_OSD-343.txt 80
+['Source Name', 'Sample Name', 'Characteristics[Sex]', 'Characteristics[Organism]', 'Characteristics[Strain]', 'Characteristics[Age at Launch]', 'Characteristics[Material Type]', 'Factor Value[Tissue]', 'Factor Value[Spaceflight]', 'Comment[Animal ID]', 'Protocol REF', 'Comment[Animal Source]', 'Par
+   Source Name                      Sample Name Factor Value[Tissue] Factor Value[Spaceflight]
+53         GC2  20181018_lia_tissues_beh_POS_22   Quadriceps femoris            Ground Control
+64         GC2  20181018_lia_tissues_beh_NEG_22   Quadriceps femoris              Space Flight
+Factor Value[Tissue]  Factor Value[Spaceflight]
+Gastrocnemius         Ground Control               20
+                      Space Flight                 20
+Quadriceps femoris    Ground Control               19
+                      Space Flight                 21
+dtype: int64
+a_OSD-343_metabolite-profiling_mass-spectrometry_Xevo QTof MS(Waters).txt 80
+['Sample Name', 'Protocol REF', 'Extract Name', 'Protocol REF.1', 'Parameter Value[Instrument]', 'Term Source REF', 'Term Accession Number', 'Parameter Value[Ion Source]', 'Term Source REF.1', 'Term Accession Number.1', 'Parameter Value[Detector]', 'Term Source REF.2']

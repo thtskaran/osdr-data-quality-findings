@@ -1,0 +1,37 @@
+         sum  size
+tissue            
+adipose    9    11
+blood     14    21
+brain     84    85
+colon      8     8
+heart     26    34
+kidney    61    69
+liver     45    46
+lung      56    71
+muscle    62   100
+spleen    37    76
+thymus    47    86
+tissue
+adipose     9
+blood      14
+brain      84
+colon       8
+heart      26
+kidney     61
+liver      45
+lung       56
+muscle     62
+spleen     37
+thymus     47
+dtype: int64
+thymus [nan, nan, 'Cd3d', 'Dntt', 'Gm525', 'Top2a', 'Cd8a', 'Cd3g', 'Sh2d1a', 'Trbc2', 'Arl5c', 'Rrm2']
+heart ['Myl2', 'Pln', 'Tnnc1', 'Tnnt2', 'Mybpc3', 'Nppb', 'Myh6', 'Tnni3', 'Fhl2', 'Ankrd1', 'Myl3', 'Nppa']
+liver ['Alb', 'Serpina3k', 'Apoa2', 'Serpina1e', 'Ahsg', 'Hpx', 'Serpinc1', 'F2', 'Tdo2', 'Gc', 'Slc27a5', 'Wfdc21']
+muscle ['Myh4', 'Atp2a1', 'Tnnt3', 'Pvalb', 'Actn3', 'Mylpf', 'Tnni2', 'Myl1', 'Myoz1', 'Tnnc2', 'Ampd1', 'Mylk2']
+brain ['Snap25', 'Kif5a', 'Cplx1', 'Atp1a3', 'Plp1', 'Stmn3', 'Syp', 'Eno2', 'Nap1l5', 'Hpca', 'Tagln3', 'Syn1']
+kidney ['Cltrn', 'Slc22a12', 'Slc12a1', 'Slc22a2', 'Cdh16', 'Slc6a18', 'Fxyd2', 'Pth1r', 'Gpx3', 'Slc12a3', 'Mfsd4b5', 'Folr1']
+colon ['Muc2', 'Clca1', 'Cyp2c55', 'B3gnt7', 'Slc37a2', 'Fam3d', 'Muc3a', 'Cnnm4']
+lung ['Cldn18', 'Ager', 'Aqp5', 'Cbr2', 'Scgb3a1', 'Chi3l1', 'Tmem100', 'Rtkn2', 'Chia1', 'Tbx4', 'Clic3', 'Prx']
+spleen ['Ighm', 'Cr2', 'Coch', 'Marco', 'Spic', 'Cd22', 'Cd19', 'Blk', 'Siglecg', 'Spib', 'Fcrl1', 'Ms4a1']
+adipose ['Adipoq', 'Cfd', 'Plin1', 'Lep', 'Retn', 'Adig', 'Fabp4', 'Trarg1', 'Aqp7']
+blood ['Hba-a2', 'Hbb-b1|Hbb-bs', 'Hbb-bt', 'Alas2', 'Slc4a1', 'Gypa', 'Snca', 'Bpgm', 'Hemgn', 'Epb42', 'Spta1', 'Tspo2']

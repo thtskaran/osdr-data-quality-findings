@@ -1,0 +1,72 @@
+n samples 78
+                             min           25%  ...           75%           max
+junk_frac_of_reads         0.322  4.330000e-01  ...  5.880000e-01  8.950000e-01
+nonjunk_reads        5951854.020  2.836167e+07  ...  4.881847e+07  6.087639e+07
+Myh6                    2387.162  1.774721e+04  ...  2.708803e+04  4.207365e+04
+Ttn                     4262.629  2.013554e+04  ...  3.305950e+04  5.575216e+04
+Tnnt2                    545.395  4.163336e+03  ...  5.181660e+03  5.883505e+03
+Myl2                    9339.281  1.253247e+04  ...  1.737612e+04  2.206140e+04
+Hbb_bs                  1391.099  9.805666e+03  ...  3.371330e+04  3.832518e+05
+Hba_a1                   274.261  2.172268e+03  ...  6.351993e+03  1.996233e+04
+Hba_a2                   520.669  3.646753e+03  ...  1.148355e+04  3.912316e+04
+Hbb_bt                   223.752  1.570492e+03  ...  5.382964e+03  2.300395e+04
+blood_share_nonjunk        0.002  1.800000e-02  ...  5.900000e-02  4.270000e-01
+heart_share_nonjunk        0.032  9.700000e-02  ...  1.180000e-01  1.460000e-01
+heart_to_blood             0.075  1.675000e+00  ...  7.137000e+00  5.092100e+01
+
+[13 rows x 5 columns]
+
+FY7 and ranks (1=highest):
+                     RRRM2_HRT_FLT_ISS-T_YNG_FY7
+junk_frac_of_reads                  8.946000e-01
+nonjunk_reads                       6.779740e+06
+Myh6                                2.921943e+03
+Ttn                                 6.749522e+03
+Tnnt2                               5.507586e+02
+Myl2                                1.021013e+04
+Hbb_bs                              3.832518e+05
+Hba_a1                              6.733397e+03
+Hba_a2                              1.547572e+04
+Hbb_bt                              2.136565e+04
+blood_share_nonjunk                 4.268000e-01
+heart_share_nonjunk                 3.190000e-02
+heart_to_blood                      7.470000e-02
+junk_frac_of_reads rank 1 of 78
+nonjunk_reads rank 77 of 78
+Myh6 rank 77 of 78
+Ttn rank 77 of 78
+Tnnt2 rank 77 of 78
+Myl2 rank 72 of 78
+Hbb_bs rank 1 of 78
+Hba_a1 rank 18 of 78
+Hba_a2 rank 12 of 78
+Hbb_bt rank 3 of 78
+blood_share_nonjunk rank 1 of 78
+heart_share_nonjunk rank 78 of 78
+heart_to_blood rank 78 of 78
+
+Samples with highest blood share (non-junk):
+                              junk_frac_of_reads  ...       Myh6
+RRRM2_HRT_FLT_ISS-T_YNG_FY7                0.895  ...   2921.943
+RRRM2_HRT_VIV_ISS-T_OLD_VO12               0.877  ...   2387.162
+RRRM2_HRT_FLT_LAR_YNG_FY12                 0.414  ...  18613.105
+RRRM2_HRT_FLT_ISS-T_OLD_FO17               0.701  ...   9908.206
+RRRM2_HRT_GC_ISS-T_OLD_GO15                0.811  ...   8921.189
+RRRM2_HRT_GC_LAR_OLD_GO17                  0.446  ...  22073.266
+RRRM2_HRT_BSL_ISS-T_YNG_BY7                0.735  ...   7353.348
+RRRM2_HRT_BSL_ISS-T_OLD_BO15               0.877  ...  13597.044
+
+[8 rows x 4 columns]
+
+Samples with lowest heart_to_blood:
+                              junk_frac_of_reads  ...  heart_to_blood
+RRRM2_HRT_FLT_ISS-T_YNG_FY7                0.895  ...           0.075
+RRRM2_HRT_VIV_ISS-T_OLD_VO12               0.877  ...           0.133
+RRRM2_HRT_GC_ISS-T_OLD_GO15                0.811  ...           0.387
+RRRM2_HRT_FLT_LAR_YNG_FY12                 0.414  ...           0.403
+RRRM2_HRT_FLT_ISS-T_OLD_FO17               0.701  ...           0.432
+RRRM2_HRT_BSL_ISS-T_YNG_BY7                0.735  ...           0.582
+RRRM2_HRT_BSL_ISS-T_OLD_BO15               0.877  ...           0.674
+RRRM2_HRT_BSL_ISS-T_OLD_BO19               0.818  ...           0.704
+
+[8 rows x 5 columns]

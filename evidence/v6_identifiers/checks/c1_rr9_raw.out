@@ -1,0 +1,82 @@
+
+##### data/OSD-478/LSDS-34_Gait_Left_Fore_GOOD_RAW_with_RFIDs.xlsx ['Sheet1', 'Sheet2', 'Sheet3']
+sheet Sheet1 107 rows; first rows:
+('RFIDs', None, 'Time - Left Fore', 'Treatment', 'For Paper', 'Group', 'ID', ' Swing ', ' %SwingStride ', ' Brake ', ' %BrakeStride ', ' Propel ', ' %PropelStride ', None)
+(' 000A', None, 'Pre', 'Flight', 'Flight', 1, 1, 0.101, 31.4, 0.075, 23.4, 0.145, 45.2, None)
+(None, None, 'Post', 'Flight', 'Flight', 1, 1, 0.194, 48.7, 0.076, 19, 0.128, 32.2, None)
+(' 013B', None, 'Pre', 'Flight', 'Flight', 1, 2, 0.132, 39.1, 0.074, 21.8, 0.132, 39.1, None)
+  HIT Sheet1 6 1 ' 2C38' [' 2C38', None, 'Pre', 'Flight', 'Flight', 1, 3, 0.102]
+  HIT Sheet1 30 1 455 [455, None, 'Pre', 'Flight', 'Flight', 1, 15, 0.215]
+sheet Sheet2 0 rows; first rows:
+sheet Sheet3 0 rows; first rows:
+
+##### data/OSD-478/LSDS-34_Gait_Left_Hind_GOOD_RAW_with_RFIDs.xlsx ['Sheet1', 'Sheet2', 'Sheet3']
+sheet Sheet1 107 rows; first rows:
+(None, None, 'Time - Left Fore', 'Treatment', None, 'Group', 'ID', ' Swing ', ' %SwingStride ', ' Brake ', ' %BrakeStride ', ' Propel ', ' %PropelStride ', ' Stance')
+(' 000A', None, 'Pre', 'Flight', 'Flight', 1, 1, 0.109, 33.9, 0.039, 12.3, 0.173, 53.8, 0.212)
+(None, None, 'Post', 'Flight', 'Flight', 1, 1, 0.3, 53.6, 0.067, 12, 0.192, 34.4, 0.26)
+(' 013B', None, 'Pre', 'Flight', 'Flight', 1, 2, 0.119, 33.5, 0.031, 8.7, 0.205, 57.8, 0.236)
+  HIT Sheet1 6 1 ' 2C38' [' 2C38', None, 'Pre', 'Flight', 'Flight', 1, 3, 0.078]
+  HIT Sheet1 30 1 455 [455, None, 'Pre', 'Flight', 'Flight', 1, 15, 0.107]
+sheet Sheet2 107 rows; first rows:
+(None, None, 'Time - Left Fore', 'Treatment')
+(' 000A', None, 'Pre', 'Flight')
+(None, None, 'Post', 'Flight')
+(' 013B', None, 'Pre', 'Flight')
+  HIT Sheet2 6 1 ' 2C38' [' 2C38', None, 'Pre', 'Flight']
+sheet Sheet3 0 rows; first rows:
+
+##### data/OSD-583/LSDS-16_tonometry_mao_IOPsubmitted_results.xlsx ['GC selection', 'GC', 'Sheet2', 'Sheet1', 'Flight selection', 'Flight', 'Flight viv', 'Vivarium', 'Sheet4', 'CC', 'summary']
+sheet GC selection 61 rows; first rows:
+('ID', 'L1', 'L2', 'L3', 'Avg_L', 'R1', 'R2', 'R3', 'Avg_R', 'time S', 'Time E', 'cage', 'Avg_both', 'Column1')
+('3a3d', 18, 15, 12, 15, 14, 16, 12, 14, datetime.time(3, 35), datetime.time(3, 40), 101, 14.5, None)
+(1677, 15, 15, 18, 16, 11, 11, 23, 15, datetime.time(3, 41), datetime.time(4, 45), 101, 15.5, None)
+('6f13', 19, 19, 20, 19.333333333333332, 12, 14, 17, 14.333333333333334, datetime.time(3, 49), datetime.time(4, 5), 101, 16.833333333333332, None)
+sheet GC 44 rows; first rows:
+('ID', 'L1', 'L2', 'L3', 'Avg_L', 'R1', 'R2', 'R3', 'Avg_R', 'time S', 'Time E', 'cage', 'ModL', 'Mod R')
+(2128, 23, 23, 20, 22, 19, 23, 22, 21.333333333333332, datetime.time(6, 57), datetime.time(7, 0), None, None, None)
+('7a69', 22, 19, 18, 19.666666666666668, 20, 23, 19, 20.666666666666668, datetime.time(7, 2), datetime.time(7, 3), None, 19.666666666666668, None)
+(2872, 20, 21, 23, 21.333333333333332, 19, 20, 15, 18, datetime.time(7, 4), datetime.time(7, 5), None, 21.333333333333332, 18)
+sheet Sheet2 33 rows; first rows:
+(None, None, None, None, None, None, None, None, None, None, None)
+(None, None, None, None, None, None, None, None, None, None, None)
+('Row Labels', 'Average of Avg L', 'Average of Avg R', None, 'Row Labels', 'Average of L1', 'Average of L2', 'Average of L3', 'Average of R1', 'Average of R2', 'Average of R3')
+(1, 17.4, 17.533333333333335, None, 1, 17.1, 16.9, 18.2, 18.8, 17.8, 16)
+sheet Sheet1 0 rows; first rows:
+sheet Flight selection 122 rows; first rows:
+('ID', 'Cage', 'L1', 'L2', 'L3', 'Avg L', 'R1', 'R2', 'R3', 'Avg R', 'Avg Both', None, None, None)
+(1128, 1, 11, 10, 11, 10.666666666666666, 15, 13, 12, 13.333333333333334, 12, None, None, 1)
+('507A', 1, 19, 14, 21, 18, 21, 20, 17, 19.333333333333332, 18.666666666666668, None, None, 2)
+('744E', 1, 17, 18, 16, 17, 21, 17, 14, 17.333333333333332, 17.166666666666668, None, None, 3)
+  HIT Flight selection 15 1 455 [455, 2, 24, 28, 23, 25, 25, 19]
+  HIT Flight selection 69 1 '2C38' ['2C38', 9, 26, 22, 18, 22, 23, 21]
+sheet Flight 46 rows; first rows:
+('RR-9', 'Flight', None, 'Post measure', None, None, None, None, None, None, None, None, None, None)
+('ID', 'L1', 'L2', 'L3', 'R1', 'R2', 'R3', 'time S', 'Time E', 'average L', 'average R', 'mod L', 'Mod R', None)
+(5763, 14, 13, 12, 14, 12, 12, datetime.time(2, 11), datetime.time(2, 13), 13, 13, None, None, None)
+(3965, 19, 18, 18, 19, 17, 15, datetime.time(2, 13), datetime.time(2, 15), 18.333333333333332, 17, 18.333333333333332, 17, None)
+  HIT Flight 5 1 '2C38' ['2C38', 18, 15, 16, 18, 16, 15, datetime.time(2, 15)]
+  HIT Flight 13 1 455 [455, 19, 17, 16, 19, 21, 19, datetime.time(2, 42)]
+  HIT Flight 29 4 455 [None, None, None, 455, 24, 28, 23, 25]
+  HIT Flight 43 4 '2C38' [None, None, None, '2C38', 26, 22, 18, 22]
+sheet Flight viv 23 rows; first rows:
+('RR-9', 'Flight vivarium', None, None, None, None, None, None, None, None, None)
+('ID', 'L1', 'L2', 'L3', 'R1', 'R2', 'R3', 'time S', 'Time E', 'average L', 'average R')
+('V16', 20, 18, 16, 11, 12, 9, datetime.time(7, 25), datetime.time(7, 29), 18, 10.666666666666666)
+('V15', 17, 21, 21, 15, 14, 13, datetime.time(7, 30), datetime.time(7, 32), 19.666666666666668, 14)
+sheet Vivarium 46 rows; first rows:
+('RR-9', 'Vivarium', None, None, None, None, None, None, None, None, None, None)
+('ID', 'L1', 'L2', 'L3', 'averageL', 'R1', 'R2', 'R3', 'average R', 'Time S', 'time E', None)
+('4b33', 21, 22, 18, 20.333333333333332, 22, 20, 20, 20.666666666666668, datetime.time(7, 30), datetime.time(7, 31), None)
+('687C', 21, 19, 20, 20, 20, 19, 19, 19.333333333333332, datetime.time(7, 34), datetime.time(7, 35), None)
+sheet Sheet4 0 rows; first rows:
+sheet CC 23 rows; first rows:
+('s', 'Cohort', None, None, None, None, None, None, None, None, None)
+('ID', 'L1', 'L2', 'L3', 'averageL', 'R1', 'R2', 'R3', 'average R', 'Time S', 'time E')
+(1, 21, 22, 22, 21.666666666666668, 20, 22, 19, 20.333333333333332, datetime.time(7, 28), datetime.time(8, 42))
+(2, 18, 15, 11, 14.666666666666666, 19, 17, 21, 19, datetime.time(7, 39), datetime.time(7, 42))
+sheet summary 25 rows; first rows:
+(None, 'Left', None, None, None)
+(None, 'Pre', 'SEM', 'Post', 'SEM')
+('GC', 18.16, 0.7, 19.35, 0.55)
+('VIV', None, None, None, None)
