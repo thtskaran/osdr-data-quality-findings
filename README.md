@@ -1,6 +1,6 @@
 # Record and data-quality findings in the NASA Open Science Data Repository
 
-A verification report on 42 findings in 80 of the 650 studies in NASA's
+A verification report on 42 findings in 87 of the 650 studies in NASA's
 [Open Science Data Repository](https://osdr.nasa.gov/bio/) (OSDR), with the evidence, scripts and saved outputs behind every one.
 
 **Read the report: [OSDR-findings-verification-report.pdf](OSDR-findings-verification-report.pdf)** (1.3 MB, 42 pages). **Browse the index: [FINDINGS.md](FINDINGS.md).**
@@ -45,8 +45,7 @@ The full list of 42 is in [FINDINGS.md](FINDINGS.md).
 | [`OSDR-findings-verification-report.pdf`](OSDR-findings-verification-report.pdf) | The report. For each finding: what is wrong, where, the evidence, how it was checked, a five-minute check that needs no code, the correction requested, and what still needs confirmation from others |
 | [`FINDINGS.md`](FINDINGS.md) | Index of all findings with links to NASA's study pages and to the evidence folders |
 | [`evidence/`](evidence) | The evidence, unpacked for browsing: 86 per-claim evidence sheets, 386 scripts with their saved outputs, result tables, and the files that build the report. Start with [`evidence/README.md`](evidence/README.md) |
-| [`OSDR-findings-supplement.zip`](OSDR-findings-supplement.zip) | The same evidence as one archive, with a manifest of per-file checksums. Its SHA-256 is printed in the report |
-| [`CHECKSUMS.sha256`](CHECKSUMS.sha256) | SHA-256 of the report and of the archive |
+| [`OSDR-findings-supplement.zip`](OSDR-findings-supplement.zip) | The same evidence as one archive, for download |
 
 Files worth knowing about:
 
@@ -67,18 +66,9 @@ narrowed. The report's second section describes this in full.
 Because the verification was automated, each finding comes with a five-minute check that a person can do with a browser and a
 spreadsheet, without our code.
 
-## Checking the files
-
-```
-sha256sum -c CHECKSUMS.sha256
-unzip OSDR-findings-supplement.zip && cd OSDR-findings-supplement && sha256sum -c MANIFEST.sha256
-```
-
-The archive's checksum is `e6abaa8b33ab3b533897d054c132cc23adb6c1b62d6432ad046f668af2e48c50`, as printed in the report's last section.
-
 ## Status and scope
 
-- The repository copy examined was downloaded on 17 December 2026 and compared with NASA's live service on 18 December 2026, 10:56 to 13:35 UTC. Nothing listed
+- The repository copy examined was downloaded on 17 and 18 December 2026 and compared with NASA's live service on 18 December 2026. Nothing listed
   here had been corrected at that time.
 - Some points cannot be settled from public data and are marked "still to be confirmed by others" in the report and in
   [FINDINGS.md](FINDINGS.md). Where we propose corrected values, they are proposals.
@@ -86,8 +76,7 @@ The archive's checksum is `e6abaa8b33ab3b533897d054c132cc23adb6c1b62d6432ad046f6
   processed tables we had.
 - NASA's data and the papers are not redistributed here; each evidence sheet names the public files it used.
 - Of the 10 findings that change a published result, 6 entered before the data reached NASA, in the original deposits or in
-  the samples as collected. This report is offered to help the repository's curators and the depositing laboratories, and the rate of problems found is comparable
-  to what published surveys report for other public gene-expression archives.
+  the samples as collected. This report is offered to help the repository's curators and the depositing laboratories.
 
 ## Contact
 

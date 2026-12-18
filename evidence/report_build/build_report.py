@@ -169,7 +169,7 @@ def finding(f):
     o.append(f'<div class="blk conf"><h4>Confidence</h4><p>{f["conf"]}</p></div>')
     if f.get("pending"):
         o.append(f'<div class="blk pend"><h4>Still to be confirmed by others</h4><p>{f["pending"]}</p></div>')
-    o.append(f'<div class="blk ev"><h4>Evidence files in the supplement</h4><p><code>{f["ev"]}</code></p></div></div>')
+    o.append(f'<div class="blk ev"><h4>Evidence files in the repository, under evidence/</h4><p><code>{f["ev"]}</code></p></div></div>')
     o.append("</section>")
     return "".join(o)
 
@@ -276,8 +276,7 @@ def build():
 
     nsec = {k: sum(1 for f in F if f["sec"] == k) for k, _, _ in C.SECTIONS}
     toc_rows = "".join(f'<div><span>{4+i}</span>{t} ({k}1 to {k}{nsec[k]})</div>' for i, (k, t, _) in enumerate(C.SECTIONS))
-    toc_rows += f'<div><span>{4+len(C.SECTIONS)}</span>What we tested and found correct, and what we withdrew</div><div><span>{5+len(C.SECTIONS)}</span>Supplement, identifiers and sources</div>'
-    SUP = json.load(open(os.path.join(HERE, "supplement_info.json")))
+    toc_rows += f'<div><span>{4+len(C.SECTIONS)}</span>What we tested and found correct, and what we withdrew</div><div><span>{5+len(C.SECTIONS)}</span>Evidence, identifiers and sources</div>'
     P = []
     # ---- cover
     P.append(f"""<div class="cover">
@@ -287,15 +286,15 @@ def build():
       <div class="tiles">
         <div class="tile"><b>{len(F)}</b><span>findings, each derived at least twice by independent checks</span></div>
         <div class="tile"><b>{n_a}</b><span>change a result in a published table</span></div>
-        <div class="tile"><b>{len(studies)}</b><span>studies named, of 650 in the repository</span></div>
-        <div class="tile"><b>21,736</b><span>of NASA's computed comparisons tested for direction: none reversed</span></div>
+        <div class="tile"><b>{len(studies)}</b><span>studies affected, of 650 in the repository</span></div>
+        <div class="tile"><b>21,736</b><span>comparison columns in NASA's result tables tested for direction: none reversed</span></div>
       </div>
       <div class="toc"><div class="tk">Contents</div>
         <div><span>1</span>Summary</div><div><span>2</span>How the findings were produced and verified</div><div><span>3</span>All findings at a glance</div>
         {toc_rows}</div>
       <div class="foot"><b>Date of this report:</b> {today}<br>
         <b>Repository copy examined:</b> downloaded {C.SNAPSHOT}; compared with the live service on {C.LIVE}<br>
-        <b>Supplement:</b> {SUP["file"]} ({SUP["bytes"]/1e6:.1f} MB; SHA-256 {SUP["sha256"][:16]}…, in full in the last section)<br>
+        <b>Evidence:</b> evidence sheets, scripts and saved outputs for every finding, in the repository below<br>
         <b>Repository:</b> {CFG["repository"].replace("https://", "")}<br>
         <b>Prepared with:</b> Argus (argus.obvix.io)<br>
         <b>Point of contact:</b> {html.escape(CFG["contact_name"])}, {html.escape(CFG["contact_email"])}</div>
@@ -307,23 +306,23 @@ def build():
     We then tested every one again from nothing before writing this report. What follows is what survived.</p>
     <ul class="plain">
       <li><b>The repository's own processing is sound.</b> We tested the direction of every comparison in 421 of NASA's standard result tables (21,736 columns) and found none reversed. Of the {words[n_a]} findings that change a published result, {words[oa['deposit']]} entered in the original deposit, {words[oa['lab']]} in the samples as collected, and {words[oa['nasa']]} in NASA's records or processing.</li>
-      <li><b>{words[n_a].capitalize()} findings change a published result</b> (group A, A1 to A{n_a}). In one study the flight-versus-ground comparisons compare leaves with roots. In two thymus studies a few samples that contain other organs produce about 90 to 95% of the reported flight effect. In one study eight columns hold another sample's data, and in another one sample was never processed. One workbook of astronaut results has the direction of its recovery-period comparisons reversed.</li>
+      <li><b>{words[n_a].capitalize()} findings change a published result</b> (group A, A1 to A{n_a}). In one study the flight-versus-ground comparisons compare leaves with roots. In two thymus studies a few samples that contain other organs produce 90% or more of the reported flight effect. In one study eight columns hold another sample's data, and in another one sample was never processed. One workbook of astronaut results has the direction of its recovery-period comparisons reversed.</li>
       <li><b>The rest are smaller,</b> and we have kept the kinds apart: samples that carry another tissue (B), field values that contradict sister studies or the original deposit (C), studies entered twice (D), and two patterns in tooling (E).
       A final group (F) lists conventions and formatting in which no value is wrong; these are suggestions and should not be read as defects.</li>
       <li><b>Some points remain open and are marked as such.</b> Where the correct value cannot be established from public data, the finding says “Still to be confirmed by others” and names who can confirm it. Our proposed relabellings are proposals, not corrections.</li>
       <li><b>Where the errors entered:</b> {by_origin.get('deposit', 0)} in the original deposit, {by_origin.get('lab', 0)} in the sample as collected, {nasa_own} in NASA's records, processing or web service, and {by_origin.get('convention', 0)} from a convention.</li>
       <li><b>Nothing here had been corrected</b> on the live service when we compared it with our copy on {C.LIVE.split(',')[0]}.</li>
       <li><b>We also report what we got wrong.</b> {len(C.WITHDRAWN)} of our first observations did not survive re-testing and are listed in the section before last, with {len(C.VERIFIED_OK)} checks in which the repository proved correct.</li>
-      <li><b>The evidence is public.</b> A supplement holds every evidence sheet, script and saved output; each finding names its files there. It is published with this report at {CFG["repository"].replace("https://", "")}, and the archive's checksum is printed in the last section.</li>
+      <li><b>The evidence is public.</b> Every evidence sheet, script and saved output is published with this report at {CFG["repository"].replace("https://", "")}; each finding names its files there.</li>
     </ul>
     <div class="note">Every finding names the file, row and column concerned and gives a short check that a curator can carry out with a browser and a spreadsheet.
-    Where a correct value cannot be established from public data, we say so and name who could supply it. The rate of sample-level problems we found (about 1% of mouse
-    sequencing samples) is comparable to what published surveys report for other public gene-expression archives.</div>""")
+    Where a correct value cannot be established from public data, we say so and name who could supply it. Sample-level problems are rare: in the screen for tissue identity, between 17 and 38 of 3,365 mouse sequencing samples
+    (0.5 to 1.1%) were flagged.</div>""")
 
     # ---- 2 method
     P.append('<h2 class="sec pb"><span class="n">2</span>How the findings were produced and verified</h2>')
     P.append(f"""<div class="two">
-      <div><b class="h">Material</b>All 650 studies' metadata and the processed tables of the repository, downloaded on {C.SNAPSHOT} (about 83 GB; no raw reads or images).
+      <div><b class="h">Material</b>All 650 studies' metadata and the processed tables of the repository, downloaded on {C.SNAPSHOT} (about 105 GB; no raw reads or images).
       Raw reads, raw array files and original deposit records were fetched where a finding needed them.</div>
       <div><b class="h">Tool</b>The analysis was carried out with Argus (argus.obvix.io), our internal AI-assisted research tool. Argus read the records and tables, wrote and ran the analysis code,
       fetched original deposits and papers, and wrote up each result with its evidence.</div>
@@ -333,19 +332,19 @@ def build():
       that was given only a one-sentence statement of the claim. It had no access to the first run's code, methods or results, and had to choose and justify its own. Findings the second run did not
       reproduce were dropped or narrowed.</div>
       <div><b class="h">Controls</b>Each method was first run on cases where the answer is certain. Examples: the organ test made no error on 237 samples of six control studies;
-      the tissue-mixture method found a 5% admixture 90% of the time and flagged none of 2,200 pure samples; the label reconstruction for the blood study recovered all 95 labels of a clean sister study blind;
+      the tissue-mixture method, in simulation, detected a 5% admixture 90% of the time and, at the 10% level used for flagging, flagged none of 2,200 simulated pure samples; the label reconstruction for the blood study recovered all 95 labels of a clean sister study blind;
       the test of comparison direction returned 0% agreement when a column was deliberately flipped.</div>
       <div><b class="h">Innocent explanations</b>For every finding we asked what else could produce the observation: a biological exception, a documented convention, intended reuse,
       a quality-control exclusion, a difference between pipelines. Several first observations turned out to be exactly these (see the section before last).</div>
-      <div><b class="h">Effect on results</b>Where a finding could change a published table we re-ran the comparison with NASA's own published method (DESeq2 on the raw counts, one group factor,
+      <div><b class="h">Effect on results</b>Where a finding could change a published table we re-ran the comparison with NASA's own published method (DESeq2, run through its Python implementation PyDESeq2, on the raw counts, one group factor,
       all groups in one model). The reproduction matches NASA's fold changes at a correlation of 0.96 to 0.99.</div>
       <div><b class="h">Limits</b>The verification was automated; the five-minute checks exist so that each finding can be confirmed by hand without relying on us.
       Sample sizes in these studies are small. We did not examine raw reads for most studies, and the scans for duplicates and tissue identity cover only studies with tables in our copy.
       The list is therefore not complete.</div>
-      <div><b class="h">Reproducibility</b>The supplement published with this report holds {SUP["scripts"]} scripts with their saved outputs, {SUP["sheets"]} per-claim evidence sheets, the proposed relabelling for A2 and the corrected columns for C1.
-      Every finding lists its files there. The supplement carries a checksum for each file, and its own checksum is printed in the last section of this report.</div>
+      <div><b class="h">Reproducibility</b>The repository published with this report holds the scripts with their saved outputs, an evidence sheet for each claim, the proposed relabelling for A2 and the corrected columns for C1.
+      Every finding lists its files there. The repository may be updated after the date of this report, for example when a correction is confirmed; its history is public.</div>
       <div><b class="h">File names and identifiers</b>File names are quoted exactly as they appear in each study's file list. NASA's processed files carry a GeneLab or ALSDA identifier (GLDS-… or LSDS-…) that for many studies differs from the study's OSD number:
-      the files of OSD-576, for example, are named GLDS-570. These are NASA's own names, not errors; the last section gives the identifier for every study cited.</div>
+      the files of OSD-576, for example, are named GLDS-570. These are NASA's own names, not errors; the last section gives the identifier for every study named in a finding whose files carry a different one.</div>
     </div>""")
 
     # ---- summary table
@@ -356,7 +355,7 @@ def build():
         rows.append([f'<a href="#{f["id"]}">{f["id"]}</a>', st, f["title"], f'<span class="nw">{C.KIND_SHORT[f["sec"]]}</span>', f'<span class="nw">{C.ORIGIN_SHORT[f["origin"]]}</span>'])
     P.append('<p class="lede">The groups run from the most to the least consequential. Groups A to D concern data and records; group E concerns tooling; group F lists conventions and formatting where no value is wrong.</p>')
     P.append(tbl(["No.", "Studies", "Finding", "Kind", "Where it entered"], rows, "sum"))
-    P.append('<p style="font-size:8.6pt;color:#5b6068">Kind: <b>Result</b>, changes a published result; <b>Sample</b>, a sample to be flagged; <b>Record</b>, a field value to correct; <b>Cross-reference</b>, a link to add; <b>Tooling</b>; <b>Convention</b>, no value is wrong.</p>')
+    P.append('<p style="font-size:8.6pt;color:#5b6068">Kind: <b>Result</b>, changes a published result; <b>Sample</b>, a sample to be flagged; <b>Record</b>, a field value to correct; <b>Cross-reference</b>, a link to add; <b>Tooling</b>, a pattern in the web service or file management; <b>Convention</b>, no value is wrong.</p>')
 
     # ---- sections
     num = 4
@@ -367,7 +366,7 @@ def build():
         num += 1
 
     # ---- verified ok / withdrawn
-    P.append(f'<h2 class="sec pb"><span class="n">{num}</span>What we tested and found correct, and what we withdrew</h2>')
+    P.append(f'<h2 class="sec"><span class="n">{num}</span>What we tested and found correct, and what we withdrew</h2>')
     P.append('<p class="lede">A list of errors is only as credible as the checks that found nothing. These are reported with the same care as the findings.</p>')
     P.append('<h3 class="sub">Tested and found correct</h3>' + tbl(["What was tested", "Result"], [[f"<b>{a}</b>", b] for a, b in C.VERIFIED_OK], "keep"))
     P.append('<h3 class="sub">First observations that did not survive re-testing</h3>' + tbl(["First observation", "What the independent re-test found"], [[f"<b>{a}</b>", b] for a, b in C.WITHDRAWN], "keep"))
@@ -392,12 +391,13 @@ def build():
         if diff:
             idrows.append([C.osd(n), ", ".join(sorted(d, key=lambda g: -d[g]))])
     half = (len(idrows) + 1) // 2
-    P.append(f'<h2 class="sec pb"><span class="n">{num}</span>Supplement, identifiers and sources</h2>')
-    P.append(f"""<h3 class="sub">The supplement</h3>
-    <p>The evidence behind every finding is public. This report, the archive below and its contents unpacked for browsing are at
+    P.append(f'<h2 class="sec pb"><span class="n">{num}</span>Evidence, identifiers and sources</h2>')
+    P.append(f"""<h3 class="sub">The evidence</h3>
+    <p>The evidence behind every finding is public at
     <a href="{CFG['repository']}">{CFG['repository'].replace('https://', '')}</a>. Each finding above names its files; in the repository they are under <code>evidence/</code>.</p>
-    {tbl(["", ""], [["Repository", f"<a href=\"{CFG['repository']}\">{CFG['repository']}</a>"], ["File", f"<code>{SUP['file']}</code>"], ["Size", f"{SUP['bytes']:,} bytes"], ["SHA-256 checksum", f"<code>{SUP['sha256']}</code>"],
-                    ["Contents", f"{SUP['files']:,} files: {SUP['sheets']} evidence sheets, {SUP['scripts']} scripts with their saved outputs, result tables, the files that build this report and its figures, a read-me that maps each finding to its files, and a manifest with the SHA-256 checksum of every file"]], "kv")}
+    {tbl(["", ""], [["Repository", f"<a href=\"{CFG['repository']}\">{CFG['repository']}</a>"],
+                    ["Contents", "This report; an index of the findings; an evidence sheet for each claim; the scripts with their saved outputs; result tables; the files that build this report and its figures; and a read-me that maps each finding to its files. The same evidence is also provided there as a single archive"],
+                    ["Updates", "The repository may be updated after the date of this report, for example when a correction is confirmed or a reply is received. Its history is public, so the state at the date of this report remains available"]], "kv")}
     <h3 class="sub">Identifiers in file names</h3>
     <p>NASA's processed files are named with a GeneLab (GLDS) or ALSDA (LSDS) identifier. For the studies below it differs from the OSD number. The file names in this report are those in each study's file list.
     Of the names we quote in full, all {n_list} processed or raw files were found in NASA's listing of 163,326 files, and all {n_isa} sample, assay and investigation tables were found inside the studies' metadata archives.</p>
