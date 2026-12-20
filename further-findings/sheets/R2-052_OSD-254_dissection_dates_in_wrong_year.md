@@ -19,7 +19,7 @@ In s_OSD-254.txt, 28 of 80 rows give Comment[BSP Dissection Date] in the year 20
 
 ## Where
 
-Study OSD-254, sample table s_OSD-254.txt, column 'Comment[BSP Dissection Date]', 28 of 80 rows. Source Names: B17, B18, B19, B20, F14, F15, F16, F17, F18, F19, F20, GC11, GC13, GC15, GC16, GC17, GC18, GC19, GC20, V9, V10, V13, V15, V16, V17, V18, V19, V20. Values: '06-Feb-2021' (21 rows), '05-Feb-2020' (4 rows: F14, GC11, GC13, V13), '04-Feb-2020' (2 rows: V9, V10), '06-Feb-2020' (1 row: B17). The sample names of the 28 rows are listed in the table of affected rows in the repository.
+Study OSD-254, sample table s_OSD-254.txt, column 'Comment[BSP Dissection Date]', 28 of 80 rows. Source Names: B17, B18, B19, B20, F14, F15, F16, F17, F18, F19, F20, GC11, GC13, GC15, GC16, GC17, GC18, GC19, GC20, V9, V10, V13, V15, V16, V17, V18, V19, V20. Values: '06-Feb-2021' (21 rows), '05-Feb-2020' (4 rows: F14, GC11, GC13, V13), '04-Feb-2020' (2 rows: V9, V10), '06-Feb-2020' (1 row: B17). The sample names of the 28 rows are listed in the table of affected rows in the repository, further-findings/tables/R2-052_OSD-254_dissection_dates.csv.
 
 ## What NASA's record says
 
@@ -31,7 +31,7 @@ No source outside NASA's records gives these dissection dates. The comparison is
 
 ## Table of the affected rows
 
-One row for each affected row of NASA's file: the row key, the column, the present value and the requested value. The same table is in [tables/R2-052_OSD-254_OSD-254_dissection_dates.csv](../tables/R2-052_OSD-254_OSD-254_dissection_dates.csv).
+One row for each affected row of NASA's file: the row key, the column, the present value and the requested value. The same table is in [tables/R2-052_OSD-254_dissection_dates.csv](../tables/R2-052_OSD-254_dissection_dates.csv).
 
 | row_key_sample_name | source_name | study | file | column | present_value | requested_value | value_in_OSD-253_for_the_same_source_name |
 |---|---|---|---|---|---|---|---|
@@ -64,7 +64,7 @@ One row for each affected row of NASA's file: the row key, the column, the prese
 | Mmus_C3H-HeJ_SKN_VIV_75days_Rep4_V16 | V16 | OSD-254 | s_OSD-254.txt | Comment[BSP Dissection Date] | 06-Feb-2021 | 06-Feb-2019 | 06-Feb-2019 |
 | Mmus_C3H-HeJ_SKN_VIV_75days_Rep5_V20 | V20 | OSD-254 | s_OSD-254.txt | Comment[BSP Dissection Date] | 06-Feb-2021 | 06-Feb-2019 | 06-Feb-2019 |
 
-Table file: [R2-052_OSD-254_OSD-254_dissection_dates.csv](../tables/R2-052_OSD-254_OSD-254_dissection_dates.csv)
+Table file: [R2-052_OSD-254_dissection_dates.csv](../tables/R2-052_OSD-254_dissection_dates.csv)
 
 ## Where the error is, in our judgement
 
@@ -74,7 +74,7 @@ Basis: NASA's own files contradict each other.
 
 ## How we know
 
-A dissection in 2020 or 2021 is later than the study's public release in November 2019, and contradicts the study's text; every value that can be compared equals the OSD-253 value with the year changed. We do not know how the years were changed; the error may also lie in the file NASA received.
+The values contradict the study's own text, which gives February 2019, and the dissection dates that OSD-253 gives for the same animals; every value that can be compared equals the OSD-253 value with the year changed. We cannot see whether the error arose at NASA or in the file NASA received.
 
 ## What is built on it
 
@@ -90,7 +90,7 @@ No NASA processed table uses this value.
 
 ## Limits
 
-GC11 is not in OSD-253, so its year rests on the pattern of the other 27 rows and on the study text. OSD-253 contains other dates in 2021 ('28-Jul-2021', '29-Jul-2021') for a different group; those are not part of this finding.
+GC11 is not in OSD-253, so its year rests on the pattern of the other 27 rows and on the study text. OSD-253 contains other dates in 2021 ('28-Jul-2021', '29-Jul-2021') in its 35 rows named 'GCRerun_' (a separate ground-control rerun group that OSD-254 does not contain), which fall after OSD-253's public release on 08-Nov-2019; a date after the release therefore does not by itself show an error, and for the 28 rows the evidence is the study text and OSD-253's dates for the same animals. The 'GCRerun_' dates are not part of this finding.
 
 ## Check it yourself
 
@@ -100,7 +100,7 @@ GC11 is not in OSD-253, so its year rests on the pattern of the other 27 rows an
 
 ## Correction requested
 
-In s_OSD-254.txt, column 'Comment[BSP Dissection Date]', change the year to 2019 in the 28 rows below, keeping day and month (row key: Source Name). '06-Feb-2021' to '06-Feb-2019' in B18, B19, B20, F15, F16, F17, F18, F19, F20, GC15, GC16, GC17, GC18, GC19, GC20, V15, V16, V17, V18, V19 and V20 (21 rows); '05-Feb-2020' to '05-Feb-2019' in F14, GC11, GC13 and V13; '04-Feb-2020' to '04-Feb-2019' in V9 and V10; '06-Feb-2020' to '06-Feb-2019' in B17. For 27 of the 28 rows OSD-253 gives the 2019 date; for GC11, which is not in OSD-253, the 2019 date rests on the pattern of the other rows and on the study text, so we ask NASA to confirm it against its own dissection records. No processed table needs to be regenerated.
+In s_OSD-254.txt, column 'Comment[BSP Dissection Date]', change the year to 2019 in the 28 rows below, keeping day and month (row key: Source Name). '06-Feb-2021' to '06-Feb-2019' in B18, B19, B20, F15, F16, F17, F18, F19, F20, GC15, GC16, GC17, GC18, GC19, GC20, V15, V16, V17, V18, V19 and V20 (21 rows); '05-Feb-2020' to '05-Feb-2019' in F14, GC11, GC13 and V13; '04-Feb-2020' to '04-Feb-2019' in V9 and V10; '06-Feb-2020' to '06-Feb-2019' in B17. For 27 of the 28 rows OSD-253 gives the 2019 date; for GC11, which is not in OSD-253, the 2019 date rests on the pattern of the other rows and on the study text, so we ask NASA to confirm it against its own dissection records. The 28 rows are also listed in further-findings/tables/R2-052_OSD-254_dissection_dates.csv. No processed table needs to be regenerated.
 
 ## Open for the depositing laboratory
 

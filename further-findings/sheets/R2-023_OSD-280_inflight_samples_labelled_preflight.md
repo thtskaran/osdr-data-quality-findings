@@ -48,8 +48,8 @@ No NASA processed table uses this value. The processed files of OSD-280 are ampl
 | Test | Result |
 |---|---|
 | First check | Confirmed. The three rows carry 'pre-flight' with 'R-14' and '14 days before return', and the archive records collection in flight on the ISS. |
-| Second, independent check | Confirmed. A separate run of the tool found the same three rows; two further free-text rows of the same study, handled separately, were rated as a lower-seriousness fault. |
-| Defence review | Stands with a caveat. The defence review, a separate run of the tool arguing NASA's side, agreed the three rows are 'pre-flight' with their own Source Name 'R-14' and text '14 days before return', found that the fourth R-14 sample is 'during flight', and judged seriousness 1 overstated because no NASA group table exists and the label could be a curator's choice. |
+| Second, independent check | Confirmed. A separate run of the tool found the same three rows; two further free-text rows of the same study (samples SRR8985910 and SRR8985976, Source Name 'R+18'), handled separately, are the finding R2-092 of seriousness 3 in section 5. |
+| Defence review | Stands with a caveat. The defence review, a separate run of the tool arguing NASA's side, agreed the three rows are 'pre-flight' with their own Source Name 'R-14' and text '14 days before return', found that the fourth R-14 sample is 'during flight', and judged seriousness 1 overstated because no NASA group table exists and the label could be a curator's choice. We keep seriousness 1 because the scale counts a sample recorded in the wrong group or condition, as the three samples are here (recorded 'pre-flight' although the archive says they were collected in flight), whether or not a NASA processed result uses the value. |
 | Script on the live record | Run on 20 December 2026 (UTC) against NASA's live service and BioSample: of the 4 samples with Source Name 'R-14', 3 are 'pre-flight' in NASA's table although the archive says in flight, and 1 is 'during flight'. |
 
 ## Limits

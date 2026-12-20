@@ -33,15 +33,17 @@ GEO sample GSM3932693 is titled 'BTAG_aRBd8_MS168_103 (SingleCell005)', has the 
 
 **NASA's record.**
 
-Basis: NASA's record against the depositors' record, and a further independent line agrees with the depositors' record. NASA's own run accessions SRR9158512 to SRR9158527 belong in ENA to the retina samples GSM3832693 to GSM3832708, and all 16 columns of NASA's count tables show high counts of retinal genes (Rho, Crx, Nrl).
+Basis: NASA's record against the depositors' record, and a further independent line agrees with the depositors' record.
+
+**Basis note.** NASA's own run accessions SRR9158512 to SRR9158527 belong in ENA to the retina samples GSM3832693 to GSM3832708. Independently of ENA's mapping, GEO's records of the accessions NASA lists belong to another series and another organism: GSM3932693, GSM3932700 and GSM3932708 (read on 20 December 2026) are single-cell samples of the Macaca fascicularis cell line 656BTAG in series GSE134009 and GSE134010, not mouse retina.
 
 ## How we know
 
-The depositors' records are consistent with each other and with NASA's run accessions; only NASA's accessions fail to match the animal numbers. The data are also retina: in NASA's RSEM count table all 16 columns have high counts of retinal genes (Rho 180,620 to 340,845; Crx 7,524 to 14,472; Nrl 10,578 to 17,380).
+The depositors' records are consistent with each other and with NASA's run accessions; only NASA's accessions fail to match the animal numbers. The data are also retina, which is consistent with the run accessions but is evidence from NASA's own file, not an independent line: in NASA's RSEM count table all 16 columns have high counts of retinal genes (Rho 180,620 to 340,845; Crx 7,524 to 14,472; Nrl 10,578 to 17,380).
 
 ## What is built on it
 
-A NASA processed result is built on it: every column of the RSEM, normalised, VST and STAR count tables and of GLDS-255_rna_seq_differential_expression_GLbulkRNAseq.csv is headed by one of the wrong accessions. They are labels: no computed value depends on the accession, and the flight and ground groups are unaffected. A user who follows an accession to GEO reaches a different study.
+A NASA processed result is built on it: every column of the RSEM, normalized, VST and STAR count tables and of GLDS-255_rna_seq_differential_expression_GLbulkRNAseq.csv is headed by one of the wrong accessions. They are labels: no computed value depends on the accession, and the flight and ground groups are unaffected. A user who follows an accession to GEO reaches a different study.
 
 ## Tests
 

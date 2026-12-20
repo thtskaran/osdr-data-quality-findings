@@ -15,7 +15,7 @@
 
 ## What is wrong
 
-In s_OSD-244.txt all nine 'ISS-T Baseline' rows give Comment[Euthanasia Date] '16-Jan-2018'. The same table gives '09-Dec-2017' for its ten 'LAR Baseline' rows, the study description says the baseline groups were sacrificed on 12/9/17, and the 37 'ISS-T Baseline' rows of OSD-243, 245, 246, 247 and 248 all give 09-Dec-2017. The value '16-Jan-2018' is the euthanasia date of the 'LAR GC' ground-control rows of OSD-244.
+In s_OSD-244.txt all nine 'ISS-T Baseline' rows give Comment[Euthanasia Date] '16-Jan-2018'. The same table gives '09-Dec-2017' for its ten 'LAR Baseline' rows, the study description says the baseline groups were sacrificed on 12/9/17, and the 37 'ISS-T Baseline' rows of OSD-243, 245, 246, 247 and 248 all give 09-Dec-2017 (written '9-Dec-17' in the 3 rows of OSD-246). The value '16-Jan-2018' is the euthanasia date of the 'LAR GC' ground-control rows of OSD-244.
 
 ## Where
 
@@ -37,7 +37,7 @@ Basis: NASA's own files contradict each other.
 
 ## How we know
 
-The value contradicts three records that agree with each other: the LAR Baseline rows of the same table, the study description, and the baseline rows of five sibling studies. Its date, 16-Jan-2018, is the date of the ground-control group, which suggests the ground date was copied into the baseline rows; that is an inference, since we cannot see how the table was built.
+The value contradicts three records that agree with each other: the LAR Baseline rows of the same table, the study description, and the baseline rows of five sibling studies. The date 16-Jan-2018 is the one that the 'LAR GC' ground-control rows of the same table carry.
 
 ## What is built on it
 
@@ -47,7 +47,7 @@ No NASA processed table uses this value.
 
 | Test | Result |
 |---|---|
-| First check | Confirmed: all 9 'ISS-T Baseline' rows of OSD-244 give '16-Jan-2018', while the 34 rows of the same nine animals in the sibling tables (matched by animal tag: OSD-243 6, OSD-245 9, OSD-246 3, OSD-247 8, OSD-248 8) give 09-Dec-2017 (written '9-Dec-17' in the 3 rows of OSD-246). |
+| First check | Confirmed: all 9 'ISS-T Baseline' rows of OSD-244 give '16-Jan-2018', while the 37 'ISS-T Baseline' rows of the sibling tables (OSD-243 6, OSD-245 10, OSD-246 3, OSD-247 9, OSD-248 9) give 09-Dec-2017 (written '9-Dec-17' in the 3 rows of OSD-246); 34 of those 37 rows carry the animal tag of one of the nine OSD-244 animals (OSD-243 6, OSD-245 9, OSD-246 3, OSD-247 8, OSD-248 8). |
 | Second, independent check | Confirmed: a separate run of the tool matched the 9 animals to the sibling studies by animal tag, found 16-Jan-2018 only in OSD-244, and found that the 10 'LAR Baseline' rows of OSD-244 agree with the siblings. |
 | Script on the live record | Run on 20 December 2026 (UTC) against NASA's live service: 9 of 9 'ISS-T Baseline' rows of OSD-244 give '16-Jan-2018' and every 'ISS-T Baseline' row of OSD-243, 245, 246, 247 and 248 gives 09-Dec-2017 (written '9-Dec-17' in OSD-246); reproduced. |
 

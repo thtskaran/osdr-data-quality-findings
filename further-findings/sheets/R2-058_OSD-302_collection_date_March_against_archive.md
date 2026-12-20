@@ -8,7 +8,7 @@
 | Working id (needed only to find the evidence files) | LB25 |
 | Studies | [OSD-302](https://osdr.nasa.gov/bio/repo/data/studies/OSD-302) |
 | Seriousness | 2 |
-| Where the error is | Not determined |
+| Where the error is | Side not determined |
 | What is built on it | no NASA processed table |
 | Script on the live record | [OSD-302_collection_date_March_against_archive.py](../../verification-kit/OSD-302_collection_date_March_against_archive.py) |
 | Evidence sheets | [LB25.md](../evidence/label-reading/verification_B/claims/LB25.md) |
@@ -27,17 +27,17 @@ s_OSD-302.txt gives '15-Mar-2015' for the three isolates above and '04-Mar-2015'
 
 ## What the independent source says
 
-The BioSample records SAMN15061185, SAMN15061186 and SAMN15061187 (sample names IIF5SW-B1, IIF5SW-B2, IIF5SW-B5) give 'collection date' '2015-03-04', the same as the first-flight isolates of OSD-302 that we read (for example SAMN15061179, IF5SW-B1). The BioSample records of the 'IIF' isolates of OSD-306 (SAMN15333190, SAMN15333191, SAMN15333192) and of the six 'IIF' isolates of OSD-311 (SAMN15344678 to SAMN15344683) give '2015-05-15'.
+The BioSample records SAMN15061185, SAMN15061186 and SAMN15061187 (sample names IIF5SW-B1, IIF5SW-B2, IIF5SW-B5) give 'collection date' '2015-03-04', the same as the other isolates of OSD-302 that we read (for example SAMN15061179, sample name IF5SW-B1). The BioSample records of the 'IIF' isolates of OSD-306 (SAMN15333190, SAMN15333191, SAMN15333192) and of the six 'IIF' isolates of OSD-311 (SAMN15344678 to SAMN15344683) give '2015-05-15'.
 
 ## Where the error is, in our judgement
 
-**Not determined.**
+**Side not determined.**
 
 Basis: NASA's record against the depositors' record alone.
 
 ## How we know
 
-NASA's '15-Mar-2015' matches no BioSample record we read: not the BioSample date of these three isolates ('2015-03-04') and not the BioSample date of the 'IIF' isolates of OSD-306 and OSD-311 ('2015-05-15'). We take the BioSample record as the reference for what NASA's table should agree with, and it could itself be the side in error: its date for these three equals the date of the other OSD-302 isolates and may have been copied from them, and the 'IIF' siblings point to 2015-05-15 (we infer from the 'IIF' prefix that these isolates belong with them; no record says so). The month in NASA's value differs by one letter from '15-May-15', the value in NASA's table for OSD-306, but NASA's table for OSD-311 also gives '15-Mar-15' to its six 'IIF' isolates, so the same value recurs in nine isolates of two studies. The depositors' collection record for these three isolates would decide it.
+NASA's '15-Mar-2015' matches no BioSample record we read: not the BioSample date of these three isolates ('2015-03-04') and not the BioSample date of the isolates named 'IIF' in OSD-306 and OSD-311 ('2015-05-15'). The three isolates share the name prefix 'IIF' with those siblings; no record that we read explains the prefix. We take the BioSample record as the reference for what NASA's table should agree with, and it could itself be the side in error: its date for these three equals the date of the other OSD-302 isolates, and the 'IIF' siblings carry 2015-05-15. NASA's table for OSD-311 also gives '15-Mar-15' to its six 'IIF' isolates, so the value '15-Mar' recurs in nine isolates of two studies. The depositors' collection record for these three isolates would decide it.
 
 ## What is built on it
 
@@ -48,12 +48,12 @@ No NASA processed table uses this value.
 | Test | Result |
 |---|---|
 | First check | Confirmed that NASA's '15-Mar-2015' differs from the BioSample date '2015-03-04' for three of 19 isolates; the 'IIF' isolates of OSD-306 and OSD-311 have 2015-05-15 in their BioSample records, which points to a third date. The true date is not established. |
-| Blind check | Agreed in part: a separate run of the tool that was not told what we had found agreed that NASA's '15-Mar-2015' is wrong but took the BioSample date '04-Mar-2015' as correct without looking at the sibling studies, so the correct date is unresolved. |
+| Blind check | Agreed in part: a separate run of the tool that was not told what we had found agreed that NASA's '15-Mar-2015' is wrong but took the BioSample date '2015-03-04' as correct without looking at the sibling studies, so the correct date is unresolved. |
 | Script on the live record | Run on 20 December 2026 (UTC) against NASA's live service and NCBI: 3 of 19 isolates have '15-Mar-2015' at NASA and '2015-03-04' in their BioSample records; reproduced. |
 
 ## Limits
 
-The correct date is not established. The sibling studies point to 2015-05-15 and the BioSample records to 2015-03-04; NASA's '15-Mar-2015' is supported by neither. Which of the two the depositors recorded needs the depositors. NASA's s_OSD-311.txt gives '15-Mar-15' to six 'IIF' isolates whose BioSample records say 2015-05-15; that is a separate discrepancy of six rows and is not counted in this finding.
+The correct date is not established. The sibling studies point to 2015-05-15 and the BioSample records to 2015-03-04; NASA's '15-Mar-2015' is supported by neither. Which of the two the depositors recorded needs the depositors. NASA's s_OSD-311.txt gives '15-Mar-15' to six 'IIF' isolates whose BioSample records say 2015-05-15; that is a separate discrepancy of six rows in another study, which this entry does not cover and which NASA can check against the BioSample records SAMN15344678 to SAMN15344683.
 
 ## Check it yourself
 
@@ -67,7 +67,7 @@ First ask the depositors for the collection date of IIF5SW-B1 (SAMN15061185), II
 
 ## Open for the depositing laboratory
 
-Please confirm the true collection date of IIF5SW-B1, IIF5SW-B2 and IIF5SW-B5: 2015-03-04 as in their BioSample records, or 2015-05-15 as for the sibling 'IIF' isolates.
+The true collection date of IIF5SW-B1, IIF5SW-B2 and IIF5SW-B5: 2015-03-04, as in their BioSample records, or 2015-05-15, as for the sibling 'IIF' isolates.
 
 ## Script and evidence
 

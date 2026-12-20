@@ -1,6 +1,6 @@
-# R2-024, OSD-296: UV-B light regimen exchanged between 2 of 36 samples, both cop1 controls, in the sample table
+# R2-024, UV-B light regimen exchanged between 2 of 36 samples, both cop1 controls, in the sample table
 
-*Finding R2-024 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands**.*
+*Finding R2-024 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands with a caveat**.*
 
 | | |
 |---|---|
@@ -36,22 +36,22 @@ Basis: NASA's own files contradict each other.
 
 ## How we know
 
-The ArrayExpress record, the Sample Names and Source Names, and NASA's own run sheet and group table all agree with one another; only NASA's sample table differs, and there the two values are exchanged between one sample of each regimen.
+The ArrayExpress record, the Sample Names and Source Names, and NASA's own run sheet and SampleTable file all agree with one another; only NASA's sample table differs, and there the two values are exchanged between one sample of each regimen.
 
 ## What is built on it
 
-No NASA processed table uses this value. NASA's group table GLDS-296_array_SampleTable.csv follows the run sheet and places Atha_Col-0_sl_cop1_345nm-4d_CTRL_Rep1 in '(cop-1 & nan Not Applicable & UV-B light regimen (345 nm) & 0 hour)' and Atha_Col-0_sl_cop1_305nm-4d_CTRL_Rep3 in '(cop-1 & nan Not Applicable & UV-B light regimen (305 nm) & 0 hour)', the groups their names give. Anyone who groups the samples from the sample table puts these two in the wrong light group.
+No NASA processed table uses this value. NASA's SampleTable file GLDS-296_array_SampleTable.csv follows the run sheet and places Atha_Col-0_sl_cop1_345nm-4d_CTRL_Rep1 in '(cop-1 & nan Not Applicable & UV-B light regimen (345 nm) & 0 hour)' and Atha_Col-0_sl_cop1_305nm-4d_CTRL_Rep3 in '(cop-1 & nan Not Applicable & UV-B light regimen (305 nm) & 0 hour)', the groups their names give. Anyone who groups the samples from the sample table puts these two in the wrong light group.
 
 ## Tests
 
 | Test | Result |
 |---|---|
-| First check | Confirmed (confidence medium). A row-by-row comparison of every factor column of the sample table with NASA's run sheet found these 2 of 36 rows with exchanged Light values. |
-| Blind check | A separate run of the tool, asked to compare the UV-B regime of each cop1 sample in the sample table with the sample name and the archive record and not told what we had found, reported the same 2 rows, having examined all 36, with the ArrayExpress record, the run sheet and the group table as the correct side. |
+| First check | Confirmed, at medium confidence, because this check compared NASA's sample table with NASA's run sheet only and read no source outside NASA: a row-by-row comparison of every factor column found these 2 of 36 rows with exchanged Light values. The ArrayExpress record, read for this entry and by the blind check, gives both samples the regimen in their names. |
+| Blind check | A separate run of the tool, asked to compare the UV-B regime of each cop1 sample in the sample table with the sample name and the archive record and not told what we had found, reported the same 2 rows, having examined all 36, with the ArrayExpress record, the run sheet and the SampleTable file as the correct side. |
 
 ## Limits
 
-None.
+The finding rests on NASA's own Sample Names and run sheet and on the ArrayExpress record, read again live on 20 December 2026 (UTC), which all agree with one another. The array data themselves were not tested for the light regimen, and no defence review was run for this study.
 
 ## Check it yourself
 

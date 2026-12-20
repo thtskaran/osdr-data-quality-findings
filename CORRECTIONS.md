@@ -4,7 +4,7 @@ Five statements in the first report were wrong or too strong as written; six mor
 
 ## How the re-test was done
 
-On 19 December 2026 (UTC) each of the 42 findings was re-derived from scratch from NASA's current files, and NASA's live record was compared with our copy of 17 December; nothing had changed. Where the re-test's number differed from the report's, a third derivation, with its settings written before it ran, traced the difference to its cause.
+On 19 December 2026 (UTC) each of the 42 findings was re-derived from scratch from NASA's current files, and NASA's live record was compared with our copy of NASA's files; nothing had changed. Where the re-test's number differed from the report's, a third derivation, with its settings written before it ran, traced the difference to its cause.
 
 **Totals.** 32 findings stand exactly as written; 9 needed a number or phrase corrected; 1 (first report B2: it named five samples; at least eight are affected); none falls. NASA had corrected none of the 42. 11 findings carry a corrected sentence below: those 10 and first report A8, to which the adjudication of the differences added a clarification (the metric and the count set behind its quoted agreement figure are now named). The settings and scripts are in [first-report-retest/](first-report-retest/).
 
@@ -15,22 +15,28 @@ On 19 December 2026 (UTC) each of the 42 findings was re-derived from scratch fr
 **1. Title**
 
 - As sent: “Five liver samples carry skeletal muscle”
-- Corrected: “At least eight liver samples carry skeletal muscle, five of them at about 10% or more.”
-- Why they differ: 'Five' is the number of samples at about 10% by one measure, the estimated fraction of the library that is muscle. The table below gives every count with its measure: by that estimate 8 samples reach 5% or more; by the share of counted reads in 12 muscle genes 8 reach 0.5% (the same eight); by raw Acta1 count 17 exceed 10,000. The report gave one cut and it read as the whole set.
+- Corrected: “At least eight liver samples carry skeletal-muscle transcripts; the five named in the first report are among them.”
+- Why they differ: 'Five' was one cut of one measure. By the share of counted reads in the 12 muscle genes (Acta1, Ckm, Myh1, Myh2, Myh4, Myl1, Mylpf, Tnnt3, Tnni2, Tnnc2, Actn3, Atp2a1), 6 samples are at 1% or more (the five named and VI16) and 8 at 0.5% or more (also BI16 and BL16); by raw Acta1 count 17 exceed 10,000. The table below gives each count with its measure.
 
-**2. Sample list**
+**2. Muscle fractions**
+
+- As sent: “(about 40% muscle)”
+- Corrected: “This percentage, and the '(about 6 to 18%)' printed for the other four samples, were our estimates of the fraction of each library that is muscle. They depend on the reference muscle profile used, as the first report's confidence line said, and we have not recomputed them; please do not rely on them. What can be recomputed from NASA's count table is the share of counted reads in the 12 muscle genes (Acta1, Ckm, Myh1, Myh2, Myh4, Myl1, Mylpf, Tnnt3, Tnni2, Tnnc2, Actn3, Atp2a1): GL5 5.22%, FI17 2.02%, FI16 1.17%, VI14 1.33%, VL1 1.60%.”
+- Why they differ: An estimate was printed beside counts without its method.
+
+**3. Sample list**
 
 - As sent: (nothing; this is an addition)
-- Corrected: “Add VI16 and BI16 (about 8 to 10%) and BL16 (about 5%).”
+- Corrected: “Add VI16 (1.04% of counted reads), BI16 (0.93%) and BL16 (0.55%).”
 - Why they differ: They fall under the same ranking and the report listed only the top five.
 
-**3. Reference range**
+**4. Reference range**
 
 - As sent: “against 0 to 10 in a typical liver sample”
 - Corrected: “against a median of 8 in the study.”
 - Why they differ: '0 to 10' (raw Acta1 counts) is true of the median (8; 78 of 141 samples are at or below 10) but not of the middle half of the samples (75th percentile 237).
 
-**4. Correction requested**
+**5. Correction requested**
 
 - As sent: “Quality flag on the five samples”
 - Corrected: “Quality flag on the eight.”
@@ -40,22 +46,19 @@ On 19 December 2026 (UTC) each of the 42 findings was re-derived from scratch fr
 
 | Measure | Threshold | Samples | Names |
 |---|---|---|---|
-| Share of counted reads in the 12 muscle genes (RSEM unnormalised count table) | 1% or more | 6 of 141 | GL5, FI17, VL1, VI14, FI16, VI16 |
-| Share of counted reads in the 12 muscle genes (RSEM unnormalised count table) | 0.5% or more | 8 of 141 | GL5, FI17, VL1, VI14, FI16, VI16, BI16, BL16 |
-| Share of counted reads in the 12 muscle genes (RSEM unnormalised count table) | 0.1% or more | 19 of 141 | the 8 above and GL3, FI10, BL2, BL14, FL2, VI19, VI13, BI8, FL8, VL20, VI17 (more than 12 names: the 8 with the largest shares are listed under 0.5%) |
-| Estimated fraction of the library that is muscle, from the ratio of muscle marker genes to a tibialis muscle reference (our estimate, not a NASA value; taken from our earlier analysis and not recomputed for this entry) | about 10% (9.8% or more) | 5 of 141 | GL5, FI17, VL1, VI14, FI16 |
-| Estimated fraction of the library that is muscle, from the ratio of muscle marker genes to a tibialis muscle reference (our estimate, not a NASA value; taken from our earlier analysis and not recomputed for this entry) | 5% or more | 8 of 141 | GL5, FI17, VL1, VI14, FI16, VI16, BI16, BL16 |
-| Estimated fraction of the library that is muscle, from the ratio of muscle marker genes to a tibialis muscle reference (our estimate, not a NASA value; taken from our earlier analysis and not recomputed for this entry) | 1% or more | about 20 of 141 | not listed (more than 12) |
-| Raw Acta1 count in the RSEM unnormalised count table | above 10,000 | 17 of 141 | the 8 samples at 0.5% or more and GL3, FI10, BL2, BL14, FL2, VI19, VI13, BI8, FL8 (more than 12 names) |
+| Share of counted reads in the 12 muscle genes (RSEM unnormalized count table) | 1% or more | 6 of 141 | GL5, FI17, VL1, VI14, FI16, VI16 |
+| Share of counted reads in the 12 muscle genes (RSEM unnormalized count table) | 0.5% or more | 8 of 141 | GL5, FI17, VL1, VI14, FI16, VI16, BI16, BL16 |
+| Share of counted reads in the 12 muscle genes (RSEM unnormalized count table) | 0.1% or more | 19 of 141 | the 8 above and GL3, FI10, BL2, BL14, FL2, VI19, VI13, BI8, FL8, VL20 and VI17 (the 11 more are listed under "Where") |
+| Raw Acta1 count in the RSEM unnormalized count table | above 10,000 | 17 of 141 | the 8 samples at 0.5% or more and GL3, FI10, BL2, BL14, FL2, VI19, VI13, BI8, FL8 (more than 12 names) |
 
-**Effect on the finding:** The five samples named in the first report stand, and at least three more (VI16, BI16 and BL16) belong with them. The set is larger than the report said.
+**Effect on the finding:** The five samples named in the first report stand, and at least three more (VI16, BI16 and BL16) belong with them. The percentages of muscle printed in the first report were estimates and are withdrawn in favour of the shares of counted reads.
 
 ### First report B3: Four samples from the tissue-preservation studies carry another organ (OSD-236, also OSD-273 and OSD-274)
 
 **1. Addition to the description of the finding**
 
 - As sent: (nothing; this is an addition)
-- Corrected: “Add: In OSD-236, M2 is the extreme of a tail: M27, M15, M8, M21 and M18 read albumin at 129,000 to 273,000, against a median of 2,854.”
+- Corrected: “Add: In OSD-236, M2 is the extreme of a tail: M27, M15, M8, M21 and M18 read albumin at 129,000 to 273,000, against a median of 2,854 in the other 62 samples (3,083 over all 63).”
 - Why they differ: The report presented four samples as the full set. OSD-236 has further liver-rich samples; how many depends on the threshold (albumin raw count above 150,000 adds M27, M15 and M8; above 100,000 also M21 and M18).
 
 **Effect on the finding:** The sample named, M2, stands. The number four is a lower bound, because OSD-236 has further liver-rich samples.
@@ -65,24 +68,24 @@ On 19 December 2026 (UTC) each of the 42 findings was re-derived from scratch fr
 **1. Correction requested**
 
 - As sent: “Regenerate the differential-expression table from the same 43 samples as the counts, or replace the counts, variance-stabilised table and sample table with the 44-sample run; state which sample set each file used.”
-- Corrected: “Regenerate the differential-expression table from the same 43 samples as the normalised counts, or replace the normalised counts, variance-stabilised table and sample table with the 44-sample run; state which sample set each file used. The unnormalised RSEM counts of both versions, the STAR counts and the QC table already hold 44.”
-- Why they differ: 'Counts' was too wide. The 43-sample files are the normalised counts, the variance-stabilised table (both versions), the main differential-expression table and the sample table. The 44-sample files are the rRNA-removed differential-expression table and both unnormalised RSEM count tables, the STAR table and the QC table.
+- Corrected: “Regenerate the differential-expression table from the same 43 samples as the normalized counts, or replace the normalized counts, variance-stabilised table and sample table with the 44-sample run; state which sample set each file used. The unnormalized RSEM counts of both versions, the STAR counts and the QC table already hold 44.”
+- Why they differ: 'Counts' was too wide. The 43-sample files are the normalized counts, the variance-stabilised table (both versions), the main differential-expression table and the sample table. The 44-sample files are the rRNA-removed differential-expression table and both unnormalized RSEM count tables, the STAR table and the QC table.
 
 **2. Description (addition)**
 
 - As sent: (nothing; this is an addition)
-- Corrected: “In the main version too, the unnormalised counts (44 samples) hold sample F7 and the differential-expression and normalised tables (43) do not.”
+- Corrected: “In the main version too, the unnormalized counts (44 samples) hold sample F7 and the differential-expression and normalized tables (43) do not.”
 - Why they differ: Stated for the rRNA-removed version only in the report.
 
-**Effect on the finding:** The finding stands. The files to regenerate are the normalised counts, the variance-stabilised table and the sample table; the unnormalised counts of both versions already hold 44 samples.
+**Effect on the finding:** The finding stands. The files to regenerate are the normalized counts, the variance-stabilised table and the sample table; the unnormalized counts of both versions already hold 44 samples.
 
 ### First report A1: Six sample labels are crossed, so flight versus ground compares leaves with roots (OSD-217)
 
 **1. Confidence line**
 
 - As sent: “Which leaf libraries are flight and which ground: about 85 to 90%.”
-- Corrected: “Flight or ground status of the six relabelled libraries, root and leaf: probable, not established. The GEO title and the GEO source name of each of these six libraries both give the opposite of our proposal; only the authors' own column labels in their deposited tables give our values. Our proposal is the only assignment that keeps three libraries per group, as the paper describes, and leaves unchanged the six libraries whose GEO fields agree with each other. In the expression data the two groups of leaf libraries differ clearly; the two groups of root libraries differ little, so for the roots the proposal rests on the design and the authors' labels alone.”
-- Why they differ: The report restricted the open question to the leaf libraries. The root half of the proposal is the weaker one: the leaf trios split clearly in expression (125 against 41 genes; clustering exact), the root trios weakly (63 against 34 genes, none at q below 0.05; clustering does not separate them).
+- Corrected: “Flight or ground status of the six relabelled libraries, root and leaf: probable, not established. The GEO title and the GEO source name of each of these six libraries both give the opposite of our proposal; only the authors' own column labels in their deposited tables give our values. Our proposal is the only assignment that keeps three libraries per group, as the paper describes, and leaves unchanged the six libraries whose GEO fields agree with each other. In the expression data the two proposed groups of leaf libraries separate exactly when the libraries are clustered, and they differ in more genes than any other division of the six leaf libraries into two groups of three, although only 1 gene passes a false-discovery-rate q value below 0.05; the two groups of root libraries differ little and do not separate on clustering, so for the roots the proposal rests on the design and the authors' labels alone.”
+- Why they differ: The report restricted the open question to the leaf libraries. The root half of the proposal is the weaker one. In a two-sample t-test on log2 counts per million (genes above 1 count per million in at least three of the six libraries), the proposed leaf trios differ in 125 genes at p below 0.001, against at most 41 for any other division of the six leaf libraries into two groups of three, and clustering separates them exactly, but only 1 gene passes a false-discovery-rate q value below 0.05; the proposed root trios differ in 63 genes against at most 34, none at q below 0.05, and clustering does not separate them.
 
 **2. Still to be confirmed by others**
 
@@ -99,8 +102,8 @@ On 19 December 2026 (UTC) each of the 42 findings was re-derived from scratch fr
 **4. Fields to change**
 
 - As sent: “set organ to root and Spaceflight to Space Flight, in the fields Organism Part, Material Type and Spaceflight; rename the samples and their per-sample files accordingly.”
-- Corrected: “... in the fields Organism Part, Material Type, Spaceflight, growth environment (ISS for flight, ISSES for ground) and Sample name notes; rename the samples and their per-sample files accordingly.”
-- Why they differ: NASA's s_OSD-217.txt carries flight status also in Parameter Value[growth environment] and Comment[Sample name notes]; the request named three fields only.
+- Corrected: “... in the fields Organism Part, Material Type, Spaceflight, growth environment ('ISS' for flight, 'ISSES' for ground, as NASA's table writes them) and Sample name notes; rename the samples and their per-sample files accordingly; and in the RNA-sequencing assay table a_OSD-217_transcription-profiling_rna-sequencing-(rna-seq)_illumina.txt, column 'Derived Data File', change the rows Atha_Ws_root_FLT_Rep1 to Rep3 (GSM2516797 to GSM2516799), which now name 'GLDS-217_rna-seq_GSE95586_ROOTFT.vs.ROOTGC_diff_exp.xlsx', to 'GLDS-217_rna-seq_GSE95586_LEAFFT.vs.LEAFGC_diff_exp.xlsx', and the rows Atha_Ws_leaf_GC_Rep1 to Rep3 (GSM2516800 to GSM2516802), which now name 'GLDS-217_rna-seq_GSE95586_LEAFFT.vs.LEAFGC_diff_exp.xlsx', to 'GLDS-217_rna-seq_GSE95586_ROOTFT.vs.ROOTGC_diff_exp.xlsx'.”
+- Why they differ: NASA's s_OSD-217.txt carries flight status also in Parameter Value[growth environment] and Comment[Sample name notes], and the RNA-sequencing assay table links each library to the authors' root or leaf workbook by NASA's organ label (column 'Derived Data File'); the request named three fields only.
 
 **5. Request to the depositing laboratory**
 
@@ -111,14 +114,14 @@ On 19 December 2026 (UTC) each of the 42 findings was re-derived from scratch fr
 **6. Correlation of libraries of the same organ**
 
 - As sent: “Across all expressed genes (mean normalised count above 20), libraries of the same true organ correlate at 0.96 or more and libraries of different organs at 0.58 or less.”
-- Corrected: “Across all expressed genes (mean normalised count above 20; 20,162 genes), every pair of libraries of the same true organ correlates more closely than any pair of libraries of different organs: 0.96 or more against 0.58 or less on the log scale (Pearson correlation of log2 of the normalised count plus 1), and 0.87 or more against 0.42 or less on the linear scale.”
-- Why they differ: The scale was not stated. The figures were computed on the log2(x+1) scale; on the linear scale they are 0.87 and 0.42, and for a rank correlation 0.97 and 0.71. The gap between the two kinds of pair holds on all three scales.
+- Corrected: “Across all expressed genes (mean normalized count above 20; 20,162 genes), every pair of libraries of the same true organ correlates more closely than any pair of libraries of different organs: 0.962 or more against 0.579 or less on the log scale (Pearson correlation of log2 of the normalized count plus 1), and 0.865 or more against 0.419 or less on the linear scale (Pearson correlation of the normalized counts).”
+- Why they differ: The scale was not stated. The figures were computed on the scale of log2 of the count plus 1; on the linear scale the bounds are 0.865 and 0.419, and for a rank (Spearman) correlation 0.965 and 0.708. The gap between the two kinds of pair holds on all three scales.
 
 **7. Authors' columns against NASA's columns**
 
-- As sent: “match NASA's root_FLT columns at a correlation of 0.985 to 0.986”
-- Corrected: “Over the 651 genes of those tables that NASA's count table also holds, each of their per-sample columns X02, X04 and X06 ("GC LEAF") correlates best with one of NASA's root_FLT columns, and each of X07, X09 and X11 ("FT ROOT") with one of NASA's leaf_GC columns. This holds for every scale and correlation type we tried. The values run from 0.87 to 0.99 depending on the method (0.984 to 0.986 when each gene is first centred on its mean over the twelve libraries). Against NASA's libraries of the other organ the correlation is 0.24 or less. Against NASA's other group of the same organ the margin is clear for the leaf libraries (0.03 to 0.41) and small for the root libraries (0.01 to 0.10).”
-- Why they differ: The sent figures come from a correlation of gene-centred log2 values, which the sentence does not mention. Without centring the values are 0.87 to 0.93 on the log scale and 0.94 to 0.98 on the linear scale.
+- As sent: “their per-sample columns X02, X04 and X06 ("GC LEAF") match NASA's root_FLT columns at a correlation of 0.985 to 0.986, and X07, X09 and X11 match NASA's leaf_GC columns at 0.984 to 0.986.”
+- Corrected: “Over the 651 genes of those tables that NASA's count table also holds, each of their per-sample columns X02, X04 and X06 ('GC LEAF') correlates best with one of NASA's root_FLT columns, and each of X07, X09 and X11 ('FT ROOT') with one of NASA's leaf_GC columns. This holds for every scale and correlation type we tried. The values run from 0.877 to 0.996 depending on the method (Pearson or Spearman correlation; linear or log2 scale; each gene centred on its mean or not; NASA's raw or normalized counts, as published or converted to counts per million). The sent figures, 0.985 to 0.986 for X02, X04 and X06 and 0.984 to 0.986 for X07, X09 and X11, are obtained exactly by this route: NASA's raw count table (GLDS-217_rna_seq_Unnormalized_Counts.csv) converted to counts per million (each library's counts divided by its total over all genes of the table and multiplied by one million); log2 of the value plus 1 taken for these and for the authors' per-sample values; each gene centred on its mean over the twelve libraries, separately in each table; and the Pearson correlation computed over the 651 shared genes. On log2 of the count plus 1 of NASA's tables as published, without the conversion to counts per million, the same gene-centred Pearson correlation gives 0.948 to 0.959 with the raw count table (651 genes) and 0.951 to 0.964 with the normalized count table (649 genes). Against NASA's libraries of the other organ the correlation is 0.24 or less. Against NASA's other group of the same organ the margin is clear for the leaf libraries (0.03 to 0.41) and small for the root libraries (0.01 to 0.10).”
+- Why they differ: The sent figures come from a Pearson correlation of gene-centred log2 values of counts per million, which the sentence does not mention. Without centring, the values are 0.877 to 0.928 on the log2 scale (Pearson or Spearman) and 0.937 to 0.983 on the linear scale (Pearson).
 
 **Effect on the finding:** What NASA's table compares does not change: both flight-versus-ground comparisons are root against leaf whatever the flight status. The flight-status change we propose is a proposal for both organs, and for the root libraries it rests only on the design of the study and the authors' own labels. The organ of each library stands on three independent lines.
 
@@ -147,8 +150,8 @@ The figures reproduce under the settings that were used; the sentence did not sa
 **1. Gene counts**
 
 - As sent: “gives 5,573 with all samples, 258 without the two most affected flight samples, and 22 to 51 without all four depleted flight samples.”
-- Corrected: “gives 5,573 with all 54 samples in NASA's analysis, 258 without the two most affected flight samples (364 to about 1,260 with other filter settings), and 22 to 51 without all four depleted flight samples.”
-- Why they differ: Settings were not stated. The report's figures use NASA's own gene set (36,159 genes, no spike-in rows) and a significance cut of 0.1 in the independent filter. With the 92 spike-in rows kept the figures are 5,621 and 364; with a cut of 0.05 they are 5,748 and 1,149 (spike-ins dropped) or 5,786 and 1,201 (kept). 'All samples' means the 54 libraries in NASA's analysis table.
+- Corrected: “gives 5,573 with all 54 samples in NASA's analysis, 258 without the two most affected flight samples (364 to about 1,260 with other filter settings), and 22 to 46 without all four depleted flight samples.”
+- Why they differ: Settings were not stated. The report's figures use NASA's own gene set (36,159 genes, no spike-in rows) and a significance cut of 0.1 in the independent filter. With the 92 spike-in rows kept the figures are 5,621 and 364; with a cut of 0.05 they are 5,748 and 1,149 (spike-ins dropped) or 5,786 and 1,201 (kept). 'All samples' means the 54 libraries in NASA's analysis table. With the default settings of the software (all 36,756 genes kept, significance cut 0.05) the figures are 5,769 and 1,261. The upper figure of 51 printed in the first report belongs to a different exclusion (all ten affected samples removed; an evidence sheet of the first report) and was not re-run; under the settings listed in first-report-retest/adjudication-numbers/ the count without the four depleted flight samples is 22, 23, 46 and 46.
 
 **2. Effect line**
 
@@ -162,23 +165,23 @@ The figures reproduce under the settings that were used; the sentence did not sa
 - Corrected: “OSD-244 (thymus, Rodent Research 6, 57 libraries; 54 in NASA's analysis).”
 - Why they differ: The count table and the sample table hold 57; NASA's differential-expression table holds 54. None of the ten affected samples is among the three left out.
 
-**Effect on the finding:** The finding stands. Removing the two most affected flight samples lowers the count of significant genes by 78% to 95% under the five settings listed in first-report-retest/adjudication-numbers/ (the smallest fall is from 5,769 to 1,261, the largest from 5,573 to 258); removing all four depleted flight samples lowers it to between 22 and 51, a fall of about 99%.
+**Effect on the finding:** The finding stands. Removing the two most affected flight samples lowers the count of significant genes by 78% to 95% under the five settings listed in first-report-retest/adjudication-numbers/ (the smallest fall is from 5,769 to 1,261, the largest from 5,573 to 258); removing all four depleted flight samples lowers it to between 22 and 46, a fall of about 99%.
 
 ### First report A4: Three flight thymus samples carry muscle and heart tissue (OSD-515)
 
 **1. Gene counts**
 
 - As sent: “gives 4,123 with all samples and 368 without F7, F8 and F9”
-- Corrected: “gives 4,123 with all 25 analysed samples and 368 without F7, F8 and F9 (365 to 430 with other settings).”
+- Corrected: “gives 4,123 with all 25 analysed samples and 368 without F7, F8 and F9 (365 to 428 with other settings).”
 - Why they differ: Settings were not stated. 368 follows NASA's gene set without spike-in rows and a significance cut of 0.1 (365 at 0.05); with spike-in rows kept 422 and 428 result, and the all-sample count is 4,204 instead of 4,123.
 
 **2. Number of libraries**
 
 - As sent: “OSD-515 (thymus, Rodent Research 23, 30 libraries)”
 - Corrected: “OSD-515 (thymus, Rodent Research 23, 30 libraries; 25 in NASA's analysis).”
-- Why they differ: The count table and the sample table hold 30 libraries from 27 animals; NASA's analysis uses 25 (technical replicates and F2 are not in its table).
+- Why they differ: The count table and the sample table hold 30 libraries from 27 animals; NASA's analysis uses 25 libraries, one for each of 25 animals: the three technical-replicate libraries and the libraries of animals F2 and F6 are not in its table.
 
-**Effect on the finding:** The finding stands: removing F7, F8 and F9 lowers the count of significant genes to between 365 and 430 under each of the settings listed in first-report-retest/adjudication-numbers/.
+**Effect on the finding:** The finding stands: removing F7, F8 and F9 lowers the count of significant genes to between 365 and 428 under each of the settings listed in first-report-retest/adjudication-numbers/.
 
 ### First report A8: Recovery-period results of the crew blood study have their direction reversed (OSD-569)
 
@@ -228,7 +231,7 @@ The figures reproduce under the settings that were used; the sentence did not sa
 
 ## Not changed
 
-Stood as written in the re-test, with no correction: A2, A6, A7, B1, B4, B5, B6, C2 to C15, D1, D2, E1, E2 and F1 to F6 (31 findings); A8, the thirty-second, also stood in the re-test apart from the clarification above. For A1 the third derivation supported these statements of the report: where the error entered (original deposit, copied by NASA); which libraries of OSD-217 are of which organ; the four comparisons in NASA's table for OSD-217 and what each compares in fact (15,324 / 15,193 / 140 / 3,487 genes); the Rubisco log2 fold change of +7.354 in NASA's root flight comparison.
+Stood as written in the re-test, with no correction: A2, A6, A7, B1, B4, B5, B6, C2 to C15, D1, D2, E1, E2 and F1 to F6 (31 findings); A8, the thirty-second, also stood in the re-test apart from the clarification above. For A1 the third derivation supported these statements of the report: where the error entered (original deposit, copied by NASA); which libraries of OSD-217 are of which organ; the four comparisons in NASA's table for OSD-217 and what each compares in fact (15,324 / 15,193 / 140 / 3,487 genes); the Rubisco (RBCS1A, AT1G67090) value in NASA's table GLDS-217_rna_seq_differential_expression.csv, column 'Log2fc_(root & Ground Control)v(root & Space Flight)', which is stored as -7.354: the negative sign means that the first-named group, root & Ground Control, is the lower one (group means 3,921 against 641,219), so the libraries labelled root, Space Flight carry about 164 times as much Rubisco as those labelled root, Ground Control.
 
 ## What the re-test could not test
 

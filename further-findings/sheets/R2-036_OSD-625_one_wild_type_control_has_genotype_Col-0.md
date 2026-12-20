@@ -1,4 +1,4 @@
-# R2-036, OSD-625: Genotype level 'Col-0' instead of 'Wild Type' on 1 of 16 samples, a wild-type control
+# R2-036, Genotype level 'Col-0' instead of 'Wild Type' on 1 of 16 samples, a wild-type control
 
 *Finding R2-036 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands with a caveat**.*
 
@@ -49,7 +49,7 @@ No NASA processed table uses this value. NASA holds the raw reads and a raw-read
 |---|---|
 | First check | Confirmed: 1 of 16 rows; the archive names the sample 'Ground Control Col Roots rep4', one of four wild-type ground controls. |
 | Blind check | A separate run of the tool, asked to compare the genotype factor of each sample with its archive record and not told what we had found, reported the same row (1 of 16) and gave 'Wild Type' as the correct value from BioSample SAMN29601545. |
-| Defence review | Stands with a caveat: Col-0 is the wild type, and nothing is computed from the factor yet. |
+| Defence review | Stands with a caveat. Col-0 is the wild type, and no NASA processed table is computed from the factor. |
 | Script on the live record | Run on 20 December 2026 (UTC) against NASA's live service and ENA: exactly one sample (SRS13753913) has Genotype 'Col-0', and the wild-type ground group has 3 'Wild Type' members. Finding reproduced. |
 
 ## Limits

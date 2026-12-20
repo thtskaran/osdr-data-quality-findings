@@ -8,30 +8,30 @@
 | Working id (needed only to find the evidence files) | LB07 |
 | Studies | [OSD-350](https://osdr.nasa.gov/bio/repo/data/studies/OSD-350) |
 | Seriousness | 1 |
-| Where the error is | NASA's record |
+| Where the error is | NASA's record, on the depositors' record alone; to be confirmed by the depositor |
 | What is built on it | no NASA processed table |
 | Script on the live record | [OSD-350_strain_names_on_other_isolates.py](../../verification-kit/OSD-350_strain_names_on_other_isolates.py) |
 | Evidence sheets | [LB07.md](../evidence/label-reading/verification_B/claims/LB07.md), [F3.md](../evidence/label-second-check-x9/claims/F3.md) |
 
 ## What is wrong
 
-For 27 of 30 fungal isolates, the BioSample accession, sequencing run and assembly that NASA lists under a sample name belong, in the archive, to an isolate with a different strain name. For 15 of these 27 the attached isolate is of a different species than the 'Organism' NASA gives for the sample name. NASA's 'Organism' for each of the 30 names matches the archive record that carries that strain name, so the strain names and organisms agree with each other and the accessions are attached out of order.
+For 27 of 30 fungal isolates, the BioSample accession, sequencing run and assembly that NASA lists under a sample name belong, in the archive, to an isolate with a different strain name. For 15 of these 27 the attached isolate is of a different species than the 'Organism' NASA gives for the sample name. NASA's 'Organism' for each of the 30 names matches the archive record that carries that strain name, so the strain names and organisms agree with each other and it is the accessions that are attached to the wrong names. Of the other three samples, IF2SW-F5 and IIF7SW-F2 are attached correctly in every column; F3-1F3-F has the correct BioSample, run and assembly accession, but its 'Derived Data File' names the assembly file of another row (F3-3F1-F), a separate fault in one cell.
 
 ## Where
 
-Study OSD-350. Sample table s_OSD-350.txt, columns 'Sample Name', 'Characteristics[Organism]', 'Factor Value[Strain]' and 'Comment[BioSample accession]'; assay table a_OSD-350_genome-sequencing_nucleotide-sequencing_Illumina.txt, columns 'Sample Name', 'Raw Data File', 'Parameter Value[NCBI Assembly Accession]' and 'Derived Data File'. 27 of 30 rows, all except F3-1F3-F, IF2SW-F5 and IIF7SW-F2. The 15 rows whose attached isolate is of another species than NASA's 'Organism': IIF6SW-F2, F3-3F1-F, F3-2F3-F, IF4SG-B1, IF2SW-F1, IIF8SW-F2, IIF8SW-F3, IF2SW-F4, IF4SW-F1, IIF3SW-F2, IIF8SW-F4, IIF7SW-F4, IF3SW-F1, IF7SW-F5, IIF1SW-F3. The pair of correct accessions for every row follows from the strain name in the BioSample record (the pairs are in the table of this finding in the repository).
+Study OSD-350. Sample table s_OSD-350.txt, columns 'Sample Name', 'Characteristics[Organism]', 'Factor Value[Strain]' and 'Comment[BioSample accession]'; assay table a_OSD-350_genome-sequencing_nucleotide-sequencing_Illumina.txt, columns 'Sample Name', 'Raw Data File', 'Parameter Value[NCBI Assembly Accession]' and 'Derived Data File'. 27 of 30 rows, all except F3-1F3-F, IF2SW-F5 and IIF7SW-F2; in addition, the 'Derived Data File' cell of row F3-1F3-F (1 of 30 rows) is wrong on its own (see correction_requested). One sample name, 'IIF2*SW-F2', contains an asterisk as written in NASA's files and in the BioSample record. The 15 rows whose attached isolate is of another species than NASA's 'Organism': IIF6SW-F2, F3-3F1-F, F3-2F3-F, IF4SG-B1, IF2SW-F1, IIF8SW-F2, IIF8SW-F3, IF2SW-F4, IF4SW-F1, IIF3SW-F2, IIF8SW-F4, IIF7SW-F4, IF3SW-F1, IF7SW-F5, IIF1SW-F3. The pair of correct accessions for every row follows from the strain name in the BioSample record The pairs are in the table further-findings/tables/R2-019_OSD-350_accessions.csv.
 
 ## What NASA's record says
 
-Sample 'IF2SW-F1': Characteristics[Organism] 'Penicillium camemberti', Factor Value[Strain] 'IF2SW-F1', Comment[BioSample accession] 'SAMN15915645', raw files 'GLDS-350_wgs_SRR12825349_1.fastq.gz' and '_2', NCBI Assembly Accession 'GCA_015585975.1'. Sample 'IIF8SW-F2': 'Penicillium camemberti', 'SAMN15915644', 'SRR12825350', 'GCA_015585955.1'. Sample 'IF4SW-F1': 'Penicillium chrysogenum', 'SAMN15915638', 'SRR12825356', 'GCA_015586095.1'. In all 30 rows Sample Name and Factor Value[Strain] are equal.
+Sample 'IF2SW-F1': Characteristics[Organism] 'Penicillium camemberti', Factor Value[Strain] 'IF2SW-F1', Comment[BioSample accession] 'SAMN15915645', raw files 'GLDS-350_wgs_SRR12825349_1.fastq.gz' and '_2', NCBI Assembly Accession 'GCA_015585975.1'. Sample 'IIF8SW-F2': 'Penicillium camemberti', 'SAMN15915644', 'SRR12825350', 'GCA_015585955.1'. Sample 'IF4SW-F1': 'Penicillium chrysogenum', 'SAMN15915638', 'SRR12825356', 'GCA_015586095.1'. In all 30 rows Sample Name and Factor Value[Strain] are equal. Row 'F3-1F3-F': 'Parameter Value[NCBI Assembly Accession]' 'GCA_015586245.1' and 'Derived Data File' 'GLDS-350_wgs_GCA_015586425.1_ASM1558642v1_genomic.fna.gz'; row 'F3-3F1-F' has 'GCA_015586425.1' and the same derived file name.
 
 ## What the independent source says
 
-BioSample SAMN15915645 (EBI BioSamples record, read on 20 December 2026 (UTC)): strain 'IF7SW-F3', organism 'Penicillium dipodomyicola'; ENA run SRR12825349 has sample alias 'IF7SW-F3'; NCBI assembly GCA_015585975.1 has organism 'Penicillium dipodomyicola', strain 'IF7SW-F3', BioSample SAMN15915645. The record whose strain is 'IF2SW-F1' is SAMN15915638 (organism 'Penicillium camemberti', run SRR12825356, assembly GCA_015586095.1), which NASA lists under 'IF4SW-F1'. Strain names in BioSample use underscores where NASA uses hyphens (for example 'F3_1F3_F' for 'F3-1F3-F'); we compared after replacing the underscore.
+BioSample SAMN15915645 (EBI BioSamples record, read on 20 December 2026 (UTC)): strain 'IF7SW-F3', organism 'Penicillium dipodomyicola'; European Nucleotide Archive (ENA) run SRR12825349 has sample alias 'IF7SW-F3'; NCBI assembly GCA_015585975.1 has organism 'Penicillium dipodomyicola', strain 'IF7SW-F3', BioSample SAMN15915645. The record whose strain is 'IF2SW-F1' is SAMN15915638 (organism 'Penicillium camemberti', run SRR12825356, assembly GCA_015586095.1), which NASA lists under 'IF4SW-F1'. Strain names in BioSample use underscores where NASA uses hyphens (for example 'F3_4F2_F' for 'F3-4F2-F'); we compared strain names after replacing underscores by hyphens.
 
 ## Table of the affected rows
 
-One row for each affected row of NASA's file: the row key, the column, the present value and the requested value. The same table is in [tables/R2-019_OSD-350_OSD-350_accessions.csv](../tables/R2-019_OSD-350_OSD-350_accessions.csv).
+One row for each affected row of NASA's file: the row key, the column, the present value and the requested value. The same table is in [tables/R2-019_OSD-350_accessions.csv](../tables/R2-019_OSD-350_accessions.csv).
 
 | row_key_sample_name | study | file | column | present_value | requested_value | present_biosample | requested_biosample | present_run | requested_run | present_assembly | requested_assembly | present_derived_data_file | requested_derived_data_file | strain_ENA_gives_the_present_run | organism_NASA_gives_the_sample | species_ENA_gives_the_present_run | attached_isolate_of_another_species | requested_values_are_those_NASA_lists_under_row |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -63,17 +63,19 @@ One row for each affected row of NASA's file: the row key, the column, the prese
 | IIF4SW-F4 | OSD-350 | s_OSD-350.txt; a_OSD-350_genome-sequencing_nucleotide-sequencing_Illumina.txt | Comment[BioSample accession]; Raw Data File; Parameter Value[NCBI Assembly Accession]; Derived Data File | SAMN15915647; SRR12825366; GCA_015585885.1; GLDS-350_wgs_GCA_015585885.1_ASM1558588v1_genomic.fna.gz | SAMN15915651; SRR12825362; GCA_015585865.1; GLDS-350_wgs_GCA_015585865.1_ASM1558586v1_genomic.fna.gz | SAMN15915647 | SAMN15915651 | SRR12825366 | SRR12825362 | GCA_015585885.1 | GCA_015585865.1 | GLDS-350_wgs_GCA_015585885.1_ASM1558588v1_genomic.fna.gz | GLDS-350_wgs_GCA_015585865.1_ASM1558586v1_genomic.fna.gz | IF7SW-F5 | Penicillium griseoroseum | Penicillium griseoroseum | no | IIF7SW-F4 |
 | IIF1SW-F3 | OSD-350 | s_OSD-350.txt; a_OSD-350_genome-sequencing_nucleotide-sequencing_Illumina.txt | Comment[BioSample accession]; Raw Data File; Parameter Value[NCBI Assembly Accession]; Derived Data File | SAMN15915636; SRR12825368; GCA_015586135.1; GLDS-350_wgs_GCA_015586135.1_ASM1558613v1_genomic.fna.gz | SAMN15915648; SRR12825365; GCA_015585905.1; GLDS-350_wgs_GCA_015585905.1_ASM1558590v1_genomic.fna.gz | SAMN15915636 | SAMN15915648 | SRR12825368 | SRR12825365 | GCA_015586135.1 | GCA_015585905.1 | GLDS-350_wgs_GCA_015586135.1_ASM1558613v1_genomic.fna.gz | GLDS-350_wgs_GCA_015585905.1_ASM1558590v1_genomic.fna.gz | IF1SW-F3 | Penicillium polonicum | Penicillium chrysogenum | yes | IF7SW-F5 |
 
-Table file: [R2-019_OSD-350_OSD-350_accessions.csv](../tables/R2-019_OSD-350_OSD-350_accessions.csv)
+Table file: [R2-019_OSD-350_accessions.csv](../tables/R2-019_OSD-350_accessions.csv)
 
 ## Where the error is, in our judgement
 
-**NASA's record.**
+**NASA's record, on the depositors' record alone; to be confirmed by the depositor.**
 
-Basis: NASA's record against the depositors' record, and a further independent line agrees with the depositors' record. NASA's own 'Organism' column agrees with the archive record that carries the strain name in 30 of 30 rows, and with the record NASA attached in only 15 of 30 rows.
+Basis: NASA's record against the depositors' record alone.
+
+**Basis note.** Consistency check inside NASA's files, not an independent line: NASA's own 'Organism' column agrees with the archive record that carries the strain name in 30 of 30 rows, and with the record NASA attached in only 15 of 30 rows.
 
 ## How we know
 
-In all 30 rows the BioSample, the ENA run and the NCBI assembly NASA lists agree with each other on the strain. NASA's 'Organism' for a sample name equals the organism of the archive record carrying that strain name in 30 of 30 rows, but equals the organism of the record NASA attached in only 15 of 30. This is an inference from the organism field; the archive could in principle be the side in error only if its BioSample, run and assembly records were all labelled with the wrong strain consistently.
+In all 30 rows the BioSample, the ENA run and the NCBI assembly NASA lists agree with each other on the strain. NASA's 'Organism' for a sample name equals the organism of the archive record carrying that strain name in 30 of 30 rows, but equals the organism of the record NASA attached in only 15 of 30; this is a consistency check inside NASA's own files, not a source independent of them. The judgement rests on the archive's strain names, which are one deposit; the archive could itself be the side in error if its BioSample, run and assembly records carry the wrong strain names consistently.
 
 ## What is built on it
 
@@ -86,22 +88,23 @@ No NASA processed table uses this value. NASA lists for this study the raw reads
 | First check | Confirmed. Only 3 of 30 sample names equal the strain name of the BioSample NASA lists for them; the 30 names are the same set on both sides, so the labels are permuted. |
 | Second, independent check | Confirmed. The NCBI assembly NASA lists for each row has the strain of the BioSample in 30 of 30 rows and the strain equal to the sample name in only 3 of 30. In 15 of 30 rows the attached genome is of another species than NASA's 'Organism'. |
 | Defence review | Stands. No objection found: NASA's own BioSample accession, run and assembly columns agree with each other, and only the sample name is out of order with them. |
-| Read-level comparison | 30 of 30 NASA read files are identical, read by read in order, to the ENA run they are named for, and 27 of the 30 are not the archive run of the isolate NASA names in the row. This test can show only that each NASA file is the run it is attached to, not which sample a run belongs to; that statement rests on the archive's metadata. The species test at read level was not done. Only the first 350 KB of each file was compared. |
+| Read-level comparison | 30 of 30 NASA read files are identical, read by read in order, to the ENA run they are named for, and for 27 of the 30 that run is not the archive run of the strain whose name is on the row. This test can show only that each NASA file is the run it is attached to, not which sample a run belongs to; that statement rests on the archive's metadata. The species test at read level was not done. Only the first 350 KB of each file was compared. |
 | Script on the live record | Script run on 20 December 2026 (UTC) against NASA's live service and the archive: 27 of 30 listed runs have an ENA strain different from the sample name, 15 of them a different species. |
 
 ## Limits
 
-The correction rests on the strain names in the archive's BioSample records and on NASA's own 'Organism' column. The read-level test could not show which isolate a run belongs to, and its species test was not done. Separately from the 27 rows, the 'Derived Data File' of row F3-1F3-F names another row's assembly (see the correction requested).
+The correction rests on the strain names in the archive's BioSample records, which are one deposit with the archive's run and assembly records; NASA's own 'Organism' column agrees with them but is not independent of NASA's record. The read-level test could not show which isolate a run belongs to, and its species test was not done. Separately from the 27 rows, the 'Derived Data File' of row F3-1F3-F names another row's assembly (see the correction requested).
 
 ## Check it yourself
 
 1. On NCBI BioSample open SAMN15915645: strain 'IF7SW-F3', organism 'Penicillium dipodomyicola'.
 2. In study OSD-350 open s_OSD-350.txt: the row 'IF2SW-F1' lists, in column 'Comment[BioSample accession]', 'SAMN15915645' and, in column 'Characteristics[Organism]', 'Penicillium camemberti'.
 3. On NCBI BioSample open SAMN15915638: strain 'IF2SW-F1', organism 'Penicillium camemberti'. In s_OSD-350.txt NASA lists this accession on the row 'IF4SW-F1'.
+4. In a_OSD-350_genome-sequencing_nucleotide-sequencing_Illumina.txt find the row 'F3-1F3-F': 'Parameter Value[NCBI Assembly Accession]' is 'GCA_015586245.1', but 'Derived Data File' is 'GLDS-350_wgs_GCA_015586425.1_ASM1558642v1_genomic.fna.gz', which contains the accession of the row 'F3-3F1-F'.
 
 ## Correction requested
 
-Rows are keyed by 'Sample Name'. For each of the 27 rows, in s_OSD-350.txt column 'Comment[BioSample accession]' and in a_OSD-350_genome-sequencing_nucleotide-sequencing_Illumina.txt columns 'Raw Data File', 'Parameter Value[NCBI Assembly Accession]' and 'Derived Data File', replace the present values by those of the BioSample, run and assembly whose archive strain equals the sample name; the assembly statistics and taxonomy columns of the assay table ('Parameter Value[Total contigs]' to 'Parameter Value[Family]' and the columns after them) move with the assembly. Examples. Row IF2SW-F1: present SAMN15915645, SRR12825349, GCA_015585975.1; requested SAMN15915638, SRR12825356, GCA_015586095.1. Row IF4SW-F1: present SAMN15915638, SRR12825356, GCA_015586095.1; requested SAMN15915643, SRR12825351, GCA_015585965.1. Row F3-4F1-F: present SAMN16361149, SRR12819678, GCA_015586215.1; requested SAMN16361148, SRR12819679, GCA_015586235.1. The pairs for all 27 rows are in the table accompanying this entry in the repository. Rows IF2SW-F5 and IIF7SW-F2 do not change. Row F3-1F3-F: its BioSample, run and assembly accession are right, but 'Derived Data File' is 'GLDS-350_wgs_GCA_015586425.1_ASM1558642v1_genomic.fna.gz' (the file of row F3-3F1-F as NASA lists it); requested 'GLDS-350_wgs_GCA_015586245.1_ASM1558624v1_genomic.fna.gz', which is in NASA's file list for OSD-350. No processed table exists for this study.
+Rows are keyed by 'Sample Name'. For each of the 27 rows, in s_OSD-350.txt column 'Comment[BioSample accession]' and in a_OSD-350_genome-sequencing_nucleotide-sequencing_Illumina.txt columns 'Raw Data File', 'Parameter Value[NCBI Assembly Accession]' and 'Derived Data File', replace the present values by those of the BioSample, run and assembly whose archive strain equals the sample name; the assembly statistics and taxonomy columns of the assay table ('Parameter Value[Total contigs]' to 'Parameter Value[Family]' and the columns after them) move with the assembly. Examples. Row IF2SW-F1: present SAMN15915645, SRR12825349, GCA_015585975.1; requested SAMN15915638, SRR12825356, GCA_015586095.1. Row IF4SW-F1: present SAMN15915638, SRR12825356, GCA_015586095.1; requested SAMN15915643, SRR12825351, GCA_015585965.1. Row F3-4F1-F: present SAMN16361149, SRR12819678, GCA_015586215.1; requested SAMN16361148, SRR12819679, GCA_015586235.1. The pairs for all 27 rows are in the table accompanying this entry (further-findings/tables/R2-019_OSD-350_accessions.csv). Rows IF2SW-F5 and IIF7SW-F2 do not change. Row F3-1F3-F: its BioSample, run and assembly accession are right, but 'Derived Data File' is 'GLDS-350_wgs_GCA_015586425.1_ASM1558642v1_genomic.fna.gz' (the file of row F3-3F1-F as NASA lists it); requested 'GLDS-350_wgs_GCA_015586245.1_ASM1558624v1_genomic.fna.gz', which is in NASA's file list for OSD-350. No processed table exists for this study.
 
 ## Open for the depositing laboratory
 

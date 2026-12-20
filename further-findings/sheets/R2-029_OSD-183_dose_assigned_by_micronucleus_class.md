@@ -1,4 +1,4 @@
-# R2-029, Absorbed dose in OSD-183 follows the micronucleus class: 20 of 50 rows contradict their treatment
+# R2-029, Absorbed dose in OSD-183 follows the micronucleus index: 20 of 50 rows contradict their treatment
 
 *Finding R2-029 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands with a caveat**.*
 
@@ -15,7 +15,7 @@
 
 ## What is wrong
 
-In the sample table the 'absorbed radiation dose' is 1 gray for the groups with the micronucleus class 'less than 3' and 0 gray for the groups with 'greater than 20', both among the directly irradiated cells and among the bystander cells. The micronucleus class is a result of the experiment, not a treatment, and cells of the same treatment are given different doses: the two directly irradiated groups (0 and 1 gray) and the two bystander groups (0 and 1 gray). For 20 of 50 rows the stated dose therefore contradicts the treatment, whichever dose is taken to apply to the bystander cells.
+In the sample table the 'absorbed radiation dose' is 1 gray for the groups with 'Factor Value[Micronucleus Index]' 'less than 3' and 0 gray for the groups with 'greater than 20', both among the directly irradiated cells and among the bystander cells. The micronucleus index is a result of the experiment, not a treatment. Cells of the same treatment therefore carry different doses: the two directly irradiated groups carry 0 and 1 gray, and so do the two bystander groups. For 20 of 50 rows the stated dose contradicts the treatment, whichever dose is taken to apply to the bystander cells.
 
 ## Where
 
@@ -35,20 +35,22 @@ Archive records and paper read on 20 December 2026 (UTC). Paper: PMID 25234738 (
 
 Basis: NASA's own files contradict each other.
 
+**Basis note.** Within NASA's sample table, rows with the same 'Factor Value[Ionizing Radiation]' and 'Factor Value[Radiation Distance]' carry two different doses, and the dose follows 'Factor Value[Micronucleus Index]'. The paper and the Gene Expression Omnibus (GEO) sample record GSM1347793 (a directly irradiated sample) give 1 Gy.
+
 ## How we know
 
-The dose column differs between groups that the paper and GEO treat alike (both directly irradiated groups received the 1 Gy exposure; the micronucleus class is the outcome used to choose the samples), and it follows the micronucleus class in NASA's own table. We take the dose column to be the side in error; the paper does not state a separate dose for the bystander cells, so which dose they should carry is not given by the paper.
+NASA's own table gives the same treatment two different doses, 0 and 1 gray, and the dose follows the micronucleus index, which is an outcome of the experiment. The paper's Discussion says that all directly irradiated populations received 1 Gy, and the Gene Expression Omnibus (GEO) treatment protocol gives 0 (sham) or 1 Gy. The ArrayExpress record of the deposit (E-GEOD-55869, read on 20 December 2026 (UTC)) has no dose, radiation-type, radiation-distance or micronucleus column, so the dose column is not copied from it. We take the dose column to be the side in error; the paper does not state a separate dose for the bystander cells, so which dose they should carry is not given by the paper.
 
 ## What is built on it
 
-No NASA processed table uses this value. The group definitions in NASA's run sheet, SampleTable and contrasts use Factor Values (genotype, ionizing radiation, radiation distance, micronucleus index), and none of them contains a dose.
+No NASA processed table uses this value. The group definitions in NASA's run sheet, SampleTable file and contrasts file use Factor Values (genotype, ionizing radiation, radiation distance, micronucleus index), and none of them contains a dose.
 
 ## Tests
 
 | Test | Result |
 |---|---|
 | First check | Confirmed. 10 direct 'greater than 20' rows carry 0 gray while the 10 direct 'less than 3' rows carry 1 gray, and the two bystander groups differ (0 and 1 gray); with the rule that direct cells received 1 gray and bystander cells 0 gray, 20 of 50 rows contradict their treatment. |
-| Blind check | Agrees with our finding. A blind check (a separate run of the tool that was not told what we had found) was asked to compare the dose of each group with GEO and the paper's group definitions and to say which side is right. The blind check reported 20 of 50 samples in disagreement (the 10 direct 'greater than 20' samples with 0 gray, and the 10 bystander 'less than 3' samples with 1 gray while the bystander 'greater than 20' samples carry 0 gray), judged NASA's dose fields to be the side in error and said they appear keyed to the micronucleus class. The blind check had not read the paper's Methods in full and noted that, if the paper defines the bystander dose as the 1 gray delivered to the dish, only the 10 direct samples would be an error; we note that the two bystander groups would still carry different values in NASA's table, so 20 rows would still be wrong, 10 of them bystander rows. |
+| Blind check | Agrees in part. A blind check (a separate run of the tool that was not told what we had found) was asked to compare the dose of each group with GEO and the paper's group definitions and to say which side is right. The blind check reported 20 of 50 samples in disagreement (the 10 direct 'greater than 20' samples with 0 gray, and the 10 bystander 'less than 3' samples with 1 gray while the bystander 'greater than 20' samples carry 0 gray), judged NASA's dose fields to be the side in error and said they appear keyed to the micronucleus index. The blind check had not read the paper's Methods in full and noted that, if the paper defines the bystander dose as the 1 gray delivered to the dish, only the 10 direct samples would be an error. That remark does not hold in NASA's table: the two bystander groups would still carry different values, so 20 rows would still be wrong, 10 of them bystander rows. |
 | Defence review | Stands. Nothing was found against it; the dose is a parameter value and the study's groups are defined by factor values. |
 | Script on the live record | Script run on 20 December 2026 (UTC) against NASA's live service and the archive: with the rule direct 1 gray and bystander 0 gray, 20 of 50 rows contradict their treatment. |
 

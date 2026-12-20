@@ -1,4 +1,4 @@
-# R2-034, OSD-303 row SRR11948415 is named 'Thermus amyloliquefaciens'; the archive gives Bacillus amyloliquefaciens
+# R2-034, Row SRR11948415 is named 'Thermus amyloliquefaciens', the archive says Bacillus; one 'Source Name' repeats
 
 *Finding R2-034 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands with a caveat**.*
 
@@ -23,7 +23,7 @@ Study OSD-303, sample table s_OSD-303.txt (sample name is the run accession). Or
 
 ## What NASA's record says
 
-SRR11948415: 'Characteristics[Organism]' is 'Thermus amyloliquefaciens'; 'Characteristics[Strain]' and 'Factor Value[Strain]' are 'IIF7SW-P5'. SRR11948398: 'Source Name' is 'WGS of ISS Bacillus : IIF7SW-P1', while 'Characteristics[Strain]' and 'Factor Value[Strain]' are 'IIF7SG-B4'. SRR11948426 also has 'Source Name' 'WGS of ISS Bacillus : IIF7SW-P1' and strain 'IIF7SW-P1'. The other 8 amyloliquefaciens rows say 'Bacillus amyloliquefaciens'.
+SRR11948415: 'Characteristics[Organism]' is 'Thermus amyloliquefaciens'; 'Characteristics[Strain]' and 'Factor Value[Strain]' are 'IIF7SW-P5'. SRR11948398: 'Source Name' is 'WGS of ISS Bacillus : IIF7SW-P1' (as written, with two spaces after 'of'), while 'Characteristics[Strain]' and 'Factor Value[Strain]' are 'IIF7SG-B4'. SRR11948426 also has 'Source Name' 'WGS of ISS Bacillus : IIF7SW-P1' and strain 'IIF7SW-P1'. The other 8 amyloliquefaciens rows say 'Bacillus amyloliquefaciens'.
 
 ## What the independent source says
 
@@ -33,7 +33,9 @@ ENA run records and BioSample, read on 20 December 2026 (UTC): SRR11948415 is Bi
 
 **NASA's record.**
 
-Basis: NASA's record against the depositors' record, and a further independent line agrees with the depositors' record. NASA's own table gives 'Bacillus amyloliquefaciens' to the isolates IIF7SW-P1 to IIF7SW-P4 of the same series and, in its own strain columns, 'IIF7SG-B4' to SRR11948398.
+Basis: NASA's record against the depositors' record, and a further independent line agrees with the depositors' record.
+
+**Basis note.** Independently of the archive, NASA's own table gives 'Bacillus amyloliquefaciens' to the 8 other amyloliquefaciens rows (for example the isolates IIF7SW-P1 to IIF7SW-P4 of the same series) and, in its own strain columns, 'IIF7SG-B4' to SRR11948398, in agreement with the archive.
 
 ## How we know
 
@@ -67,7 +69,7 @@ In s_OSD-303.txt, rows keyed by 'Sample Name'. Row SRR11948415, column 'Characte
 
 ## Open for the depositing laboratory
 
-Confirmation by the depositors that run SRR11948398 is strain 'IIF7SG-B4', as ENA and NASA's strain columns give, and not 'IIF7SW-P1', which NASA's 'Source Name' gives.
+Confirmation by the depositors that run SRR11948398 is strain 'IIF7SG-B4', as ENA and NASA's strain columns give, and not 'IIF7SW-P1', which NASA's 'Source Name' gives. The correction of the organism of SRR11948415 does not depend on it.
 
 ## Script and evidence
 

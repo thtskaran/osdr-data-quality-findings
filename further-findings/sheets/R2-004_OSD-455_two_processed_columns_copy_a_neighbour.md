@@ -1,6 +1,6 @@
 # R2-004, Two OSD-455 samples carry a neighbour's array file; their processed columns are exact copies
 
-*Finding R2-004 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands**.*
+*Finding R2-004 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands with a caveat**.*
 
 | | |
 |---|---|
@@ -15,11 +15,11 @@
 
 ## What is wrong
 
-NASA lists the same array file for two pairs of samples (GSM3537692 and GSM3537693; GSM3537707 and GSM3537708), and in NASA's normalized expression table the column of the second sample of each pair is identical to the column of the first in every row. GEO gives each of the four samples its own file. GSM3537708 belongs to a different time group (3 day) than the sample whose profile it carries (2 day).
+NASA lists the same array file for two pairs of samples (GSM3537692 and GSM3537693; GSM3537707 and GSM3537708), and in NASA's normalized expression table the column of the second sample of each pair is identical to the column of the first in every row. The Gene Expression Omnibus (GEO) gives each of the four samples its own file. GSM3537708 belongs to a different time group (3 day) than the sample whose profile it carries (2 day).
 
 ## Where
 
-Study OSD-455. Run sheet GLDS-455_array_microarray_v0_runsheet.csv and assay table a_OSD-455_transcription-profiling_dna-microarray_agilent.txt, column 'Array Data File Name' (run sheet) or 'Array Data File' (assay table); normalized expression table GLDS-455_array_normalized_expression_GLmicroarray.csv, columns 'GSM3537692', 'GSM3537693', 'GSM3537707' and 'GSM3537708'. 2 of 248 samples: GSM3537693 and GSM3537708. Identity of the columns confirmed on 44,397 of 44,397 rows of the table.
+Study OSD-455. Run sheet GLDS-455_array_microarray_v0_runsheet.csv and assay table a_OSD-455_transcription-profiling_dna-microarray_agilent.txt, column 'Array Data File Name' (run sheet; the columns 'Array Data File Path' and 'Comment[Array Data File Name]' of the run sheet carry the same names) or 'Array Data File' (assay table); normalized expression table GLDS-455_array_normalized_expression_GLmicroarray.csv, columns 'GSM3537692', 'GSM3537693', 'GSM3537707' and 'GSM3537708'. 2 of 248 samples: GSM3537693 and GSM3537708. Identity of the columns confirmed on 44,397 of 44,397 rows of the table.
 
 ## What NASA's record says
 
@@ -47,22 +47,22 @@ A NASA processed result is built on it: in GLDS-455_array_normalized_expression_
 
 | Test | Result |
 |---|---|
-| First check | Confirmed. The run sheet names one file for each of two pairs of samples (2 file names used twice among 248 rows), and in the part of the processed table that was read the two columns equal their neighbours in every row. |
+| First check | Confirmed. The run sheet names one file for each of two pairs of samples (2 file names used twice among 248 rows), and in the first 2,500 rows of the normalized expression table that this check read, the two columns equal their neighbours in every row (the whole table is read in the checks below). |
 | Second, independent check | Confirmed. The duplicated file names and the identical columns were found again, and GSM3537708 lies in a different time group ('3 day') from the sample whose column it carries ('2 day'). |
 | Defence review | Stands. No objection found: two files are listed twice and the columns are equal. |
-| Reprocessing with corrected labels | Stands. Prediction written before the computation: the two columns are copies, the samples' own files differ, and GSM3537708's own array is a day 3 profile. Result: the two NASA columns are identical in each pair (largest difference 0); the rank correlation between the own GEO files is 0.93 for GSM3537692 and GSM3537693 and 0.81 for GSM3537707 and GSM3537708. A day score trained on the undisputed day 2 and day 3 arrays (positive means day 3; mean +6.4 for day 3 arrays and -7.25 for day 2 arrays; leave-one-out error 16 of 96 arrays, 17%) gives +6.7 for the own GEO file of GSM3537708 and -28.7 for NASA's column 'GSM3537708'. Limit: the own files are on a different scale from NASA's table, so a rank mapping was used. |
+| Reprocessing with corrected labels | Confirmed. Prediction written before the computation: the two columns are copies, the samples' own files differ, and GSM3537708's own array is a day 3 profile. Result: the two NASA columns are identical in each pair (largest difference 0); the rank correlation between the own GEO files is 0.93 for GSM3537692 and GSM3537693 and 0.81 for GSM3537707 and GSM3537708. A day score trained on the undisputed day 2 and day 3 arrays (positive means day 3; mean +6.4 for day 3 arrays and -7.25 for day 2 arrays; leave-one-out error 16 of 96 arrays, 17%) gives +6.7 for the own GEO file of GSM3537708 and -28.7 for NASA's column 'GSM3537708'. |
 | Script on the live record | Script run on 20 December 2026 (UTC) against NASA's live service and the archive: 2 file names used twice among 248 rows, and both column pairs equal in all 44,397 rows of the table (the script reads as many rows as its time allowance of 150 seconds permits; on this run it read the whole table). |
 
 ## Limits
 
-None.
+The differential expression table (2.4 GB) was not opened and no comparison was recomputed, so the contrasts named under 'What is built on it' are named from the contrasts file and not tested. In the reprocessing test the own GEO files are on a different scale from NASA's table, so a rank mapping was used to place the file of GSM3537708 on the day score (leave-one-out error 17%); that line supports the finding, and the identity of the columns does not depend on it.
 
 ## Check it yourself
 
 1. In study OSD-455 open GLDS-455_array_microarray_v0_runsheet.csv and find the rows with 'Sample Name' GSM3537692 and GSM3537693: in columns 'Array Data File Name' and 'Comment[Array Data File Name]' both name 'GLDS-455_microarray_GSM3537692_S_252665510220_S01_GE1_107_Sep09_1_3_2D_3Gy_9_.txt.gz'.
 2. In the same file find GSM3537707 and GSM3537708: both name 'GLDS-455_microarray_GSM3537707_S_252665510284_S01_GE1_107_Sep09_1_3_2D_10Gy_14_.txt.gz', while 'Factor Value[Time of Sample Collection after Treatment]' is '2 day' for GSM3537707 and '3 day' for GSM3537708.
 3. On GEO open GSM3537693 and GSM3537708: each has its own supplementary file, with '1_4_2D_3Gy_11_' and '1_1_3D_10Gy_5_' in the name.
-4. No short check for the identical columns of the normalized expression table (204 MB, 258 columns); run the script OSD-455_two_processed_columns_copy_a_neighbour.py.
+4. No short check for the identical columns of the normalized expression table (204 MB; 248 sample columns plus 10 annotation columns); run the script OSD-455_two_processed_columns_copy_a_neighbour.py.
 
 ## Correction requested
 

@@ -2,6 +2,77 @@
 
 Dated entries, newest first. Times are UTC.
 
+## 20 December 2026: the second report revised before it was sent
+
+On 20 December 2026, before the second report was sent, it was proofread word for word, and every finding was checked again by independent runs of the tool working only from this public repository and NASA's live service. The report was revised. The revised report, [OSDR-further-findings-report.pdf](OSDR-further-findings-report.pdf), is the one that will be sent. It is held by the commit that carries the tag `second-report-revised-2026-12-20`. The report as first published on 20 December 2026 stays at commit `df0f012` (tag `second-report-2026-12-20`). The first report is unchanged.
+
+What changed in the report, in plain words:
+
+- Counts: the reprocessing test counts 10 findings (6 confirmed, 2 of them with a caveat, and 4 could not decide; the first published report gave 7, 3 and 3), now counted from the entries; the defence review is stated as 53 items; the blind check touched 67 findings (one number); the verb is 'could not decide' everywhere; the 101 findings and their seriousness are unchanged: 28 / 30 / 43.
+- Judgements, items withdrawn or reclassified: LX05 (OSD-936): withdrawn on 20 December 2026 before sending; NASA's study text gives the reason for the exclusion, so the items not counted are now 38 lesser items, 15 quality observations, 11 undetermined and 5 withdrawn. R2-008 (OSD-14): where the error is changed from 'NASA's record' to 'Side not determined', as the entry's own limits said. R2-019 (OSD-350): the basis is now the depositors' record alone and the judgement 'to be confirmed by the depositor'; the further line it had counted was NASA's own Organism column. R2-010 (OSD-289): the basis is now the depositors' record alone; the expression result is no longer counted as an independent line. Twelve findings that printed 'stands' now print 'stands with a caveat', because a limit that a test row or the text already stated is now printed as the limit: R2-003, R2-004, R2-011, R2-024, R2-030, R2-041, R2-042, R2-060, R2-082, R2-083, R2-084 and R2-101 (25 stand and 76 stand with a caveat; the report first published gave 37 and 64). For 29 one-line items the requested value is no longer printed as known where the depositor or NASA's curators must confirm it. The list 'Corrections that need no depositor' is made from the entries and has changed with them.
+- Wording: for a counted finding the judgement value 'Not determined' is printed 'Side not determined' (the class 'Undetermined' of section 6 keeps its name); titles no longer begin with the study number; table files carry the study number once; the requested-value kind comes from one function; "normalised" is written "normalized" in our own prose. Content added or made exact: R2-033 (OSD-279) now states that all 65 samples carry 'Space Flight', including 13 negative controls and the four swabs taken at Kourou; R2-040 (OSD-391) adds a second fault in the same table (two isolates list one assembly accession) and a column in its table for the result of the read-level comparison; R2-021 (OSD-192) adds two runs that are attached the other way round within one group; R2-015 (OSD-476) states that the paper used three Apollo 11 plants; R2-090 (md5 checksum lists) now reports 154 files in 73 studies, with a table, 18 of them checked against NASA's live service; requested corrections were completed where a neighbouring cell or a further column must change with the value (R2-011, R2-028, R2-066, R2-070) and where a requested file is not hosted in the study (R2-005, R2-006); the reprocessing result of R2-002 (OSD-29) is 'could not decide'; the quality observations name the genes their percentages are computed from; speculation about how an error arose was removed throughout; the muscle-fraction estimates were removed from entry R2-045 (its table of counts has four rows); two kit scripts, OSD-14 and OSD-289, were renamed because their names said more than the entries' judgement; the cover reads 'version 2'.
+- The correction of first report B2 that was published in this repository on 20 December 2026 was itself changed in this revision. It leaned on estimates of the fraction of each library that is muscle, which could not be recomputed. The corrected statement now rests on shares of counted reads, and it withdraws the percentages printed in the first report ("about 40% muscle" and "about 6 to 18%"). The same table of counts is in CORRECTIONS.md, in section 7 of the second report and in entry R2-045, with four rows.
+- Changes to the corrections of the first report published in CORRECTIONS.md on 20 December 2026: A3 (OSD-244): the corrected text said that the count without the four depleted flight samples is 22 to 51; it now says 22 to 46, because the figure 51 belongs to a different exclusion (all ten affected samples removed) and was not re-run, and a cause sentence says so. A4 (OSD-515): the upper figure of "365 to 430 with other settings" is now 428, the highest saved value. B3 (OSD-236): the median of 2,854 is now stated as the median of the other 62 samples, with 3,083 over all 63. B2 (OSD-379): see above.
+- The published correction of first report A1 was itself made exact: the correlations of the libraries of the same organ and of the authors' columns now carry their exact bounds and the scale and method they were computed with (0.962 and 0.579 on the log scale; 0.865 and 0.419 on the linear scale; 0.965 and 0.708 for a rank correlation; 0.877 to 0.996 for the authors' columns), the request to change fields now names the assay table, the cause of the root-half weakness gives the test, and the sentence that stood unchanged on the Rubisco value now names the column of NASA's table and the sign it stores.
+
+### Files, against commit `6c93cc2` (the public commit before this one)
+
+### Added (1 files)
+
+| Folder | Files |
+|---|---|
+| `further-findings/tables` | 1 |
+
+`further-findings/tables/R2-090_md5_mismatches.csv`
+
+### Removed (1 files)
+
+| Folder | Files |
+|---|---|
+| `further-findings/tables` | 1 |
+
+`further-findings/tables/R2-019_OSD-350_corrected_pairs.csv`
+
+### Renamed (16 files)
+
+Table files named the study twice, and it now appears once; two kit scripts (OSD-14 and OSD-289), their saved outputs and their sheets were given names that do not assert a side, because the entries' judgement no longer does. The folder of each file is unchanged. Old name, new name:
+
+| Old name | New name |
+|---|---|
+| `R2-005_OSD-720_OSD-720_run_links.csv` | `R2-005_OSD-720_run_links.csv` |
+| `R2-006_OSD-825_OSD-825_run_links.csv` | `R2-006_OSD-825_run_links.csv` |
+| `R2-007_OSD-871_OSD-871_run_links.csv` | `R2-007_OSD-871_run_links.csv` |
+| `R2-019_OSD-350_OSD-350_accessions.csv` | `R2-019_OSD-350_accessions.csv` |
+| `R2-032_OSD-272_OSD-272_order_of_preservation.csv` | `R2-032_OSD-272_order_of_preservation.csv` |
+| `R2-039_OSD-340_OSD-340_runs.csv` | `R2-039_OSD-340_runs.csv` |
+| `R2-040_OSD-391_OSD-391_runs.csv` | `R2-040_OSD-391_runs.csv` |
+| `R2-052_OSD-254_OSD-254_dissection_dates.csv` | `R2-052_OSD-254_dissection_dates.csv` |
+| `R2-054_OSD-270_OSD-270_OSD-352_carcass_weights.csv` | `R2-054_OSD-270_OSD-352_carcass_weights.csv` |
+| `R2-057_OSD-794_OSD-794_collection_dates.csv` | `R2-057_OSD-794_collection_dates.csv` |
+| `R2-008_OSD-14_vessel_gravity_labels_reversed.md` | `R2-008_OSD-14_gravity_labels_contradict_OSD-15.md` |
+| `R2-010_OSD-289_MHU2_flight_gravity_labels_exchanged.md` | `R2-010_OSD-289_labels_contradict_depositors_titles.md` |
+| `OSD-14_vessel_gravity_labels_reversed.py` | `OSD-14_gravity_labels_contradict_OSD-15.py` |
+| `OSD-289_MHU2_flight_gravity_labels_exchanged.py` | `OSD-289_labels_contradict_depositors_titles.py` |
+| `OSD-14_vessel_gravity_labels_reversed.txt` | `OSD-14_gravity_labels_contradict_OSD-15.txt` |
+| `OSD-289_MHU2_flight_gravity_labels_exchanged.txt` | `OSD-289_labels_contradict_depositors_titles.txt` |
+
+### Changed (76 files)
+
+| Folder | Files |
+|---|---|
+| `(repository root)` | 5 |
+| `further-findings` | 4 |
+| `further-findings/not-confirmed` | 4 |
+| `further-findings/sheets` | 56 |
+| `how-it-was-tested` | 1 |
+| `how-it-was-tested/lead-not-confirmed-OSD-43` | 1 |
+| `how-it-was-tested/reprocessing-predictions` | 1 |
+| `verification-kit` | 4 |
+
+### Difference in numbers
+
+Added 1 files; removed 1; renamed 16; changed 76. The first report's PDF is byte for byte as before; the second report's PDF is the revised one, which is held by the commit carrying the tag `second-report-revised-2026-12-20`.
+
 ## 20 December 2026: ledger and tags added
 
 Commit after `df0f012`. This update adds the ledger, [LEDGER.md](LEDGER.md), which records what was reported, when, which commit holds each report as it stood, what has been sent to NASA and what has not, and it changes two files. Two tags were created in the repository history: `first-report-as-sent-2026-12-18` (commit `5357a59`) and `second-report-2026-12-20` (commit `df0f012`). Neither report is changed: both PDFs are byte for byte as in `df0f012`.

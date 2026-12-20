@@ -1,5 +1,5 @@
 {
- "description": "One record per script of the verification kit: the run whose output is saved in the folder outputs/ of the published verification-kit/ folder. utc_run is the time printed by the script at its start; run_seconds is the wall-clock time measured by run_all.py (two scripts ran at the same time); category says whether the finding is one of the 100 findings of the second report, an item not counted among them (a lesser item or a quality observation), or finding A1 of the first report.",
+ "description": "One record per script of the verification kit: the run whose output is saved in the folder outputs/ of the published verification-kit/ folder. utc_run is the time printed by the script at its start; run_seconds is the wall-clock time measured by run_all.py (two scripts ran at the same time); category says whether the finding is one of the findings of the second report, an item not counted among them (a lesser item or a quality observation), or finding A1 of the first report.",
  "summary": {
   "scripts": 62,
   "second_report_findings": 59,
@@ -43,7 +43,7 @@
    "category": "finding of the second report"
   },
   {
-   "file": "OSD-14_vessel_gravity_labels_reversed.py",
+   "file": "OSD-14_gravity_labels_contradict_OSD-15.py",
    "studies": [
     "OSD-14"
    ],
@@ -364,7 +364,7 @@
    "category": "finding of the second report"
   },
   {
-   "file": "OSD-289_MHU2_flight_gravity_labels_exchanged.py",
+   "file": "OSD-289_labels_contradict_depositors_titles.py",
    "studies": [
     "OSD-289"
    ],
@@ -408,7 +408,7 @@
    "category": "finding of the second report"
   },
   {
-   "file": "OSD-303_nonexistent_taxon_and_duplicate_source_name.py",
+   "file": "OSD-303_wrong_taxon_and_duplicate_source_name.py",
    "studies": [
     "OSD-303"
    ],
@@ -717,5 +717,5 @@
    "category": "finding of the second report"
   }
  ],
- "statement": "The saved output of each of the 62 scripts carries the UTC time of its run, printed by the script itself: all 62 ran between 01:55 and 02:05 UTC on 20 December 2026, and all 62 end with the line FINDING REPRODUCED.  Separately, 6 scripts were run from the published folder itself on 20 December 2026 (UTC): OSD-128, OSD-301, OSD-532, OSD-625, OSD-683, OSD-210; all 6 ended with FINDING REPRODUCED."
+ "statement": "The saved output of each of the 62 scripts carries the UTC time of its run, printed by the script itself: all 62 ran between 01:55 and 02:05 UTC on 20 December 2026, and all 62 end with the line FINDING REPRODUCED.  Separately, 6 scripts were run from the published folder itself on 20 December 2026 (UTC): OSD-128, OSD-210, OSD-301, OSD-532, OSD-625, OSD-683; all 6 ended with FINDING REPRODUCED."
 }

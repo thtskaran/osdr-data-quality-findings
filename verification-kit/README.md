@@ -19,7 +19,7 @@ From the folder that holds the scripts:
 
 ## How long it takes
 
-The run times of the saved outputs (`kit_runs.json` in the repository that contains this folder, field `run_seconds`) are: median 12.5 s, longest 61 s (OSD-244_baseline_euthanasia_date_is_the_ground_date.py); the 62 run times add up to 1061 s, about 18 minutes. They were measured on 20 December 2026 (UTC) with two scripts running at the same time. Expect a full run of `run_all.py`, one script at a time, to take about that total on a similar connection. The scripts that read a count table (OSD-217, OSD-245, OSD-247, OSD-379, OSD-426 and OSD-455) download 4 to 204 MB; each of the others downloads about 5 MB or less.
+The run times of the saved outputs (`kit_runs.json` in the repository that contains this folder, field `run_seconds`) are: median 12.5 s, longest 61 s (OSD-244_baseline_euthanasia_date_is_the_ground_date.py); the 62 run times add up to 1061 s, about 18 minutes. They were measured on 20 December 2026 (UTC) with two scripts running at the same time. A full run of `run_all.py`, one script at a time, takes about that total on a similar connection; an independent run from a fresh clone on 20 December 2026, on a slower connection shared with other downloads, took 3165 s, about 53 minutes. The scripts that read a count table download more than the others: about 4 MB (OSD-426), 5 MB (OSD-217), 11 MB (OSD-247), 12 MB (OSD-245) and 25 MB (OSD-379). The script `OSD-455_two_processed_columns_copy_a_neighbour.py` reads a table of 204 MB as a stream and stops after a time budget of 150 seconds, saying how many rows it read; each of the other scripts downloads about 5 MB or less.
 
 ## What the last line means
 
@@ -41,7 +41,7 @@ Some findings rest on reading sequences, on recomputing NASA's contrasts or on a
 
 ## Saved outputs
 
-The folder `outputs/` holds one saved output per script, from a run of the scripts on 20 December 2026 (UTC): 62 of 62 ended with `FINDING REPRODUCED`. `kit_runs.json` records for each script its study, working id, the time printed at the start of the run, the last line and the run time; the table below gives the date of each saved output.
+The folder `outputs/` holds one saved output per script and a summary file, `_summary.csv`, from a run of the scripts on 20 December 2026 (UTC): 62 of 62 ended with `FINDING REPRODUCED`. `kit_runs.json` records for each script its study, working id, the time printed at the start of the run, the last line and the run time; the table below gives the date of each saved output.
 
 ## The scripts, by study number
 
@@ -120,7 +120,9 @@ The analysis was carried out with Argus (argus.obvix.io), an AI-assisted researc
 - 62 scripts: 59 for findings of the second report, 2 for items not counted among the findings (a quality observation, OSD-245, and a lesser item, OSD-565) and 1 for finding A1 of the first report. The script of first report A1 is `OSD-217_root_and_leaf_labels_crossed.py`.
 - [`kit_runs.json`](kit_runs.json) records, for each script, the UTC time of the run printed in its saved output, the run time, the last line and the kind of item it concerns.
 - The table above names each script by study and working id. The public id (R2-001 to R2-101, second report) of the finding a script belongs to is in the column `kit_script` of [../further-findings/findings.csv](../further-findings/findings.csv) and on the finding's line in [../further-findings/FINDINGS.md](../further-findings/FINDINGS.md); a lesser item, a quality observation and first report A1 have none. Scripts keep their names.
+- Two scripts were renamed on 20 December 2026, because their names said more than the entries' judgement: `OSD-14_vessel_gravity_labels_reversed.py` is now `OSD-14_gravity_labels_contradict_OSD-15.py` and `OSD-289_MHU2_flight_gravity_labels_exchanged.py` is now `OSD-289_labels_contradict_depositors_titles.py`. Their saved outputs were produced under the old names and carry the old names inside the output; the content of the scripts and of the outputs is unchanged.
+- Run time: `OSD-455_two_processed_columns_copy_a_neighbour.py` reads a 204 MB table. It stops reading after a time budget of 150 seconds and reports how many rows it read; on a slower connection it may read only part of the table (the saved output read all 44,397 rows), and it says so. To raise the budget, change the number 150 in the call of `streamed_csv_columns` and in the line that prints 'time budget 150 s' in that script.
 
 ### What the saved outputs show
 
-The saved output of each of the 62 scripts carries the UTC time of its run, printed by the script itself: all 62 ran between 01:55 and 02:05 UTC on 20 December 2026, and all 62 end with the line FINDING REPRODUCED.  Separately, 6 scripts were run from the published folder itself on 20 December 2026 (UTC): OSD-128, OSD-301, OSD-532, OSD-625, OSD-683, OSD-210; all 6 ended with FINDING REPRODUCED.
+The saved output of each of the 62 scripts carries the UTC time of its run, printed by the script itself: all 62 ran between 01:55 and 02:05 UTC on 20 December 2026, and all 62 end with the line FINDING REPRODUCED.  Separately, 6 scripts were run from the published folder itself on 20 December 2026 (UTC): OSD-128, OSD-210, OSD-301, OSD-532, OSD-625, OSD-683; all 6 ended with FINDING REPRODUCED.

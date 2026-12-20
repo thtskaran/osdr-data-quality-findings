@@ -15,7 +15,7 @@
 
 ## What is wrong
 
-The two samples of subject A584, taken before and after training, are placed in different age groups by NASA's sample table: 'Young Adult' and '18-39' for the post-training sample, 'Middle Adult' and '40-60' for the pre-training sample. One person cannot be in both groups, and here the sample taken later (day 56) is in a younger age group than the sample taken earlier (day 0). The original deposit of the pre-training sample (GSM2793249) gives 'middle aged adult'. A smaller fault in the same table: for subject C600 the developmental stage says 'Middle Adult' while the age factor says '18-39'.
+The two samples of subject A584, taken before and after training, are placed in different age groups by NASA's sample table, in the columns 'Characteristics[developmental stage]' and 'Factor Value[Age]': 'Young Adult' and '18-39' for the post-training sample, 'Middle Adult' and '40-60' for the pre-training sample. One person cannot be in both groups, and here the sample taken later (day 56) is in a younger age group than the sample taken earlier (day 0). The original deposit of the pre-training sample (GSM2793249) gives 'middle aged adult'. A smaller fault in the same table: for subject C600 the developmental stage says 'Middle Adult' while the age factor says '18-39'.
 
 ## Where
 
@@ -27,7 +27,7 @@ GSM4716101 (A584_post, 'day 56'): 'Young Adult', '18-39'. GSM4716231 (A584, 'day
 
 ## What the independent source says
 
-Read on 20 December 2026 (UTC). GEO GSM4716101: 'age group: young adult'. GEO GSM4716231 (title 'A584', 'training status: PRE'): 'age group: middle aged adult'. The original deposit GSM2793249 ('In vivo human muscle [A584]', series GSE104235), listed by GEO as alternative to GSM4716231: 'developmental stage: middle aged adult'. GEO GSM4716215: 'age group: young adult'; its original deposit GSM2793622 ('In vivo human muscle [C600]'): 'developmental stage: young adult'.
+Read on 20 December 2026 (UTC). Gene Expression Omnibus (GEO) GSM4716101: 'age group: young adult'. GEO GSM4716231 (title 'A584', 'training status: PRE'): 'age group: middle aged adult'. The original deposit GSM2793249 ('In vivo human muscle [A584]', series GSE104235), listed by GEO as alternative to GSM4716231: 'developmental stage: middle aged adult'. GEO GSM4716215: 'age group: young adult'; its original deposit GSM2793622 ('In vivo human muscle [C600]'): 'developmental stage: young adult'.
 
 ## Where the error is, in our judgement
 
@@ -37,7 +37,7 @@ Basis: NASA's own files contradict each other.
 
 ## How we know
 
-NASA's values for both A584 samples equal the GEO values for the same samples, so the contradiction is in the deposit as NASA copied it. For C600 the deposit and NASA's age factor agree and only NASA's stage cell differs. Which A584 sample is wrong is open. The original deposit of the pre-training sample says 'middle aged adult', which suggests that the value of the post-training sample is the wrong one; this is our inference.
+For A584, NASA's values for both samples equal the GEO values for the same samples, so the contradiction is in the deposit as NASA copied it. Which A584 sample is wrong is open. The original deposit of the pre-training sample says 'middle aged adult', which suggests that the value of the post-training sample is the wrong one; this is our inference. The judgement above is for A584. For C600 the deposit and NASA's age factor agree and only NASA's stage cell differs, so that smaller fault is in NASA's table alone.
 
 ## What is built on it
 
@@ -53,13 +53,13 @@ No NASA processed table uses this value. The study files are raw CEL files with 
 
 ## Limits
 
-Which of the two A584 samples carries the wrong age group is not settled by the files we compared; we name GSM4716101 only from the original deposit of the pre-training sample. The C600 stage cell is a separate, smaller inconsistency (1 of 230 rows).
+Which of the two A584 samples carries the wrong age group is not settled by the files we compared. We name GSM4716101 as the probable error only because the original deposit of the pre-training sample (GSM2793249) says 'middle aged adult'. The C600 stage cell is a separate, smaller inconsistency (1 of 230 rows).
 
 ## Check it yourself
 
 1. Open s_OSD-354.txt and filter 'Characteristics[Study Subject]' for 'A584': GSM4716101 shows 'Young Adult' and '18-39', GSM4716231 shows 'Middle Adult' and '40-60'.
 2. Open GEO GSM4716231 and GSM2793249: both say middle aged adult. Open GEO GSM4716101: 'age group: young adult'.
-3. Open the row GSM4716215 (C600): stage 'Middle Adult' next to age '18-39'.
+3. In s_OSD-354.txt open the row with 'Sample Name' GSM4716215 (C600): 'Characteristics[developmental stage]' is 'Middle Adult' next to 'Factor Value[Age]' '18-39'.
 
 ## Correction requested
 

@@ -15,11 +15,11 @@
 
 ## What is wrong
 
-s_OSD-794.txt gives Comment[Collection Date] '06-Feb-2017' for all 96 samples. Table 1 of the paper that describes these samples gives the sampling date of each of the 96 sample IDs: 11 different days between 12/14/2016 and 6/26/2017, and 2/6/2017 only for the 10 samples of SET-3. NASA's date therefore differs from the paper's for 86 of 96 samples.
+Table 1 of the paper that describes these samples gives the sampling date of each of the 96 sample IDs: 11 different days between 12/14/2016 and 6/26/2017, and 2/6/2017 only for the 10 samples of SET-3. s_OSD-794.txt gives Comment[Collection Date] '06-Feb-2017' for all 96 samples, so its date differs from the paper's for 86 of 96 samples (for example JC-018: paper 12/28/2016, NASA '06-Feb-2017'; JC-004: paper 3/15/2017, NASA '06-Feb-2017'). The paper's dates for every row are in the repository table named under "Where".
 
 ## Where
 
-Study OSD-794, sample table s_OSD-794.txt, column 'Comment[Collection Date]', 86 of 96 rows: every row except the 10 SET-3 samples JC-003, JC-014, JC-020, JC-025, JC-046, JC-051, JC-062, JC-068, JC-073 and JC-094. The per-sample dates are in the table of affected rows in the repository.
+Study OSD-794, sample table s_OSD-794.txt, column 'Comment[Collection Date]', 86 of 96 rows: every row except the 10 SET-3 samples JC-003, JC-014, JC-020, JC-025, JC-046, JC-051, JC-062, JC-068, JC-073 and JC-094. The per-sample dates, paper against NASA, are in the repository table further-findings/tables/R2-057_OSD-794_collection_dates.csv.
 
 ## What NASA's record says
 
@@ -31,7 +31,7 @@ The paper Danko et al., 'Characterization of Spacesuit Associated Microbial Comm
 
 ## Table of the affected rows
 
-One row for each affected row of NASA's file: the row key, the column, the present value and the requested value. The same table is in [tables/R2-057_OSD-794_OSD-794_collection_dates.csv](../tables/R2-057_OSD-794_OSD-794_collection_dates.csv).
+One row for each affected row of NASA's file: the row key, the column, the present value and the requested value. The same table is in [tables/R2-057_OSD-794_collection_dates.csv](../tables/R2-057_OSD-794_collection_dates.csv).
 
 | row_key_source_name | sample_name | study | file | column | present_value | requested_value_paper_Table1 | paper_Table1_sampling_date_iso | paper_Table1_set | biosample | biosample_collection_date_via_ENA | paper_and_biosample_agree |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -122,17 +122,19 @@ One row for each affected row of NASA's file: the row key, the column, the prese
 | JC-027 | SRX5952119 | OSD-794 | s_OSD-794.txt | Comment[Collection Date] | 06-Feb-2017 | 16-May-2017 | 2017-05-16 | SET-5 | SAMN11931047 | 2017-03-16 | no |
 | JC-028 | SRX5952120 | OSD-794 | s_OSD-794.txt | Comment[Collection Date] | 06-Feb-2017 | 30-May-2017 | 2017-05-30 | SET-5 | SAMN11931048 | 2017-03-16 | no |
 
-Table file: [R2-057_OSD-794_OSD-794_collection_dates.csv](../tables/R2-057_OSD-794_OSD-794_collection_dates.csv)
+Table file: [R2-057_OSD-794_collection_dates.csv](../tables/R2-057_OSD-794_collection_dates.csv)
 
 ## Where the error is, in our judgement
 
 **NASA's record.**
 
-Basis: NASA's record against the depositors' record, and a further independent line agrees with the depositors' record. For 78 of the 96 samples the paper's Table 1 and the BioSample record give the same date, and for the 86 rows concerned NASA's date equals neither.
+Basis: NASA's record against the depositors' record, and a further independent line agrees with the depositors' record.
+
+**Basis note.** For 68 of the 86 rows concerned, the paper's Table 1 and the BioSample record give the same date and NASA's date differs from it; for the other 18 rows the paper and the BioSample record disagree with each other and NASA's date equals neither. For the 10 SET-3 rows all three agree.
 
 ## How we know
 
-NASA's single date equals the paper's for 10 of 96 samples and no per-sample source gives it for the rest. For 18 samples the BioSample date and the paper disagree (for example JC-035: BioSample '2016-03-15', paper '3/15/2017'), so the archive is also wrong for some samples; we take the paper's Table 1 as the reference where the two disagree, which is our judgement: it gives a date for every sample ID on one scale and one BioSample date (JC-035, '2016-03-15') lies outside the December 2016 to June 2017 sampling period that the paper states.
+NASA's single date equals the paper's for 10 of 96 samples and no per-sample source gives it for the rest. For 18 samples the BioSample date and the paper disagree (for example JC-035: BioSample '2016-03-15', paper '3/15/2017'), so the archive is also wrong for some samples; where the two disagree we take the paper's Table 1 as the reference, which is our judgement: it gives a date for every one of the 96 sample IDs, and the BioSample date of JC-035 ('2016-03-15') lies outside the December 2016 to June 2017 sampling period that the paper states.
 
 ## What is built on it
 
@@ -149,7 +151,7 @@ No NASA processed table uses this value. Collection date is a comment in the sam
 
 ## Limits
 
-The paper's Table 1 is not machine-readable metadata, so we transcribed it; we read all 96 sample IDs and dates from it. The paper's date and the BioSample date disagree for 18 samples (SET-1: 7, SET-2: 5, SET-5: 4, SET-4: 1, SET-7: 1), so a single correct value for those needs the depositors.
+The paper's Table 1 is not machine-readable metadata, so we transcribed it; we read all 96 sample IDs and dates from it. The paper's date and the BioSample date disagree for 18 samples (SET-1: 7, SET-2: 5, SET-5: 4, SET-4: 1, SET-7: 1), so a single correct value for those needs the depositors. A single collection date on most rows of a study is not in itself a fault: columns of that kind occur in 13 other studies of NASA's records, and a date shared by samples collected together is legitimate. The finding rests on the paper's 11 dates, which differ from the field row by row.
 
 ## Check it yourself
 
@@ -159,7 +161,7 @@ The paper's Table 1 is not machine-readable metadata, so we transcribed it; we r
 
 ## Correction requested
 
-In s_OSD-794.txt, column 'Comment[Collection Date]' (row key: Source Name), for 68 of the 86 rows concerned replace '06-Feb-2017' with the date that Table 1 of the paper and the BioSample record both give (example: JC-004, Sample Name 'SRX5952053', '15-Mar-2017'). For the other 18 rows (JC-001, JC-002, JC-005, JC-006, JC-013, JC-018, JC-019, JC-023, JC-024, JC-027, JC-028, JC-034, JC-035, JC-038, JC-039, JC-043, JC-044 and JC-045) the paper and the BioSample record disagree: we ask first for the depositors' confirmation; if NASA cannot wait, we ask for the date of Table 1 (example: JC-018, Sample Name 'SRX5952027', '28-Dec-2016', where the BioSample says '2016-12-16'), because Table 1 gives a date for every sample ID on one scale and one BioSample date (JC-035, '2016-03-15') lies outside the December 2016 to June 2017 sampling period that the paper states. The 10 SET-3 rows keep '06-Feb-2017'.
+In s_OSD-794.txt, column 'Comment[Collection Date]' (row key: Source Name), for 68 of the 86 rows concerned replace '06-Feb-2017' with the date that Table 1 of the paper and the BioSample record both give (example: JC-004, Sample Name 'SRX5952053', '15-Mar-2017'; all 86 rows are in further-findings/tables/R2-057_OSD-794_collection_dates.csv). For the other 18 rows (JC-001, JC-002, JC-005, JC-006, JC-013, JC-018, JC-019, JC-023, JC-024, JC-027, JC-028, JC-034, JC-035, JC-038, JC-039, JC-043, JC-044 and JC-045) the paper and the BioSample record disagree: we ask first for the depositors' confirmation; if NASA decides not to wait for the depositors, we suggest the date of Table 1 (example: JC-018, Sample Name 'SRX5952027', '28-Dec-2016', where the BioSample says '2016-12-16'), for the reason given under "Where the error is". The 10 SET-3 rows keep '06-Feb-2017'.
 
 ## Open for the depositing laboratory
 

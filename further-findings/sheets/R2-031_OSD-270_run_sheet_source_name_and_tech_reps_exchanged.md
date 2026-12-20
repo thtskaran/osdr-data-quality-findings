@@ -23,7 +23,7 @@ Study OSD-270, run sheet GLDS-270_rna_seq_bulkRNASeq_v2_runsheet.csv, columns 'S
 
 ## What NASA's record says
 
-'Source Name' is 'False' in all 5 rows. 'Has Tech Reps' is 'RR3_FLT_F1', 'RR3_FLT_F2', 'RR3_FLT_F9', 'RR3_GC_G7' and 'RR3_GC_G8' respectively.
+'Source Name' is 'False' in all 5 rows. In the rows RR3_HRT_FLT_F1, RR3_HRT_FLT_F2, RR3_HRT_FLT_F9, RR3_HRT_GC_G7 and RR3_HRT_GC_G8, in that order, 'Has Tech Reps' is 'RR3_FLT_F1', 'RR3_FLT_F2', 'RR3_FLT_F9', 'RR3_GC_G7' and 'RR3_GC_G8'.
 
 ## What the independent source says
 
@@ -37,7 +37,7 @@ Basis: NASA's own files contradict each other.
 
 ## How we know
 
-A True/False flag cannot be an animal name, and the animal names match the 'Source Name' values of NASA's own sample table. We infer that the run-sheet generator wrote the two columns in the wrong order.
+A True/False flag cannot be an animal name, and the animal names in 'Has Tech Reps' are the 'Source Name' values that NASA's own sample table gives for the same five samples. The two columns therefore hold each other's content in all 5 rows.
 
 ## What is built on it
 
@@ -62,7 +62,7 @@ None.
 
 ## Correction requested
 
-In GLDS-270_rna_seq_bulkRNASeq_v2_runsheet.csv, columns 'Source Name' and 'Has Tech Reps', rows keyed by 'Sample Name'. Row RR3_HRT_FLT_F1: 'Source Name' present 'False', requested 'RR3_FLT_F1'; 'Has Tech Reps' present 'RR3_FLT_F1', requested 'False'. Row RR3_HRT_FLT_F2: 'Source Name' present 'False', requested 'RR3_FLT_F2'; 'Has Tech Reps' present 'RR3_FLT_F2', requested 'False'. Row RR3_HRT_FLT_F9: 'RR3_FLT_F9' and 'False' likewise. Row RR3_HRT_GC_G7: 'RR3_GC_G7' and 'False' likewise. Row RR3_HRT_GC_G8: 'RR3_GC_G8' and 'False' likewise. Then republish the run sheet. No processed table needs regenerating on account of this fault.
+In GLDS-270_rna_seq_bulkRNASeq_v2_runsheet.csv, columns 'Source Name' and 'Has Tech Reps', rows keyed by 'Sample Name'. Row RR3_HRT_FLT_F1: 'Source Name' present 'False', requested 'RR3_FLT_F1'; 'Has Tech Reps' present 'RR3_FLT_F1', requested 'False'. Row RR3_HRT_FLT_F2: 'Source Name' present 'False', requested 'RR3_FLT_F2'; 'Has Tech Reps' present 'RR3_FLT_F2', requested 'False'. Row RR3_HRT_FLT_F9: 'Source Name' present 'False', requested 'RR3_FLT_F9'; 'Has Tech Reps' present 'RR3_FLT_F9', requested 'False'. Row RR3_HRT_GC_G7: 'Source Name' present 'False', requested 'RR3_GC_G7'; 'Has Tech Reps' present 'RR3_GC_G7', requested 'False'. Row RR3_HRT_GC_G8: 'Source Name' present 'False', requested 'RR3_GC_G8'; 'Has Tech Reps' present 'RR3_GC_G8', requested 'False'. Then republish the run sheet. No processed table needs regenerating on account of this fault.
 
 ## Open for the depositing laboratory
 

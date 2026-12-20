@@ -1,4 +1,4 @@
-# R2-038, OSD-120: 1 of 89 image rows links a ground-control plate photograph to a flight sample
+# R2-038, 1 of 89 image rows links a ground-control plate photograph to a flight sample
 
 *Finding R2-038 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands**.*
 
@@ -15,7 +15,7 @@
 
 ## What is wrong
 
-In the image-analysis assay table of OSD-120, the row of the flight sample Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13 (Col-0 PhyD, dark-grown, spaceflight) links a photograph named for a different sample, the ground-control WS sample GSM2493773, and taken with the ground camera. The sample's own photograph is on NASA's file list, and NASA's curation workbook in the same study names it.
+In the image-analysis assay table of OSD-120, the row of the flight sample Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13 (Col-0 PhyD, dark-grown, spaceflight) links a photograph named for a different sample, the ground-control WS sample GSM2493773, and taken with the ground camera. The sample's own two photographs (image1 and image2) are on NASA's file list, and NASA's curation workbook in the same study names image2 for this row.
 
 ## Where
 
@@ -37,11 +37,11 @@ Basis: NASA's own files contradict each other.
 
 ## How we know
 
-NASA's own curation workbook links the sample's own photograph, the linked file's name and embedded camera data belong to the ground plate, and the row's own camera field names the flight camera; the error is in the file name in the assay table.
+NASA's own curation workbook links the sample's own photograph. The linked file's name and its embedded camera data belong to the ground plate, and the row's own camera field names the flight camera. The error is therefore in the file name in the assay table.
 
 ## What is built on it
 
-No NASA processed table uses this value. The RNA-seq group table GLDS-120_rna_seq_SampleTable_GLbulkRNAseq.csv places GSM2493794 in 'Col.0.PhyD...Space.Flight...Dark.Treatment' and GSM2493773 in 'Wassilewskija.ecotype...Ground.Control...Dark.Treatment', and NASA publishes no processed morphometric result. A user who measures plants from the image assay table would measure a ground-control WS plate as the flight Col-0 PhyD sample.
+No NASA processed table uses this value. The RNA-seq SampleTable file GLDS-120_rna_seq_SampleTable_GLbulkRNAseq.csv places GSM2493794 in 'Col.0.PhyD...Space.Flight...Dark.Treatment' and GSM2493773 in 'Wassilewskija.ecotype...Ground.Control...Dark.Treatment', and NASA publishes no processed morphometric result. A user who measures plants from the image assay table would measure a ground-control WS plate as the flight Col-0 PhyD sample.
 
 ## Tests
 
@@ -49,7 +49,7 @@ No NASA processed table uses this value. The RNA-seq group table GLDS-120_rna_se
 |---|---|
 | First check | Confirmed: 1 of the 89 image rows that link a photograph names another sample's file; NASA's curation workbook gives the right file, and both of this sample's own photographs are on NASA's file list. |
 | Blind check | A separate run of the tool, asked to compare the sample accession and image file of each image row with NASA's curation workbook and GEO and not told what we had found, reported the same row (1 of 89 rows that carry a file) and the same correction from the workbook. |
-| Defence review | Stands: the camera data inside the linked file (Panasonic DMC-ZS3, 14 May 2014) are those of the ground camera, while the row names a Nikon D3S and the sample's own photograph was taken with a Nikon D3S on 13 May 2014. |
+| Defence review | Stands. The camera data inside the linked file (Panasonic DMC-ZS3, 14 May 2014) are those of the ground camera, while the row names a Nikon D3S and the sample's own photograph was taken with a Nikon D3S on 13 May 2014. |
 | Script on the live record | Run on 20 December 2026 (UTC) against NASA's live service: exactly one image row names a photograph of another sample (the flight sample GSM2493794 lists the ground sample GSM2493773's photograph). Finding reproduced. |
 
 ## Limits

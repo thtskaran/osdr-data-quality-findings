@@ -1,4 +1,4 @@
-# R2-039, 41 of 52 exome runs of OSD-340 are attached to another animal of the same group
+# R2-039, 41 of 52 sequencing runs of OSD-340 are attached to another animal of the same group
 
 *Finding R2-039 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands with a caveat**.*
 
@@ -15,11 +15,11 @@
 
 ## What is wrong
 
-For 41 of 52 samples, the sequencing run attached by NASA belongs, per ENA, to a different animal; in all 41 the other animal has the same genotype, radiation type and dose. For 16 of the 41, NASA's own 'Sex' value for the other animal differs from that of the sample it is attached to. Group membership does not change.
+For 41 of 52 samples, the sequencing run attached by NASA belongs, per ENA, to a different animal; in all 41 the other animal has the same genotype, radiation type and dose, so group membership does not change. For 16 of the 41, NASA's own 'Sex' value for the other animal differs from that of the sample it is attached to, so an analysis that uses sex would use the reads of an animal that NASA records as the opposite sex.
 
 ## Where
 
-Study OSD-340, assay table a_OSD-340_genome-sequencing_nucleotide-sequencing_Illumina.txt, columns 'Sample Name' and 'Raw Data File' (files GLDS-340_wgs_SRRnnnnnnn_1.fastq.gz and _2.fastq.gz), with NASA's sample table s_OSD-340.txt, column 'Characteristics[Sex]'. 41 of 52 rows. The 11 rows that carry the right run are animals 7, 15, 17, 152, 1, 5, 62, 182, 184, 169 and 102. All 41 rows are in the table accompanying this entry in the repository.
+Study OSD-340, assay table a_OSD-340_genome-sequencing_nucleotide-sequencing_Illumina.txt, columns 'Sample Name' and 'Raw Data File' (files GLDS-340_wgs_SRRnnnnnnn_1.fastq.gz and _2.fastq.gz), with NASA's sample table s_OSD-340.txt, column 'Characteristics[Sex]'. NASA's assay table gives 'Whole Exome Sequencing' in 'Parameter Value[library strategy]', although its file name says 'genome-sequencing' and the raw files are named 'wgs'; ENA lists the runs with library strategy 'WXS'. 41 of 52 rows. The 11 rows that carry the right run are animals 7, 15, 17, 152, 1, 5, 62, 182, 184, 169 and 102 (the 'Sample Name' of animal 102 is '102 - 896 - sham +/-;' as written, with a trailing semicolon). All 41 rows are in further-findings/tables/R2-039_OSD-340_runs.csv.
 
 ## What NASA's record says
 
@@ -31,7 +31,7 @@ ENA read-run records of project PRJNA487630, read on 20 December 2026 (UTC): SRR
 
 ## Table of the affected rows
 
-One row for each affected row of NASA's file: the row key, the column, the present value and the requested value. The same table is in [tables/R2-039_OSD-340_OSD-340_runs.csv](../tables/R2-039_OSD-340_OSD-340_runs.csv).
+One row for each affected row of NASA's file: the row key, the column, the present value and the requested value. The same table is in [tables/R2-039_OSD-340_runs.csv](../tables/R2-039_OSD-340_runs.csv).
 
 | row_key_sample_name | study | file | column | present_value | requested_value | animal_number | run_nasa_attaches | animal_ENA_gives_that_run | run_ENA_gives_this_animal | ENA_sample_alias_of_requested_run | alias_against_sample_name | sex_NASA_gives_this_sample | sex_NASA_gives_the_other_animal |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -77,7 +77,7 @@ One row for each affected row of NASA's file: the row key, the column, the prese
 | 164 - 360 - sham +/- | OSD-340 | a_OSD-340_genome-sequencing_nucleotide-sequencing_Illumina.txt | Raw Data File | GLDS-340_wgs_SRR7749733_1.fastq.gz, GLDS-340_wgs_SRR7749733_2.fastq.gz | GLDS-340_wgs_SRR7749745_1.fastq.gz, GLDS-340_wgs_SRR7749745_2.fastq.gz | 164 | SRR7749733 | 101 | SRR7749745 | 164 - 360 - sham +/- | equal | Female | Male |
 | 179 - 684 - sham +/- | OSD-340 | a_OSD-340_genome-sequencing_nucleotide-sequencing_Illumina.txt | Raw Data File | GLDS-340_wgs_SRR7749745_1.fastq.gz, GLDS-340_wgs_SRR7749745_2.fastq.gz | GLDS-340_wgs_SRR7749705_1.fastq.gz, GLDS-340_wgs_SRR7749705_2.fastq.gz | 179 | SRR7749745 | 164 | SRR7749705 | 179 - 684 - sham +/- | equal | Male | Female |
 
-Table file: [R2-039_OSD-340_OSD-340_runs.csv](../tables/R2-039_OSD-340_OSD-340_runs.csv)
+Table file: [R2-039_OSD-340_runs.csv](../tables/R2-039_OSD-340_runs.csv)
 
 ## Where the error is, in our judgement
 
@@ -91,14 +91,14 @@ ENA's sample alias and the depositors' library names, such as '170_S15', identif
 
 ## What is built on it
 
-No NASA processed table uses this value. NASA lists raw exome reads only. A user who works per animal, or matches NASA's sample names to the BioSample records, gets another animal's reads in 41 of 52 samples.
+No NASA processed table uses this value. NASA lists raw sequencing reads only. A user who works per animal, or matches NASA's sample names to the BioSample records, gets another animal's reads in 41 of 52 samples.
 
 ## Tests
 
 | Test | Result |
 |---|---|
 | First check | Confirmed: in 41 of 52 rows the run attached by NASA carries another animal's name in ENA. |
-| Second, independent check | Confirmed by a second, independent check of the same 41 of 52 rows. |
+| Second, independent check | Confirmed. A second derivation (a separate run of the tool) from the ENA read-run records of project PRJNA487630 and the BioSample records of all 52 samples found the same 41 of 52 rows whose run ENA assigns to another animal. In all 41 the other animal has the same genotype, radiation type and dose; in 16 the BioSample sex of the run's sample differs from NASA's 'Sex' of the row. Alias, title, library name and BioSample isolate agree with each other for 52 of 52 runs in the archive. |
 | Defence review | Stands with a caveat: the other animals are in the same group, and a test of the sex of the animals from the reads could not be run because its controls did not separate. |
 | Read-level comparison | 52 of 52 NASA read files are the run NASA attaches, and 41 of them are not the sample's own archive run. Only the first 350 KB of each file was compared, read by read in order, with the archive's runs; read 1 of every run is a 7-base index read, so read 2 was used. The test cannot show which animal a run belongs to. |
 | Script on the live record | Script run on 20 December 2026 (UTC) against NASA's live service and the archive: 41 of 52 listed runs belong to a different animal number in ENA. |
@@ -115,7 +115,7 @@ The assignment rests on ENA's sample aliases and library names, which come from 
 
 ## Correction requested
 
-In a_OSD-340_genome-sequencing_nucleotide-sequencing_Illumina.txt, column 'Raw Data File', rows keyed by 'Sample Name': give each of the 41 samples the two files of the run whose ENA sample alias equals its name. Examples. Row '112 - 502 - 0.1 Gy Fe +/-': present 'GLDS-340_wgs_SRR7749712_1.fastq.gz, GLDS-340_wgs_SRR7749712_2.fastq.gz', requested 'GLDS-340_wgs_SRR7749737_1.fastq.gz, GLDS-340_wgs_SRR7749737_2.fastq.gz'. Row '170 - 409 - 0.1 Gy Fe +/-': present the files of SRR7749751, requested the files of SRR7749712. The 41 pairs (sample, present run, requested run) are in the table accompanying this entry. We ask first for the depositors' confirmation (see the open question), then for this change. No processed table needs regenerating.
+In a_OSD-340_genome-sequencing_nucleotide-sequencing_Illumina.txt, column 'Raw Data File', rows keyed by 'Sample Name': give each of the 41 samples the two files of the run whose ENA sample alias equals its name. For example, row '112 - 502 - 0.1 Gy Fe +/-': present 'GLDS-340_wgs_SRR7749712_1.fastq.gz, GLDS-340_wgs_SRR7749712_2.fastq.gz', requested 'GLDS-340_wgs_SRR7749737_1.fastq.gz, GLDS-340_wgs_SRR7749737_2.fastq.gz'. Row '170 - 409 - 0.1 Gy Fe +/-': present the files of SRR7749751, requested the files of SRR7749712. The 41 pairs (sample, present run, requested run) are in further-findings/tables/R2-039_OSD-340_runs.csv. We ask first for the depositors' confirmation (see the open question), then for this change. No processed table needs regenerating.
 
 ## Open for the depositing laboratory
 

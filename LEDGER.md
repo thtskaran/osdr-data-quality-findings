@@ -12,6 +12,7 @@ The analysis was carried out with Argus ([argus.obvix.io](https://argus.obvix.io
 |---|---|---|---|---|
 | **First report**: 42 findings in 87 studies ([OSDR-findings-verification-report.pdf](OSDR-findings-verification-report.pdf)) | 18 December 2026 | `5357a5917543162a773365e5faa28f1ff79e42cf`, committed on 18 December 2026 at 17:45 UTC | `first-report-as-sent-2026-12-18` | **Sent** by email on 18 December 2026, and submitted through NASA's contact form on the same day |
 | **Second report**: 101 further findings in 90 studies, and corrections to 11 findings of the first report ([OSDR-further-findings-report.pdf](OSDR-further-findings-report.pdf)) | 20 December 2026 | `df0f01275a6545d433810c3486b1291ab0c58a95`, committed on 20 December 2026 at 04:33 UTC | `second-report-2026-12-20` | **Not yet sent** when this entry was written. It will be sent to the same recipients, as a reply to the email of 18 December 2026. The date will be entered below when it has gone |
+| **Second report, revised**: 101 further findings in 90 studies, and corrections to 11 findings of the first report ([OSDR-further-findings-report.pdf](OSDR-further-findings-report.pdf)) | 20 December 2026 | the commit that carries the tag; its hash is entered in the next ledger entry | `second-report-revised-2026-12-20` | **Not yet sent.** This is the version that will be sent, as a reply to the email of 18 December 2026. The date will be entered below when it has gone |
 
 To see the repository exactly as it stood for a report, open the tag: for the first report,
 [github.com/thtskaran/osdr-data-quality-findings/tree/first-report-as-sent-2026-12-18](https://github.com/thtskaran/osdr-data-quality-findings/tree/first-report-as-sent-2026-12-18);
@@ -50,6 +51,8 @@ description of the checks. The archive file of the first publication was removed
 for file. The full list of files added, changed and removed is in [CHANGELOG.md](CHANGELOG.md).
 
 **20 December 2026.** This ledger was added, and the two tags named above were created.
+
+**20 December 2026.** Before the second report was sent, it was proofread word for word, and every finding was checked again by independent runs of the tool, working only from this public repository and NASA's live service. The report was revised. The revised report is the one that will be sent, as a reply to the email of 18 December 2026. It is held by the commit that carries the tag `second-report-revised-2026-12-20`; the hash of that commit is entered in the next entry. The report as first published on 20 December 2026 stays at `df0f012` (tag `second-report-2026-12-20`) and is not the one that will be sent. The number of findings is 101, split 28 / 30 / 43 by seriousness, as in the report first published. The files that changed are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## What has not been done, as of the last entry
 

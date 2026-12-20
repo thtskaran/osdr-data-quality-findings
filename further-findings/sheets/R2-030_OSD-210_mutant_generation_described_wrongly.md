@@ -1,6 +1,6 @@
-# R2-030, OSD-210: Genotype text of 2 of 5 mutants gives balloon M0 plants; they are particle-beam M1 plants
+# R2-030, Genotype text of 2 of 5 mutants gives balloon M0 plants; they are particle-beam M1 plants
 
-*Finding R2-030 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands**.*
+*Finding R2-030 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands with a caveat**.*
 
 | | |
 |---|---|
@@ -15,7 +15,7 @@
 
 ## What is wrong
 
-OSD-210 holds five Arabidopsis mutant samples, one of them a pool of mutants: three from seeds flown on a high-altitude balloon above Antarctica (ANT, generation M0) and two from the next generation (M1) of seeds exposed to simulated galactic cosmic rays at Brookhaven National Laboratory (BNL). NASA's Genotype factor describes the two BNL mutants, GSM3426326 and GSM3426327, as 'from the M0 generation of ANT plants'. GEO and the paper give them as M1 generation of BNL plants, and NASA's own radiation fields on the same rows name the beam.
+OSD-210 holds five Arabidopsis mutant samples: three from seeds flown on a high-altitude balloon above Antarctica (ANT, generation M0: Mutant #1, Mutant #2 and a pool of Mutants #7 and #8) and two, Mutant #4 and Mutant #5, from the next generation (M1) of seeds exposed to simulated galactic cosmic rays at Brookhaven National Laboratory (BNL). NASA's Genotype factor describes the two BNL mutants, GSM3426326 and GSM3426327, as 'from the M0 generation of ANT plants'. GEO and the paper give them as M1 generation of BNL plants, and NASA's own radiation fields on the same rows name the cosmic-ray simulation of the NASA Space Radiation Laboratory (NSRL) at Brookhaven.
 
 ## Where
 
@@ -23,7 +23,7 @@ Study OSD-210, sample table s_OSD-210.txt, column 'Factor Value[Genotype]'; 2 of
 
 ## What NASA's record says
 
-Factor Value[Genotype] is 'Mutant #4, from the M0 generation of ANT plants' for GSM3426326 and 'Mutant #5, from the M0 generation of ANT plants' for GSM3426327. The same two rows have Factor Value[Ionizing Radiation] 'mixed radiation' and Parameter Value[ionizing radiation categorized by source] 'NSRL Galactic Cosmic Ray Simulation', while the three balloon rows have 'background radiation' and 'stratosphere'.
+Factor Value[Genotype] is 'Mutant #4, from the M0 generation of ANT plants' for GSM3426326 and 'Mutant #5, from the M0 generation of ANT plants' for GSM3426327. The same two rows have Factor Value[Ionizing Radiation] 'mixed radiation' and Parameter Value[ionizing radiation categorized by source] 'NSRL Galactic Cosmic Ray Simulation', while the three balloon rows have 'background radiation' and 'stratosphere'. NASA's own 'nucleic acid extraction' protocol in i_Investigation.txt names the sequenced samples, among them 'Mutant4-M1BNL H13-1 H10' and 'Mutant5-M1BNL P18-3 F3'.
 
 ## What the independent source says
 
@@ -33,15 +33,17 @@ GEO series GSE121111, read on 19 December 2026 (UTC): GSM3426326 is titled 'Muta
 
 **NASA's record.**
 
-Basis: NASA's record against the depositors' record, and a further independent line agrees with the depositors' record. The paper names the two mutants Mutant4-M1BNL and Mutant5-M1BNL, and NASA's own radiation fields on the same two rows name the NSRL beam.
+Basis: NASA's record against the depositors' record, and a further independent line agrees with the depositors' record.
+
+**Basis note.** The depositors' record is GEO's sample records and the paper, which both give the two mutants as M1 BNL plants (Mutant4-M1BNL, Mutant5-M1BNL). The further line is NASA's own record: the radiation fields on the same two rows name the beam ('NSRL Galactic Cosmic Ray Simulation') and not the balloon flight ('stratosphere', as on the three balloon rows), and NASA's protocol text names the two samples 'Mutant4-M1BNL' and 'Mutant5-M1BNL'.
 
 ## How we know
 
-GEO and the paper agree with each other and with NASA's own radiation fields on the same two rows; only NASA's Genotype text differs, and it repeats the wording of the three balloon rows.
+GEO and the paper agree with each other, with NASA's own radiation fields on the same two rows and with NASA's own protocol text; only NASA's Genotype text differs, and it carries the words 'from the M0 generation of ANT plants' of the three balloon rows.
 
 ## What is built on it
 
-No NASA processed table uses this value. NASA holds the five raw sequencing read files and the metadata only. Each mutant has a Genotype value of its own, so no grouping of samples changes; anyone reading the Genotype text is told the wrong exposure and generation for two of the five mutants.
+No NASA processed table uses this value. NASA holds the five raw sequencing read files and the metadata only. Anyone reading the Genotype text is told the wrong exposure and generation for two of the five mutants.
 
 ## Tests
 
@@ -49,12 +51,12 @@ No NASA processed table uses this value. NASA holds the five raw sequencing read
 |---|---|
 | First check | Confirmed: 2 of 5 rows. GEO and the paper name these mutants M1 BNL, and NASA's own radiation fields on the same rows name the NSRL beam. |
 | Blind check | A separate run of the tool, asked to compare the genotype and generation text of the beam-irradiated mutants with the archive record and not told what we had found, reported the same 2 of 5 rows and the same corrected text from GEO. |
-| Defence review | Stands, with a caveat on the consequence only: the labels are unique to each sample, so nothing is grouped by them; the radiation factor of the two rows is right. |
+| Defence review | Stands with a caveat on the consequence only. The labels are unique to each sample, so nothing is grouped by them; the radiation factor of the two rows is right. |
 | Script on the live record | Run on 20 December 2026 (UTC) against NASA's live service and GEO: exactly GSM3426326 and GSM3426327 read M0 and ANT in NASA's record and M1 and BNL in GEO. Finding reproduced. |
 
 ## Limits
 
-None.
+Each mutant has a Genotype value of its own, so the wrong text changes no grouping of samples; this is the defence review's caveat, and it limits the consequence, not the finding.
 
 ## Check it yourself
 

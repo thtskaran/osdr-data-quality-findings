@@ -15,14 +15,14 @@ The folder `how-it-was-tested/` describes how the findings were tested and what 
 
 | | First report | Second report |
 |---|---|---|
-| Findings | 42 findings in 87 studies | 101 findings in 90 studies: 37 stand and 64 stand with a caveat; seriousness 1: 28, 2: 30, 3: 43 |
-| Report | Sent to NASA on 18 December 2026; tag `first-report-as-sent-2026-12-18` | Dated 20 December 2026 (173 pages); tag `second-report-2026-12-20`; to be sent to NASA as a reply to the email of 18 December 2026; see the [ledger](LEDGER.md). There is no embargo: the records are public. We will note NASA's responses in the ledger |
+| Findings | 42 findings in 87 studies | 101 findings in 90 studies: 25 stand and 76 stand with a caveat; seriousness 1: 28, 2: 30, 3: 43 |
+| Report | Sent to NASA on 18 December 2026; tag `first-report-as-sent-2026-12-18` | Dated 20 December 2026, revised before it was sent (186 pages); tag `second-report-revised-2026-12-20` (the report as first published stays at tag `second-report-2026-12-20`); to be sent to NASA as a reply to the email of 18 December 2026; see the [ledger](LEDGER.md). There is no embargo: the records are public. We will note NASA's responses in the ledger |
 | In NASA's live record | None corrected, as of the comparison on 19 December 2026 (UTC) | The scripts found each of the findings they cover (59 findings) still present on the date of the run, 20 December 2026 (UTC) |
 | Tested | Every finding re-derived from scratch on 19 December 2026 (UTC): 32 stand exactly as written, 9 needed a number or phrase corrected, 1 (first report B2: it named five samples; at least eight are affected), none falls | A first check for every finding, a second check for 38, then five further tests, each applied to the findings it suits; no check showed a finding to be wrong, and the defence review weakened 6 of the 53 items it reviewed |
 | Corrections | 11 findings carry a corrected sentence: the 10 of the re-test and first report A8, to which the adjudication added a clarification (the metric and count set are now named). See [CORRECTIONS.md](CORRECTIONS.md) | not applicable |
-| Not counted among the findings | not applicable | 38 lesser items, 15 quality observations, 12 undetermined items, 4 withdrawn items: [further-findings/not-confirmed/](further-findings/not-confirmed/) and the lesser items in [further-findings/FINDINGS.md](further-findings/FINDINGS.md) |
+| Not counted among the findings | not applicable | 38 lesser items, 15 quality observations, 11 undetermined items, 5 withdrawn items: [further-findings/not-confirmed/](further-findings/not-confirmed/) and the lesser items in [further-findings/FINDINGS.md](further-findings/FINDINGS.md) |
 
-**Studies.** "Studies with a finding" counts the studies in whose own record a finding lies: 87 for the first report and 90 for the second. The first report's text names 107 study numbers in all, including studies named only for comparison; the second report names 115. [further-findings/studies_named.csv](further-findings/studies_named.csv) lists every one of these study numbers for both reports and says whether the study has a finding in its own record or is named for comparison or reference only.
+**Studies.** "Studies with a finding" counts the studies in whose own record a finding lies: 87 for the first report and 90 for the second. The first report's text names 107 study numbers in all, including studies named only for comparison; the second report names 126. [further-findings/studies_named.csv](further-findings/studies_named.csv) lists every one of these study numbers for both reports and says whether the study has a finding in its own record or is named for comparison or reference only.
 
 ## Terms
 
@@ -30,13 +30,16 @@ The folder `how-it-was-tested/` describes how the findings were tested and what 
 - **Stands; stands with a caveat.** A finding stands when no check showed it to be wrong; the entry lists which checks were applied. It stands with a caveat when the entry states a limit on what may be claimed.
 - **Lesser item.** An item confirmed in part, or limited in what can be claimed; it carries a stated caveat and is not counted among the 101 findings.
 - **Quality observation.** Something a user should know; no record value is shown to be wrong. Not counted among the findings.
-- **Foreign-tissue items.** An item of this kind is a finding where, in at least one NASA comparison that the flagged samples enter, at least half of the marker genes of a foreign tissue are significant (adjusted p below 0.05), with fold changes in the direction that the flagged samples' counts give; otherwise it is a quality observation.
-- **Undetermined.** The record or the archive is wrong or contradicts itself, but public data cannot say which side; only the depositing laboratory can settle it. Not counted among the findings.
+- **Foreign-tissue item.** An item whose samples carry transcripts of a foreign tissue. It is counted as a finding when, in at least one NASA comparison that the flagged samples enter, at least half of the marker genes of a foreign tissue are significant (adjusted p below 0.05), with fold changes in the direction that the flagged samples' counts give; otherwise it is a quality observation.
+- **Side not determined.** For a counted finding: the record is shown to be wrong or self-contradictory, but the evidence does not say whether NASA's record or the depositors' record holds the wrong value.
+- **Undetermined.** A class of items that are not counted among the findings: the record or the archive is wrong or contradicts itself, but public data cannot say which side; only the depositing laboratory can settle it.
 - **Withdrawn.** A first observation that did not survive its checks; it is listed with the reason.
 - **R2 id; working id.** R2-001 to R2-101 number the findings of the second report (never renumbered). The working id (for example A02, LB05, TP03) is needed only to find the evidence files.
 - **OSD and GLDS numbers.** OSD-n is a study in the repository. GLDS-n names NASA's processed dataset of a study; for some studies its number differs from the OSD number, and the entry says so where it matters.
+- **Archive terms.** GEO: Gene Expression Omnibus. ENA: European Nucleotide Archive. SRA: Sequence Read Archive. BioSample and ArrayExpress: the sample and the functional-genomics archives of NCBI and EMBL-EBI. GSE and GSM: a GEO series and a GEO sample. SRR and ERR: a sequencing run accession (SRA and ENA). SRS: an SRA sample accession. CEL: the raw file of an Affymetrix array.
+- **File names.** The sample table is NASA's file s_OSD-n.txt, the assay table is a_OSD-n_....txt, and the SampleTable file is NASA's processed file GLDS-n_..._SampleTable....csv, which assigns each sample to a group of the analysis.
 - **The depositors' record.** The archive entry of the depositors (GEO, ENA, BioSample, ArrayExpress) or, where the study has none, the depositors' paper.
-- **Tests.** First check and second check, then five further tests: defence review, reprocessing with corrected labels, blind check, script on the live record, read-level comparison (see [METHODS.md](how-it-was-tested/METHODS.md)).
+- **Tests.** First check and second check, then five further tests: defence review, reprocessing with corrected labels, blind check, script on the live record, read-level comparison (each is described in [METHODS.md](how-it-was-tested/METHODS.md), and in section 2 of the second report).
 
 
 ## Where to start
@@ -71,7 +74,7 @@ The folder `how-it-was-tested/` describes how the findings were tested and what 
 Five further tests:
 
 1. **Defence review**: a separate run argued NASA's side against the findings in three groups of studies; 53 items were reviewed, none fell and 6 were weakened.
-2. **Reprocessing with corrected labels**: 10 findings, with a prediction written before the computation (7 confirmed, 3 could not be tested, 0 failed).
+2. **Reprocessing with corrected labels**: 10 findings, with a prediction written before the computation (6 confirmed, 4 could not decide, 0 failed).
 3. **Blind check**: 153 neutral questions, 128 about items that we had found and 25 about records we believed correct, answered without being told what we had found and scored against a key.
 4. **Script on the live record**: 62 stand-alone scripts; see METHODS for the dates and where they were run.
 5. **Read-level comparison**: for 7 findings that attach a sequencing file or run to a sample, the first reads of NASA's file were compared with the archive's reads.
@@ -83,7 +86,7 @@ The re-derivation of the first report and the OSD-43 lead are described in METHO
 - The lists are not complete. Raw reads were examined only where a finding needed them, and several scans cover only studies whose processed tables we had.
 - Some points cannot be settled from public data. Each entry says what is open for the depositing laboratory. Corrected values are requests; where the right value is not known the entry says which record would give it.
 - For several findings the archive, not NASA, could itself be the side in error; the entry says so and gives the basis of its judgement.
-- The first report examined the OSDR as downloaded on 17 and 18 December 2026 and compared with NASA's live service on 18 December 2026; the second report's findings were examined between 18 and 20 December 2026 (UTC).
+- NASA's files were copied between 16 December 2026, 20:31 and 17 December 2026, 21:13 UTC (the first report gave these as 17 and 18 December 2026, the dates on the machine that made the copy). The first report compared them with NASA's live service on 18 December 2026; the second report's findings were examined between 18 and 20 December 2026 (UTC).
 - No NASA data file, archive record or paper is copied here. Saved outputs show the fields compared; most list only the rows that differ, and some list every row of the compared fields. Sheets quote single sentences of papers where a finding rests on them.
 - The analysis was carried out with Argus (argus.obvix.io), an AI-assisted research tool. Each entry of seriousness 1 or 2 was written from NASA's files and the archive records by one run of the tool, and a separate run then checked each statement of the entry against those files and records; each such entry gives a check that a person can do without the tool. This text check is not the second check described below, which derived a finding again from the start.
 

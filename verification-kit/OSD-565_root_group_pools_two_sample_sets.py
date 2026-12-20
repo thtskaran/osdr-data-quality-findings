@@ -1,4 +1,4 @@
-# FINDING LP17 (a lesser item, not counted among the 100 findings), study OSD-565 (Arabidopsis in the KSC fixation tube; GEO series
+# FINDING LP17 (a lesser item, not counted among the findings), study OSD-565 (Arabidopsis in the KSC fixation tube; GEO series
 # GSE214377; NASA processed it as GLDS-558).
 # What the report says: in NASA's group table 'GLDS-558_rna_seq_SampleTable.csv' the group 'Plant.Roots...Treatment.1...Not.Applicable' has
 # 15 samples, whereas every other root group has 3. Three are the time course's roots (GSM6604838 to GSM6604840); twelve are roots of four

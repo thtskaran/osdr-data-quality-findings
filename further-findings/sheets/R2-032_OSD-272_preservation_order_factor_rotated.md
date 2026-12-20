@@ -15,11 +15,11 @@
 
 ## What is wrong
 
-In the sample table, 15 samples carry the 'Order of Preservation' value of the next group in the sequence: First set, Second set, Third set, Fourth set, Dry Ice Control Set and Liquid Nitrogen Control Set are each shifted by one position within the series. NASA's run sheet and NASA's SampleTable use the unshifted values for the same 15 samples. In all 15, the set written in the sample name (for example 'FirstSet' in 'Mmus_C57-6J_SPL_I_GF_FirstSet_Rep4_M4') is the set that the run sheet gives. The shift wraps around: the last set of a series carries the value of the first.
+In the sample table, 15 of 58 samples carry the 'Order of Preservation' value of the next set instead of their own, taking the sets in the order First set, Second set, Third set, Fourth set, Dry Ice Control Set, Liquid Nitrogen Control Set and passing over any set that the sample's series (I_, PCar_ or WCar_) does not have. The Liquid Nitrogen control sample of the I_ series and of the PCar_ series carries the value of the first set; the three Liquid Nitrogen control samples of the WCar_ series are not among the 15. NASA's run sheet and NASA's SampleTable file use the unshifted values for the same 15 samples. In all 15, the set written in the sample name (for example 'FirstSet' in 'Mmus_C57-6J_SPL_I_GF_FirstSet_Rep4_M4') is the set that the run sheet gives.
 
 ## Where
 
-Study OSD-272, sample table s_OSD-272.txt, column 'Factor Value[Order of Preservation]'. 15 of 58 rows, one sample per set in each of three series: 4 rows of the I_ series (I_GF_FirstSet_Rep4_M4, I_GF_SecondSet_Rep4_M7, I_GF_ThirdSet_Rep4_M25, I_LN2_CTRLSet_Rep4_M9), 6 rows of the PCar_ series (PCar_CryoC_FirstSet_Rep3_M57 through PCar_LN2_CTRLSet_Rep4_M70) and 5 rows of the WCar_ series (WCar_CryoC_FirstSet_Rep4_M83 through WCar_DI_CTRLSet_Rep4_M77). All 15 rows are in the table accompanying this entry in the repository. Sample names in the files carry the prefix 'Mmus_C57-6J_SPL_'.
+Study OSD-272, sample table s_OSD-272.txt, column 'Factor Value[Order of Preservation]'. 15 of 58 rows, one sample in each set that is affected: 4 rows of the I_ series (I_GF_FirstSet_Rep4_M4, I_GF_SecondSet_Rep4_M7, I_GF_ThirdSet_Rep4_M25, I_LN2_CTRLSet_Rep4_M9), 6 rows of the PCar_ series (one in each of its six sets, PCar_CryoC_FirstSet_Rep3_M57 to PCar_LN2_CTRLSet_Rep4_M70 in the list under the correction) and 5 rows of the WCar_ series (one in each of its first five sets, WCar_CryoC_FirstSet_Rep4_M83 to WCar_DI_CTRLSet_Rep4_M77 in the same list). All 15 rows are in further-findings/tables/R2-032_OSD-272_order_of_preservation.csv. Sample names in the files carry the prefix 'Mmus_C57-6J_SPL_'.
 
 ## What NASA's record says
 
@@ -27,11 +27,11 @@ For Mmus_C57-6J_SPL_I_GF_FirstSet_Rep4_M4 the sample table says 'Second set of a
 
 ## What the independent source says
 
-No independent source was used. NASA's own run sheet GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv, column 'Factor Value[Order of Preservation]', gives 'First set of animals processed in a day of operations', 'Second set of animals processed in a day of operations', 'Third set of animals processed in a day of operations' and 'Liquid Nitrogen Control Set' for the four samples above. NASA's SampleTable GLDS-272_rna_seq_SampleTable_GLbulkRNAseq.csv gives the same groups.
+No independent source was used. NASA's own run sheet GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv, column 'Factor Value[Order of Preservation]', gives 'First set of animals processed in a day of operations', 'Second set of animals processed in a day of operations', 'Third set of animals processed in a day of operations' and 'Liquid Nitrogen Control Set' for the four samples above. NASA's SampleTable file GLDS-272_rna_seq_SampleTable_GLbulkRNAseq.csv gives the same sets for them.
 
 ## Table of the affected rows
 
-One row for each affected row of NASA's file: the row key, the column, the present value and the requested value. The same table is in [tables/R2-032_OSD-272_OSD-272_order_of_preservation.csv](../tables/R2-032_OSD-272_OSD-272_order_of_preservation.csv).
+One row for each affected row of NASA's file: the row key, the column, the present value and the requested value. The same table is in [tables/R2-032_OSD-272_order_of_preservation.csv](../tables/R2-032_OSD-272_order_of_preservation.csv).
 
 | row_key_sample_name | study | file | column | present_value | requested_value | source_name | set_written_in_sample_name | requested_value_taken_from |
 |---|---|---|---|---|---|---|---|---|
@@ -51,7 +51,7 @@ One row for each affected row of NASA's file: the row key, the column, the prese
 | Mmus_C57-6J_SPL_WCar_CryoC_FourthSet_Rep3_M73 | OSD-272 | s_OSD-272.txt | Factor Value[Order of Preservation] | Dry Ice Control Set | Fourth set of animals processed in a day of operations | M73 | FourthSet | GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv |
 | Mmus_C57-6J_SPL_WCar_DI_CTRLSet_Rep4_M77 | OSD-272 | s_OSD-272.txt | Factor Value[Order of Preservation] | Liquid Nitrogen Control Set | Dry Ice Control Set | M77 | DI_CTRLSet | GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv |
 
-Table file: [R2-032_OSD-272_OSD-272_order_of_preservation.csv](../tables/R2-032_OSD-272_OSD-272_order_of_preservation.csv)
+Table file: [R2-032_OSD-272_order_of_preservation.csv](../tables/R2-032_OSD-272_order_of_preservation.csv)
 
 ## Where the error is, in our judgement
 
@@ -61,23 +61,23 @@ Basis: NASA's own files contradict each other.
 
 ## How we know
 
-The sample table is the only one of three NASA files that differs. In all 15 rows the set written in the sample name agrees with the run sheet and the SampleTable and not with the sample table. No source outside NASA was found that says which set an animal belonged to, so the comparison is the sample-table column against the sample names, the run sheet and the SampleTable. The sample names could in principle themselves carry the wrong set.
+The sample table s_OSD-272.txt is the only one of three NASA files that differs. In all 15 rows the set written in the sample name agrees with the run sheet and the SampleTable file and not with the sample table. No source outside NASA was found that says which set an animal belonged to, so the comparison is the sample-table column against the sample names, the run sheet and the SampleTable file. The sample names could in principle themselves carry the wrong set.
 
 ## What is built on it
 
-No NASA processed table uses this value. The SampleTable used for NASA's processed results, GLDS-272_rna_seq_SampleTable_GLbulkRNAseq.csv, follows the run sheet. A user who groups samples by the sample-table factor gets 15 samples in the wrong group.
+No NASA processed table uses this value. The SampleTable file used for NASA's processed results, GLDS-272_rna_seq_SampleTable_GLbulkRNAseq.csv, follows the run sheet. A user who groups samples by the sample-table factor gets 15 samples in the wrong group.
 
 ## Tests
 
 | Test | Result |
 |---|---|
 | First check | Confirmed: 15 of 58 rows differ between the sample table and the run sheet. |
-| Blind check | Confirmed. A blind check (a separate run of the tool that was not told our finding) compared the sample table with the run sheet and the SampleTable and found the same 15 of 58 rows; it also found that the set written in the sample name agrees with the run sheet and the SampleTable in 58 of 58 rows. |
+| Blind check | Confirmed. A blind check (a separate run of the tool that was not told our finding) compared the sample table with the run sheet and the SampleTable file and found the same 15 of 58 rows; it also found that the set written in the sample name agrees with the run sheet and the SampleTable file in 58 of 58 rows. |
 | Script on the live record | Script run on 20 December 2026 (UTC) against NASA's live service: 15 of 58 rows have a sample-table value that differs from the run sheet. |
 
 ## Limits
 
-No source independent of NASA was used. The correct value is the one in NASA's run sheet and SampleTable, which agree with the set written in the sample name in 58 of 58 rows.
+No source independent of NASA was used. We take as correct the value in NASA's run sheet and SampleTable file, which agree with each other and with the set written in the sample name in 58 of 58 rows; the sample names could themselves carry the wrong set.
 
 ## Check it yourself
 

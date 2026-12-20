@@ -1,4 +1,4 @@
-# FINDING T10 (a quality observation of the second report, not counted among its 100 findings), study OSD-245 (RR-6 mouse liver). The
+# FINDING T10 (a quality observation of the second report, not counted among the findings), study OSD-245 (RR-6 mouse liver). The
 # report's judgement: the sample as collected, not an error of NASA's curation. The script checks the share of counted reads in the marker
 # genes for sample B8. What the report says: in NASA's table of unnormalised counts the baseline carcass liver sample
 # Mmus_C57-6T_LVR_BSL_ISS-T_Rep9_B8 has 0.86% of its counted reads in eight skeletal-muscle genes; the median of the 59 samples is 0.00005%

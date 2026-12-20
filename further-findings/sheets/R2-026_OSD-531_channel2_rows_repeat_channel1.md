@@ -1,4 +1,4 @@
-# R2-026, OSD-531: Four of eight rows, the Cy3 channel of every two-colour array, carry the wrong stem flank
+# R2-026, Four of eight rows, the Cy3 channel of every two-colour array, carry the wrong stem flank
 
 *Finding R2-026 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands with a caveat**.*
 
@@ -33,7 +33,9 @@ GEO series GSE58417, sample records GSM1410577 to GSM1410580, read on 19 Decembe
 
 **NASA's record.**
 
-Basis: NASA's record against the depositors' record, and a further independent line agrees with the depositors' record. NASA's own raw array files, in which the paper's marker genes differ several-fold between the two channels of each 30-minute array and the difference reverses with the dye swap, as GEO's channel records require.
+Basis: NASA's record against the depositors' record, and a further independent line agrees with the depositors' record.
+
+**Basis note.** The further line is the expression data in NASA's own raw array files, read against the labels: the paper's marker genes differ several-fold between the two channels of each 30-minute array, and the difference reverses with the dye swap, as GEO's channel records require.
 
 ## How we know
 
@@ -54,7 +56,7 @@ No NASA processed table uses this value. NASA holds the four raw array files and
 
 ## Limits
 
-The genome-wide test fixed in advance by the defence review did not decide; the conclusion rests on the raw values of the genes the paper reports, which differ several-fold between the two channels at 30 minutes and only slightly, though in the same direction, at 10 minutes.
+The genome-wide test fixed in advance by the defence review did not decide; the conclusion rests on the raw values of the genes the paper reports. These differ several-fold between the two channels of each 30-minute array. On the two 10-minute arrays (GSM1410577, GSM1410578) the differences are small (log2 Cy5/Cy3 ratios of 0.14 to 0.54 in absolute value), and 9 of the 10 values of the five genes in the defence review have the sign that GEO's channel records predict (ACS4 on GSM1410577, at a low signal of Cy5 99.8 against Cy3 132.2, does not); for the two 10-minute Cy3 rows the correction rests mainly on GEO's channel records. NASA's records follow no single practice for the second row of a two-colour array (in OSD-11 the genomic-DNA reference row repeats the first row's factor value; in OSD-396 the reference row has 'Not Applicable'), so this finding is a disagreement between NASA's record and GEO's channel records for the four rows named, not a departure from a rule.
 
 ## Check it yourself
 

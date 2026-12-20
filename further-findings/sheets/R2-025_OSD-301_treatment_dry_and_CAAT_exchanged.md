@@ -1,4 +1,4 @@
-# R2-025, OSD-301: Treatment values 'Dry' and 'CAAT' exchanged on all 18 of 18 seed samples
+# R2-025, Treatment values 'Dry' and 'CAAT' exchanged on all 18 of 18 seed samples
 
 *Finding R2-025 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands with a caveat**.*
 
@@ -37,7 +37,7 @@ Basis: NASA's own files contradict each other.
 
 ## How we know
 
-The contradiction is inside each NASA row: the Source Name and Sample Name in the same row name the opposite treatment to the factor value. All depositor fields (run titles, library names, BioSamples) agree with NASA's names, so the factor column alone is wrong.
+The contradiction is inside each NASA row: the Source Name and Sample Name in the same row name the opposite treatment to the factor value. All the depositors' fields (run titles, library names, BioSamples) agree with NASA's names, so the factor column alone is wrong.
 
 ## What is built on it
 
@@ -49,7 +49,7 @@ No NASA processed table uses this value. NASA holds only the raw read files and 
 |---|---|
 | First check | Confirmed: in 18 of 18 rows the Treatment value is the opposite of the treatment named in the row's Source Name, Sample Name and raw-file names, and in the run's archive title and BioSample. |
 | Second, independent check | Confirmed: six naming fields from NASA and the archive agree with each other on 18 of 18 runs, and NASA's Treatment value disagrees with them on 18 of 18, in the sample table and in NASA's metadata query service alike. The Spaceflight factor, checked the same way, agrees on 18 of 18, which shows that the rows were matched correctly. |
-| Defence review | Stands: 18 of 18 rows contradict NASA's own Source Name and Sample Name in the same row, so no matching of records can be blamed. The defence review's remaining objection is that no processed data use the value. |
+| Defence review | Stands. 18 of 18 rows contradict NASA's own Source Name and Sample Name in the same row, so no matching of records can be blamed. The defence review's remaining objection is that no processed data use the value. |
 | Script on the live record | Run on 20 December 2026 (UTC) against NASA's live service and ENA: 18 of 18 rows carry the opposite Treatment from the one their own sample and source names state. Finding reproduced. |
 
 ## Limits

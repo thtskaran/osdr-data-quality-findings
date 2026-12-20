@@ -1,4 +1,4 @@
-# R2-009, OSD-178: bystander array GSM526647 is recorded as directly irradiated, giving groups of 5 and 3
+# R2-009, Bystander array GSM526647 is recorded as directly irradiated, giving groups of 5 and 3
 
 *Finding R2-009 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands with a caveat**.*
 
@@ -15,11 +15,11 @@
 
 ## What is wrong
 
-In the OSD-178 sample table, array GSM526647 is recorded as 'directly irradiated (outer dish)' at 4 hours. The depositors' GEO record and the ArrayExpress record of the same array both say bystander. As a result NASA's 4-hour groups hold 5 directly irradiated arrays and 3 bystander arrays, while every other irradiated group in the study holds 4.
+In the OSD-178 sample table, array GSM526647 is recorded as 'directly irradiated (outer dish)' at 4 hours. The depositors' record in the Gene Expression Omnibus (GEO) and the ArrayExpress record of the same array both say bystander. As a result NASA's 4-hour groups hold 5 directly irradiated arrays and 3 bystander arrays, while every other irradiated group in the study holds 4.
 
 ## Where
 
-Study OSD-178, sample table s_OSD-178.txt, 1 of 72 rows (Sample Name GSM526647, Source Name 'GSM526647 1'), three fields of the row: 'Factor Value[Radiation Distance]', 'Parameter Value[ionizing radiation categorized by source]' and 'Comment [Sample_description]'. The same value is in the run sheet GLDS-178_array_microarray_v0_runsheet.csv (column 'Factor Value[Radiation Distance]') and in the processed table GLDS-178_array_SampleTable_GLmicroarray.csv (column 'group').
+Study OSD-178, sample table s_OSD-178.txt, 1 of 72 rows (Sample Name GSM526647, Source Name 'GSM526647 1'), three fields of the row: 'Factor Value[Radiation Distance]', 'Parameter Value[ionizing radiation categorized by source]' and 'Comment [Sample_description]'. The same value is in the run sheet GLDS-178_array_microarray_v0_runsheet.csv (column 'Factor Value[Radiation Distance]') and in the SampleTable file GLDS-178_array_SampleTable_GLmicroarray.csv (column 'group').
 
 ## What NASA's record says
 
@@ -33,7 +33,9 @@ GEO sample GSM526647 (series GSE21059) has the title 'IMR90 4 h bystander rep2',
 
 **NASA's record.**
 
-Basis: NASA's record against the depositors' record, and a further independent line agrees with the depositors' record. A p53-response gene score fixed in advance places GSM526647 with the non-directly-irradiated 4-hour arrays (score -0.42, against 1.01 to 1.51 for the four undisputed directly irradiated arrays; area under the curve 1.00 among the 11 undisputed 4-hour arrays); the score cannot separate bystander from sham-irradiated arrays.
+Basis: NASA's record against the depositors' record, and a further independent line agrees with the depositors' record.
+
+**Basis note.** A p53-response gene score fixed in advance places GSM526647 with the non-directly-irradiated 4-hour arrays (score -0.42, against 1.01 to 1.51 for the four undisputed directly irradiated arrays; area under the curve 1.00 among the 11 undisputed 4-hour arrays); the score cannot separate bystander from sham-irradiated arrays.
 
 ## How we know
 
@@ -50,8 +52,8 @@ A NASA processed result is built on it: GLDS-178_array_SampleTable_GLmicroarray.
 | First check | Confirmed. GSM526647 is the only one of 72 rows whose Radiation Distance differs from the GEO title, source name and treatment. |
 | Second, independent check | Confirmed. A separate run of the tool compared all 72 rows with the GEO records and found 1 mismatch, GSM526647; a p53-response gene score for the 4-hour arrays placed it with the non-directly-irradiated arrays. |
 | Blind check | Two separate runs of the tool, one asked to compare group sizes with the paper and one asked to compare the time stated in comment fields with the time factor, each reported that GSM526647 is directly irradiated at NASA and bystander in GEO, without being told of our finding. The scoring of the blind check verified this from GEO and s_OSD-178.txt. |
-| Defence review | The defence review, a separate run of the tool arguing NASA's side, found that every label source it read (the GEO title, source name and treatment and the ArrayExpress record) agrees with the archive and none with NASA's Radiation Distance value, and that its own expression score of 13 p53 target genes also agrees (0.03 for GSM526647 against 0.95 to 1.18 for the four undisputed directly irradiated arrays); the finding stands. |
-| Reprocessing with corrected labels | The prediction written beforehand was that GSM526647 scores with the non-directly-irradiated arrays on a score of p53-response genes (14 of the 15 chosen genes were on the array). It scored -0.42, against 1.01 to 1.51 for the four undisputed directly irradiated 4-hour arrays and -1.06 to 0.32 for the seven undisputed non-directly-irradiated 4-hour arrays; direct against not-direct among these 11 undisputed arrays gave an area under the curve of 1.00 (exact permutation P = 0.003). The score cannot separate bystander from sham-irradiated arrays, so it supports 'not directly irradiated', not 'bystander' by itself. |
+| Defence review | Stands. The defence review, a separate run of the tool arguing NASA's side, found that every label source it read (the GEO title, source name and treatment and the ArrayExpress record) agrees with the archive and none with NASA's Radiation Distance value, and that its own expression score of 13 p53 target genes also agrees (0.03 for GSM526647 against 0.95 to 1.18 for the four undisputed directly irradiated arrays). |
+| Reprocessing with corrected labels | Confirmed. The prediction written beforehand was that GSM526647 scores with the non-directly-irradiated arrays on a score of p53-response genes (14 of the 15 chosen genes were on the array). It scored -0.42, against 1.01 to 1.51 for the four undisputed directly irradiated 4-hour arrays and -1.06 to 0.32 for the seven undisputed non-directly-irradiated 4-hour arrays; direct against not-direct among these 11 undisputed arrays gave an area under the curve of 1.00 (exact permutation P = 0.003). The score cannot separate bystander from sham-irradiated arrays, so it supports 'not directly irradiated', not 'bystander' by itself. |
 | Script on the live record | Run on 20 December 2026 (UTC) against NASA's live service and GEO: 1 of 72 rows disagrees (GSM526647, NASA 'directly irradiated (outer dish)', GEO bystander); NASA's 4-hour groups hold 5 and 3, GEO's hold 4 and 4. |
 
 ## Limits

@@ -1,4 +1,4 @@
-# R2-012, OSD-561 and OSD-562: 8 rows record euthanasia location opposite to NASA's own protocol text
+# R2-012, 8 rows in OSD-561 and OSD-562 record a euthanasia location opposite to the animal's group
 
 *Finding R2-012 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands with a caveat**.*
 
@@ -15,11 +15,11 @@
 
 ## What is wrong
 
-In the sample tables of OSD-561 and OSD-562, animals of the on-orbit euthanasia cohort (ISS-T) are recorded 'On Earth' in seven rows (five in OSD-561, two in OSD-562), and one ground control animal is recorded 'On ISS' in OSD-562; together these are the eight rows. NASA's own protocol text for both studies says the ISS-T animals were euthanised on the International Space Station, and the same animals are recorded 'On ISS' in other rows of the two studies and in OSD-580 and OSD-771. NASA's processed groups are named by this value, so animals from two different cohorts share a group.
+In the sample tables of OSD-561 and OSD-562, animals of the on-orbit euthanasia cohort (ISS-T) are recorded 'On Earth' in seven rows (five in OSD-561, two in OSD-562), and one ground control animal is recorded 'On ISS' in OSD-562; together these are the eight rows. NASA's own protocol text for both studies says the ISS-T animals were euthanised on the International Space Station, and the same animals are recorded 'On ISS' in other rows of the two studies (FO11, FO12, FO13 and FO15 in OSD-562, FY10 in OSD-561) and, for FO11, FO13 and FO15, in OSD-580 and OSD-771. NASA's ground controls are animals on Earth, and the same animal GO20 is 'On Earth' in OSD-561. NASA's processed groups are named by this value, so animals from two different cohorts share a group.
 
 ## Where
 
-Sample tables s_OSD-561.txt and s_OSD-562.txt, column 'Factor Value[Euthanasia Location]', 8 rows. OSD-561, 5 rows: RRRM2_Cb_FLT_ISS-T_OLD_FO11 (Source Name RRRM-2_FL_ISS_11), RRRM2_Cb_FLT_ISS-T_OLD_FO12 (RRRM-2_FL_ISS_12), RRRM2_Cb_FLT_ISS-T_OLD_FO13 (RRRM-2_FL_ISS_13), RRRM2_Cb_FLT_ISS-T_OLD_FO15 (RRRM-2_FL_ISS_15), RRRM2_Cb_FLT_ISS-T_OLD_FO18 (RRRM-2_FL_ISS_18). OSD-562, 3 rows: RRRM2_HPC_FLT_ISS-T_OLD_FO18 (RRRM-2_FL_ISS_18), RRRM2_HPC_FLT_ISS-T_YNG_FY10 (RRRM-2_FL_ISS_10), RRRM2_HPC_GC_ISS-T_OLD_GO20 (RRRM-2_HGC_ISS_20). The same values give the groups of the processed files GLDS-556_rna_seq_SampleTable_GLbulkRNAseq.csv and GLDS-557_rna_seq_SampleTable_GLbulkRNAseq.csv (column 'condition'); these are the SampleTables that NASA's file lists carry for OSD-561 and OSD-562, under the names GLDS-556 and GLDS-557.
+Sample tables s_OSD-561.txt and s_OSD-562.txt, column 'Factor Value[Euthanasia Location]', 8 rows. OSD-561, 5 rows: RRRM2_Cb_FLT_ISS-T_OLD_FO11 (Source Name RRRM-2_FL_ISS_11), RRRM2_Cb_FLT_ISS-T_OLD_FO12 (RRRM-2_FL_ISS_12), RRRM2_Cb_FLT_ISS-T_OLD_FO13 (RRRM-2_FL_ISS_13), RRRM2_Cb_FLT_ISS-T_OLD_FO15 (RRRM-2_FL_ISS_15), RRRM2_Cb_FLT_ISS-T_OLD_FO18 (RRRM-2_FL_ISS_18). OSD-562, 3 rows: RRRM2_HPC_FLT_ISS-T_OLD_FO18 (RRRM-2_FL_ISS_18), RRRM2_HPC_FLT_ISS-T_YNG_FY10 (RRRM-2_FL_ISS_10), RRRM2_HPC_GC_ISS-T_OLD_GO20 (RRRM-2_HGC_ISS_20). The same values give the groups of the processed files GLDS-556_rna_seq_SampleTable_GLbulkRNAseq.csv and GLDS-557_rna_seq_SampleTable_GLbulkRNAseq.csv (column 'condition'); these are the SampleTable files that NASA's file lists carry for OSD-561 and OSD-562, under the names GLDS-556 and GLDS-557.
 
 ## What NASA's record says
 
@@ -37,7 +37,7 @@ Basis: NASA's own files contradict each other.
 
 ## How we know
 
-The values contradict NASA's own protocol text, NASA's records of the same animals in the sister studies and, for FO11, FO12, FO13, FO15, FY10 and GO20, the other of the two studies. We have no record from the depositors that settles where these animals were euthanised; the contradiction inside NASA's records is the basis, not an outside deposit.
+The values contradict NASA's own protocol text and, for FO11, FO12, FO13, FO15, FY10 and GO20, the record of the same animal in the other of the two studies; for FO11, FO13 and FO15 they also contradict OSD-580 and OSD-771. We have no record from the depositors that settles where these animals were euthanised; the contradiction inside NASA's records is the basis, not an outside deposit.
 
 ## What is built on it
 
@@ -47,15 +47,15 @@ A NASA processed result is built on it: In OSD-561, GLDS-556_rna_seq_SampleTable
 
 | Test | Result |
 |---|---|
-| First check | Confirmed. The eight rows carry the locations listed above, and the same animals are 'On ISS' in the sister studies. |
-| Second, independent check | Confirmed, with a recomputation for OSD-561 only and only in part. A separate run of the tool found the same rows and the same mixed groups in the processed tables. |
-| Defence review | The defence review, a separate run of the tool arguing NASA's side, found the same four animals (FO11, FO12, FO13, FO15) 'On Earth' in OSD-561 and 'On ISS' in OSD-562 with the same euthanasia date, and the study text saying that ISS-T animals were killed on orbit; the finding stands, and it found nothing that would change it except a flight manifest showing the cohort was killed after return. |
-| Reprocessing with corrected labels | Could not be run to a decision. A route signature was fixed beforehand on the undisputed samples; its leave-one-out error was 2 of 7 against a limit of 25 per cent, and only 8 of 15 held-out samples were classified correctly, so it failed its own gate. The signature separates the on-orbit cohort from the live-return cohort, not location, so it neither supports nor contradicts the correction. |
-| Script on the live record | Run on 20 December 2026 (UTC) against NASA's live service: 8 rows (5 in OSD-561, 3 in OSD-562) have a location that contradicts the animal's flight or ground group and its record in OSD-580 and OSD-771. |
+| First check | Confirmed. The eight rows carry the locations listed above; FO11, FO13 and FO15 are 'On ISS' in OSD-580 and OSD-771, and FO11, FO12, FO13 and FO15 are 'On ISS' in OSD-562. |
+| Second, independent check | Confirmed. A separate run of the tool found the same rows and the same mixed groups in the processed tables. It also recomputed the differential expression of OSD-561 from NASA's RSEM counts with the groups as NASA built them: the log2 fold changes of three contrasts correlated with NASA's file at 0.93, 0.92 and 0.93. The recomputation of OSD-562 was not completed. |
+| Defence review | Stands. The defence review, a separate run of the tool arguing NASA's side, found the same four animals (FO11, FO12, FO13, FO15) 'On Earth' in OSD-561 and 'On ISS' in OSD-562 with the same euthanasia date, and the study text saying that ISS-T animals were killed on orbit; it found nothing that would change the finding except a flight manifest showing the cohort was killed after return. |
+| Reprocessing with corrected labels | Could not decide. A route signature (a gene-expression score separating the on-orbit cohort from the live-return cohort) was fixed beforehand on the undisputed samples, with a limit of 25% for its leave-one-out error. In OSD-561 the error was 2 of 7 and only 8 of 15 held-out samples were classified correctly; in OSD-562 the error was 4 of 6 and 18 of 18 held-out samples were classified correctly, but the ISS-T ground controls also scored on the on-orbit side. The signature failed its gate in both studies and separates the cohorts, not the location, so it neither supports nor contradicts the correction. |
+| Script on the live record | Run on 20 December 2026 (UTC) against NASA's live service: 8 rows (5 in OSD-561, 3 in OSD-562) have a euthanasia location that contradicts the animal's cohort or ground-control group; for FO11, FO13 and FO15 the record in OSD-580 and OSD-771 agrees with the correction. |
 
 ## Limits
 
-Expression data cannot separate the ISS-T cohort from the live-return cohort by location, so the finding rests on NASA's protocol text and on the records of the same animals in four NASA studies, not on expression. The animals FO12, FO18, FY10 and GO20 are not in OSD-580 or OSD-771, so for them the evidence is the protocol text and the other rows of the same cohort.
+Expression data cannot separate the ISS-T cohort from the live-return cohort by location, so the finding rests on NASA's protocol text and on the records of the same animals in four NASA studies, not on expression. The animals FO12, FO18, FY10 and GO20 are not in OSD-580 or OSD-771, so for them the evidence is the protocol text and the other rows of the same cohort. The recomputation of differential expression in the second check covered OSD-561 only.
 
 ## Check it yourself
 

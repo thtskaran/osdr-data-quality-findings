@@ -15,7 +15,7 @@
 
 ## What is wrong
 
-NASA's assay table lists for the sample 'controlMe' (1G, 5-mC antibody) the two runs that GEO, BioSample and ENA give to the sample 'microgHm' (microgravity, 5-hmC antibody), and for 'microgHm' the two runs they give to 'controlMe'. The runs of 'controlHm' and 'microgMe' agree with the archive. 4 of the 8 runs listed are therefore attached to the wrong sample.
+NASA's assay table lists for the sample 'controlMe' (1G, 5-mC antibody) the two runs that the Gene Expression Omnibus (GEO), BioSample and the European Nucleotide Archive (ENA) give to the sample 'microgHm' (microgravity, 5-hmC antibody; 5-hmC is 5-hydroxymethylcytosine, 5-mC is 5-methylcytosine), and for 'microgHm' the two runs they give to 'controlMe'. The runs of 'controlHm' and 'microgMe' agree with the archive. 4 of the 8 runs listed are therefore attached to the wrong sample.
 
 ## Where
 
@@ -23,7 +23,7 @@ Study OSD-86. Assay table a_OSD-86_dna-methylation-profiling_dip-seq_illumina.tx
 
 ## What NASA's record says
 
-Assay table: 'controlHm' has SRR1781971 and SRR1781972; 'controlMe' has SRR1781973 and SRR1781974; 'microgHm' has SRR1781975 and SRR1781976; 'microgMe' has SRR1781977 and SRR1781978 (file names 'GLDS-86_epigenomics_' followed by the run accession and '_1.fastq.gz' or '_2.fastq.gz'). Sample table: 'controlMe' has Factor Value[Microgravity Simulation] '1G by HARV' and Factor Value[Antibody] '5-mC monoclonal antibody'; 'microgHm' has 'uG by HARV' and '5-hmC monoclonal antibody'.
+Assay table: 'controlHm' has SRR1781971 and SRR1781972; 'controlMe' has SRR1781973 and SRR1781974; 'microgHm' has SRR1781975 and SRR1781976; 'microgMe' has SRR1781977 and SRR1781978 (file names 'GLDS-86_epigenomics_' followed by the run accession and '_1.fastq.gz' or '_2.fastq.gz'). Sample table: 'controlMe' has Factor Value[Microgravity Simulation] '1G by HARV' (HARV is the rotating suspension culture bioreactor named in the study's protocol text) and Factor Value[Antibody] '5-mC monoclonal antibody'; 'microgHm' has 'uG by HARV' and '5-hmC monoclonal antibody'.
 
 ## What the independent source says
 
@@ -37,7 +37,7 @@ Basis: NASA's record against the depositors' record alone.
 
 ## How we know
 
-GEO, BioSample and ENA give the same assignment of runs to samples, and the depositors' per-sample files carry the sample names. In NASA's assay table the run numbers rise in the order of the rows, which differs from the archive's order. We take the archive as the reference; it could itself be the side in error, and reads cannot show which sample a run belongs to.
+GEO, BioSample and ENA give the same assignment of runs to samples, and the depositors' per-sample files carry the sample names; these records belong to one deposit. We take the archive as the reference; it could itself be the side in error, and reads cannot show which sample a run belongs to.
 
 ## What is built on it
 
@@ -48,14 +48,14 @@ No NASA processed table uses this value. The files NASA lists for OSD-86 are the
 | Test | Result |
 |---|---|
 | First check | Confirmed. 4 of 8 runs are listed under the sample that the archive gives to the other group. |
-| Second, independent check | Confirmed. Three archive records (GEO, BioSample and ENA) agree on the sample of each run. |
+| Second, independent check | Confirmed. A separate run of the tool read GEO, BioSample and ENA again and found that the three archive records (one deposit) give the same sample for each run. |
 | Defence review | Stands with a caveat. The objection is that the assay table's file names ('GLDS-86_epigenomics_SRR1781971_1.fastq.gz' and so on) do not match NASA's file list ('GLDS-86_DIP-seq_SRR1781971_1.fastq.gz' and so on), so the table may be stale; the exchange of run numbers between the two samples is in the table as it stands. Reads were not examined in this review. |
 | Read-level comparison | The first reads of each NASA read file were compared, read by read in order, with the ENA run of the same accession: 15 of 15 files that could be read match, 7 of 8 runs on both mates and 8 of 8 runs on at least one mate. The second mate of SRR1781978 could not be fetched; NASA's file list does not contain it. Each readable NASA file is therefore the run it is named for. This test cannot show which sample a run belongs to; that rests on the archive's records. |
-| Script on the live record | Script run on 20 December 2026 (UTC) against NASA's live service and the archive: reproduced. |
+| Script on the live record | Run on 20 December 2026 (UTC) against NASA's live service and the archive: reproduced; 4 of the 8 runs listed in the assay table are listed under a sample other than the one ENA names, 2 of 4 samples affected. |
 
 ## Limits
 
-The assay table's file names differ from NASA's file list, so a curator may consider the table stale. Which sample a run belongs to rests on the archive's records, not on the reads. Only the first 350 KB of each read file was compared.
+The assay table's file names differ from NASA's file list, so a curator may consider the table stale. Which sample a run belongs to rests on the archive's records, not on the reads. Only the first 350 KB of each read file was compared. NASA's raw files for the runs SRR1781971 to SRR1781976 are 16% to 65% of the size of ENA's files of the same accession (for example SRR1781973_1: 1.48 GB at NASA, 3.77 GB at ENA), while those for SRR1781977 and SRR1781978 are within 1%; we did not examine the cause.
 
 ## Check it yourself
 

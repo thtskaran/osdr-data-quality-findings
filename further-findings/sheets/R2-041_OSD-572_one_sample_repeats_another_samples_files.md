@@ -1,6 +1,6 @@
-# R2-041, OSD-572: Metatranscriptome row of C001_Swab_R+45_OAC repeats the raw files of C004_Swab_R+45_OAC
+# R2-041, Metatranscriptome row of C001_Swab_R+45_OAC repeats the raw files of C004_Swab_R+45_OAC
 
-*Finding R2-041 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands**.*
+*Finding R2-041 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands with a caveat**.*
 
 | | |
 |---|---|
@@ -37,7 +37,7 @@ Basis: NASA's own files contradict each other.
 
 ## How we know
 
-The C001 files exist in NASA's own checksum list and under the C001 name pattern that the other 316 rows follow, so the row names the wrong files. No external archive was used.
+The C001 files exist in NASA's own checksum list and in its file list, and every one of the other 316 rows names files whose names contain that row's own 'Comment[Original Submitted Sample Name]', so the row of C001_Swab_R+45_OAC names the wrong files. No external archive was used.
 
 ## What is built on it
 
@@ -48,12 +48,12 @@ No NASA processed table uses this value. Among the files of this study that we d
 | Test | Result |
 |---|---|
 | First check | Confirmed: rows 315 (C001_Swab_R+45_OAC) and 317 (C004_Swab_R+45_OAC) of the 317 rows of the metatranscriptome table name the same C004 files. |
-| Blind check | Confirmed twice in a blind check: a separate run of the tool that was asked a neutral question and was not told our finding. |
+| Blind check | Confirmed. A blind check (a separate run of the tool that was asked a neutral question about the raw files of each sample and was not told our finding) reported 1 of 317 rows of the metatranscriptome assay table: the row of C001_Swab_R+45_OAC lists the raw files of C004_R+45_OAC, which the row of C004_Swab_R+45_OAC also lists. It judged the assay table to be the side in error and named the C001 files, which are in NASA's file list. With our first check, the finding was confirmed twice. |
 | Script on the live record | Read on 20 December 2026 (UTC): reproduced; exactly one raw-file entry in 317 rows is shared, by C001_Swab_R+45_OAC and C004_Swab_R+45_OAC. |
 
 ## Limits
 
-None.
+That the C001 files hold the data of C001_Swab_R+45_OAC is inferred from their names, which follow the pattern of the other 316 rows; we did not read the contents of the files. NASA holds the files and can check them.
 
 ## Check it yourself
 

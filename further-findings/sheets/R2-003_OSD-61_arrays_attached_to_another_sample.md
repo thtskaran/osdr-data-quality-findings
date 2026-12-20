@@ -1,6 +1,6 @@
 # R2-003, All six skin arrays of OSD-61 are linked to another sample's CEL file
 
-*Finding R2-003 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands**.*
+*Finding R2-003 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands with a caveat**.*
 
 | | |
 |---|---|
@@ -15,7 +15,7 @@
 
 ## What is wrong
 
-In NASA's assay table each of the six samples is linked to the CEL file of a different sample. The depositors' own sample sheet gives the correct pairs, and NASA's sample table and the assay table's Extract Name column agree with it. Because of this, 4 of 6 samples are linked to an array of the other flight or ground group and the other 2 to an array of the other genotype (transgenic or wild type).
+In NASA's assay table each of the six samples is linked to the CEL file (the Affymetrix array data file) of a different sample. The depositors' own sample sheet gives the correct pairs, and NASA's sample table and the assay table's Extract Name column agree with it. Because of this, 4 of 6 samples are linked to an array of the other flight or ground group and the other 2 to an array of the other genotype (transgenic or wild type).
 
 ## Where
 
@@ -41,7 +41,7 @@ The depositors' sample sheet pairs each source name with one CEL file, and NASA'
 
 ## What is built on it
 
-A NASA processed result is built on it: the columns of NASA's normalized expression table hold the arrays the run sheet names, in the run sheet's assignment (each of the 6 columns has rank correlation 1.0 with that CEL file). The 12 contrasts in GLDS-61_array_contrasts_GLmicroarray.csv compare the four groups made of 'Space Flight' or 'Ground Control' with 'Wild Type' or 'over-expressing PTN/OSF1', and the differential expression table holds their Log2fc and Adj.p.value columns. Each of the four groups contains at least one array of another group, so every contrast uses arrays of the wrong group.
+A NASA processed result is built on it: the columns of NASA's normalized expression table hold the arrays the run sheet names, in the run sheet's assignment (each of the 6 columns has rank correlation 1.0 with that CEL file). The 12 contrasts in GLDS-61_array_contrasts_GLmicroarray.csv compare the four groups made of 'Space Flight' or 'Ground Control' with 'Wild Type' or 'over-expressing PTN/OSF1', and the differential expression table holds their Log2fc and Adj.p.value columns. Every one of the six arrays belongs to a group other than that of the sample it is linked to, so each of the four groups, and therefore every contrast, uses arrays of the wrong group.
 
 ## Tests
 
@@ -50,12 +50,12 @@ A NASA processed result is built on it: the columns of NASA's normalized express
 | First check | Confirmed. 6 of 6 samples are linked to a CEL file that the depositors' sheet gives to another source. |
 | Second, independent check | Confirmed (6 of 6; 4 flight or ground, 2 genotype). |
 | Defence review | Stands. The objection that genotype and flight or ground have no expression test of their own is met by the reprocessing test below; the depositors' sheet, read on the live archive, names all 6 pairs, and the CEL file names NASA uses are the deposit's file names. |
-| Reprocessing with corrected labels | Stands. Prediction written before the computation: the per-mouse hair-keratin signal in Table 3 and the direction of 97 genes in Tables 2 and 4 of Neutelings et al., npj Microgravity 2015 (PMID 28725708, PMC5515501) follow the depositors' identity. With the depositors' identity the keratin rank correlation is 1.00 (best of 720 possible assignments, exact P=0.0014) and the fold-change sign agrees for 96 of 97 genes (r=+0.761); with NASA's assignment the keratin rank correlation is 0.14 (P=0.38) and the sign agrees for 6 of 97 (r=-0.647). Limit: 3 against 3 mice, so the paper is reproduced in direction and rank, not in the number of changed genes. |
+| Reprocessing with corrected labels | Confirmed. Prediction written before the computation: the per-mouse hair-keratin signal in Table 3 and the direction of 97 genes in Tables 2 and 4 of Neutelings et al., npj Microgravity 2015 (PMID 28725708, PMC5515501) follow the depositors' identity. With the depositors' identity the keratin rank correlation is 1.00 (the highest of the 720 possible assignments, exact P = 0.0014) and the fold-change sign agrees for 96 of 97 genes (r = +0.761); with NASA's assignment the keratin rank correlation is 0.14 (P = 0.38) and the sign agrees for 6 of 97 (r = -0.647). |
 | Script on the live record | Reproduced against NASA's live service on 20 December 2026 (UTC): 6 of 6 attached files differ from the depositors' file for that source, 4 of them across flight and ground. |
 
 ## Limits
 
-None.
+With 3 mice against 3 the reprocessing test reproduces the paper in direction and rank, not in the number of changed genes. The pairing rests on the depositors' sample sheet, which NASA's sample table and the assay table's Extract Name column follow.
 
 ## Check it yourself
 

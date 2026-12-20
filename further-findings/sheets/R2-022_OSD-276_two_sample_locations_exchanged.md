@@ -1,4 +1,4 @@
-# R2-022, OSD-276: locations of samples SP7 and SP8 are exchanged against the archive
+# R2-022, Locations of samples SP7 and SP8 are exchanged against the archive
 
 *Finding R2-022 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands with a caveat**.*
 
@@ -8,14 +8,14 @@
 | Working id (needed only to find the evidence files) | LA03 |
 | Studies | [OSD-276](https://osdr.nasa.gov/bio/repo/data/studies/OSD-276) |
 | Seriousness | 1 |
-| Where the error is | Not determined |
+| Where the error is | Side not determined |
 | What is built on it | no NASA processed table |
 | Script on the live record | [OSD-276_two_sample_locations_exchanged.py](../../verification-kit/OSD-276_two_sample_locations_exchanged.py) |
 | Evidence sheets | [LA03.md](../evidence/label-reading/verification_A/claims/LA03.md) |
 
 ## What is wrong
 
-NASA's OSD-276 sample table gives SP7 the location 'STBD crew quarters air vent' and SP8 the location 'lab aft air vent'. The BioSample and ENA records of the same two samples give the reverse: SP7 'lab aft air vent' and SP8 'STBD crew quarters air vent'. The other 13 of 15 samples agree with the archive, apart from spelling.
+NASA's OSD-276 sample table gives SP7 the location 'STBD crew quarters air vent' and SP8 the location 'lab aft air vent'. The BioSample and European Nucleotide Archive (ENA) records of the same two samples give the reverse: SP7 'lab aft air vent' and SP8 'STBD crew quarters air vent'. The other 13 of 15 samples agree with the archive, apart from spelling.
 
 ## Where
 
@@ -31,9 +31,11 @@ BioSample SAMN06392627 (name 'SP7', sample accession SRS2042977) has 'descriptio
 
 ## Where the error is, in our judgement
 
-**Not determined.**
+**Side not determined.**
 
-Basis: NASA's record against the depositors' record, and a further independent line agrees with the depositors' record. The order of the rows of Table 1 in the paper (an inference, because the paper does not number the samples) and a Bray-Curtis comparison fixed in advance both agree with the archive, the second one weakly.
+Basis: NASA's record against the depositors' record, and a further independent line agrees with the depositors' record.
+
+**Basis note.** Further lines that agree with the archive: the order of the rows of Table 1 in the paper (an inference, because the paper does not number the samples) and a comparison fixed in advance of how different each sample's microbial community is from the other 14 (mean Bray-Curtis dissimilarity), the second one weakly.
 
 ## How we know
 
@@ -47,14 +49,14 @@ No NASA processed table uses this value. The processed files of OSD-276 are ampl
 
 | Test | Result |
 |---|---|
-| First check | Confirmed. Two of the 15 sample locations differ between NASA's table and the BioSample record; the other 13 agree apart from NASA's spelling slips such as 'pot' for 'port'. |
+| First check | Confirmed. Two of the 15 sample locations differ between NASA's table and the BioSample record; the other 13 agree apart from NASA's spelling differences such as 'pot' for 'port'. |
 | Blind check | A separate run of the tool that was asked to compare the location recorded for each of SP1 to SP15 with the paper, the archive record and any sampling plan, and was not told what we had found, reported that SP7 and SP8 do not agree and that the other 13 of 15 agree; the scoring of the blind check rated the answer as agreeing with ours. |
-| Defence review | Stands with a caveat. The defence review, a separate run of the tool arguing NASA's side, called the paper's table order an inference. The mean Bray-Curtis dissimilarity of each sample to the other 14, computed from NASA's count table GLDS-276_GAmplicon_counts.tsv, is largest for SP8 (0.944) and second largest for SP7 (0.932), and the paper says that one sample, the starboard crew vent, appears distinct from all of the other samples in its Bray-Curtis ordination (Fig. 2A). Under the archive's assignment SP8 is the starboard crew vent, so this supports the archive's assignment, weakly (one observation). A comparison of species richness with the paper's table did not decide: the correlation between the paper's observed species counts and our counts per sample was 0.17 with the archive's assignment and 0.30 with NASA's, and the two counts measure different things (OTUs at 97% similarity in the paper, sequence variants in NASA's table). |
+| Defence review | Stands with a caveat. The defence review, a separate run of the tool arguing NASA's side, called the paper's table order an inference. The mean Bray-Curtis dissimilarity of each sample to the other 14, computed from NASA's count table GLDS-276_GAmplicon_counts.tsv, is largest for SP8 (0.944) and second largest for SP7 (0.932), and the paper says that one sample, the starboard crew vent, appears distinct from all of the other samples in its Bray-Curtis ordination (Fig. 2A). Under the archive's assignment SP8 is the starboard crew vent, so this supports the archive's assignment, weakly (one observation). A comparison of species richness with the paper's table did not decide: the correlation between the paper's observed species counts and our counts per sample was 0.17 with the archive's assignment and 0.30 with NASA's, and the two counts measure different things (OTUs, operational taxonomic units, at 97% similarity in the paper; sequence variants in NASA's table). |
 | Script on the live record | Run on 20 December 2026 (UTC) against NASA's live service and BioSample: exactly SP7 and SP8 of 15 samples have a location different from their BioSample record. |
 
 ## Limits
 
-The paper's table order is an inference, not a sentence in the paper. The community profiles of the two samples support the archive's assignment only weakly. The investigators' original sample sheet would settle it.
+The paper's table order is an inference, not a sentence in the paper. The community profiles of the two samples support the archive's assignment only weakly, and a second comparison, of species richness with the paper's table, did not decide (correlation 0.17 with the archive's assignment, 0.30 with NASA's). The investigators' original sample sheet would settle it.
 
 ## Check it yourself
 
@@ -68,7 +70,7 @@ We ask first for the investigators' original sample sheet, because it is the rec
 
 ## Open for the depositing laboratory
 
-Which location belongs to SP7 and which to SP8, from the investigators' original sample sheet; please confirm or correct the archive's descriptions.
+Which location belongs to SP7 and which to SP8, from the investigators' original sample sheet. Whether the archive's descriptions of SAMN06392627 (SP7) and SAMN06392628 (SP8) are correct.
 
 ## Script and evidence
 

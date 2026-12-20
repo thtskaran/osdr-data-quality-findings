@@ -1,4 +1,4 @@
-# R2-048, OSD-205: 6 of 16 rows cite other samples' GEO accessions: five ARG1-knockout arrays and one deleted record
+# R2-048, 6 of 16 rows cite other samples' GEO accessions: five ARG1-knockout arrays and one deleted record
 
 *Finding R2-048 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands**.*
 
@@ -15,7 +15,7 @@
 
 ## What is wrong
 
-NASA's sample table, assay table and run sheet identify the six HSFA2-knockout samples of OSD-205 by the GEO accessions GSM2152582 to GSM2152587. In GEO, GSM2152582 to GSM2152586 are ARG1-knockout arrays of series GSE81442 (the series of OSD-147), and GSM2152587 was deleted by GEO staff on 20 May 2016. The HSFA2 arrays are GSM2509682 to GSM2509687, the accessions in the same rows' Hybridization Assay Name and raw file names.
+NASA's sample table, assay table and run sheet identify the six HSFA2-knockout samples of OSD-205 (HSFA2: Heat Shock Factor A2) by the GEO accessions GSM2152582 to GSM2152587. In GEO, GSM2152582 to GSM2152586 are ARG1-knockout arrays of series GSE81442 (the series of OSD-147; ARG1: Altered response to gravity-1), and GSM2152587 was deleted by GEO staff on 20 May 2016. The HSFA2 arrays are GSM2509682 to GSM2509687, the accessions in the same rows' Hybridization Assay Name and raw file names.
 
 ## Where
 
@@ -27,7 +27,7 @@ In s_OSD-205.txt, Source Name and Comment[Original Submitted Sample Name] are 'G
 
 ## What the independent source says
 
-GEO, read on 19 December 2026 (UTC): GSM2152582 'FLIGHT BRIC A PDFU-5 327 ARG1 KO', GSM2152583 'GROUND BRIC A PDFU-3 333 ARG1 KO Rep1', GSM2152584 'GROUND BRIC A PDFU-3 333 ARG1 KO Rep2', GSM2152585 'GROUND BRIC A PDFU-4 334 ARG1 KO' and GSM2152586 'GROUND BRIC A PDFU-5 336 ARG1 KO', all in series GSE81442; the GEO page of GSM2152587 states that the accession 'was deleted by the GEO staff on May 20, 2016'. Series GSE95388, the HSFA2 study, lists GSM2152569 to GSM2152578 and GSM2509682 to GSM2509687; GSM2509682 to GSM2509687 are titled 'FLIGHT BRIC B PDFU-3 328 HSFA2 KO Rep2', 'FLIGHT BRIC B PDFU-4 329 HSFA2 KO', 'FLIGHT BRIC B PDFU-5 330 HSFA2 KO', 'GROUND BRIC B PDFU-3 341 HSFA2 KO Rep1', 'GROUND BRIC B PDFU-3 341 HSFA2 KO Rep2' and 'GROUND BRIC B PDFU-5 343 HSFA2 KO Rep2'.
+GEO, read on 19 December 2026 (UTC): GSM2152582 'FLIGHT BRIC A PDFU-5 327 ARG1 KO', GSM2152583 'GROUND BRIC A PDFU-3 333 ARG1 KO Rep1', GSM2152584 'GROUND BRIC A PDFU-3 333 ARG1 KO Rep2', GSM2152585 'GROUND BRIC A PDFU-4 334 ARG1 KO' and GSM2152586 'GROUND BRIC A PDFU-5 336 ARG1 KO', all in series GSE81442; the GEO page of GSM2152587 states that the accession 'was deleted by the GEO staff on May 20, 2016'. Series GSE95388, the HSFA2 study, lists GSM2152569 to GSM2152578 and GSM2509682 to GSM2509687 (the ten wild-type arrays GSM2152569 to GSM2152578 are listed in both GSE95388 and GSE81442, since a GEO sample can belong to more than one series, and they are the wild-type rows of both OSD-205 and OSD-147); GSM2509682 to GSM2509687 are titled 'FLIGHT BRIC B PDFU-3 328 HSFA2 KO Rep2', 'FLIGHT BRIC B PDFU-4 329 HSFA2 KO', 'FLIGHT BRIC B PDFU-5 330 HSFA2 KO', 'GROUND BRIC B PDFU-3 341 HSFA2 KO Rep1', 'GROUND BRIC B PDFU-3 341 HSFA2 KO Rep2' and 'GROUND BRIC B PDFU-5 343 HSFA2 KO Rep2'.
 
 ## Where the error is, in our judgement
 
@@ -41,7 +41,7 @@ GEO's series for this study (GSE95388) and NASA's own Hybridization Assay Names 
 
 ## What is built on it
 
-No NASA processed table uses this value. The run sheet points each row to its own HSFA2 raw file (GSM2509682 to GSM2509687), and the group table GLDS-205_array_SampleTable.csv places the six samples in '(HSFA2 KO & Space Flight)' and '(HSFA2 KO & Ground Control)'. A user who follows the accession in Source Name reaches ARG1-knockout arrays of OSD-147 or a deleted record.
+No NASA processed table uses this value. The run sheet points each row to its own HSFA2 raw file (GSM2509682 to GSM2509687), and the SampleTable file GLDS-205_array_SampleTable.csv places the six samples in '(HSFA2 KO & Space Flight)' and '(HSFA2 KO & Ground Control)'. A user who follows the accession in Source Name reaches ARG1-knockout arrays of OSD-147 or a deleted record.
 
 ## Tests
 
@@ -49,7 +49,7 @@ No NASA processed table uses this value. The run sheet points each row to its ow
 |---|---|
 | First check | Confirmed: 6 of 16 rows cite an accession that differs from the accession in their own raw-file name; the raw files NASA processed for these rows match no OSD-147 file by checksum. |
 | Blind check | A separate run of the tool, asked to check each row's GEO accession against the genotype and treatment in GEO and against the raw file names and not told what we had found, reported the same 6 of 16 rows, the same five ARG1-knockout records and the deleted record, and the same corrections; NASA's and GEO's raw file for GSM2509682 were byte-identical. |
-| Defence review | Stands: GSM2152582 is an ARG1-knockout array and GSM2152587 was deleted by GEO in 2016. The defence review's objection: the raw files and the processing are right. |
+| Defence review | Stands. GSM2152582 is an ARG1-knockout array and GSM2152587 was deleted by GEO in 2016. The defence review's objection: the raw files and the processing are right. |
 | Script on the live record | Run on 20 December 2026 (UTC) against NASA's live service and GEO: 6 of 16 rows cite accessions that differ from their own files' accessions; the GEO titles of 5 of the cited accessions name the ARG1 knockout, and the sixth is not found in GEO. Finding reproduced. |
 
 ## Limits
@@ -68,7 +68,7 @@ Replace GSM2152582, GSM2152583, GSM2152584, GSM2152585, GSM2152586 and GSM215258
 
 ## Open for the depositing laboratory
 
-Which unit GSM2509686 came from: its GEO title says 'GROUND BRIC B PDFU-3 341 HSFA2 KO Rep2' and its source name 'BRIC-B PDFU-4'. This does not affect the correction, which goes by raw file.
+Which unit GSM2509686 came from: its GEO title says 'GROUND BRIC B PDFU-3 341 HSFA2 KO Rep2' and its GEO source name 'BRIC-B PDFU-4'. NASA's record gives no unit for this sample, so the question concerns GEO's record only and does not affect the correction, which goes by raw file.
 
 ## Script and evidence
 

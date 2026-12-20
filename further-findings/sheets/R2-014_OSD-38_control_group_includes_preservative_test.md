@@ -1,4 +1,4 @@
-# R2-014, OSD-38: Ground-control group of six includes three samples of a separate RNAlater preservation test
+# R2-014, Ground-control group of six includes three samples of a separate RNAlater preservation test
 
 *Finding R2-014 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands with a caveat**.*
 
@@ -15,11 +15,11 @@
 
 ## What is wrong
 
-NASA's processed group 'Ground Control & RNALater' holds six samples: the three ground controls of the BRIC-20 spaceflight experiment and the three RNAlater samples of a separate laboratory test of preservatives, published in 2017. The two experiments share the factor values 'Ground Control' and 'RNALater' in NASA's sample table, and no field separates them, so NASA's flight-against-ground comparison uses six controls where the flight paper used three. No single value in NASA's record is wrong; the fault is the grouping, which puts three samples of the preservation test with the flight experiment's ground controls.
+NASA's processed group 'Ground Control & RNALater' holds six samples: the three ground controls of the BRIC-20 spaceflight experiment (BRIC: Biological Research in Canisters) and the three RNAlater samples of a separate laboratory test of preservatives, published in 2017. The two experiments share the factor values 'Ground Control' and 'RNALater' in NASA's sample table, and no field separates them, so NASA's flight-against-ground comparison uses six controls where the flight paper used three. No single value in NASA's record is wrong; the fault is the grouping, which puts three samples of the preservation test with the flight experiment's ground controls.
 
 ## Where
 
-Study OSD-38: sample table s_OSD-38.txt, columns 'Factor Value[Spaceflight]' and 'Factor Value[Sample Preservation Method]'; group table GLDS-38_rna_seq_SampleTable_GLbulkRNAseq.csv, column 'condition'. Rows: 3 of the 6 samples in group 'Ground.Control...RNALater' (the study has 12 RNA-seq samples in all): Atha_WT-Col-0_sl_RNAlat_Rep1_rl1, Atha_WT-Col-0_sl_RNAlat_Rep2_rl2, Atha_WT-Col-0_sl_RNAlat_Rep3_rl3. The other three members are the flight experiment's ground controls Atha_WT-Col-0_sl_GC_Rep1_G2S1, Atha_WT-Col-0_sl_GC_Rep2_G2S2 and Atha_WT-Col-0_sl_GC_Rep3_G2S3.
+Study OSD-38: sample table s_OSD-38.txt, columns 'Factor Value[Spaceflight]' and 'Factor Value[Sample Preservation Method]'; SampleTable file GLDS-38_rna_seq_SampleTable_GLbulkRNAseq.csv, column 'condition'. Rows: 3 of the 6 samples in group 'Ground.Control...RNALater' (the study has 12 RNA-seq samples in all): Atha_WT-Col-0_sl_RNAlat_Rep1_rl1, Atha_WT-Col-0_sl_RNAlat_Rep2_rl2, Atha_WT-Col-0_sl_RNAlat_Rep3_rl3. The other three members are the flight experiment's ground controls Atha_WT-Col-0_sl_GC_Rep1_G2S1, Atha_WT-Col-0_sl_GC_Rep2_G2S2 and Atha_WT-Col-0_sl_GC_Rep3_G2S3.
 
 ## What NASA's record says
 
@@ -33,7 +33,9 @@ The preservation test is Kruse et al. 2017, PLoS One 12:e0175943 (PMID 28423006,
 
 **NASA's record.**
 
-Basis: NASA's own files contradict each other. NASA's index file GLDS-38_rna-seq_SampleIndex_controls.pdf lists rl-1 to rl-3 with n2-1 to n2-3 as one six-sample sequencing pool that holds none of the flight experiment's samples, while NASA's group table GLDS-38_rna_seq_SampleTable_GLbulkRNAseq.csv groups rl1 to rl3 with the flight experiment's ground controls; the depositors' own record of the two experiments is the 2017 paper (Kruse et al., PLoS One 12:e0175943), which places its data in GLDS-38.
+Basis: NASA's own files contradict each other.
+
+**Basis note.** The fault is a missing factor, not a wrong value. NASA's index file GLDS-38_rna-seq_SampleIndex_controls.pdf lists rl-1 to rl-3 with n2-1 to n2-3 as one six-sample sequencing pool that holds none of the flight experiment's samples, while NASA's SampleTable file GLDS-38_rna_seq_SampleTable_GLbulkRNAseq.csv groups rl1 to rl3 with the flight experiment's ground controls; the depositors' own record of the two experiments is the 2017 paper (Kruse et al., PLoS One 12:e0175943), which places its data in GLDS-38.
 
 ## How we know
 
@@ -41,7 +43,7 @@ The depositors' sample names (rl-1 to rl-3, n2-1 to n2-3), both papers and NASA'
 
 ## What is built on it
 
-A NASA processed result is built on it: GLDS-38_rna_seq_differential_expression_GLbulkRNAseq.csv and GLDS-38_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv compute four of their six contrasts against the six-sample group: '(Space Flight & RNALater)v(Ground Control & RNALater)', '(Ground Control & Liquid Nitrogen)v(Ground Control & RNALater)' and their two reverses; in both tables 'Group.Mean_(Ground Control & RNALater)' equals the mean of all six samples. NASA's flight-against-ground fold changes therefore follow the extra samples: in our recomputation from NASA's counts (one method throughout), the fold changes with NASA's six-sample group correlate 0.887 with those against the flight paper's three ground controls, and 0.934 to 0.975 with those against each of the other 19 choices of three of the six samples. We state no change in the number of significant genes, because the number obtained with the paper's three controls lies within the range obtained with the other choices of three.
+A NASA processed result is built on it: the differential-expression tables GLDS-38_rna_seq_differential_expression_GLbulkRNAseq.csv and GLDS-38_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv compute four of their six contrasts against the six-sample group: '(Space Flight & RNALater)v(Ground Control & RNALater)', '(Ground Control & Liquid Nitrogen)v(Ground Control & RNALater)' and their two reverses; in both tables 'Group.Mean_(Ground Control & RNALater)' equals the mean of all six samples. NASA's flight-against-ground fold changes therefore follow the extra samples: in the defence review's recomputation from NASA's counts (one method for every choice: a moderated t-test on TMM-normalized log2 counts per million), the fold changes with NASA's six-sample group correlate 0.887 with those against the flight paper's three ground controls, and 0.934 to 0.975 with those against each of the other 19 choices of three of the six samples. We state no change in the number of significant genes, because the number obtained with the paper's three controls lies within the range obtained with the other choices of three.
 
 ## Tests
 
@@ -65,11 +67,11 @@ That rl-1 to rl-3 are the 2017 preservation test rests on their names, on NASA's
 
 ## Correction requested
 
-Add to s_OSD-38.txt (declared under Study Factor Name in i_Investigation.txt) and to the run sheet GLDS-38_rna_seq_bulkRNASeq_v2_runsheet.csv a factor that separates the two experiments, for example a new column Factor Value[Experiment] with the value 'BRIC-20 spaceflight experiment' for the six flight-experiment samples (Atha_WT-Col-0_sl_FLT_Rep1_G1S1 to Rep3_G1S3 and Atha_WT-Col-0_sl_GC_Rep1_G2S1 to Rep3_G2S3) and 'RNAlater preservation test' for the six preservation-test samples (Atha_WT-Col-0_sl_RNAlat_Rep1_rl1 to Rep3_rl3 and Atha_WT-Col-0_sl_LN2_Rep1_n2-1 to Rep3_n2-3); the 24 protein-assay rows of the same twelve samples (Sample Names ending '_membrane' and '_soluble') carry the same factor values and should receive the same factor, by the same rule. Then regenerate GLDS-38_rna_seq_SampleTable_GLbulkRNAseq.csv, GLDS-38_rna_seq_contrasts_GLbulkRNAseq.csv, GLDS-38_rna_seq_differential_expression_GLbulkRNAseq.csv and GLDS-38_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv, so that the flight-against-ground contrast uses Atha_WT-Col-0_sl_GC_Rep1_G2S1 to Rep3_G2S3 only as ground controls, and the RNAlater-against-liquid-nitrogen contrast uses rl1 to rl3 against n2-1 to n2-3.
+In s_OSD-38.txt add a factor that separates the two experiments, declared under Study Factor Name in i_Investigation.txt, and add the same column to the run sheet GLDS-38_rna_seq_bulkRNASeq_v2_runsheet.csv; for example Factor Value[Experiment] (present: neither file has such a column). Requested values: 'BRIC-20 spaceflight experiment' on the six rows Atha_WT-Col-0_sl_FLT_Rep1_G1S1, Atha_WT-Col-0_sl_FLT_Rep2_G1S2, Atha_WT-Col-0_sl_FLT_Rep3_G1S3, Atha_WT-Col-0_sl_GC_Rep1_G2S1, Atha_WT-Col-0_sl_GC_Rep2_G2S2 and Atha_WT-Col-0_sl_GC_Rep3_G2S3; 'RNAlater preservation test' on the six rows Atha_WT-Col-0_sl_RNAlat_Rep1_rl1, Atha_WT-Col-0_sl_RNAlat_Rep2_rl2, Atha_WT-Col-0_sl_RNAlat_Rep3_rl3, Atha_WT-Col-0_sl_LN2_Rep1_n2-1, Atha_WT-Col-0_sl_LN2_Rep2_n2-2 and Atha_WT-Col-0_sl_LN2_Rep3_n2-3. The 24 protein-assay rows of s_OSD-38.txt (the same twelve Sample Names followed by '_membrane' or '_soluble') carry the same factor values and should receive the value of the sample they are named for. Then regenerate GLDS-38_rna_seq_SampleTable_GLbulkRNAseq.csv, GLDS-38_rna_seq_contrasts_GLbulkRNAseq.csv, GLDS-38_rna_seq_differential_expression_GLbulkRNAseq.csv and GLDS-38_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv, so that the flight-against-ground contrast uses Atha_WT-Col-0_sl_GC_Rep1_G2S1 to Rep3_G2S3 only as ground controls, and the RNAlater-against-liquid-nitrogen contrast uses rl1 to rl3 against n2-1 to n2-3.
 
 ## Open for the depositing laboratory
 
-The laboratory can confirm that rl-1 to rl-3 and n2-1 to n2-3 are the 2017 preservation test, and give their true growth time, hardware and dates. NASA's rows give them the flight rows' values ('BRIC-PDFU', initiation '10-Jan-15', completion '13-Jan-15', growth time 76 with Unit 'hour'); the 2017 paper gives 72 hours of growth on Petri plates and names no hardware or dates.
+Whether rl-1 to rl-3 and n2-1 to n2-3 are the 2017 preservation test, and what their true growth time, hardware and dates are. NASA's rows give them the flight rows' values ('BRIC-PDFU', initiation '10-Jan-15', completion '13-Jan-15', growth time 76 with Unit 'hour'); the 2017 paper gives 72 hours of growth on Petri plates and names no hardware or dates.
 
 ## Script and evidence
 

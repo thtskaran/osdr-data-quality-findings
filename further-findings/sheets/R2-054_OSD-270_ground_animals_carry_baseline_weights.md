@@ -19,7 +19,7 @@ In s_OSD-270.txt and s_OSD-352.txt the animals 'RR3_GC_G7', 'RR3_GC_G8' and 'RR3
 
 ## Where
 
-Study OSD-270, sample table s_OSD-270.txt, column 'Parameter Value[Carcass Weight]': 22 of 46 rows, the rows of Source Names 'RR3_GC_G7' (9 rows), 'RR3_GC_G8' (7 rows) and 'RR3_GC_G9' (6 rows). Study OSD-352, sample table s_OSD-352.txt, same column: 9 of 18 rows, 3 rows for each of the same three Source Names. Every row of the three animals carries the value; the sample names of the 31 rows are listed in the table of affected rows in the repository.
+Study OSD-270, sample table s_OSD-270.txt, column 'Parameter Value[Carcass Weight]': 22 of 46 rows, the rows of Source Names 'RR3_GC_G7' (9 rows), 'RR3_GC_G8' (7 rows) and 'RR3_GC_G9' (6 rows). Study OSD-352, sample table s_OSD-352.txt, same column: 9 of 18 rows, 3 rows for each of the same three Source Names. Every row of the three animals carries the value; the sample names of the 31 rows (22 and 9) are listed in the repository table further-findings/tables/R2-054_OSD-270_OSD-352_carcass_weights.csv.
 
 ## What NASA's record says
 
@@ -31,7 +31,7 @@ We found no source outside NASA's tables that lists per-animal carcass weights f
 
 ## Table of the affected rows
 
-One row for each affected row of NASA's file: the row key, the column, the present value and the requested value. The same table is in [tables/R2-054_OSD-270_OSD-270_OSD-352_carcass_weights.csv](../tables/R2-054_OSD-270_OSD-270_OSD-352_carcass_weights.csv).
+One row for each affected row of NASA's file: the row key, the column, the present value and the requested value. The same table is in [tables/R2-054_OSD-270_OSD-352_carcass_weights.csv](../tables/R2-054_OSD-270_OSD-352_carcass_weights.csv).
 
 | row_key_sample_name | study | file | column | present_value | requested_value | source_name | weight_OSD-161_gives_the_baseline_animal_B7-9 | weights_OSD-137_and_OSD-162_give_this_animal |
 |---|---|---|---|---|---|---|---|---|
@@ -67,7 +67,7 @@ One row for each affected row of NASA's file: the row key, the column, the prese
 | GC_Rep3_tRep1_V10T03_304_A1_G9 | OSD-352 | s_OSD-352.txt | Parameter Value[Carcass Weight] | 19.5 | 23.2 | RR3_GC_G9 | 19.5 |  |
 | GC_Rep3_tRep2_V10T03_304_B1_G9 | OSD-352 | s_OSD-352.txt | Parameter Value[Carcass Weight] | 19.5 | 23.2 | RR3_GC_G9 | 19.5 |  |
 
-Table file: [R2-054_OSD-270_OSD-270_OSD-352_carcass_weights.csv](../tables/R2-054_OSD-270_OSD-270_OSD-352_carcass_weights.csv)
+Table file: [R2-054_OSD-270_OSD-352_carcass_weights.csv](../tables/R2-054_OSD-270_OSD-352_carcass_weights.csv)
 
 ## Where the error is, in our judgement
 
@@ -77,7 +77,7 @@ Basis: NASA's own files contradict each other.
 
 ## How we know
 
-In OSD-270 and OSD-352 all three ground animals carry exactly the value of the baseline animal with the same number in OSD-161, which is not what separate weighings would give (we infer that the values were copied), and OSD-137, OSD-161 and OSD-162 agree on '22.1' for G7. Because OSD-270 and OSD-352 repeat the same error, it may come from a shared upstream spreadsheet and not from the curation of each study; for G8 and G9 the only comparison study is OSD-161.
+In OSD-270 and OSD-352 all three ground animals carry exactly the value that OSD-161 gives to the baseline animal with the same number (G7 and B7, G8 and B8, G9 and B9); three equal pairs are not what separate weighings of different animals would be expected to give. OSD-137, OSD-161 and OSD-162 agree on '22.1' for G7, and for G8 and G9 the only comparison study is OSD-161. OSD-270 and OSD-352 carry the same values, so they are not independent of each other.
 
 ## What is built on it
 
@@ -102,7 +102,7 @@ The correct values rest on OSD-161 (and, for G7, also on OSD-137 and OSD-162), w
 
 ## Correction requested
 
-In s_OSD-270.txt and s_OSD-352.txt, column 'Parameter Value[Carcass Weight]', in every row whose Source Name is 'RR3_GC_G7' (present '20.1', requested '22.1'), 'RR3_GC_G8' (present '18.8', requested '20') or 'RR3_GC_G9' (present '19.5', requested '23.2'); the rows are 22 in OSD-270 and 9 in OSD-352 and their Sample Names are in the table of affected rows in the repository. The requested values are those of s_OSD-161.txt (and, for G7, of s_OSD-137.txt and s_OSD-162.txt); we ask NASA to confirm them against its animal records first. No processed table needs to be regenerated.
+In s_OSD-270.txt and s_OSD-352.txt, column 'Parameter Value[Carcass Weight]', in every row whose Source Name is 'RR3_GC_G7' (present '20.1', requested '22.1'), 'RR3_GC_G8' (present '18.8', requested '20') or 'RR3_GC_G9' (present '19.5', requested '23.2'); the rows are 22 in OSD-270 and 9 in OSD-352 and their Sample Names are in further-findings/tables/R2-054_OSD-270_OSD-352_carcass_weights.csv. The requested values are those of s_OSD-161.txt (and, for G7, of s_OSD-137.txt and s_OSD-162.txt); we ask NASA to confirm them against its animal records first. No processed table needs to be regenerated.
 
 ## Open for the depositing laboratory
 

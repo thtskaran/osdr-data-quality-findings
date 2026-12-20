@@ -26,10 +26,10 @@ The status words, the lesser items, the quality observations, the rule for forei
 | Count | Meaning |
 |---|---|
 | 170 rows in `findings.csv` | Every item that is not in the first report |
-| 101 findings | 37 stand and 64 stand with a caveat; seriousness 1: 28 (17 with a processed result, 11 without), 2: 30, 3: 43 |
+| 101 findings | 25 stand and 76 stand with a caveat; seriousness 1: 28 (17 with a processed result, 11 without), 2: 30, 3: 43 |
 | 90 studies | Studies in whose own record a fault lies; studies named for comparison are not counted |
 | 38 lesser items | Seriousness 1: 2, 2: 8, 3: 28 |
-| 15, 12, 4 | Quality observations, undetermined items, withdrawn items |
+| 15, 11, 5 | Quality observations, undetermined items, withdrawn items |
 | 22 of the 101 | Findings on which a NASA processed result is built |
 
 ## Where the error is, in our judgement
@@ -38,18 +38,18 @@ Counted from the 101 findings (for seriousness 1 and 2 from the entries, for ser
 
 | Where the error is, in our judgement | Findings |
 |---|---|
-| NASA's record | 78 |
-| Not determined | 9 |
+| NASA's record | 76 |
+| Side not determined | 10 |
+| NASA's record, on the depositors' record alone; to be confirmed by the depositor | 6 |
 | The original deposit, copied by NASA | 5 |
-| NASA's record, on the depositors' record alone; to be confirmed by the depositor | 5 |
 | The sample as collected by the laboratory | 4 |
 | **Total** | **101** |
 
 | Basis (the 58 findings of seriousness 1 and 2) | Findings |
 |---|---|
 | NASA's own files contradict each other | 34 |
-| NASA's record against the depositors' record, and a further independent line agrees with the depositors' record | 12 |
-| NASA's record against the depositors' record alone | 7 |
+| NASA's record against the depositors' record, and a further independent line agrees with the depositors' record | 10 |
+| NASA's record against the depositors' record alone | 9 |
 | NASA's processed data against the sample's recorded label | 5 |
 
 | What is built on it | Findings |
