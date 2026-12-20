@@ -97,7 +97,7 @@ We have not contacted the depositing laboratories. Where an entry lists a point 
 
 ## How to cite
 
-Karan Prasad, "Further record and data-quality findings in the NASA Open Science Data Repository: second report", 20 December 2026, version 1 of the second report, https://github.com/thtskaran/osdr-data-quality-findings. The first report is "Record and data-quality findings in the NASA Open Science Data Repository: verification report", 18 December 2026, in the same repository.
+Karan Prasad, "Further record and data-quality findings in the NASA Open Science Data Repository: second report", 20 December 2026, version 2 of the second report, https://github.com/thtskaran/osdr-data-quality-findings. The first report is "Record and data-quality findings in the NASA Open Science Data Repository: verification report", 18 December 2026, in the same repository.
 
 ## Contact
 

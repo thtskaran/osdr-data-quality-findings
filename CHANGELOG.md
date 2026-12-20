@@ -2,6 +2,17 @@
 
 Dated entries, newest first. Times are UTC.
 
+## 20 December 2026: the commit of the revised report entered in the ledger; one word corrected in README.md
+
+Two small changes after the revised second report was published in commit `7675dc5` (tag `second-report-revised-2026-12-20`). No finding, number, sheet, table, script or saved output changed, and neither report changed.
+
+- **LEDGER.md**: the hash of the commit that holds the revised second report (`7675dc587452f9cbe2a39f373cdcb76c566a3f03`) was entered in the table and in a dated entry, as the entry before it said it would be. A link to the tag of the revised report was added beside the links to the two earlier tags.
+- **README.md**: the line that says how to cite the second report read "version 1 of the second report". The cover of the report reads "Second report, version 2". The line now reads "version 2 of the second report".
+
+### Files, against commit `7675dc5` (the public commit before this one)
+
+Added: none. Removed: none. Renamed: none. Changed (3 files): `CHANGELOG.md`, `LEDGER.md`, `README.md`.
+
 ## 20 December 2026: the second report revised before it was sent
 
 On 20 December 2026, before the second report was sent, it was proofread word for word, and every finding was checked again by independent runs of the tool working only from this public repository and NASA's live service. The report was revised. The revised report, [OSDR-further-findings-report.pdf](OSDR-further-findings-report.pdf), is the one that will be sent. It is held by the commit that carries the tag `second-report-revised-2026-12-20`. The report as first published on 20 December 2026 stays at commit `df0f012` (tag `second-report-2026-12-20`). The first report is unchanged.
