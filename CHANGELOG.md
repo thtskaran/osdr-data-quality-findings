@@ -2,6 +2,17 @@
 
 Dated entries, newest first. Times are UTC.
 
+## 20 December 2026: the revised second report sent to NASA
+
+The revised second report was sent to NASA by email on 20 December 2026, as a reply to the email of 18 December 2026. The file sent is the one held by commit `7675dc5` (tag `second-report-revised-2026-12-20`). No finding, number, sheet, table, script or saved output changed, and neither report changed.
+
+- **LEDGER.md**: a dated entry records the sending; the table at the top says "Sent" for the revised report and "Not sent" for the report as first published; the line "The second report has not yet been sent" was removed from the list of what has not been done; an entry names commit `cab0f23`.
+- **README.md**: the status table says that the second report was sent on 20 December 2026, where it said "to be sent".
+
+### Files, against commit `cab0f23` (the public commit before this one)
+
+Added: none. Removed: none. Renamed: none. Changed (3 files): `CHANGELOG.md`, `LEDGER.md`, `README.md`.
+
 ## 20 December 2026: the commit of the revised report entered in the ledger; one word corrected in README.md
 
 Two small changes after the revised second report was published in commit `7675dc5` (tag `second-report-revised-2026-12-20`). No finding, number, sheet, table, script or saved output changed, and neither report changed.

@@ -11,14 +11,14 @@ The analysis was carried out with Argus ([argus.obvix.io](https://argus.obvix.io
 | Report | Dated | Commit that holds it as it stood | Tag | Sent to NASA |
 |---|---|---|---|---|
 | **First report**: 42 findings in 87 studies ([OSDR-findings-verification-report.pdf](OSDR-findings-verification-report.pdf)) | 18 December 2026 | `5357a5917543162a773365e5faa28f1ff79e42cf`, committed on 18 December 2026 at 17:45 UTC | `first-report-as-sent-2026-12-18` | **Sent** by email on 18 December 2026, and submitted through NASA's contact form on the same day |
-| **Second report**: 101 further findings in 90 studies, and corrections to 11 findings of the first report ([OSDR-further-findings-report.pdf](OSDR-further-findings-report.pdf)) | 20 December 2026 | `df0f01275a6545d433810c3486b1291ab0c58a95`, committed on 20 December 2026 at 04:33 UTC | `second-report-2026-12-20` | **Not yet sent** when this entry was written. It will be sent to the same recipients, as a reply to the email of 18 December 2026. The date will be entered below when it has gone |
-| **Second report, revised**: 101 further findings in 90 studies, and corrections to 11 findings of the first report ([OSDR-further-findings-report.pdf](OSDR-further-findings-report.pdf)) | 20 December 2026 | `7675dc587452f9cbe2a39f373cdcb76c566a3f03`, committed on 20 December 2026 at 15:42 UTC | `second-report-revised-2026-12-20` | **Not yet sent.** This is the version that will be sent, as a reply to the email of 18 December 2026. The date will be entered below when it has gone |
+| **Second report**: 101 further findings in 90 studies, and corrections to 11 findings of the first report ([OSDR-further-findings-report.pdf](OSDR-further-findings-report.pdf)) | 20 December 2026 | `df0f01275a6545d433810c3486b1291ab0c58a95`, committed on 20 December 2026 at 04:33 UTC | `second-report-2026-12-20` | **Not sent.** This version was revised before sending; the revised version in the next row is the one that was sent |
+| **Second report, revised**: 101 further findings in 90 studies, and corrections to 11 findings of the first report ([OSDR-further-findings-report.pdf](OSDR-further-findings-report.pdf)) | 20 December 2026 | `7675dc587452f9cbe2a39f373cdcb76c566a3f03`, committed on 20 December 2026 at 15:42 UTC | `second-report-revised-2026-12-20` | **Sent** by email on 20 December 2026, as a reply to the email of 18 December 2026 |
 
 To see the repository exactly as it stood for a report, open the tag: for the first report,
 [github.com/thtskaran/osdr-data-quality-findings/tree/first-report-as-sent-2026-12-18](https://github.com/thtskaran/osdr-data-quality-findings/tree/first-report-as-sent-2026-12-18);
 for the second as first published,
 [github.com/thtskaran/osdr-data-quality-findings/tree/second-report-2026-12-20](https://github.com/thtskaran/osdr-data-quality-findings/tree/second-report-2026-12-20);
-for the second as revised, which is the version that will be sent,
+for the second as revised, which is the version that was sent,
 [github.com/thtskaran/osdr-data-quality-findings/tree/second-report-revised-2026-12-20](https://github.com/thtskaran/osdr-data-quality-findings/tree/second-report-revised-2026-12-20).
 With a clone: `git checkout first-report-as-sent-2026-12-18`.
 
@@ -60,9 +60,12 @@ for file. The full list of files added, changed and removed is in [CHANGELOG.md]
 
 **20 December 2026.** The hash of that commit was entered in the table at the top of this ledger. One word was corrected in [README.md](README.md): the line that says how to cite the second report read "version 1", and the cover of the report reads "version 2"; the line now reads "version 2". Neither report changed: both PDF files are byte for byte as in commit `7675dc5`.
 
+**20 December 2026, 18:18.** Commit `cab0f23`. The commit that made the two changes of the entry above.
+
+**20 December 2026.** The revised second report was sent to NASA by email, as a reply to the email of 18 December 2026. The file sent is [OSDR-further-findings-report.pdf](OSDR-further-findings-report.pdf) as held by commit `7675dc5` (tag `second-report-revised-2026-12-20`); it has not changed since that commit. The second report as first published (commit `df0f012`) was not sent.
+
 ## What has not been done, as of the last entry
 
-- The second report has **not yet been sent** to NASA.
 - **No reply from NASA is recorded** in this ledger. When one arrives, it will be entered here with its date.
 - **No finding is known to us to have been corrected** in NASA's live record: the studies of the first report were compared
   on 19 December 2026, and the scripts of the kit found each discrepancy they cover still present on 20 December 2026.
@@ -73,7 +76,7 @@ for file. The full list of files added, changed and removed is in [CHANGELOG.md]
 
 ## How this ledger is kept
 
-- When the second report is sent, when NASA replies, when a record is corrected, or when a finding is disputed, an entry is
+- When NASA replies, when a record is corrected, or when a finding is disputed, an entry is
   added with the date and, where it applies, the id of the finding.
 - A finding that is shown to be wrong is marked withdrawn in this repository, with the reason; the record of it is kept.
 - A report that has been sent is never edited. Corrections to it are published beside it.
