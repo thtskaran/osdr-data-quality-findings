@@ -6,6 +6,8 @@ It also contains a second report, dated 20 December 2026, on 101 further finding
 The evidence, the scripts and their saved outputs are included, with a kit of 62 scripts that repeat findings against NASA's live record.
 The folder `how-it-was-tested/` describes how the findings were tested and what did not survive.
 
+**Ledger.** What was reported, when, which commit holds each report as it stood, what has been sent to NASA and what has not: [LEDGER.md](LEDGER.md).
+
 > **Seriousness.** 1 = a sample is recorded in, or grouped with, the wrong group or condition, or a NASA processed result is built on a wrong value; 2 = a wrong value that a careful user of the record would be misled by; 3 = an inconsistency inside the record that does not mislead about the data.
 > Of the 28 findings of seriousness 1 of the second report, 17 have a NASA processed result built on them and 11 do not.
 
@@ -14,7 +16,7 @@ The folder `how-it-was-tested/` describes how the findings were tested and what 
 | | First report | Second report |
 |---|---|---|
 | Findings | 42 findings in 87 studies | 101 findings in 90 studies: 37 stand and 64 stand with a caveat; seriousness 1: 28, 2: 30, 3: 43 |
-| Report | Sent to NASA on 18 December 2026 | Dated 20 December 2026, addressed to NASA's curators (173 pages). There is no embargo: the records are public. We will note NASA's responses in this repository |
+| Report | Sent to NASA on 18 December 2026; tag `first-report-as-sent-2026-12-18` | Dated 20 December 2026 (173 pages); tag `second-report-2026-12-20`; to be sent to NASA as a reply to the email of 18 December 2026; see the [ledger](LEDGER.md). There is no embargo: the records are public. We will note NASA's responses in the ledger |
 | In NASA's live record | None corrected, as of the comparison on 19 December 2026 (UTC) | The scripts found each of the findings they cover (59 findings) still present on the date of the run, 20 December 2026 (UTC) |
 | Tested | Every finding re-derived from scratch on 19 December 2026 (UTC): 32 stand exactly as written, 9 needed a number or phrase corrected, 1 (first report B2: it named five samples; at least eight are affected), none falls | A first check for every finding, a second check for 38, then five further tests, each applied to the findings it suits; no check showed a finding to be wrong, and the defence review weakened 6 of the 53 items it reviewed |
 | Corrections | 11 findings carry a corrected sentence: the 10 of the re-test and first report A8, to which the adjudication added a clarification (the metric and count set are now named). See [CORRECTIONS.md](CORRECTIONS.md) | not applicable |
@@ -51,6 +53,7 @@ The folder `how-it-was-tested/` describes how the findings were tested and what 
 | [`OSDR-further-findings-report.pdf`](OSDR-further-findings-report.pdf) | The second report |
 | [`FINDINGS.md`](FINDINGS.md) | Index of the first report's findings, with a dated note at the top |
 | [`CORRECTIONS.md`](CORRECTIONS.md) | Corrections to the first report |
+| [`LEDGER.md`](LEDGER.md) | The dated record of reports, commits, what has been sent and what has not |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changed in this repository, by date |
 | [`evidence/`](evidence) | Evidence of the first report: 86 evidence sheets, 386 scripts with saved outputs, result tables; unchanged. Start with [`evidence/README.md`](evidence/README.md) |
 | [`first-report-retest/`](first-report-retest) | Scripts, outputs and tables of the re-test behind the corrections |

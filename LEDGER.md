@@ -1,0 +1,70 @@
+# Ledger
+
+This file is the record of what we have reported about NASA's Open Science Data Repository (OSDR), when, and where each
+report sits in this repository's history exactly as it stood. It also records what has been sent to NASA and what has not,
+and what we have and have not done. Entries are added at the end with their date; an earlier entry is never rewritten.
+
+The analysis was carried out with Argus ([argus.obvix.io](https://argus.obvix.io)), an AI-assisted research tool.
+
+## The reports, and the commits that hold them
+
+| Report | Dated | Commit that holds it as it stood | Tag | Sent to NASA |
+|---|---|---|---|---|
+| **First report**: 42 findings in 87 studies ([OSDR-findings-verification-report.pdf](OSDR-findings-verification-report.pdf)) | 18 December 2026 | `5357a5917543162a773365e5faa28f1ff79e42cf`, committed on 18 December 2026 at 17:45 UTC | `first-report-as-sent-2026-12-18` | **Sent** by email on 18 December 2026, and submitted through NASA's contact form on the same day |
+| **Second report**: 101 further findings in 90 studies, and corrections to 11 findings of the first report ([OSDR-further-findings-report.pdf](OSDR-further-findings-report.pdf)) | 20 December 2026 | `df0f01275a6545d433810c3486b1291ab0c58a95`, committed on 20 December 2026 at 04:33 UTC | `second-report-2026-12-20` | **Not yet sent** when this entry was written. It will be sent to the same recipients, as a reply to the email of 18 December 2026. The date will be entered below when it has gone |
+
+To see the repository exactly as it stood for a report, open the tag: for the first report,
+[github.com/thtskaran/osdr-data-quality-findings/tree/first-report-as-sent-2026-12-18](https://github.com/thtskaran/osdr-data-quality-findings/tree/first-report-as-sent-2026-12-18);
+for the second,
+[github.com/thtskaran/osdr-data-quality-findings/tree/second-report-2026-12-20](https://github.com/thtskaran/osdr-data-quality-findings/tree/second-report-2026-12-20).
+With a clone: `git checkout first-report-as-sent-2026-12-18`.
+
+The first report's PDF has not changed since the commit above: `git log --follow -- OSDR-findings-verification-report.pdf`
+lists only the two commits of 18 December 2026. What we have since corrected in it is in [CORRECTIONS.md](CORRECTIONS.md), not in the file.
+
+## Entries by date (UTC)
+
+**18 December 2026, 15:49.** Commit `514ec4a`. First publication of this repository: the first report, its index
+([FINDINGS.md](FINDINGS.md)), the evidence in [`evidence/`](evidence), and the same evidence as one archive file.
+
+**18 December 2026, 17:45.** Commit `5357a59` (tag `first-report-as-sent-2026-12-18`). The report after a proof-reading
+against NASA's files and live service: corrections of detail, no finding added or withdrawn. This is the state in which the
+report was sent.
+
+**18 December 2026.** The first report was sent to NASA by email, and submitted through NASA's contact form.
+
+**19 and 20 December 2026.** What was done between the two reports:
+
+- All 42 findings of the first report were derived again from NASA's current files. None falls.
+  11 carry a corrected sentence (5 statements that were wrong or too strong as written,
+  6 that left out a definition). See [CORRECTIONS.md](CORRECTIONS.md) and [`first-report-retest/`](first-report-retest).
+- NASA's live files for the studies of the first report were compared with our copy on 19 December 2026: none had been corrected.
+- The further findings were written up, each from NASA's files and the depositors' record, and put through the checks
+  described in [how-it-was-tested/METHODS.md](how-it-was-tested/METHODS.md). What did not survive is in
+  [`further-findings/not-confirmed/`](further-findings/not-confirmed).
+- 62 scripts: 59 for findings of the second report, 2 for items not counted among the findings (a quality observation, OSD-245, and a lesser item, OSD-565) and 1 for finding A1 of the first report. Their saved outputs are in [`verification-kit/`](verification-kit).
+
+**20 December 2026, 04:33.** Commit `df0f012` (tag `second-report-2026-12-20`). The second report and everything behind it
+were added: the index and sheets of the further findings, the corrections to the first report, the verification kit and the
+description of the checks. The archive file of the first publication was removed, because it duplicated `evidence/` file
+for file. The full list of files added, changed and removed is in [CHANGELOG.md](CHANGELOG.md).
+
+**20 December 2026.** This ledger was added, and the two tags named above were created.
+
+## What has not been done, as of the last entry
+
+- The second report has **not yet been sent** to NASA.
+- **No reply from NASA is recorded** in this ledger. When one arrives, it will be entered here with its date.
+- **No finding is known to us to have been corrected** in NASA's live record: the studies of the first report were compared
+  on 19 December 2026, and the scripts of the kit found each discrepancy they cover still present on 20 December 2026.
+- **We have not contacted any depositing laboratory.** Where a finding lists a point as open for the laboratory, we ask
+  NASA's curators to raise it with the depositor, or to tell us if they would prefer that we do.
+- **We have not examined everything.** The lists are not complete, and the limits of each check are stated in
+  [README.md](README.md) and in [how-it-was-tested/METHODS.md](how-it-was-tested/METHODS.md).
+
+## How this ledger is kept
+
+- When the second report is sent, when NASA replies, when a record is corrected, or when a finding is disputed, an entry is
+  added with the date and, where it applies, the id of the finding.
+- A finding that is shown to be wrong is marked withdrawn in this repository, with the reason; the record of it is kept.
+- A report that has been sent is never edited. Corrections to it are published beside it.

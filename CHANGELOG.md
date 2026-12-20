@@ -2,9 +2,30 @@
 
 Dated entries, newest first. Times are UTC.
 
+## 20 December 2026: ledger and tags added
+
+Commit after `df0f012`. This update adds the ledger, [LEDGER.md](LEDGER.md), which records what was reported, when, which commit holds each report as it stood, what has been sent to NASA and what has not, and it changes two files. Two tags were created in the repository history: `first-report-as-sent-2026-12-18` (commit `5357a59`) and `second-report-2026-12-20` (commit `df0f012`). Neither report is changed: both PDFs are byte for byte as in `df0f012`.
+
+### Added
+
+- `LEDGER.md`: the ledger
+
+### Removed
+
+- Nothing.
+
+### Changed
+
+- `CHANGELOG.md`: this entry added at the top; the entry of 20 December 2026 below now names its commit (`df0f012`) and tag, and the 18 December entry names the tag of the commit that holds the first report as sent
+- `README.md`: a line under the opening paragraph and a row in the table of contents of the repository that point to the ledger; the status table now names the two tags and says that the second report is to be sent to NASA as a reply to the email of 18 December 2026
+
+### Difference in numbers
+
+Added 1 file; removed 0; changed 2 (`CHANGELOG.md`, `README.md`). Nothing else differs from `df0f012`.
+
 ## 20 December 2026: further findings, corrections, tests and kit added; the zip removed
 
-This update adds a second set of findings, the corrections to the first report, the description of how everything was tested, and a kit that repeats the findings. It removes one file. It changes three existing files by adding a dated note or by being rewritten (listed below). The report is unchanged.
+Commit `df0f012` (committed on 20 December 2026 at 04:33 UTC), tag `second-report-2026-12-20`. This update adds a second set of findings, the corrections to the first report, the description of how everything was tested, and a kit that repeats the findings. It removes one file. It changes three existing files by adding a dated note or by being rewritten (listed below). The report is unchanged.
 
 ### Removed
 
@@ -64,4 +85,4 @@ Added 1662 files (11.2 MB); removed 1 file (`OSDR-findings-supplement.zip`, 11.8
 Two commits, both on 18 December 2026.
 
 - `514ec4a` (15:49 UTC): "Verification report on record and data-quality findings in NASA's Open Science Data Repository". Added the report (PDF), `FINDINGS.md`, `README.md`, the evidence supplement as a zip, a file of integrity checksums for the report and the zip, and the same evidence unpacked into `evidence/`. 42 findings in 80 studies, each derived at least twice by independent checks. The report states: repository downloaded 17 and 18 December 2026, compared with the live service on 18 December 2026.
-- `5357a59` (17:45 UTC): "Proof-read revision of the report; integrity checksums removed". The report text was proof-read item by item against NASA's files and the live service before being sent: corrections of detail in several findings (numbers, sample names, file names, wording); no finding added or withdrawn. The count of studies affected became 87, because finding E1 now lists all 19 studies it names. The file of checksums was removed, because the repository would be updated as corrections are confirmed.
+- `5357a59` (17:45 UTC; tag `first-report-as-sent-2026-12-18`): "Proof-read revision of the report; integrity checksums removed". The report text was proof-read item by item against NASA's files and the live service before being sent: corrections of detail in several findings (numbers, sample names, file names, wording); no finding added or withdrawn. The count of studies affected became 87, because finding E1 now lists all 19 studies it names. The file of checksums was removed, because the repository would be updated as corrections are confirmed.
