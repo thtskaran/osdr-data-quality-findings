@@ -1,0 +1,28 @@
+                                         a                                       b  nA  nB         r
+0             Ground Control & 1G on Earth  Space Flight & 0.33G by centrifugation  12   6  0.994849
+1             Ground Control & 1G on Earth  Space Flight & 0.66G by centrifugation  12   6  0.917702
+2             Ground Control & 1G on Earth     Space Flight & 1G by centrifugation  12   6  0.980572
+3             Ground Control & 1G on Earth                       Space Flight & uG  12   5  0.953753
+4   Space Flight & 0.33G by centrifugation  Space Flight & 0.66G by centrifugation   6   6  0.999544
+5   Space Flight & 0.33G by centrifugation     Space Flight & 1G by centrifugation   6   6  0.999539
+6   Space Flight & 0.33G by centrifugation                       Space Flight & uG   6   5  0.999550
+7   Space Flight & 0.66G by centrifugation     Space Flight & 1G by centrifugation   6   6  0.999363
+8   Space Flight & 0.66G by centrifugation                       Space Flight & uG   6   5  0.999266
+9      Space Flight & 1G by centrifugation                       Space Flight & uG   6   5  0.999463
+10  Space Flight & 0.33G by centrifugation            Ground Control & 1G on Earth   6  12  0.994849
+11  Space Flight & 0.66G by centrifugation            Ground Control & 1G on Earth   6  12  0.917702
+12     Space Flight & 1G by centrifugation            Ground Control & 1G on Earth   6  12  0.980572
+13                       Space Flight & uG            Ground Control & 1G on Earth   5  12  0.953753
+14  Space Flight & 0.66G by centrifugation  Space Flight & 0.33G by centrifugation   6   6  0.999544
+15     Space Flight & 1G by centrifugation  Space Flight & 0.33G by centrifugation   6   6  0.999539
+16                       Space Flight & uG  Space Flight & 0.33G by centrifugation   5   6  0.999550
+17     Space Flight & 1G by centrifugation  Space Flight & 0.66G by centrifugation   6   6  0.999363
+18                       Space Flight & uG  Space Flight & 0.66G by centrifugation   5   6  0.999266
+19                       Space Flight & uG     Space Flight & 1G by centrifugation   5   6  0.999463
+min r 0.9177019315986474 n contrasts 20 below 0.9: 0
+Ground.Control...1G.on.Earth              12
+Space.Flight...0.33G.by.centrifugation     6
+Space.Flight...0.66G.by.centrifugation     6
+Space.Flight...1G.by.centrifugation        6
+Space.Flight...uG                          5
+Name: count, dtype: int64

@@ -1,0 +1,29 @@
+====================================================================================================
+A07  OSD-871  --  13 of 23 organoid samples are linked to another sample's sequencing run
+script run: 2026-12-20 02:02:47 UTC
+====================================================================================================
+NASA file used: GLDS-720_rna_seq_bulkRNASeq_v2_runsheet.csv
+Archive: GEO GSE259421 -> BioProject PRJNA1081455; ENA lists 42 runs.
+
+--- Rows where NASA's run is not the run the archive gives the sample
+  GSM (sample)  SRS NASA links  SRS archive gives  archive says NASA's SRS is GSM                             
+  GSM8115914    SRS20597275     SRS20597276        GSM8115915                                                 
+  GSM8115915    SRS20597276     SRS20597275        GSM8115914                                                 
+  GSM8115918    SRS20597279     SRS20597281        GSM8115919                                                 
+  GSM8115919    SRS20597280     SRS20597279        GSM8115920                      CROSSES microglia condition
+  GSM8115920    SRS20597281     SRS20597280        GSM8115918                      CROSSES microglia condition
+  GSM8115921    SRS20597282     SRS20597283        GSM8115922                                                 
+  GSM8115922    SRS20597283     SRS20597282        GSM8115921                                                 
+  GSM8115924    SRS20597285     SRS20597286        GSM8115925                                                 
+  GSM8115925    SRS20597286     SRS20597285        GSM8115924                                                 
+  GSM8115930    SRS20597307     SRS20597310        GSM8115932                      CROSSES microglia condition
+  GSM8115931    SRS20597308     SRS20597309        GSM8115933                      CROSSES microglia condition
+  GSM8115932    SRS20597309     SRS20597307        GSM8115931                      CROSSES microglia condition
+  GSM8115933    SRS20597310     SRS20597308        GSM8115930                      CROSSES microglia condition
+
+Count: 13 of 23 samples linked to another sample's run; 6 of them hold a run of the opposite microglia condition (by GEO titles).
+
+Test applied: 13 of 23 rows differ from the archive's SRS and 6 of them cross the with/without-microglia condition
+(downloaded 0.44 MB in 12 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

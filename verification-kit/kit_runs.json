@@ -1,0 +1,721 @@
+{
+ "description": "One record per script of the verification kit: the run whose output is saved in the folder outputs/ of the published verification-kit/ folder. utc_run is the time printed by the script at its start; run_seconds is the wall-clock time measured by run_all.py (two scripts ran at the same time); category says whether the finding is one of the 100 findings of the second report, an item not counted among them (a lesser item or a quality observation), or finding A1 of the first report.",
+ "summary": {
+  "scripts": 62,
+  "second_report_findings": 59,
+  "items_not_counted_among_the_findings": 2,
+  "items_not_counted": [
+   {
+    "study": [
+     "OSD-245"
+    ],
+    "working_id": "T10",
+    "kind": "quality observation"
+   },
+   {
+    "study": [
+     "OSD-565"
+    ],
+    "working_id": "LP17",
+    "kind": "lesser item"
+   }
+  ],
+  "first_report_A1": 1,
+  "ended_with_FINDING_REPRODUCED": 62,
+  "ended_otherwise": 0,
+  "first_run_utc": "2026-12-20T01:55:40Z",
+  "last_run_utc": "2026-12-20T02:05:42Z",
+  "median_run_seconds": 12.5,
+  "longest_run_seconds": 61,
+  "longest_script": "OSD-244_baseline_euthanasia_date_is_the_ground_date.py",
+  "total_run_seconds": 1061
+ },
+ "scripts": [
+  {
+   "file": "OSD-3_arrays_attached_to_wrong_sample.py",
+   "studies": [
+    "OSD-3"
+   ],
+   "working_id": "T01",
+   "utc_run": "2026-12-20T01:55:40Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 6,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-14_vessel_gravity_labels_reversed.py",
+   "studies": [
+    "OSD-14"
+   ],
+   "working_id": "LA02",
+   "utc_run": "2026-12-20T01:55:40Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 16,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-29_three_arrays_rotated.py",
+   "studies": [
+    "OSD-29"
+   ],
+   "working_id": "A03",
+   "utc_run": "2026-12-20T01:55:46Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 6,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-36_two_control_arrays_exchanged.py",
+   "studies": [
+    "OSD-36"
+   ],
+   "working_id": "A10",
+   "utc_run": "2026-12-20T01:55:55Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 4,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-38_control_group_includes_preservative_test.py",
+   "studies": [
+    "OSD-38"
+   ],
+   "working_id": "TP01",
+   "utc_run": "2026-12-20T01:55:52Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 14,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-54_reference_channel_rows_labelled_flight_and_dosed.py",
+   "studies": [
+    "OSD-54"
+   ],
+   "working_id": "LA08",
+   "utc_run": "2026-12-20T01:56:00Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 4,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-61_arrays_attached_to_another_sample.py",
+   "studies": [
+    "OSD-61"
+   ],
+   "working_id": "A02",
+   "utc_run": "2026-12-20T01:56:05Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 23,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-86_runs_of_two_groups_exchanged.py",
+   "studies": [
+    "OSD-86"
+   ],
+   "working_id": "LB01",
+   "utc_run": "2026-12-20T01:56:04Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 7,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-120_flight_image_row_links_a_ground_photograph.py",
+   "studies": [
+    "OSD-120"
+   ],
+   "working_id": "LP07",
+   "utc_run": "2026-12-20T01:56:28Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 13,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-128_time_values_exchanged.py",
+   "studies": [
+    "OSD-128"
+   ],
+   "working_id": "LA04",
+   "utc_run": "2026-12-20T01:56:11Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 10,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-147_wild_type_rows_share_canister_and_source_text.py",
+   "studies": [
+    "OSD-147"
+   ],
+   "working_id": "TP11",
+   "utc_run": "2026-12-20T01:56:41Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 7,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-178_bystander_array_in_direct_group.py",
+   "studies": [
+    "OSD-178"
+   ],
+   "working_id": "LB05",
+   "utc_run": "2026-12-20T01:56:21Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 9,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-183_dose_assigned_by_micronucleus_class.py",
+   "studies": [
+    "OSD-183"
+   ],
+   "working_id": "LA46",
+   "utc_run": "2026-12-20T01:56:48Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 5,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-192_starvation_controls_recorded_naive.py",
+   "studies": [
+    "OSD-192"
+   ],
+   "working_id": "LB27",
+   "utc_run": "2026-12-20T01:56:30Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 6,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-205_six_rows_cite_another_studys_samples.py",
+   "studies": [
+    "OSD-205"
+   ],
+   "working_id": "TP10",
+   "utc_run": "2026-12-20T01:56:53Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 12,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-210_mutant_generation_described_wrongly.py",
+   "studies": [
+    "OSD-210"
+   ],
+   "working_id": "LP16",
+   "utc_run": "2026-12-20T01:56:36Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 6,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-217_root_and_leaf_labels_crossed.py",
+   "studies": [
+    "OSD-217"
+   ],
+   "working_id": "TP09",
+   "utc_run": "2026-12-20T01:57:06Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 12,
+   "category": "first report A1"
+  },
+  {
+   "file": "OSD-240_241_animal_tag_645_against_646.py",
+   "studies": [
+    "OSD-240",
+    "OSD-241"
+   ],
+   "working_id": "N25",
+   "utc_run": "2026-12-20T01:56:42Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 29,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-244_baseline_euthanasia_date_is_the_ground_date.py",
+   "studies": [
+    "OSD-244"
+   ],
+   "working_id": "N28",
+   "utc_run": "2026-12-20T01:57:18Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 61,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-245_muscle_transcripts_in_liver_B8.py",
+   "studies": [
+    "OSD-245"
+   ],
+   "working_id": "T10",
+   "utc_run": "2026-12-20T01:57:11Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 31,
+   "category": "item not counted among the findings (quality observation)"
+  },
+  {
+   "file": "OSD-246_two_animals_carry_neighbours_weights.py",
+   "studies": [
+    "OSD-246"
+   ],
+   "working_id": "N30",
+   "utc_run": "2026-12-20T01:58:19Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 42,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-247_pancreas_transcripts_in_colon.py",
+   "studies": [
+    "OSD-247"
+   ],
+   "working_id": "T12",
+   "utc_run": "2026-12-20T01:57:41Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 29,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-254_dissection_dates_in_wrong_year.py",
+   "studies": [
+    "OSD-254"
+   ],
+   "working_id": "N35",
+   "utc_run": "2026-12-20T01:59:01Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 28,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-255_GEO_accessions_100000_too_high.py",
+   "studies": [
+    "OSD-255"
+   ],
+   "working_id": "LA05",
+   "utc_run": "2026-12-20T01:58:10Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 45,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-270_352_ground_animals_carry_baseline_weights.py",
+   "studies": [
+    "OSD-270",
+    "OSD-352"
+   ],
+   "working_id": "N16",
+   "utc_run": "2026-12-20T01:59:28Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 34,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-270_run_sheet_source_name_and_tech_reps_exchanged.py",
+   "studies": [
+    "OSD-270"
+   ],
+   "working_id": "N21",
+   "utc_run": "2026-12-20T02:00:02Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 7,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-272_preservation_order_factor_rotated.py",
+   "studies": [
+    "OSD-272"
+   ],
+   "working_id": "A15",
+   "utc_run": "2026-12-20T01:58:55Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 20,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-276_two_sample_locations_exchanged.py",
+   "studies": [
+    "OSD-276"
+   ],
+   "working_id": "LA03",
+   "utc_run": "2026-12-20T02:00:09Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 28,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-279_non_station_samples_labelled_space_flight.py",
+   "studies": [
+    "OSD-279"
+   ],
+   "working_id": "LB11",
+   "utc_run": "2026-12-20T01:59:15Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 17,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-280_inflight_samples_labelled_preflight.py",
+   "studies": [
+    "OSD-280"
+   ],
+   "working_id": "LB02",
+   "utc_run": "2026-12-20T02:00:36Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 15,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-289_MHU2_flight_gravity_labels_exchanged.py",
+   "studies": [
+    "OSD-289"
+   ],
+   "working_id": "N04",
+   "utc_run": "2026-12-20T01:59:32Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 15,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-295_strain_6NCrl_against_6J.py",
+   "studies": [
+    "OSD-295"
+   ],
+   "working_id": "LB26",
+   "utc_run": "2026-12-20T02:00:51Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 18,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-301_treatment_dry_and_CAAT_exchanged.py",
+   "studies": [
+    "OSD-301"
+   ],
+   "working_id": "LP01",
+   "utc_run": "2026-12-20T01:59:47Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 6,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-302_collection_date_March_against_archive.py",
+   "studies": [
+    "OSD-302"
+   ],
+   "working_id": "LB25",
+   "utc_run": "2026-12-20T02:01:09Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 9,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-303_nonexistent_taxon_and_duplicate_source_name.py",
+   "studies": [
+    "OSD-303"
+   ],
+   "working_id": "LA07",
+   "utc_run": "2026-12-20T01:59:53Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 10,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-340_runs_of_another_animal_same_group.py",
+   "studies": [
+    "OSD-340"
+   ],
+   "working_id": "LA01",
+   "utc_run": "2026-12-20T02:01:18Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 12,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-350_strain_names_on_other_isolates.py",
+   "studies": [
+    "OSD-350"
+   ],
+   "working_id": "LB07",
+   "utc_run": "2026-12-20T02:00:04Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 16,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-354_one_subject_in_two_age_groups.py",
+   "studies": [
+    "OSD-354"
+   ],
+   "working_id": "LA35",
+   "utc_run": "2026-12-20T02:01:30Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 11,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-379_muscle_transcripts_in_liver.py",
+   "studies": [
+    "OSD-379"
+   ],
+   "working_id": "V1",
+   "utc_run": "2026-12-20T02:00:20Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 35,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-391_runs_belong_to_other_isolates.py",
+   "studies": [
+    "OSD-391"
+   ],
+   "working_id": "A09",
+   "utc_run": "2026-12-20T02:01:41Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 13,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-426_library_EU190_not_mouse.py",
+   "studies": [
+    "OSD-426"
+   ],
+   "working_id": "T11",
+   "utc_run": "2026-12-20T02:00:54Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 23,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-455_two_processed_columns_copy_a_neighbour.py",
+   "studies": [
+    "OSD-455"
+   ],
+   "working_id": "A04",
+   "utc_run": "2026-12-20T02:02:02Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 42,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-455_sham_controls_recorded_as_0Gy_gamma.py",
+   "studies": [
+    "OSD-455"
+   ],
+   "working_id": "LB22",
+   "utc_run": "2026-12-20T02:01:54Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 7,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-476_harvest_age_21_for_20_days.py",
+   "studies": [
+    "OSD-476"
+   ],
+   "working_id": "LP24",
+   "utc_run": "2026-12-20T02:01:28Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 15,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-476_control_group_pools_not_used_plants.py",
+   "studies": [
+    "OSD-476"
+   ],
+   "working_id": "TP02",
+   "utc_run": "2026-12-20T02:01:18Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 10,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-510_mock_samples_without_collection_time.py",
+   "studies": [
+    "OSD-510"
+   ],
+   "working_id": "TP03",
+   "utc_run": "2026-12-20T02:02:43Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 35,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-511_three_dissection_dates_off_by_two_days.py",
+   "studies": [
+    "OSD-511"
+   ],
+   "working_id": "N38",
+   "utc_run": "2026-12-20T02:01:43Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 20,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-531_channel2_rows_repeat_channel1.py",
+   "studies": [
+    "OSD-531"
+   ],
+   "working_id": "LP02",
+   "utc_run": "2026-12-20T02:03:19Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 5,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-532_flown_animal_recorded_1G_on_Earth.py",
+   "studies": [
+    "OSD-532"
+   ],
+   "working_id": "N01",
+   "utc_run": "2026-12-20T02:02:03Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 12,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-561_562_euthanasia_location_wrong_for_8_rows.py",
+   "studies": [
+    "OSD-561",
+    "OSD-562"
+   ],
+   "working_id": "N53",
+   "utc_run": "2026-12-20T02:03:24Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 42,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-565_root_group_pools_two_sample_sets.py",
+   "studies": [
+    "OSD-565"
+   ],
+   "working_id": "LP17",
+   "utc_run": "2026-12-20T02:02:15Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 10,
+   "category": "item not counted among the findings (lesser item)"
+  },
+  {
+   "file": "OSD-572_one_sample_repeats_another_samples_files.py",
+   "studies": [
+    "OSD-572"
+   ],
+   "working_id": "A13",
+   "utc_run": "2026-12-20T02:04:06Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 26,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-625_one_wild_type_control_has_genotype_Col-0.py",
+   "studies": [
+    "OSD-625"
+   ],
+   "working_id": "LP15",
+   "utc_run": "2026-12-20T02:02:25Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 6,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-683_control_attached_to_microgravity_file.py",
+   "studies": [
+    "OSD-683"
+   ],
+   "working_id": "A14",
+   "utc_run": "2026-12-20T02:04:32Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 4,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-702_flight_ground_labels_vs_depositor_sheet.py",
+   "studies": [
+    "OSD-702"
+   ],
+   "working_id": "N12",
+   "utc_run": "2026-12-20T02:02:31Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 8,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-720_runs_of_another_animal.py",
+   "studies": [
+    "OSD-720"
+   ],
+   "working_id": "A05",
+   "utc_run": "2026-12-20T02:04:36Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 45,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-794_one_collection_date_for_96_samples.py",
+   "studies": [
+    "OSD-794"
+   ],
+   "working_id": "LB13",
+   "utc_run": "2026-12-20T02:02:39Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 8,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-825_runs_of_another_animal.py",
+   "studies": [
+    "OSD-825"
+   ],
+   "working_id": "A06",
+   "utc_run": "2026-12-20T02:05:21Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 14,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-871_runs_of_another_sample.py",
+   "studies": [
+    "OSD-871"
+   ],
+   "working_id": "A07",
+   "utc_run": "2026-12-20T02:02:47Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 12,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-916_vivarium_control_recorded_on_ISS.py",
+   "studies": [
+    "OSD-916"
+   ],
+   "working_id": "LB12",
+   "utc_run": "2026-12-20T02:05:36Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 6,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-936_laminin_sample_recorded_noncoated.py",
+   "studies": [
+    "OSD-936"
+   ],
+   "working_id": "LB10",
+   "utc_run": "2026-12-20T02:02:59Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 13,
+   "category": "finding of the second report"
+  },
+  {
+   "file": "OSD-1005_in_flight_1g_reference_named_as_RPM.py",
+   "studies": [
+    "OSD-1005"
+   ],
+   "working_id": "LA45",
+   "utc_run": "2026-12-20T02:05:42Z",
+   "last_line": "FINDING REPRODUCED",
+   "run_seconds": 7,
+   "category": "finding of the second report"
+  }
+ ],
+ "statement": "The saved output of each of the 62 scripts carries the UTC time of its run, printed by the script itself: all 62 ran between 01:55 and 02:05 UTC on 20 December 2026, and all 62 end with the line FINDING REPRODUCED.  Separately, 6 scripts were run from the published folder itself on 20 December 2026 (UTC): OSD-128, OSD-301, OSD-532, OSD-625, OSD-683, OSD-210; all 6 ended with FINDING REPRODUCED."
+}

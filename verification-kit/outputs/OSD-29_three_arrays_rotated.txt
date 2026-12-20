@@ -1,0 +1,20 @@
+====================================================================================================
+A03  OSD-29  --  three of eight arrays are rotated among three sample names
+script run: 2026-12-20 01:55:46 UTC
+====================================================================================================
+  sample          own GSM    GEO title  file GSM NASA attaches  GEO title of that file            
+  FLT_1G_not-ind  GSM424746  BMSC-FC    GSM424746               BMSC-FC                 ok        
+  FLT_1G_os-ind   GSM424838  BOI-FC     GSM424841               BMSC-GC                 WRONG FILE
+  FLT_uG_not-ind  GSM424747  BMSC-FE    GSM424747               BMSC-FE                 ok        
+  FLT_uG_os-ind   GSM424839  BOI-FE     GSM424839               BOI-FE                  ok        
+  GC_not-ind      GSM424841  BMSC-GC    GSM424843               BOI-GC                  WRONG FILE
+  GC_os-ind       GSM424843  BOI-GC     GSM424838               BOI-FC                  WRONG FILE
+  VIV_not-ind     GSM424837  BMSC-LC    GSM424837               BMSC-LC                 ok        
+  VIV_os-ind      GSM424851  BOI-LC     GSM424851               BOI-LC                  ok        
+
+Count: 3 of 8 samples carry another sample's file.
+
+Test applied: exactly GSM424838, GSM424841 and GSM424843 of 8 rows carry a different GSM's file
+(downloaded 0.05 MB in 5 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

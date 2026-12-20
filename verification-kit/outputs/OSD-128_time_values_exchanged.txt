@@ -1,0 +1,22 @@
+====================================================================================================
+LA04  OSD-128  --  the Time values of two samples, GSM502123 and GSM502332, are exchanged
+script run: 2026-12-20 01:56:11 UTC
+====================================================================================================
+Rows with a Time value: 48. Of these, rows whose NASA Source Name carries a time token ('Nh-'): 47. Timed row(s) without the token: ['4g-mmg-G (Time 4)']
+  rows with a Time value: 48   [the report states: 48]  agrees
+  timed rows whose Source Name carries a time token: 47   [the report states: 47]  agrees
+  timed row(s) whose Source Name has no time token: ['4g-mmg-G (Time 4)']   [the report states: ['4g-mmg-G (Time 4)']]  agrees
+  timed rows whose Time agrees with the time in their sample description: 46   [the report states: 46]  agrees
+  timed rows whose Time differs from the time in their sample description: 2   [the report states: 2]  agrees
+
+--- Rows where NASA's Time factor differs from the time in NASA's own Source Name
+  sample     NASA source name  NASA Time  GEO title
+  GSM502123  24h-1g-A          4          24h-1g-A 
+  GSM502332  4h-mmg-A          24         4h-mmg-A 
+  rows that disagree with their Source Name: 2   [the report states: 2]  agrees
+
+Test applied: exactly GSM502123 and GSM502332 of the 47 rows whose Source Name carries a time disagree with it (their GEO titles equal the Source Names)
+Counts compared with the report: 6 of 6 agree.
+(downloaded 0.37 MB in 10 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

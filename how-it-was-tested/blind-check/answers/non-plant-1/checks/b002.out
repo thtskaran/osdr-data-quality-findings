@@ -1,0 +1,74 @@
+72
+            s                 irr                              dist time  unit                                                                               desc
+0   GSM526610  He-4 ion radiation            bystander (inner dish)  0.5  hour                          Gene expression after 0.5 hr in bystander lung fibroblast
+1   GSM526611  He-4 ion radiation            bystander (inner dish)  0.5  hour                          Gene expression after 0.5 hr in bystander lung fibroblast
+2   GSM526612  He-4 ion radiation            bystander (inner dish)  0.5  hour                          Gene expression after 0.5 hr in bystander lung fibroblast
+3   GSM526613  He-4 ion radiation            bystander (inner dish)  0.5  hour                          Gene expression after 0.5 hr in bystander lung fibroblast
+4   GSM526614     sham-irradiated                    Not Applicable  0.5  hour                            Gene expression after 0.5 hr in control lung fibroblast
+5   GSM526615     sham-irradiated                    Not Applicable  0.5  hour                            Gene expression after 0.5 hr in control lung fibroblast
+6   GSM526616     sham-irradiated                    Not Applicable  0.5  hour                            Gene expression after 0.5 hr in control lung fibroblast
+7   GSM526617     sham-irradiated                    Not Applicable  0.5  hour                            Gene expression after 0.5 hr in control lung fibroblast
+8   GSM526622  He-4 ion radiation            bystander (inner dish)    1  hour                            Gene expression after 1 hr in bystander lung fibroblast
+9   GSM526623  He-4 ion radiation            bystander (inner dish)    1  hour                            Gene expression after 1 hr in bystander lung fibroblast
+10  GSM526624  He-4 ion radiation            bystander (inner dish)    1  hour                            Gene expression after 1 hr in bystander lung fibroblast
+11  GSM526625  He-4 ion radiation            bystander (inner dish)    1  hour                            Gene expression after 1 hr in bystander lung fibroblast
+12  GSM526626     sham-irradiated                    Not Applicable    1  hour                              Gene expression after 1 hr in control lung fibroblast
+13  GSM526627     sham-irradiated                    Not Applicable    1  hour                              Gene expression after 1 hr in control lung fibroblast
+14  GSM526628     sham-irradiated                    Not Applicable    1  hour                              Gene expression after 1 hr in control lung fibroblast
+15  GSM526629     sham-irradiated                    Not Applicable    1  hour                              Gene expression after 1 hr in control lung fibroblast
+16  GSM526634  He-4 ion radiation            bystander (inner dish)    2  hour                            Gene expression after 2 hr in bystander lung fibroblast
+17  GSM526635  He-4 ion radiation            bystander (inner dish)    2  hour                            Gene expression after 2 hr in bystander lung fibroblast
+18  GSM526636  He-4 ion radiation            bystander (inner dish)    2  hour                            Gene expression after 2 hr in bystander lung fibroblast
+19  GSM526637  He-4 ion radiation            bystander (inner dish)    2  hour                            Gene expression after 2 hr in bystander lung fibroblast
+20  GSM526638     sham-irradiated                    Not Applicable    2  hour                              Gene expression after 2 hr in control lung fibroblast
+21  GSM526639     sham-irradiated                    Not Applicable    2  hour                              Gene expression after 2 hr in control lung fibroblast
+22  GSM526640     sham-irradiated                    Not Applicable    2  hour                              Gene expression after 2 hr in control lung fibroblast
+23  GSM526641     sham-irradiated                    Not Applicable    2  hour                              Gene expression after 2 hr in control lung fibroblast
+24  GSM526646  He-4 ion radiation            bystander (inner dish)    4  hour                            Gene expression after 4 hr in bystander lung fibroblast
+25  GSM526648  He-4 ion radiation            bystander (inner dish)    4  hour                            Gene expression after 4 hr in bystander lung fibroblast
+26  GSM526649  He-4 ion radiation            bystander (inner dish)    4  hour                            Gene expression after 4 hr in bystander lung fibroblast
+27  GSM526650     sham-irradiated                    Not Applicable    4  hour                              Gene expression after 4 hr in control lung fibroblast
+28  GSM526651     sham-irradiated                    Not Applicable    4  hour                              Gene expression after 4 hr in control lung fibroblast
+29  GSM526652     sham-irradiated                    Not Applicable    4  hour                              Gene expression after 4 hr in control lung fibroblast
+30  GSM526653     sham-irradiated                    Not Applicable    4  hour                              Gene expression after 4 hr in control lung fibroblast
+31  GSM526658  He-4 ion radiation            bystander (inner dish)    6  hour                            Gene expression after 6 hr in bystander lung fibroblast
+32  GSM526659  He-4 ion radiation            bystander (inner dish)    6  hour                            Gene expression after 6 hr in bystander lung fibroblast
+33  GSM526660  He-4 ion radiation            bystander (inner dish)    6  hour                            Gene expression after 6 hr in bystander lung fibroblast
+34  GSM526661  He-4 ion radiation            bystander (inner dish)    6  hour                            Gene expression after 6 hr in bystander lung fibroblast
+35  GSM526662     sham-irradiated                    Not Applicable    6  hour                              Gene expression after 6 hr in control lung fibroblast
+36  GSM526663     sham-irradiated                    Not Applicable    6  hour                              Gene expression after 6 hr in control lung fibroblast
+37  GSM526664     sham-irradiated                    Not Applicable    6  hour                              Gene expression after 6 hr in control lung fibroblast
+38  GSM526665     sham-irradiated                    Not Applicable    6  hour                              Gene expression after 6 hr in control lung fibroblast
+39  GSM526670  He-4 ion radiation            bystander (inner dish)   24  hour                           Gene expression after 24 hr in bystander lung fibroblast
+40  GSM526671  He-4 ion radiation            bystander (inner dish)   24  hour                           Gene expression after 24 hr in bystander lung fibroblast
+41  GSM526672  He-4 ion radiation            bystander (inner dish)   24  hour                           Gene expression after 24 hr in bystander lung fibroblast
+42  GSM526673  He-4 ion radiation            bystander (inner dish)   24  hour                           Gene expression after 24 hr in bystander lung fibroblast
+43  GSM526674     sham-irradiated                    Not Applicable   24  hour                             Gene expression after 24 hr in control lung fibroblast
+44  GSM526675     sham-irradiated                    Not Applicable   24  hour                             Gene expression after 24 hr in control lung fibroblast
+45  GSM526676     sham-irradiated                    Not Applicable   24  hour                             Gene expression after 24 hr in control lung fibroblast
+46  GSM526677     sham-irradiated                    Not Applicable   24  hour                             Gene expression after 24 hr in control lung fibroblast
+47  GSM526606  He-4 ion radiation  directly irradiated (outer dish)  0.5  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+48  GSM526607  He-4 ion radiation  directly irradiated (outer dish)  0.5  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+49  GSM526608  He-4 ion radiation  directly irradiated (outer dish)  0.5  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+50  GSM526609  He-4 ion radiation  directly irradiated (outer dish)  0.5  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+51  GSM526618  He-4 ion radiation  directly irradiated (outer dish)    1  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+52  GSM526619  He-4 ion radiation  directly irradiated (outer dish)    1  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+53  GSM526620  He-4 ion radiation  directly irradiated (outer dish)    1  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+54  GSM526621  He-4 ion radiation  directly irradiated (outer dish)    1  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+55  GSM526630  He-4 ion radiation  directly irradiated (outer dish)    2  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+56  GSM526631  He-4 ion radiation  directly irradiated (outer dish)    2  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+57  GSM526632  He-4 ion radiation  directly irradiated (outer dish)    2  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+58  GSM526633  He-4 ion radiation  directly irradiated (outer dish)    2  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+59  GSM526642  He-4 ion radiation  directly irradiated (outer dish)    4  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+60  GSM526643  He-4 ion radiation  directly irradiated (outer dish)    4  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+61  GSM526644  He-4 ion radiation  directly irradiated (outer dish)    4  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+62  GSM526645  He-4 ion radiation  directly irradiated (outer dish)    4  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+63  GSM526647  He-4 ion radiation  directly irradiated (outer dish)    4  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+64  GSM526654  He-4 ion radiation  directly irradiated (outer dish)    6  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+65  GSM526655  He-4 ion radiation  directly irradiated (outer dish)    6  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+66  GSM526656  He-4 ion radiation  directly irradiated (outer dish)    6  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+67  GSM526657  He-4 ion radiation  directly irradiated (outer dish)    6  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+68  GSM526666  He-4 ion radiation  directly irradiated (outer dish)   24  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+69  GSM526667  He-4 ion radiation  directly irradiated (outer dish)   24  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+70  GSM526668  He-4 ion radiation  directly irradiated (outer dish)   24  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast
+71  GSM526669  He-4 ion radiation  directly irradiated (outer dish)   24  hour  Gene expression after 0.5 hr in 0.5 Gy alpha-particles irradiated lung fibroblast

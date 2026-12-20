@@ -1,0 +1,79 @@
+== TimeSeries tab (sample | tp1 date, age | tp2 | tp3 | tp4)
+Atha_Col-0_root_GC_Alight_Rep1_GSM2493759 | 2014-05-03 14:40:48 (3) | 2014-05-07 13:21:17 (6) | 2014-05-10 11:53:25 (9) | 2014-05-14 10:29:30 (13)
+Atha_Col-0_root_GC_Alight_Rep2_GSM2493760 | 2014-05-03 14:44:24 (3) | 2014-05-07 13:11:29 (6) | 2014-05-10 11:45:43 (9) | 2014-05-14 11:20:30 (13)
+Atha_Col-0_root_GC_Alight_Rep3_GSM2493761 | 2014-05-03 14:52:08 (3) | 2014-05-07 13:17:28 (6) | 2014-05-10 11:50:03 (9) | Not Available (13)
+Atha_Col-0_root_GC_dark_Rep1_GSM2493768 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-14 10:35:12 (13)
+Atha_Col-0_root_GC_dark_Rep2_GSM2493769 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-14 11:24:51 (13)
+Atha_Col-0_root_GC_dark_Rep3_GSM2493770 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-14 12:01:31 (13)
+Atha_Ws_root_GC_Alight_Rep1_GSM2493762 | 2014-05-03 00:00:00 (3) | 2014-05-07 00:00:00 (6) | 2014-05-09 00:00:00 (9) | 2014-05-14 10:13:44 (13)
+Atha_Ws_root_GC_Alight_Rep2_GSM2493763 | 2014-05-03 00:00:00 (3) | 2014-05-07 00:00:00 (6) | 2014-05-09 00:00:00 (9) | 2014-05-14 11:02:12 (13)
+Atha_Ws_root_GC_Alight_Rep3_GSM2493764 | 2014-05-03 00:00:00 (3) | 2014-05-07 00:00:00 (6) | 2014-05-09 00:00:00 (9) | 2014-05-14 11:47:23 (13)
+Atha_Ws_root_GC_dark_Rep1_GSM2493771 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-14 10:19:19 (13)
+Atha_Ws_root_GC_dark_Rep2_GSM2493772 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-14 11:11:58 (13)
+Atha_Ws_root_GC_dark_Rep3_GSM2493773 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-14 11:51:44 (13)
+Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765 | 2014-05-03 14:41:47 (3) | Not Available (6) | 2014-05-10 11:46:46 (9) | 2014-05-14 10:43:58 (13)
+Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766 | 2014-05-03 14:51:16 (3) | 2014-05-07 13:20:02 (6) | 2014-05-10 11:51:43 (9) | 2014-05-14 11:34:25 (13)
+Atha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767 | 2014-05-03 14:52:56 (3) | 2014-05-07 13:22:16 (6) | 2014-05-10 11:54:05 (9) | 2014-05-14 12:08:37 (13)
+Atha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-14 10:56:47 (13)
+Atha_Col-0-PhyD_root_GC_dark_Rep2_GSM2493775 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-14 11:39:08 (13)
+Atha_Col-0-PhyD_root_GC_dark_Rep3_GSM2493776 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-14 12:11:28 (13)
+Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777 | 2014-05-02 00:00:00 (3) | 2014-05-08 00:00:00 (6) | 2014-05-10 00:00:00 (9) | 2014-05-13 18:18:42 (13)
+Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778 | 2014-05-02 00:00:00 (3) | Not Available (6) | 2014-05-10 00:00:00 (9) | 2014-05-13 19:01:04 (13)
+Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779 | 2014-05-02 00:00:00 (3) | 2014-05-08 00:00:00 (6) | 2014-05-10 00:00:00 (9) | 2014-05-13 19:32:32 (13)
+Atha_Col-0_root_FLT_dark_Rep1_GSM2493786 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-13 18:23:02 (13)
+Atha_Col-0_root_FLT_dark_Rep2_GSM2493787 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-13 19:06:01 (13)
+Atha_Col-0_root_FLT_dark_Rep3_GSM2493788 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-13 19:37:37 (13)
+Atha_Ws_root_FLT_Alight_Rep1_GSM2493780 | 2014-05-02 00:00:00 (3) | 2014-05-08 00:00:00 (6) | 2014-05-10 00:00:00 (9) | 2014-05-13 17:44:14 (13)
+Atha_Ws_root_FLT_Alight_Rep2_GSM2493781 | 2014-05-02 00:00:00 (3) | 2014-05-08 00:00:00 (6) | 2014-05-10 00:00:00 (9) | 2014-05-13 18:51:29 (13)
+Atha_Ws_root_FLT_Alight_Rep3_GSM2493782 | 2014-05-02 00:00:00 (3) | 2014-05-08 00:00:00 (6) | 2014-05-10 00:00:00 (9) | 2014-05-13 19:23:45 (13)
+Atha_Ws_root_FLT_dark_Rep1_GSM2493789 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-13 17:54:48 (13)
+Atha_Ws_root_FLT_dark_Rep2_GSM2493790 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-13 18:55:11 (13)
+Atha_Ws_root_FLT_dark_Rep3_GSM2493791 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-13 19:28:37 (13)
+Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783 | 2014-05-02 00:00:00 (3) | 2014-05-08 00:00:00 (6) | 2014-05-10 00:00:00 (9) | 2014-05-13 18:31:53 (13)
+Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784 | 2014-05-02 00:00:00 (3) | 2014-05-08 00:00:00 (6) | 2014-05-10 00:00:00 (9) | 2014-05-13 19:13:49 (13)
+Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785 | 2014-05-02 00:00:00 (3) | 2014-05-08 00:00:00 (6) | Not Available (Not Available) | 2014-05-13 19:44:43 (13)
+Atha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-13 18:41:01 (13)
+Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-13 19:17:31 (13)
+Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794 | Not Available (Not Available) | Not Available (Not Available) | Not Available (Not Available) | 2014-05-13 19:47:47 (13)
+
+== Images tab: camera timestamps per plate and Day label
+Atha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783: Day03: 2014-05-02; Day06: 2014-05-06; Day09: 2014-05-09; Day13: 2014-05-13
+Atha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784: Day03: 2014-05-02; Day06: 2014-05-06; Day09: 2014-05-09; Day13: 2014-05-13
+Atha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785: Day03: 2014-05-02; Day06: 2014-05-06; Day13: 2014-05-13
+Atha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792: Day13: 2014-05-13
+Atha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793: Day13: 2014-05-13
+Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794: Day13: 2014-05-13
+Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765: Day00: 2014-04-30; Day03: 2014-05-03; Day06: 2014-05-07; Day09: 2014-05-10; Day13: 2014-05-14  -> Day00 to Day13 = 14 days
+Atha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766: Day03: 2014-05-03; Day06: 2014-05-07; Day09: 2014-05-10; Day13: 2014-05-14
+Atha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767: Day03: 2014-05-03; Day06: 2014-05-07; Day09: 2014-05-10; Day13: 2014-05-14
+Atha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774: Day13: 2014-05-14
+Atha_Col-0-PhyD_root_GC_dark_Rep2_GSM2493775: Day13: 2014-05-14
+Atha_Col-0-PhyD_root_GC_dark_Rep3_GSM2493776: Day13: 2014-05-14
+Atha_Col-0_root_FLT_Alight_Rep1_GSM2493777: Day03: 2014-05-02; Day06: 2014-05-06; Day09: 2014-05-09; Day13: 2014-05-13
+Atha_Col-0_root_FLT_Alight_Rep2_GSM2493778: Day03: 2014-05-02; Day06: 2014-05-06; Day09: 2014-05-09; Day13: 2014-05-13
+Atha_Col-0_root_FLT_Alight_Rep3_GSM2493779: Day03: 2014-05-02; Day06: 2014-05-06; Day09: 2014-05-09; Day13: 2014-05-13
+Atha_Col-0_root_FLT_dark_Rep1_GSM2493786: Day13: 2014-05-13
+Atha_Col-0_root_FLT_dark_Rep2_GSM2493787: Day13: 2014-05-13
+Atha_Col-0_root_FLT_dark_Rep3_GSM2493788: Day13: 2014-05-13
+Atha_Col-0_root_GC_Alight_Rep1_GSM2493759: Day03: 2014-05-03; Day06: 2014-05-07; Day09: 2014-05-10; Day13: 2014-05-14
+Atha_Col-0_root_GC_Alight_Rep2_GSM2493760: Day03: 2014-05-03; Day06: 2014-05-07; Day09: 2014-05-10; Day13: 2014-05-14
+Atha_Col-0_root_GC_Alight_Rep3_GSM2493761: Day03: 2014-05-03; Day06: 2014-05-07; Day09: 2014-05-10
+Atha_Col-0_root_GC_dark_Rep1_GSM2493768: Day13: 2014-05-14
+Atha_Col-0_root_GC_dark_Rep2_GSM2493769: Day13: 2014-05-14
+Atha_Col-0_root_GC_dark_Rep3_GSM2493770: Day13: 2014-05-14
+Atha_Ws_root_FLT_Alight_Rep1_GSM2493780: Day03: 2014-05-02; Day06: 2014-05-06; Day09: 2014-05-09; Day13: 2014-05-13
+Atha_Ws_root_FLT_Alight_Rep2_GSM2493781: Day03: 2014-05-02; Day06: 2014-05-06; Day09: 2014-05-09; Day13: 2014-05-13
+Atha_Ws_root_FLT_Alight_Rep3_GSM2493782: Day03: 2014-05-02; Day06: 2014-05-06; Day09: 2014-05-09; Day13: 2014-05-13
+Atha_Ws_root_FLT_dark_Rep1_GSM2493789: Day13: 2014-05-13
+Atha_Ws_root_FLT_dark_Rep2_GSM2493790: Day13: 2014-05-13
+Atha_Ws_root_FLT_dark_Rep3_GSM2493791: Day13: 2014-05-13
+Atha_Ws_root_GC_Alight_Rep1_GSM2493762: Day03: 2014-05-03; Day06: 2014-05-07; Day09: 2014-05-10; Day13: 2014-05-14
+Atha_Ws_root_GC_Alight_Rep2_GSM2493763: Day03: 2014-05-03; Day06: 2014-05-07; Day09: 2014-05-10; Day13: 2014-05-14
+Atha_Ws_root_GC_Alight_Rep3_GSM2493764: Day03: 2014-05-03; Day06: 2014-05-07; Day09: 2014-05-07; Day13: 2014-05-14
+Atha_Ws_root_GC_dark_Rep1_GSM2493771: Day13: 2014-05-14
+Atha_Ws_root_GC_dark_Rep2_GSM2493772: Day13: 2014-05-14
+Atha_Ws_root_GC_dark_Rep3_GSM2493773: Day13: 2014-05-14
+plates with both Day00 and Day13 photos: 1; spans (days): [14]
+
+== image assay table 'Date Photo Taken' against the camera timestamp of the file it links
+rows agreeing: 1; differing: 88; no file or no timestamp: 1

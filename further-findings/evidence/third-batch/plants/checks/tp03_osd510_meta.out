@@ -1,0 +1,32 @@
+Runsheet rows: 48
+Factor Value[Time of Sample Collection After Treatment]  1440 minute  180 minute  20 minute  360 minute  720 minute  90 minute  Not Applicable
+Factor Value[Ionizing Radiation] Factor Value[Genotype]                                                                                       
+Cobalt-60 gamma radiation        Wild Type                         2           2          2           2           2          2               0
+                                 sog1-1                            2           2          2           2           2          2               0
+non-irradiated                   Wild Type                         0           0          0           0           0          0              12
+                                 sog1-1                            0           0          0           0           0          0              12
+
+Irradiated rows: time in Source Name equals NASA's time factor for all 24 rows: True
+Mock rows: 24; NASA time factor values: ['Not Applicable']
+Mock rows: times recoverable from NASA's own Source Name: [(20, 4), (90, 4), (180, 4), (360, 4), (720, 4), (1440, 4)]
+GEO 'time after ir' equals time in NASA's Source Name for all 24 mock rows: True
+GEO treatment for these rows: <StringArray>
+['mock']
+Length: 1, dtype: str
+
+NASA SampleTable groups and sizes:
+condition
+non.irradiated...Not.Applicable...Wild.Type            12
+non.irradiated...Not.Applicable...sog1.1               12
+Cobalt.60.gamma.radiation...20.minute...Wild.Type       2
+Cobalt.60.gamma.radiation...90.minute...Wild.Type       2
+Cobalt.60.gamma.radiation...180.minute...Wild.Type      2
+Cobalt.60.gamma.radiation...360.minute...Wild.Type      2
+Cobalt.60.gamma.radiation...720.minute...Wild.Type      2
+Cobalt.60.gamma.radiation...1440.minute...Wild.Type     2
+Cobalt.60.gamma.radiation...20.minute...sog1.1          2
+Cobalt.60.gamma.radiation...90.minute...sog1.1          2
+Cobalt.60.gamma.radiation...180.minute...sog1.1         2
+Cobalt.60.gamma.radiation...360.minute...sog1.1         2
+Cobalt.60.gamma.radiation...720.minute...sog1.1         2
+Cobalt.60.gamma.radiation...1440.minute...sog1.1        2

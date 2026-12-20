@@ -1,0 +1,15 @@
+272
+Bsnd CpGs within 2kb of TSS: 2
+   {'F1A_25': (None, 0), 'F1A_87': (None, 0), 'F1A_101': (None, 0), 'BU1A_26': (100.0, 2), 'BU1A_88': (None, 0), 'BU1A_102': (None, 0)}
+Fgf21 CpGs within 2kb of TSS: 6
+   {'F1A_25': (42.3, 6), 'F1A_87': (53.7, 6), 'F1A_101': (4.8, 6), 'BU1A_26': (9.0, 6), 'BU1A_88': (3.1, 6), 'BU1A_102': (0.0, 6)}
+Gm15562 CpGs within 2kb of TSS: 0
+   {'F1A_25': (None, 0), 'F1A_87': (None, 0), 'F1A_101': (None, 0), 'BU1A_26': (None, 0), 'BU1A_88': (None, 0), 'BU1A_102': (None, 0)}
+Gm7097 CpGs within 2kb of TSS: 13
+   {'F1A_25': (45.8, 13), 'F1A_87': (20.5, 12), 'F1A_101': (40.4, 13), 'BU1A_26': (16.5, 12), 'BU1A_88': (7.7, 12), 'BU1A_102': (15.8, 13)}
+Pten CpGs within 2kb of TSS: 10
+   {'F1A_25': (3.4, 10), 'F1A_87': (1.2, 10), 'F1A_101': (1.1, 10), 'BU1A_26': (1.6, 10), 'BU1A_88': (3.9, 10), 'BU1A_102': (1.8, 10)}
+Rad51 CpGs within 2kb of TSS: 38
+   {'F1A_25': (1.4, 37), 'F1A_87': (1.8, 37), 'F1A_101': (2.1, 37), 'BU1A_26': (1.5, 37), 'BU1A_88': (0.7, 38), 'BU1A_102': (0.6, 37)}
+Trp53 CpGs within 2kb of TSS: 0
+   {'F1A_25': (None, 0), 'F1A_87': (None, 0), 'F1A_101': (None, 0), 'BU1A_26': (None, 0), 'BU1A_88': (None, 0), 'BU1A_102': (None, 0)}

@@ -1,0 +1,9 @@
+escapee mean relative expression (4 genes /1500-gene reference median)
+females (29) mean 1.903 sd 0.285 min 1.088 max 2.321
+males (30) mean 1.187 sd 0.143 min 0.883 max 1.443
+GSM8394999 1.329 | z vs females -2.0, z vs males 1.0
+Kdm6a sample 0.199 female mean 0.353 male mean 0.187
+Kdm5c sample 0.806 female mean 1.301 male mean 0.719
+Eif2s3x sample 1.700 female mean 2.642 male mean 1.562
+Ddx3x sample 2.612 female mean 3.315 male mean 2.279
+females with escapee_rel below the sample: 1 of 29; males above the sample: 6 of 30

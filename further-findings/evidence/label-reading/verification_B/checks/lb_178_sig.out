@@ -1,0 +1,43 @@
+       sample nasa_group time  score  mean_direct_others  mean_notdirect_others        call
+0   GSM526634  bystander    2  0.154               0.465                  0.113  not direct
+1   GSM526635  bystander    2  0.198               0.457                  0.107  not direct
+2   GSM526636  bystander    2  0.340               0.442                  0.079      direct
+3   GSM526637  bystander    2  0.370               0.465                  0.089      direct
+4   GSM526638    control    2  0.013               0.446                  0.123  not direct
+5   GSM526639    control    2  0.059               0.453                  0.119  not direct
+6   GSM526640    control    2  0.118               0.440                  0.105  not direct
+7   GSM526641    control    2 -0.057               0.445                  0.128  not direct
+8   GSM526646  bystander    4  0.460               0.698                  0.093      direct
+9   GSM526648  bystander    4  0.261               0.648                  0.104  not direct
+10  GSM526649  bystander    4  0.386               0.680                  0.101  not direct
+11  GSM526650    control    4  0.177               0.620                  0.095  not direct
+12  GSM526651    control    4  0.069               0.655                  0.131  not direct
+13  GSM526652    control    4  0.014               0.637                  0.128  not direct
+14  GSM526653    control    4 -0.065               0.651                  0.148  not direct
+15  GSM526658  bystander    6  0.512               0.750                  0.150      direct
+16  GSM526659  bystander    6  0.564               0.752                  0.147      direct
+17  GSM526660  bystander    6  0.244               0.706                  0.166  not direct
+18  GSM526661  bystander    6  0.426               0.713                  0.149  not direct
+19  GSM526662    control    6 -0.021               0.682                  0.187  not direct
+20  GSM526663    control    6  0.218               0.672                  0.147  not direct
+21  GSM526664    control    6  0.042               0.697                  0.184  not direct
+22  GSM526665    control    6 -0.080               0.708                  0.204  not direct
+23  GSM526630     direct    2  0.325               0.473                  0.114      direct
+24  GSM526631     direct    2  0.296               0.488                  0.109  not direct
+25  GSM526632     direct    2  0.424               0.478                  0.123      direct
+26  GSM526633     direct    2  0.461               0.407                  0.101      direct
+27  GSM526642     direct    4  0.608               0.617                  0.115      direct
+28  GSM526643     direct    4  0.576               0.597                  0.100      direct
+29  GSM526644     direct    4  0.377               0.709                  0.119  not direct
+30  GSM526645     direct    4  0.600               0.642                  0.111      direct
+31  GSM526647     direct    4  0.439               0.655                  0.124      direct
+32  GSM526654     direct    6  0.680               0.642                  0.157      direct
+33  GSM526655     direct    6  0.770               0.647                  0.165      direct
+34  GSM526656     direct    6  0.446               0.723                  0.163      direct
+35  GSM526657     direct    6  0.560               0.713                  0.156      direct
+LOO accuracy 2/4/6 h: 0.8 n 35
+time
+2    0.750000
+4    0.818182
+6    0.833333
+Name: ok, dtype: float64

@@ -1,0 +1,120 @@
+GEO labels {588931: ('larva', 'flight'), 588932: ('larva', 'flight'), 588933: ('larva', 'flight'), 588934: ('larva', 'flight'), 588935: ('larva', 'flight'), 588936: ('larva', 'flight'), 588937: ('adult', 'flight'), 588938: ('adult', 'flight'), 588939: ('adult', 'flight'), 588940: ('larva', 'control'), 588941: ('larva', 'control'), 588942: ('larva', 'control'), 588943: ('larva', 'control'), 588944: ('larva', 'control'), 588945: ('larva', 'control'), 588946: ('adult', 'control'), 588947: ('adult', 'control'), 588948: ('adult', 'control')}
+       gsm  geo_bytes  nasa_bytes                           geo_md5                          nasa_md5  identical
+0   588931    5359922     5359922  fa0096fee7a60f8b5859fe81f31c49c8  fa0096fee7a60f8b5859fe81f31c49c8       True
+1   588932    5359797     5359797  55d8e20243f48a201aacf08da49e439b  55d8e20243f48a201aacf08da49e439b       True
+2   588933    5359778     5359778  4a76dbe43d522632f5a85fc9e132c684  4a76dbe43d522632f5a85fc9e132c684       True
+3   588934    5359617     5359617  8107119de1dc3a272f6b02f56bd76bc9  8107119de1dc3a272f6b02f56bd76bc9       True
+4   588935    5359758     5359758  9770a04d1821045e03a21d692c6d43d9  9770a04d1821045e03a21d692c6d43d9       True
+5   588936    5359690     5359690  8458c4e4440e28c1a557b9b1a9badd4e  8458c4e4440e28c1a557b9b1a9badd4e       True
+6   588937    5359444     5359444  e49fdfb7d71182a09be5831d35f210c8  e49fdfb7d71182a09be5831d35f210c8       True
+7   588938    5359424     5359424  5b7e805e22c5fb53e9896ebb2a792baf  5b7e805e22c5fb53e9896ebb2a792baf       True
+8   588939    5359435     5359435  69a82a765d23573af34f9e174dcc5d2b  69a82a765d23573af34f9e174dcc5d2b       True
+9   588940    5359506     5359506  2ab265f846b8f049a7acc605261b3bea  2ab265f846b8f049a7acc605261b3bea       True
+10  588941    5359661     5359661  c5c71ccb554b043ca16a4aa3ac4ad273  c5c71ccb554b043ca16a4aa3ac4ad273       True
+11  588942    5360070     5360070  edea79aaf5350f9ca962855d408d718b  edea79aaf5350f9ca962855d408d718b       True
+12  588943    5360034     5360034  d85b1f7c2fdacdf04fb827c14a8b3265  d85b1f7c2fdacdf04fb827c14a8b3265       True
+13  588944    5361638     5361638  e84580f8a0cfd70532f4d7c90eb2cf3c  e84580f8a0cfd70532f4d7c90eb2cf3c       True
+14  588945    5359897     5359897  ed95d886c36d3688c8db411d7db3b0b0  ed95d886c36d3688c8db411d7db3b0b0       True
+15  588946    5359451     5359451  12e84d6ab16009d5fff6731ddcd90db5  12e84d6ab16009d5fff6731ddcd90db5       True
+16  588947    5359447     5359447  77aaff37b37ffe9e8f27b534110606b2  77aaff37b37ffe9e8f27b534110606b2       True
+17  588948    5359420     5359420  11f2d2f4a7898d9b936d6afb0f0bea46  11f2d2f4a7898d9b936d6afb0f0bea46       True
+cells 535824 cols 732 rows 732
+probe table (265358, 21)
+offset -1 spearman raw CEL 588931 vs NASA col FLT_larva_Rep1 0.7219
+offset 0 spearman raw CEL 588931 vs NASA col FLT_larva_Rep1 0.0891
+use offset -1
+                                           nasa_column  best_cel_gsm  rho  second_gsm    rho2 geo_stage_of_best_cel geo_group_of_best_cel
+0   Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep1        588948  1.0      588947  0.8957                 adult               control
+1   Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep2        588947  1.0      588939  0.9383                 adult               control
+2   Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep3        588946  1.0      588938  0.9628                 adult               control
+3   Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep4        588945  1.0      588940  0.9626                 larva               control
+4   Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep5        588944  1.0      588940  0.9407                 larva               control
+5   Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep6        588943  1.0      588945  0.9614                 larva               control
+6              Dmel_Hml-GAL4-UAS-GFP_wo_FLT_Adult_Rep1        588942  1.0      588935  0.9563                 larva               control
+7              Dmel_Hml-GAL4-UAS-GFP_wo_FLT_Adult_Rep2        588941  1.0      588940  0.9744                 larva               control
+8              Dmel_Hml-GAL4-UAS-GFP_wo_FLT_Adult_Rep3        588940  1.0      588941  0.9744                 larva               control
+9    Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep1        588939  1.0      588937  0.9601                 adult                flight
+10   Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep2        588938  1.0      588946  0.9628                 adult                flight
+11   Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep3        588937  1.0      588939  0.9601                 adult                flight
+12   Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep4        588936  1.0      588935  0.9769                 larva                flight
+13   Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep5        588935  1.0      588936  0.9769                 larva                flight
+14   Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep6        588934  1.0      588933  0.9638                 larva                flight
+15              Dmel_Hml-GAL4-UAS-GFP_wo_GC_Adult_Rep1        588933  1.0      588932  0.9643                 larva                flight
+16              Dmel_Hml-GAL4-UAS-GFP_wo_GC_Adult_Rep2        588932  1.0      588933  0.9643                 larva                flight
+17              Dmel_Hml-GAL4-UAS-GFP_wo_GC_Adult_Rep3        588931  1.0      588936  0.9661                 larva                flight
+GEO larva flight [588931, 588932, 588933, 588934, 588935, 588936] larva control [588940, 588941, 588942, 588943, 588944, 588945] adult flight [588937, 588938, 588939] adult control [588946, 588947, 588948]
+NASA runsheet larval flight CELs [588948, 588947, 588946, 588945, 588944, 588943] larval ground CELs [588939, 588938, 588937, 588936, 588935, 588934] adult flight [588942, 588941, 588940] adult ground [588933, 588932, 588931]
+            gene      probeset  paper_log2FC  raw_larva_log2FC_GEO_labels  raw_larva_p  raw_larva_log2FC_runsheet_grouping  raw_adult_log2FC_GEO  raw_adult_p
+0             He    1640654_at        -1.786                       -1.177        0.000                               0.733                -0.052        0.482
+1        l(3)mbn  1633919_s_at        -0.916                       -0.571        0.001                               0.427                -0.386        0.015
+2            Pxn    1640097_at        -0.474                       -0.409        0.000                               0.107                 0.417        0.017
+3           Pvf2    1630642_at        -0.535                       -0.279        0.019                               0.188                -0.065        0.079
+4             lz    1633299_at        -0.434                       -0.122        0.044                               0.047                 0.032        0.205
+5          Sr-CI    1631821_at        -0.667                       -0.421        0.000                               0.085                 0.315        0.030
+6         Sr-CIV    1624817_at        -0.837                       -0.551        0.000                               0.366                -0.125        0.011
+7          Dscam  1637619_s_at        -0.340                       -0.219        0.017                               0.062                 0.037        0.700
+8   Lectin-galC1    1633378_at        -0.737                       -0.541        0.007                               0.049                 0.774        0.001
+9           TepI    1637734_at        -2.000                       -0.868        0.000                               0.576                -0.069        0.247
+10         TepII  1630067_a_at        -0.396                       -0.449        0.000                               0.118                 0.208        0.172
+11         GNBP3    1635470_at        -0.578                       -0.475        0.001                               0.424                -0.229        0.009
+12      PGRP-SB1    1636490_at        -1.690                       -0.961        0.000                               0.978                -0.648        0.087
+13       PGRP-SA    1628884_at        -0.690                       -0.576        0.000                               0.444                -0.192        0.143
+14       PGRP-LA  1625486_a_at        -0.434                       -0.313        0.004                               0.190                -0.009        0.928
+15       PGRP-LF    1633145_at        -0.556                       -0.373        0.031                               0.280                 0.002        0.987
+16      PGRP-SC2    1629118_at         0.496                        0.552        0.000                              -0.394                 0.256        0.111
+17           imd    1637332_at        -0.322                       -0.178        0.002                               0.131                -0.088        0.186
+18           spz  1641068_a_at        -0.474                       -0.259        0.002                              -0.106                 0.469        0.052
+19           SPE    1634848_at         0.575                        0.462        0.000                              -0.142                -0.283        0.144
+20     spheroide    1624578_at         0.926                        0.784        0.001                              -0.510                -0.034        0.897
+21          Ect4    1632067_at         0.526                        0.508        0.000                              -0.679                 0.769        0.027
+22         CalpA    1628628_at         0.575                        0.333        0.000                              -0.260                 0.102        0.244
+23            dl    1623415_at        -0.737                       -0.456        0.001                               0.264                -0.003        0.985
+24           Mtk    1627613_at        -2.644                       -1.412        0.000                               0.959                -0.112        0.675
+25          AttD    1631475_at        -1.252                       -0.630        0.000                               0.251                -0.007        0.950
+26          AttC    1641419_at        -2.059                       -1.468        0.008                               1.371                -0.579        0.134
+27           Drs    1635189_at        -0.811                       -0.960        0.005                               0.817                -0.273        0.165
+28          AttA    1625124_at        -2.837                       -1.919        0.003                               1.147                 0.334        0.019
+29           Dro    1631697_at        -0.515                       -0.352        0.002                               0.199                 0.077        0.601
+30          Thor    1635900_at        -0.358                       -0.416        0.000                               0.279                -0.040        0.775
+31          TotA    1635549_at        -3.059                       -2.659        0.000                               1.584                -0.439        0.018
+32          TotC    1639323_at        -1.474                       -0.446        0.001                               0.263                -0.181        0.735
+33          LysX    1632720_at        -2.837                       -2.288        0.000                               1.402                -0.195        0.110
+34          LysP    1636767_at        -0.943                       -0.812        0.001                               0.790                -0.543        0.088
+35            Bc    1635494_at        -1.786                       -1.314        0.000                               0.727                 0.070        0.458
+paper vs raw(GEO labels): pearson PearsonRResult(statistic=np.float64(0.9554209757311978), pvalue=np.float64(1.3739536240548742e-19)) sign agree 1.0
+paper vs raw(NASA grouping): pearson PearsonRResult(statistic=np.float64(-0.9132045396143981), pvalue=np.float64(8.212226330040559e-15)) sign agree 0.027777777777777776
+raw(GEO labels) vs NASA FLTvGC: pearson PearsonRResult(statistic=np.float64(-0.8912633650507865), pvalue=np.float64(3.18495848319831e-13)) n 36
+adult raw vs paper(no sig. adult genes) -- adult |log2FC| median on those genes 0.18658926612220927
+
+strongest larval genes (raw, GEO labels):
+1623117_at lncRNA:CR31781 0.86 p=7.9e-10 NASA-grouping FC -0.76
+1623045_at Ip259 0.35 p=2.8e-08 NASA-grouping FC -0.04
+1640455_a_at nan 0.48 p=2.8e-08 NASA-grouping FC -0.29
+1627169_at Alp8 -1.01 p=3.4e-08 NASA-grouping FC 0.56
+1634353_at Lcp3 -1.97 p=9.4e-08 NASA-grouping FC 1.12
+1624725_at CG9626 0.98 p=1.3e-07 NASA-grouping FC -0.71
+1634409_at nan -2.07 p=1.4e-07 NASA-grouping FC 1.52
+1641245_a_at nan 0.2 p=1.8e-07 NASA-grouping FC -0.06
+1630238_at Lcp4 -1.06 p=2.5e-07 NASA-grouping FC 0.65
+1634036_at nan 0.79 p=3.3e-07 NASA-grouping FC -0.19
+1630021_at Gr59a 0.26 p=3.6e-07 NASA-grouping FC -0.11
+1628645_at gas 0.51 p=3.8e-07 NASA-grouping FC -0.23
+ps      1627613_at  1641419_at  1637734_at  1635549_at  1632720_at  1625124_at geo_stage geo_group nasa_sample_name_for_this_CEL
+588931        7.50        7.89        6.95        9.59        8.87        7.78     larva    flight                 GC_Adult_Rep3
+588932        7.89        8.54        7.05        9.77        9.09        8.70     larva    flight                 GC_Adult_Rep2
+588933        7.36        7.39        7.03        7.94        8.79        7.08     larva    flight                 GC_Adult_Rep1
+588934        7.24        7.45        6.96        8.11        8.51        7.26     larva    flight      GC_3rd-Instar-Larva_Rep6
+588935        7.52        7.63        7.03       10.13        9.38        7.18     larva    flight      GC_3rd-Instar-Larva_Rep5
+588936        8.13        8.38        7.03       10.11        8.97        8.90     larva    flight      GC_3rd-Instar-Larva_Rep4
+588937        9.25        9.81        7.07       10.86        7.89        7.77     adult    flight      GC_3rd-Instar-Larva_Rep3
+588938        8.94       10.19        7.07       10.56        8.15        7.53     adult    flight      GC_3rd-Instar-Larva_Rep2
+588939        9.23       10.63        7.07       10.49        8.02        7.73     adult    flight      GC_3rd-Instar-Larva_Rep1
+588940        8.85        9.02        7.85       12.32       11.16        9.24     larva   control                FLT_Adult_Rep3
+588941        8.75        8.89        7.82       12.25       11.04        9.18     larva   control                FLT_Adult_Rep2
+588942        8.21        8.24        7.32       10.49       10.44        8.77     larva   control                FLT_Adult_Rep1
+588943        9.82       10.61        8.29       12.40       11.86       11.04     larva   control     FLT_3rd-Instar-Larva_Rep6
+588944        9.07        8.87        8.16       12.43       11.63        9.67     larva   control     FLT_3rd-Instar-Larva_Rep5
+588945        9.41       10.48        7.82       11.71       11.20       10.51     larva   control     FLT_3rd-Instar-Larva_Rep4
+588946        9.16       11.09        7.04       11.08        8.11        7.28     adult   control     FLT_3rd-Instar-Larva_Rep3
+588947        9.68       10.87        7.20       11.07        8.31        7.43     adult   control     FLT_3rd-Instar-Larva_Rep2
+588948        8.91       10.42        7.18       11.07        8.22        7.32     adult   control     FLT_3rd-Instar-Larva_Rep1

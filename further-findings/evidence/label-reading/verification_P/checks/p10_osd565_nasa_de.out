@@ -1,0 +1,63 @@
+NASA DE table: data/OSD-565/GLDS-558_rna_seq_differential_expression.csv rows: 25599
+   991  (Plant Roots & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 2 & Not Applicable)
+  1988  (Plant Roots & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 3 & Not Applicable)
+  2823  (Plant Roots & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 4 & Not Applicable)
+   729  (Plant Roots & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 5 & Clinorotated for 4 minutes)
+   105  (Plant Roots & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 6 & Not Applicable)
+   447  (Plant Roots & Treatment 2 & Not Applicable)v(Plant Roots & Treatment 3 & Not Applicable)
+    83  (Plant Roots & Treatment 2 & Not Applicable)v(Plant Roots & Treatment 4 & Not Applicable)
+   276  (Plant Roots & Treatment 2 & Not Applicable)v(Plant Roots & Treatment 5 & Clinorotated for 4 minutes)
+   778  (Plant Roots & Treatment 2 & Not Applicable)v(Plant Roots & Treatment 6 & Not Applicable)
+   595  (Plant Roots & Treatment 3 & Not Applicable)v(Plant Roots & Treatment 4 & Not Applicable)
+    13  (Plant Roots & Treatment 3 & Not Applicable)v(Plant Roots & Treatment 5 & Clinorotated for 4 minutes)
+   733  (Plant Roots & Treatment 3 & Not Applicable)v(Plant Roots & Treatment 6 & Not Applicable)
+  1252  (Plant Roots & Treatment 4 & Not Applicable)v(Plant Roots & Treatment 5 & Clinorotated for 4 minutes)
+  1451  (Plant Roots & Treatment 4 & Not Applicable)v(Plant Roots & Treatment 6 & Not Applicable)
+   603  (Plant Roots & Treatment 5 & Clinorotated for 4 minutes)v(Plant Roots & Treatment 6 & Not Applicable)
+   991  (Plant Roots & Treatment 2 & Not Applicable)v(Plant Roots & Treatment 1 & Not Applicable)
+  1988  (Plant Roots & Treatment 3 & Not Applicable)v(Plant Roots & Treatment 1 & Not Applicable)
+  2823  (Plant Roots & Treatment 4 & Not Applicable)v(Plant Roots & Treatment 1 & Not Applicable)
+   729  (Plant Roots & Treatment 5 & Clinorotated for 4 minutes)v(Plant Roots & Treatment 1 & Not Applicable)
+   105  (Plant Roots & Treatment 6 & Not Applicable)v(Plant Roots & Treatment 1 & Not Applicable)
+   447  (Plant Roots & Treatment 3 & Not Applicable)v(Plant Roots & Treatment 2 & Not Applicable)
+    83  (Plant Roots & Treatment 4 & Not Applicable)v(Plant Roots & Treatment 2 & Not Applicable)
+   276  (Plant Roots & Treatment 5 & Clinorotated for 4 minutes)v(Plant Roots & Treatment 2 & Not Applicable)
+   778  (Plant Roots & Treatment 6 & Not Applicable)v(Plant Roots & Treatment 2 & Not Applicable)
+   595  (Plant Roots & Treatment 4 & Not Applicable)v(Plant Roots & Treatment 3 & Not Applicable)
+    13  (Plant Roots & Treatment 5 & Clinorotated for 4 minutes)v(Plant Roots & Treatment 3 & Not Applicable)
+   733  (Plant Roots & Treatment 6 & Not Applicable)v(Plant Roots & Treatment 3 & Not Applicable)
+  1252  (Plant Roots & Treatment 5 & Clinorotated for 4 minutes)v(Plant Roots & Treatment 4 & Not Applicable)
+  1451  (Plant Roots & Treatment 6 & Not Applicable)v(Plant Roots & Treatment 4 & Not Applicable)
+   603  (Plant Roots & Treatment 6 & Not Applicable)v(Plant Roots & Treatment 5 & Clinorotated for 4 minutes)
+
+PCA of 30 root samples: PC1 32.9% , PC2 8.9% of variance
+GSM6604838 Q1R    PC1    -67.7 PC2      3.1
+GSM6604839 Q1R    PC1    -65.8 PC2      5.4
+GSM6604840 Q1R    PC1    -49.0 PC2    -11.7
+GSM6604844 Q2R    PC1    -52.9 PC2     11.3
+GSM6604845 Q2R    PC1    -50.0 PC2     16.7
+GSM6604846 Q2R    PC1    -49.6 PC2     -5.4
+GSM6604850 Q3R    PC1    -49.8 PC2    -13.4
+GSM6604851 Q3R    PC1    -44.2 PC2    -16.7
+GSM6604852 Q3R    PC1    -71.5 PC2    -15.2
+GSM6604856 Q4R    PC1    -68.5 PC2     80.5
+GSM6604857 Q4R    PC1    -75.1 PC2     74.9
+GSM6604858 Q4R    PC1    -54.5 PC2     29.6
+GSM6604862 Q6R    PC1    -42.9 PC2    -20.0
+GSM6604863 Q6R    PC1    -40.3 PC2    -46.8
+GSM6604864 Q6R    PC1    -37.6 PC2    -23.4
+GSM6604865 KFT_A  PC1     24.8 PC2    -30.8
+GSM6604866 KFT_A  PC1     40.9 PC2    -11.5
+GSM6604867 KFT_A  PC1     41.5 PC2    -22.5
+GSM6604868 KFT_B  PC1     39.5 PC2    -24.4
+GSM6604869 KFT_B  PC1    114.0 PC2     54.5
+GSM6604870 KFT_B  PC1    100.3 PC2     42.3
+GSM6604871 KFT_C  PC1     33.9 PC2    -30.7
+GSM6604872 KFT_C  PC1     99.8 PC2     27.5
+GSM6604873 KFT_C  PC1     95.5 PC2     19.5
+GSM6604874 KFT_D  PC1     29.3 PC2    -22.1
+GSM6604875 KFT_D  PC1     36.9 PC2    -21.0
+GSM6604876 KFT_D  PC1     37.3 PC2    -19.8
+GSM6604877 Q1P    PC1     30.6 PC2    -25.3
+GSM6604878 Q1P    PC1     41.9 PC2     -5.8
+GSM6604879 Q1P    PC1     53.2 PC2      1.1

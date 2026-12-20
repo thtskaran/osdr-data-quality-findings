@@ -88,3 +88,7 @@ The analysis was carried out with Argus (argus.obvix.io), an AI-assisted researc
 
 Repository: https://github.com/thtskaran/osdr-data-quality-findings
 Point of contact: Karan Prasad, connect@obvix.io
+
+---
+
+**Note of 20 December 2026.** The supplement was also offered as one zip archive, `OSDR-findings-supplement.zip`. That archive has been removed: this folder, `evidence/`, holds the same files and is the browsable copy. We compared the two before removal: the zip held 1176 files and evidence/ holds 1176 files; every path in the zip is in evidence/ with identical content, and evidence/ holds no file that the zip does not. Nothing was lost by removing the zip. The first report's corrections are in [../CORRECTIONS.md](../CORRECTIONS.md). Nothing else in this folder has changed.

@@ -1,0 +1,30 @@
+claim_id,claim,test,result,verdict,what_would_change_it
+B010,OSD-120 image rows: accession and image file agree with curation sheet and GEO,90 rows v workbook Final-Assay-Table and Images tabs v GEO GSE94983 v live file list,89/90 files right; row 89 links GSM2493773 ground Ws photo; row 26 file not served; row 90 no image,DISCREPANCY tier 2,Evidence that NASA re-mapped plate photos after the 2023 workbook
+B013,OSD-321 GSMs consistent with sample and file names per row,All GSM/SRR tokens per row v ENA; trimming reports and STAR logs v ENA read counts,Rows 13-14 Aligned and Raw Counts files crossed; processing correct,DISCREPANCY tier 2,None found
+B034,OSD-480 growth time matches protocol and paper; library fields filled,Growth Time per row v protocol text and paper; empties per assay column,168/408 at 6 d v 5 d (120 h); 8 samples without assay rows,DISCREPANCY tier 2 (medium),Operations log showing runs 3-4 lasted 6 days
+B039,OSD-476 age at harvest matches archive and paper,Per-row age v GEO age characteristic and source name v paper,16/20 at 21 d; paper day 20; GEO internally inconsistent,DISCREPANCY tier 2 (medium),Harvest log showing a two-day harvest
+B049,OSD-480 run groupings match paper's runs,NASA Run Number v Fig. S4 EMCS runs v 400 FASTQ headers,Matches neither (run D split; each NASA run spans 2-3 flow cells),DISCREPANCY tier 2 (medium),Curator's definition of Run Number
+B063,OSD-625 growth environment matches archive,16 rows v BioSample treatment attribute,2/8 ground rows ISS-Columbus,DISCREPANCY tier 2,None found
+B090,OSD-434 Labeled Extract Name unique and matches GSM,9 rows v own GSM fields and GEO,8/9 copy of row 1,DISCREPANCY tier 3,None
+B093,OSD-147 WT canister/source/tissue fields match GEO,18 rows joined to GEO via CEL GSM,Tissue 10/10; source description 8/10; canister 6/10 wrong in WT rows,DISCREPANCY tier 2,None found
+B101,OSD-296 cop1 UV-B regime matches name and archive,36 rows v names v ArrayExpress SDRF v runsheet,Rows 25 and 30 Light factor exchanged; runsheet right,DISCREPANCY tier 1,Project scale needing processed-output effect for tier 1 (then tier 2)
+B105,OSD-519 genotype matches paper and GEO,36 rows joined on GSM,36/36 agree,NO DISCREPANCY,Read-level allele check showing otherwise
+B109,OSD-217 libraries are the labelled organ,Validated marker score (152 controls) on table and raw reads; rank correlation with depositor CPM,6/12 exchanged: FLT root = GC leaf; GC leaf = FLT root,DISCREPANCY tier 1,None for tissue; flight/ground half rests on correlation margins
+B123,OSD-321 archive processing notes v NASA groups,44 GEO descriptions v NASA groups and tables,4 depositor-excluded samples in NASA groups without note; identities 44/44 agree,DISCREPANCY tier 3,None
+B128,OSD-510 group sizes match paper,Factor groups v GEO and paper design,Mock time lost: 14 groups (mock n=12) v 24 groups of 2,DISCREPANCY tier 1,Paper SI stating pooled mocks
+B141,OSD-427 raw-counts file names match samples,48 rows all GSM tokens,47/48 Raw Counts Data point to GSM3331071,DISCREPANCY tier 2,None
+B151,OSD-745 genotype matches paper and GEO,59 rows v paper,59/59 Outredgeous; no GEO,NO DISCREPANCY,None
+B009,OSD-210 beam mutants genotype/generation text matches archive,5 rows v GEO,2/2 beam rows say M0 ANT; GEO M1 BNL,DISCREPANCY tier 2,None
+B014,OSD-120 photo dates match photo metadata,EXIF DateTimeOriginal of 88 photos v assay,87/88 differ; assay is a +1 day fill,DISCREPANCY tier 2,None
+B019,OSD-281/218 papers match data held,Genotypes/conditions v papers' designs and data statements; run identity,OSD-281 lists wrong paper; OSD-218 none; OSD-218 duplicates runs and serves OSD-217 files,DISCREPANCY tier 2,None
+B036,OSD-510 irradiation source/energy match GEO and paper,48 rows v GEO,1 mock row has source and energy,DISCREPANCY tier 3,None
+B042,OSD-205 GSM matches genotype/treatment and raw files,16 rows v GEO; CEL byte check,6/16 HSFA2 rows carry wrong GSMs; files right,DISCREPANCY tier 2,None
+B048,OSD-678 tissue matches paper and archive,36 rows v BioSample and paper,36/36 leaves,NO DISCREPANCY,Expression evidence of root content
+B068,OSD-565 Other Sample Source Name matches name and factor,45 rows v GEO,1/45 Q3 for Q4 sample (from GEO),DISCREPANCY tier 3,Lab record saying the sample is Q3
+B099,OSD-321 flight environment and radiation match archive,22 flight rows v GEO,4/22 ire1 rows ISSES and source Not Applicable,DISCREPANCY tier 2,None
+B113,OSD-625 genotype factor matches archive,16 rows v BioSample,1/16 label Col-0 v Wild Type,DISCREPANCY tier 2,Curator treating Col-0 as synonym (tier 3)
+B115,OSD-147 and OSD-205 shared samples disclosed,CEL names/sizes/bytes; record text,10 shared WT arrays; neither record says so,DISCREPANCY tier 2,None
+B125,OSD-427 tissue matches paper and GEO,48 rows joined on GSM,48/48 agree,NO DISCREPANCY,Expression evidence of mismatch (not tested)
+B132,OSD-193 growth environment matches archive,32 rows v GEO,8/16 ground rows ISS-Columbus,DISCREPANCY tier 2,None
+B142,OSD-346 genotype matches paper and GEO,36 rows v Planta 2016; PHYA/PHYB expression split,36/36 consistent; no GEO; no paper describes these libraries,NO DISCREPANCY (medium),Allele sequence evidence
+B143,OSD-147 Environment matches archive,18 rows v GEO and OSD-205,9/9 ground rows ISS,DISCREPANCY tier 2,None

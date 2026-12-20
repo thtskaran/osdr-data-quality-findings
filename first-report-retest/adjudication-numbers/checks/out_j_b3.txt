@@ -1,0 +1,19 @@
+table (55628, 63) liver genes found 16 index sample ['ENSMUSG00000000001', 'ENSMUSG00000000003']
+                                               alb_raw  alb_cpm  liver_share_pct
+Mmus_C57-6J_Quad_Euth_I_RNAlat_Rep2_M2        607919.0  7083.35             1.29
+Mmus_C57-6J_Quad_Ket-Xyl_C_DI_ext1_Rep1_M27   272505.0  2820.79             0.52
+Mmus_C57-6J_Quad_Euth_C_LN2_ext1_Rep1_M15     208963.0  1946.68             0.32
+Mmus_C57-6J_Quad_Euth_C_DI_ext2_Rep2_M8       169587.0  1142.06             0.20
+Mmus_C57-6J_Quad_Euth_C_RNAlat_ext1_Rep1_M21  135786.0  1287.02             0.22
+Mmus_C57-6J_Quad_Euth_C_LN2_ext1_Rep4_M18     128820.0  1129.54             0.21
+Mmus_C57-6J_Quad_Ket-Xyl_C_DI_ext1_Rep2_M28    75538.0   864.06             0.16
+Mmus_C57-6J_Quad_Euth_I_LN2_Rep4_M4            35216.0   340.61             0.06
+Mmus_C57-6J_Quad_Euth_C_LN2_ext1_Rep2_M16      24378.0   435.68             0.07
+Mmus_C57-6J_Quad_Euth_I_LN2_Rep1_M1            21809.0   336.57             0.06
+Mmus_C57-6J_Quad_Euth_C_DI_ext1_Rep1_M9        17611.0   185.42             0.03
+Mmus_C57-6J_Quad_Euth_I_LN2_Rep3_M3            12108.0   138.01             0.03
+Alb raw median 3083.0 ; n >100000: 6 ; n >10000: 13 ; n>50000 7
+liver share >= 0.5 %: 2
+liver share >= 1 %: 1
+liver share >= 2 %: 0
+liver share >= 5 %: 0

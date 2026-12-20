@@ -1,0 +1,21 @@
+====================================================================================================
+N53  OSD-561 / OSD-562  --  8 rows record euthanasia location opposite to NASA's own protocol text
+script run: 2026-12-20 02:03:24 UTC
+====================================================================================================
+Reference: 10 ISS-T flight animals in OSD-580/771; their locations there: ['On ISS']
+  study    animal  source name        NASA says  should be  same animal in OSD-580/771
+  OSD-561  FO11    RRRM-2_FL_ISS_11   On Earth   On ISS     On ISS                    
+  OSD-561  FO12    RRRM-2_FL_ISS_12   On Earth   On ISS     -                         
+  OSD-561  FO13    RRRM-2_FL_ISS_13   On Earth   On ISS     On ISS                    
+  OSD-561  FO15    RRRM-2_FL_ISS_15   On Earth   On ISS     On ISS                    
+  OSD-561  FO18    RRRM-2_FL_ISS_18   On Earth   On ISS     -                         
+  OSD-562  FO18    RRRM-2_FL_ISS_18   On Earth   On ISS     -                         
+  OSD-562  GO20    RRRM-2_HGC_ISS_20  On ISS     On Earth   -                         
+  OSD-562  FY10    RRRM-2_FL_ISS_10   On Earth   On ISS     -                         
+
+Count: 8 rows (OSD-561: 5, OSD-562: 3)
+
+Test applied: 8 rows (5 in OSD-561, 3 in OSD-562) have a location that contradicts the animal's flight/ground group and its record in OSD-580/771
+(downloaded 2.67 MB in 42 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

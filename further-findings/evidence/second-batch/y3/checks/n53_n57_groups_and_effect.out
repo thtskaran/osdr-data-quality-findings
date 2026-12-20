@@ -1,0 +1,298 @@
+
+====================================================================================================
+OSD-561
+Groups actually used by NASA (SampleTable condition) and their cohorts (from sample names):
+  12.week...Ground.Control...On.Earth                     n= 6  ISS-T=3 LAR=3  name-age OLD=0 YNG=6
+  12.week...Space.Flight...On.Earth                       n= 2  ISS-T=0 LAR=2  name-age OLD=0 YNG=2
+  12.week...Space.Flight...On.ISS                         n= 5  ISS-T=5 LAR=0  name-age OLD=0 YNG=5
+  29.week...Ground.Control...On.Earth                     n= 6  ISS-T=3 LAR=3  name-age OLD=6 YNG=0
+  29.week...Space.Flight...On.Earth                       n= 7  ISS-T=4 LAR=3  name-age OLD=7 YNG=0
+DE table: 26005 genes, 20 contrasts; genes in normalised table 26005
+                                  A                                   B  nA  nB  rho_recorded_groups  rho_random_groups
+12 week & Ground Control & On Earth   12 week & Space Flight & On Earth   6   2               -0.888              0.048
+12 week & Ground Control & On Earth     12 week & Space Flight & On ISS   6   5               -0.903             -0.422
+12 week & Ground Control & On Earth 29 week & Ground Control & On Earth   6   6               -0.860              0.335
+12 week & Ground Control & On Earth   29 week & Space Flight & On Earth   6   7               -0.884              0.421
+  12 week & Space Flight & On Earth     12 week & Space Flight & On ISS   2   5               -0.937             -0.149
+  12 week & Space Flight & On Earth 29 week & Ground Control & On Earth   2   6               -0.906              0.066
+  12 week & Space Flight & On Earth   29 week & Space Flight & On Earth   2   7               -0.914             -0.044
+    12 week & Space Flight & On ISS 29 week & Ground Control & On Earth   5   6               -0.906              0.059
+    12 week & Space Flight & On ISS   29 week & Space Flight & On Earth   5   7               -0.904             -0.083
+29 week & Ground Control & On Earth   29 week & Space Flight & On Earth   6   7               -0.864             -0.031
+  12 week & Space Flight & On Earth 12 week & Ground Control & On Earth   2   6               -0.888              0.048
+    12 week & Space Flight & On ISS 12 week & Ground Control & On Earth   5   6               -0.903             -0.374
+29 week & Ground Control & On Earth 12 week & Ground Control & On Earth   6   6               -0.860              0.383
+  29 week & Space Flight & On Earth 12 week & Ground Control & On Earth   7   6               -0.884              0.269
+    12 week & Space Flight & On ISS   12 week & Space Flight & On Earth   5   2               -0.937              0.394
+29 week & Ground Control & On Earth   12 week & Space Flight & On Earth   6   2               -0.906              0.225
+  29 week & Space Flight & On Earth   12 week & Space Flight & On Earth   7   2               -0.914             -0.182
+29 week & Ground Control & On Earth     12 week & Space Flight & On ISS   6   5               -0.906             -0.120
+  29 week & Space Flight & On Earth     12 week & Space Flight & On ISS   7   5               -0.904              0.208
+  29 week & Space Flight & On Earth 29 week & Ground Control & On Earth   7   6               -0.864              0.142
+
+====================================================================================================
+OSD-562
+Groups actually used by NASA (SampleTable condition) and their cohorts (from sample names):
+  12.week...Ground.Control...On.Earth                     n= 6  ISS-T=3 LAR=3  name-age OLD=0 YNG=6
+  12.week...Space.Flight...On.Earth                       n= 4  ISS-T=1 LAR=3  name-age OLD=0 YNG=4
+  12.week...Space.Flight...On.ISS                         n= 3  ISS-T=3 LAR=0  name-age OLD=0 YNG=3
+  29.week...Ground.Control...On.Earth                     n= 5  ISS-T=2 LAR=3  name-age OLD=5 YNG=0
+  29.week...Ground.Control...On.ISS                       n= 1  ISS-T=1 LAR=0  name-age OLD=1 YNG=0
+  29.week...Space.Flight...On.Earth                       n= 4  ISS-T=1 LAR=3  name-age OLD=4 YNG=0
+  29.week...Space.Flight...On.ISS                         n= 4  ISS-T=4 LAR=0  name-age OLD=4 YNG=0
+DE table: 26067 genes, 42 contrasts; genes in normalised table 26067
+                                  A                                   B  nA  nB  rho_recorded_groups  rho_random_groups
+12 week & Ground Control & On Earth   12 week & Space Flight & On Earth   6   4               -0.907             -0.328
+12 week & Ground Control & On Earth     12 week & Space Flight & On ISS   6   3               -0.925             -0.111
+12 week & Ground Control & On Earth 29 week & Ground Control & On Earth   6   5               -0.909             -0.059
+12 week & Ground Control & On Earth   29 week & Ground Control & On ISS   6   1               -0.949              0.233
+12 week & Ground Control & On Earth   29 week & Space Flight & On Earth   6   4               -0.913              0.021
+12 week & Ground Control & On Earth     29 week & Space Flight & On ISS   6   4               -0.911             -0.115
+  12 week & Space Flight & On Earth     12 week & Space Flight & On ISS   4   3               -0.927              0.141
+  12 week & Space Flight & On Earth 29 week & Ground Control & On Earth   4   5               -0.912             -0.212
+  12 week & Space Flight & On Earth   29 week & Ground Control & On ISS   4   1               -0.978             -0.163
+  12 week & Space Flight & On Earth   29 week & Space Flight & On Earth   4   4               -0.920              0.114
+  12 week & Space Flight & On Earth     29 week & Space Flight & On ISS   4   4               -0.913              0.097
+    12 week & Space Flight & On ISS 29 week & Ground Control & On Earth   3   5               -0.922             -0.208
+    12 week & Space Flight & On ISS   29 week & Ground Control & On ISS   3   1               -0.939             -0.062
+    12 week & Space Flight & On ISS   29 week & Space Flight & On Earth   3   4               -0.932             -0.082
+    12 week & Space Flight & On ISS     29 week & Space Flight & On ISS   3   4               -0.891             -0.035
+29 week & Ground Control & On Earth   29 week & Ground Control & On ISS   5   1               -0.946              0.046
+29 week & Ground Control & On Earth   29 week & Space Flight & On Earth   5   4               -0.919             -0.148
+29 week & Ground Control & On Earth     29 week & Space Flight & On ISS   5   4               -0.905             -0.054
+  29 week & Ground Control & On ISS   29 week & Space Flight & On Earth   1   4               -0.947              0.083
+  29 week & Ground Control & On ISS     29 week & Space Flight & On ISS   1   4               -0.931             -0.103
+  29 week & Space Flight & On Earth     29 week & Space Flight & On ISS   4   4               -0.919              0.032
+  12 week & Space Flight & On Earth 12 week & Ground Control & On Earth   4   6               -0.907              0.247
+    12 week & Space Flight & On ISS 12 week & Ground Control & On Earth   3   6               -0.925              0.474
+29 week & Ground Control & On Earth 12 week & Ground Control & On Earth   5   6               -0.909             -0.128
+  29 week & Ground Control & On ISS 12 week & Ground Control & On Earth   1   6               -0.949             -0.640
+  29 week & Space Flight & On Earth 12 week & Ground Control & On Earth   4   6               -0.913             -0.080
+    29 week & Space Flight & On ISS 12 week & Ground Control & On Earth   4   6               -0.911              0.205
+    12 week & Space Flight & On ISS   12 week & Space Flight & On Earth   3   4               -0.927              0.005
+29 week & Ground Control & On Earth   12 week & Space Flight & On Earth   5   4               -0.912             -0.315
+  29 week & Ground Control & On ISS   12 week & Space Flight & On Earth   1   4               -0.978              0.123
+  29 week & Space Flight & On Earth   12 week & Space Flight & On Earth   4   4               -0.920              0.217
+    29 week & Space Flight & On ISS   12 week & Space Flight & On Earth   4   4               -0.913             -0.030
+29 week & Ground Control & On Earth     12 week & Space Flight & On ISS   5   3               -0.922             -0.142
+  29 week & Ground Control & On ISS     12 week & Space Flight & On ISS   1   3               -0.939             -0.018
+  29 week & Space Flight & On Earth     12 week & Space Flight & On ISS   4   3               -0.932             -0.020
+    29 week & Space Flight & On ISS     12 week & Space Flight & On ISS   4   3               -0.891              0.012
+  29 week & Ground Control & On ISS 29 week & Ground Control & On Earth   1   5               -0.946              0.091
+  29 week & Space Flight & On Earth 29 week & Ground Control & On Earth   4   5               -0.919             -0.141
+    29 week & Space Flight & On ISS 29 week & Ground Control & On Earth   4   5               -0.905             -0.425
+  29 week & Space Flight & On Earth   29 week & Ground Control & On ISS   4   1               -0.947             -0.746
+    29 week & Space Flight & On ISS   29 week & Ground Control & On ISS   4   1               -0.931             -0.075
+    29 week & Space Flight & On ISS   29 week & Space Flight & On Earth   4   4               -0.919              0.132
+
+====================================================================================================
+OSD-580
+Groups actually used by NASA (SampleTable condition) and their cohorts (from sample names):
+  Basal.Control...12.week...On.Earth                      n=10  ISS-T=5 LAR=5  name-age OLD=0 YNG=10
+  Basal.Control...29.week...On.Earth                      n=10  ISS-T=5 LAR=5  name-age OLD=10 YNG=0
+  Ground.Control...12.week...On.Earth                     n=10  ISS-T=5 LAR=5  name-age OLD=0 YNG=10
+  Ground.Control...29.week...On.Earth                     n=10  ISS-T=5 LAR=5  name-age OLD=10 YNG=0
+  Space.Flight...12.week...On.Earth                       n= 5  ISS-T=0 LAR=5  name-age OLD=0 YNG=5
+  Space.Flight...12.week...On.ISS                         n= 5  ISS-T=5 LAR=0  name-age OLD=0 YNG=5
+  Space.Flight...29.week...On.Earth                       n= 5  ISS-T=0 LAR=5  name-age OLD=5 YNG=0
+  Space.Flight...29.week...On.ISS                         n= 5  ISS-T=5 LAR=0  name-age OLD=5 YNG=0
+  Vivarium.control...12.week...On.Earth                   n= 8  ISS-T=3 LAR=5  name-age OLD=0 YNG=8
+  Vivarium.control...29.week...On.Earth                   n=10  ISS-T=5 LAR=5  name-age OLD=10 YNG=0
+DE table: 28501 genes, 90 contrasts; genes in normalised table 28501
+                                    A                                     B  nA  nB  rho_recorded_groups  rho_random_groups
+   Basal Control & 12 week & On Earth    Basal Control & 29 week & On Earth  10  10               -0.854             -0.110
+   Basal Control & 12 week & On Earth   Ground Control & 12 week & On Earth  10  10               -0.927             -0.125
+   Basal Control & 12 week & On Earth   Ground Control & 29 week & On Earth  10  10               -0.921             -0.308
+   Basal Control & 12 week & On Earth     Space Flight & 12 week & On Earth  10   5               -0.932              0.256
+   Basal Control & 12 week & On Earth       Space Flight & 12 week & On ISS  10   5               -0.871             -0.210
+   Basal Control & 12 week & On Earth     Space Flight & 29 week & On Earth  10   5               -0.933              0.353
+   Basal Control & 12 week & On Earth       Space Flight & 29 week & On ISS  10   5               -0.918              0.144
+   Basal Control & 12 week & On Earth Vivarium control & 12 week & On Earth  10   8               -0.930              0.093
+   Basal Control & 12 week & On Earth Vivarium control & 29 week & On Earth  10  10               -0.887             -0.092
+   Basal Control & 29 week & On Earth   Ground Control & 12 week & On Earth  10  10               -0.879             -0.199
+   Basal Control & 29 week & On Earth   Ground Control & 29 week & On Earth  10  10               -0.883              0.178
+   Basal Control & 29 week & On Earth     Space Flight & 12 week & On Earth  10   5               -0.892             -0.321
+   Basal Control & 29 week & On Earth       Space Flight & 12 week & On ISS  10   5               -0.881              0.091
+   Basal Control & 29 week & On Earth     Space Flight & 29 week & On Earth  10   5               -0.892              0.122
+   Basal Control & 29 week & On Earth       Space Flight & 29 week & On ISS  10   5               -0.903             -0.063
+   Basal Control & 29 week & On Earth Vivarium control & 12 week & On Earth  10   8               -0.885             -0.124
+   Basal Control & 29 week & On Earth Vivarium control & 29 week & On Earth  10  10               -0.865              0.287
+  Ground Control & 12 week & On Earth   Ground Control & 29 week & On Earth  10  10               -0.893              0.002
+  Ground Control & 12 week & On Earth     Space Flight & 12 week & On Earth  10   5               -0.938             -0.103
+  Ground Control & 12 week & On Earth       Space Flight & 12 week & On ISS  10   5               -0.878             -0.033
+  Ground Control & 12 week & On Earth     Space Flight & 29 week & On Earth  10   5               -0.940             -0.182
+  Ground Control & 12 week & On Earth       Space Flight & 29 week & On ISS  10   5               -0.934              0.076
+  Ground Control & 12 week & On Earth Vivarium control & 12 week & On Earth  10   8               -0.924              0.007
+  Ground Control & 12 week & On Earth Vivarium control & 29 week & On Earth  10  10               -0.872              0.184
+  Ground Control & 29 week & On Earth     Space Flight & 12 week & On Earth  10   5               -0.922             -0.047
+  Ground Control & 29 week & On Earth       Space Flight & 12 week & On ISS  10   5               -0.883             -0.062
+  Ground Control & 29 week & On Earth     Space Flight & 29 week & On Earth  10   5               -0.924             -0.165
+  Ground Control & 29 week & On Earth       Space Flight & 29 week & On ISS  10   5               -0.930             -0.053
+  Ground Control & 29 week & On Earth Vivarium control & 12 week & On Earth  10   8               -0.903              0.158
+  Ground Control & 29 week & On Earth Vivarium control & 29 week & On Earth  10  10               -0.872             -0.083
+    Space Flight & 12 week & On Earth       Space Flight & 12 week & On ISS   5   5               -0.900             -0.208
+    Space Flight & 12 week & On Earth     Space Flight & 29 week & On Earth   5   5               -0.947             -0.049
+    Space Flight & 12 week & On Earth       Space Flight & 29 week & On ISS   5   5               -0.937              0.071
+    Space Flight & 12 week & On Earth Vivarium control & 12 week & On Earth   5   8               -0.941              0.000
+    Space Flight & 12 week & On Earth Vivarium control & 29 week & On Earth   5  10               -0.905              0.250
+      Space Flight & 12 week & On ISS     Space Flight & 29 week & On Earth   5   5               -0.905              0.063
+      Space Flight & 12 week & On ISS       Space Flight & 29 week & On ISS   5   5               -0.891              0.253
+      Space Flight & 12 week & On ISS Vivarium control & 12 week & On Earth   5   8               -0.887              0.064
+      Space Flight & 12 week & On ISS Vivarium control & 29 week & On Earth   5  10               -0.859             -0.254
+    Space Flight & 29 week & On Earth       Space Flight & 29 week & On ISS   5   5               -0.941             -0.210
+    Space Flight & 29 week & On Earth Vivarium control & 12 week & On Earth   5   8               -0.942             -0.244
+    Space Flight & 29 week & On Earth Vivarium control & 29 week & On Earth   5  10               -0.906              0.113
+      Space Flight & 29 week & On ISS Vivarium control & 12 week & On Earth   5   8               -0.937             -0.058
+      Space Flight & 29 week & On ISS Vivarium control & 29 week & On Earth   5  10               -0.910             -0.045
+Vivarium control & 12 week & On Earth Vivarium control & 29 week & On Earth   8  10               -0.879             -0.088
+   Basal Control & 29 week & On Earth    Basal Control & 12 week & On Earth  10  10               -0.854              0.306
+  Ground Control & 12 week & On Earth    Basal Control & 12 week & On Earth  10  10               -0.927             -0.222
+  Ground Control & 29 week & On Earth    Basal Control & 12 week & On Earth  10  10               -0.921             -0.044
+    Space Flight & 12 week & On Earth    Basal Control & 12 week & On Earth   5  10               -0.932              0.083
+      Space Flight & 12 week & On ISS    Basal Control & 12 week & On Earth   5  10               -0.871              0.072
+    Space Flight & 29 week & On Earth    Basal Control & 12 week & On Earth   5  10               -0.933             -0.058
+      Space Flight & 29 week & On ISS    Basal Control & 12 week & On Earth   5  10               -0.918              0.155
+Vivarium control & 12 week & On Earth    Basal Control & 12 week & On Earth   8  10               -0.930              0.004
+Vivarium control & 29 week & On Earth    Basal Control & 12 week & On Earth  10  10               -0.887              0.083
+  Ground Control & 12 week & On Earth    Basal Control & 29 week & On Earth  10  10               -0.879              0.059
+  Ground Control & 29 week & On Earth    Basal Control & 29 week & On Earth  10  10               -0.883             -0.053
+    Space Flight & 12 week & On Earth    Basal Control & 29 week & On Earth   5  10               -0.892             -0.035
+      Space Flight & 12 week & On ISS    Basal Control & 29 week & On Earth   5  10               -0.881             -0.072
+    Space Flight & 29 week & On Earth    Basal Control & 29 week & On Earth   5  10               -0.892             -0.405
+      Space Flight & 29 week & On ISS    Basal Control & 29 week & On Earth   5  10               -0.903             -0.453
+Vivarium control & 12 week & On Earth    Basal Control & 29 week & On Earth   8  10               -0.885              0.034
+Vivarium control & 29 week & On Earth    Basal Control & 29 week & On Earth  10  10               -0.865             -0.047
+  Ground Control & 29 week & On Earth   Ground Control & 12 week & On Earth  10  10               -0.893             -0.127
+    Space Flight & 12 week & On Earth   Ground Control & 12 week & On Earth   5  10               -0.938             -0.094
+      Space Flight & 12 week & On ISS   Ground Control & 12 week & On Earth   5  10               -0.878             -0.117
+    Space Flight & 29 week & On Earth   Ground Control & 12 week & On Earth   5  10               -0.940             -0.010
+      Space Flight & 29 week & On ISS   Ground Control & 12 week & On Earth   5  10               -0.934             -0.096
+Vivarium control & 12 week & On Earth   Ground Control & 12 week & On Earth   8  10               -0.924              0.068
+Vivarium control & 29 week & On Earth   Ground Control & 12 week & On Earth  10  10               -0.872              0.073
+    Space Flight & 12 week & On Earth   Ground Control & 29 week & On Earth   5  10               -0.922             -0.364
+      Space Flight & 12 week & On ISS   Ground Control & 29 week & On Earth   5  10               -0.883             -0.026
+    Space Flight & 29 week & On Earth   Ground Control & 29 week & On Earth   5  10               -0.924              0.133
+      Space Flight & 29 week & On ISS   Ground Control & 29 week & On Earth   5  10               -0.930              0.046
+Vivarium control & 12 week & On Earth   Ground Control & 29 week & On Earth   8  10               -0.903             -0.109
+Vivarium control & 29 week & On Earth   Ground Control & 29 week & On Earth  10  10               -0.872             -0.133
+      Space Flight & 12 week & On ISS     Space Flight & 12 week & On Earth   5   5               -0.900             -0.036
+    Space Flight & 29 week & On Earth     Space Flight & 12 week & On Earth   5   5               -0.947              0.045
+      Space Flight & 29 week & On ISS     Space Flight & 12 week & On Earth   5   5               -0.937              0.108
+Vivarium control & 12 week & On Earth     Space Flight & 12 week & On Earth   8   5               -0.941              0.211
+Vivarium control & 29 week & On Earth     Space Flight & 12 week & On Earth  10   5               -0.905              0.134
+    Space Flight & 29 week & On Earth       Space Flight & 12 week & On ISS   5   5               -0.905              0.396
+      Space Flight & 29 week & On ISS       Space Flight & 12 week & On ISS   5   5               -0.891             -0.189
+Vivarium control & 12 week & On Earth       Space Flight & 12 week & On ISS   8   5               -0.887              0.078
+Vivarium control & 29 week & On Earth       Space Flight & 12 week & On ISS  10   5               -0.859             -0.144
+      Space Flight & 29 week & On ISS     Space Flight & 29 week & On Earth   5   5               -0.941             -0.197
+Vivarium control & 12 week & On Earth     Space Flight & 29 week & On Earth   8   5               -0.942             -0.233
+Vivarium control & 29 week & On Earth     Space Flight & 29 week & On Earth  10   5               -0.906              0.219
+Vivarium control & 12 week & On Earth       Space Flight & 29 week & On ISS   8   5               -0.937              0.057
+Vivarium control & 29 week & On Earth       Space Flight & 29 week & On ISS  10   5               -0.910              0.189
+Vivarium control & 29 week & On Earth Vivarium control & 12 week & On Earth  10   8               -0.879              0.347
+
+====================================================================================================
+OSD-771
+Groups actually used by NASA (SampleTable condition) and their cohorts (from sample names):
+  Basal.Control...12.week...On.Earth                      n=10  ISS-T=5 LAR=5  name-age OLD=0 YNG=10
+  Basal.Control...29.week...On.Earth                      n=10  ISS-T=5 LAR=5  name-age OLD=10 YNG=0
+  Ground.Control...12.week...On.Earth                     n=10  ISS-T=5 LAR=5  name-age OLD=3 YNG=7
+  Ground.Control...29.week...On.Earth                     n=10  ISS-T=5 LAR=5  name-age OLD=7 YNG=3
+  Space.Flight...12.week...On.Earth                       n= 5  ISS-T=0 LAR=5  name-age OLD=3 YNG=2
+  Space.Flight...12.week...On.ISS                         n= 5  ISS-T=5 LAR=0  name-age OLD=0 YNG=5
+  Space.Flight...29.week...On.Earth                       n= 5  ISS-T=0 LAR=5  name-age OLD=2 YNG=3
+  Space.Flight...29.week...On.ISS                         n= 5  ISS-T=5 LAR=0  name-age OLD=5 YNG=0
+  Vivarium.Control...12.week...On.Earth                   n=10  ISS-T=5 LAR=5  name-age OLD=2 YNG=8
+  Vivarium.Control...29.week...On.Earth                   n=10  ISS-T=5 LAR=5  name-age OLD=8 YNG=2
+DE table: 29451 genes, 90 contrasts; genes in normalised table 29451
+                                    A                                     B  nA  nB  rho_recorded_groups  rho_random_groups
+   Basal Control & 12 week & On Earth    Basal Control & 29 week & On Earth  10  10               -0.898              0.083
+   Basal Control & 12 week & On Earth   Ground Control & 12 week & On Earth  10  10               -0.914             -0.096
+   Basal Control & 12 week & On Earth   Ground Control & 29 week & On Earth  10  10               -0.932              0.009
+   Basal Control & 12 week & On Earth     Space Flight & 12 week & On Earth  10   5               -0.926             -0.152
+   Basal Control & 12 week & On Earth       Space Flight & 12 week & On ISS  10   5               -0.943              0.406
+   Basal Control & 12 week & On Earth     Space Flight & 29 week & On Earth  10   5               -0.928             -0.132
+   Basal Control & 12 week & On Earth       Space Flight & 29 week & On ISS  10   5               -0.948             -0.171
+   Basal Control & 12 week & On Earth Vivarium Control & 12 week & On Earth  10  10               -0.917             -0.181
+   Basal Control & 12 week & On Earth Vivarium Control & 29 week & On Earth  10  10               -0.927              0.084
+   Basal Control & 29 week & On Earth   Ground Control & 12 week & On Earth  10  10               -0.932              0.102
+   Basal Control & 29 week & On Earth   Ground Control & 29 week & On Earth  10  10               -0.941             -0.307
+   Basal Control & 29 week & On Earth     Space Flight & 12 week & On Earth  10   5               -0.936              0.033
+   Basal Control & 29 week & On Earth       Space Flight & 12 week & On ISS  10   5               -0.949              0.283
+   Basal Control & 29 week & On Earth     Space Flight & 29 week & On Earth  10   5               -0.933              0.211
+   Basal Control & 29 week & On Earth       Space Flight & 29 week & On ISS  10   5               -0.953             -0.015
+   Basal Control & 29 week & On Earth Vivarium Control & 12 week & On Earth  10  10               -0.933              0.014
+   Basal Control & 29 week & On Earth Vivarium Control & 29 week & On Earth  10  10               -0.939              0.154
+  Ground Control & 12 week & On Earth   Ground Control & 29 week & On Earth  10  10               -0.921             -0.009
+  Ground Control & 12 week & On Earth     Space Flight & 12 week & On Earth  10   5               -0.941              0.271
+  Ground Control & 12 week & On Earth       Space Flight & 12 week & On ISS  10   5               -0.943              0.024
+  Ground Control & 12 week & On Earth     Space Flight & 29 week & On Earth  10   5               -0.940              0.028
+  Ground Control & 12 week & On Earth       Space Flight & 29 week & On ISS  10   5               -0.946             -0.206
+  Ground Control & 12 week & On Earth Vivarium Control & 12 week & On Earth  10  10               -0.919              0.022
+  Ground Control & 12 week & On Earth Vivarium Control & 29 week & On Earth  10  10               -0.923              0.045
+  Ground Control & 29 week & On Earth     Space Flight & 12 week & On Earth  10   5               -0.944              0.222
+  Ground Control & 29 week & On Earth       Space Flight & 12 week & On ISS  10   5               -0.944              0.135
+  Ground Control & 29 week & On Earth     Space Flight & 29 week & On Earth  10   5               -0.941             -0.094
+  Ground Control & 29 week & On Earth       Space Flight & 29 week & On ISS  10   5               -0.946              0.071
+  Ground Control & 29 week & On Earth Vivarium Control & 12 week & On Earth  10  10               -0.933             -0.170
+  Ground Control & 29 week & On Earth Vivarium Control & 29 week & On Earth  10  10               -0.917             -0.077
+    Space Flight & 12 week & On Earth       Space Flight & 12 week & On ISS   5   5               -0.954              0.322
+    Space Flight & 12 week & On Earth     Space Flight & 29 week & On Earth   5   5               -0.929              0.182
+    Space Flight & 12 week & On Earth       Space Flight & 29 week & On ISS   5   5               -0.954             -0.164
+    Space Flight & 12 week & On Earth Vivarium Control & 12 week & On Earth   5  10               -0.938             -0.015
+    Space Flight & 12 week & On Earth Vivarium Control & 29 week & On Earth   5  10               -0.941              0.233
+      Space Flight & 12 week & On ISS     Space Flight & 29 week & On Earth   5   5               -0.952             -0.200
+      Space Flight & 12 week & On ISS       Space Flight & 29 week & On ISS   5   5               -0.943             -0.027
+      Space Flight & 12 week & On ISS Vivarium Control & 12 week & On Earth   5  10               -0.946              0.011
+      Space Flight & 12 week & On ISS Vivarium Control & 29 week & On Earth   5  10               -0.937             -0.243
+    Space Flight & 29 week & On Earth       Space Flight & 29 week & On ISS   5   5               -0.955             -0.073
+    Space Flight & 29 week & On Earth Vivarium Control & 12 week & On Earth   5  10               -0.942             -0.030
+    Space Flight & 29 week & On Earth Vivarium Control & 29 week & On Earth   5  10               -0.935             -0.134
+      Space Flight & 29 week & On ISS Vivarium Control & 12 week & On Earth   5  10               -0.950             -0.034
+      Space Flight & 29 week & On ISS Vivarium Control & 29 week & On Earth   5  10               -0.942             -0.119
+Vivarium Control & 12 week & On Earth Vivarium Control & 29 week & On Earth  10  10               -0.929             -0.012
+   Basal Control & 29 week & On Earth    Basal Control & 12 week & On Earth  10  10               -0.898              0.002
+  Ground Control & 12 week & On Earth    Basal Control & 12 week & On Earth  10  10               -0.914             -0.124
+  Ground Control & 29 week & On Earth    Basal Control & 12 week & On Earth  10  10               -0.932             -0.051
+    Space Flight & 12 week & On Earth    Basal Control & 12 week & On Earth   5  10               -0.926              0.055
+      Space Flight & 12 week & On ISS    Basal Control & 12 week & On Earth   5  10               -0.943             -0.250
+    Space Flight & 29 week & On Earth    Basal Control & 12 week & On Earth   5  10               -0.928             -0.113
+      Space Flight & 29 week & On ISS    Basal Control & 12 week & On Earth   5  10               -0.948              0.382
+Vivarium Control & 12 week & On Earth    Basal Control & 12 week & On Earth  10  10               -0.917              0.014
+Vivarium Control & 29 week & On Earth    Basal Control & 12 week & On Earth  10  10               -0.927              0.100
+  Ground Control & 12 week & On Earth    Basal Control & 29 week & On Earth  10  10               -0.932              0.276
+  Ground Control & 29 week & On Earth    Basal Control & 29 week & On Earth  10  10               -0.941              0.287
+    Space Flight & 12 week & On Earth    Basal Control & 29 week & On Earth   5  10               -0.936             -0.274
+      Space Flight & 12 week & On ISS    Basal Control & 29 week & On Earth   5  10               -0.949              0.025
+    Space Flight & 29 week & On Earth    Basal Control & 29 week & On Earth   5  10               -0.933             -0.040
+      Space Flight & 29 week & On ISS    Basal Control & 29 week & On Earth   5  10               -0.953              0.278
+Vivarium Control & 12 week & On Earth    Basal Control & 29 week & On Earth  10  10               -0.933              0.172
+Vivarium Control & 29 week & On Earth    Basal Control & 29 week & On Earth  10  10               -0.939              0.058
+  Ground Control & 29 week & On Earth   Ground Control & 12 week & On Earth  10  10               -0.921             -0.221
+    Space Flight & 12 week & On Earth   Ground Control & 12 week & On Earth   5  10               -0.941              0.124
+      Space Flight & 12 week & On ISS   Ground Control & 12 week & On Earth   5  10               -0.943              0.050
+    Space Flight & 29 week & On Earth   Ground Control & 12 week & On Earth   5  10               -0.940             -0.179
+      Space Flight & 29 week & On ISS   Ground Control & 12 week & On Earth   5  10               -0.946              0.285
+Vivarium Control & 12 week & On Earth   Ground Control & 12 week & On Earth  10  10               -0.919             -0.006
+Vivarium Control & 29 week & On Earth   Ground Control & 12 week & On Earth  10  10               -0.923              0.119
+    Space Flight & 12 week & On Earth   Ground Control & 29 week & On Earth   5  10               -0.944              0.203
+      Space Flight & 12 week & On ISS   Ground Control & 29 week & On Earth   5  10               -0.944             -0.157
+    Space Flight & 29 week & On Earth   Ground Control & 29 week & On Earth   5  10               -0.941             -0.132
+      Space Flight & 29 week & On ISS   Ground Control & 29 week & On Earth   5  10               -0.946              0.103
+Vivarium Control & 12 week & On Earth   Ground Control & 29 week & On Earth  10  10               -0.933             -0.046
+Vivarium Control & 29 week & On Earth   Ground Control & 29 week & On Earth  10  10               -0.917             -0.189
+      Space Flight & 12 week & On ISS     Space Flight & 12 week & On Earth   5   5               -0.954             -0.186
+    Space Flight & 29 week & On Earth     Space Flight & 12 week & On Earth   5   5               -0.929             -0.085
+      Space Flight & 29 week & On ISS     Space Flight & 12 week & On Earth   5   5               -0.954             -0.275
+Vivarium Control & 12 week & On Earth     Space Flight & 12 week & On Earth  10   5               -0.938             -0.092
+Vivarium Control & 29 week & On Earth     Space Flight & 12 week & On Earth  10   5               -0.941             -0.227
+    Space Flight & 29 week & On Earth       Space Flight & 12 week & On ISS   5   5               -0.952              0.265
+      Space Flight & 29 week & On ISS       Space Flight & 12 week & On ISS   5   5               -0.943              0.005
+Vivarium Control & 12 week & On Earth       Space Flight & 12 week & On ISS  10   5               -0.946              0.100
+Vivarium Control & 29 week & On Earth       Space Flight & 12 week & On ISS  10   5               -0.937             -0.069
+      Space Flight & 29 week & On ISS     Space Flight & 29 week & On Earth   5   5               -0.955             -0.119
+Vivarium Control & 12 week & On Earth     Space Flight & 29 week & On Earth  10   5               -0.942             -0.208
+Vivarium Control & 29 week & On Earth     Space Flight & 29 week & On Earth  10   5               -0.935             -0.153
+Vivarium Control & 12 week & On Earth       Space Flight & 29 week & On ISS  10   5               -0.950              0.091
+Vivarium Control & 29 week & On Earth       Space Flight & 29 week & On ISS  10   5               -0.942              0.093
+Vivarium Control & 29 week & On Earth Vivarium Control & 12 week & On Earth  10  10               -0.929              0.100

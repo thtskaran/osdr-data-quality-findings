@@ -1,0 +1,7 @@
+matrix (55821, 40)
+LOO accuracy on 39 other arrays: 23 of 39
+        sample      label  score     call     ok
+25  GSM1848867  rapamycin -0.128  placebo  False
+score GSM1848867 -0.128 | rapamycin-labelled mean 0.416 (sd 0.248, n 18) | placebo-labelled mean -0.351 (sd 0.267, n 21)
+z vs rapamycin -2.19 ; z vs placebo 0.83
+nearest centroid call: placebo

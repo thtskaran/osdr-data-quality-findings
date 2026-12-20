@@ -1,0 +1,10 @@
+GEO matrix assigned counts / ENA read count, pairing by ENA sample title (80 samples): mean 0.695 sd 0.020 min 0.653 max 0.749
+  nasa_sample nasa_label  reads_held_by_nasa reads_belong_to  rate_if_reads_belong_to_nasa_label  rate_if_reads_belong_to_srs_owner
+0  GSM8394930         M9            19742987             M10                               0.764                              0.720
+1  GSM8394931        M10            21278290              M9                               0.668                              0.709
+2  GSM8394937        M16            23315764             M15                               0.710                              0.703
+3  GSM8394971        F10            23833896             F11                               0.651                              0.683
+4  GSM8394989        F28            24812444             F29                               0.646                              0.719
+5  GSM8394990        F29            22799282             F28                               0.783                              0.703
+6  GSM8394998        F37            23846528             F38                               0.610                              0.717
+7  GSM8394999        F38            20149937             F37                               0.849                              0.722

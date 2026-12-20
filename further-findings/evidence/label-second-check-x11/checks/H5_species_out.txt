@@ -1,0 +1,20 @@
+NASA samples 30 ; runs mapped 30 name matches ENA alias: 3 species matches: 15
+NASA sample names not matched by any ENA alias: []
+ENA aliases not in NASA samples: ['IF1SW-F4', 'IIF4SW-F3']
+by alias:  30 species match 30
+   run_accession  nasa_name                   nasa_org sample_alias            scientific_name
+0    SRR12825351  IIF8SW-F3     Penicillium camemberti     IF4SW-F1    Penicillium chrysogenum
+3    SRR12825350  IIF8SW-F2     Penicillium camemberti     IF7SW-F1    Penicillium chrysogenum
+4    SRR12825358  IIF3SW-F2    Penicillium chrysogenum    IIF8SW-F3     Penicillium camemberti
+6    SRR12825362  IIF7SW-F4  Penicillium dipodomyicola    IIF4SW-F4   Penicillium griseoroseum
+7    SRR12825365   IF7SW-F5   Penicillium griseoroseum    IIF1SW-F3      Penicillium polonicum
+9    SRR12825349   IF2SW-F1     Penicillium camemberti     IF7SW-F3  Penicillium dipodomyicola
+10   SRR12825353   IF2SW-F4    Penicillium chrysogenum     IF3SW-F1   Penicillium griseoroseum
+11   SRR12825356   IF4SW-F1    Penicillium chrysogenum     IF2SW-F1     Penicillium camemberti
+14   SRR12825364   IF3SW-F1   Penicillium griseoroseum    IIF3SW-F2    Penicillium chrysogenum
+17   SRR12825368  IIF1SW-F3      Penicillium polonicum     IF1SW-F3    Penicillium chrysogenum
+19   SRR12825359  IIF8SW-F4    Penicillium chrysogenum    IIF8SW-F2     Penicillium camemberti
+0    SRR12819682   F3-2F3-F    Penicillium chrysogenum     F3_3F1_F     Penicillium camemberti
+4    SRR12819680  IIF6SW-F2         Aspergillus unguis     IF2SG-B2    Penicillium chrysogenum
+8    SRR12819681   F3-3F1-F     Penicillium camemberti     IF1SG-B2    Penicillium chrysogenum
+11   SRR12819688   IF4SG-B1    Penicillium chrysogenum    IIF6SW-F2         Aspergillus unguis

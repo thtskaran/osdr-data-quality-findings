@@ -1,0 +1,51 @@
+NASA samples 52 runs with >1 SRR 0 ENA runs 52 NASA runs in ENA 52
+alias identical: 10 animal id equal: 11 animal differs: 41
+library animal differs from NASA animal: 41
+112 - 502 - 0.1 Gy Fe +/- | SRR7749712 -> ENA 170 - 409 - 0.1 Gy Fe +/- lib 170_S15 | other animal differs in:  | sex NASA Male other Male
+114 - 378 - 0.1 Gy Fe +/- | SRR7749725 -> ENA 140 - 430 - 0.1 Gy Fe +/- lib 140_S8 | other animal differs in:  | sex NASA Female other Female
+117 - 428 - 0.1 Gy Fe +/- | SRR7749737 -> ENA 112 - 502 - 0.1 Gy Fe +/- lib 112_2_S20 | other animal differs in:  | sex NASA Male other Male
+131 - 501 - 0.1 Gy Fe +/- | SRR7749742 -> ENA 143 - 432 - 0.1 Gy Fe +/- lib 143_S9 | other animal differs in:  | sex NASA Female other Female
+140 - 430 - 0.1 Gy Fe +/- | SRR7749747 -> ENA 114 - 378 - 0.1 Gy Fe +/- lib 114_2_S21 | other animal differs in:  | sex NASA Female other Female
+143 - 432 - 0.1 Gy Fe +/- | SRR7749748 -> ENA 117 - 428 - 0.1 Gy Fe +/- lib 117_2_S24 | other animal differs in: sex | sex NASA Female other Male
+170 - 409 - 0.1 Gy Fe +/- | SRR7749751 -> ENA 131 - 501 - 0.1 Gy Fe +/- lib 131_S25 | other animal differs in: sex | sex NASA Male other Female
+94 - 455 - 1 Gy Fe +/- | SRR7749711 -> ENA 171 - 445 - 1 Gy Fe +/- lib 171_S16 | other animal differs in:  | sex NASA Female other Female
+107 - 367 - 1 Gy Fe +/- | SRR7749719 -> ENA 139 - 446 - 1 Gy Fe +/- lib 139_S7 | other animal differs in: sex | sex NASA Male other Female
+108 - 331 - 1 Gy Fe +/- | SRR7749728 -> ENA 107 - 367 - 1 Gy Fe +/- lib 107_2_S17 | other animal differs in:  | sex NASA Male other Male
+132 - 447 - 1 Gy Fe +/- | SRR7749729 -> ENA 108 - 331 - 1 Gy Fe +/- lib 108_2_S18 | other animal differs in: sex | sex NASA Female other Male
+133 - 438 - 1 Gy Fe +/- | SRR7749730 -> ENA 94 - 455 - 1 Gy Fe +/- lib 94_S12 | other animal differs in:  | sex NASA Female other Female
+134 - 437 - 1 Gy Fe +/- | SRR7749740 -> ENA 165 - 518 - 1 Gy Fe +/- lib 165_S12 | other animal differs in:  | sex NASA Female other Female
+135 - 351 - 1 Gy Fe +/- | SRR7749750 -> ENA 132 - 447 - 1 Gy Fe +/- lib 132_S26 | other animal differs in:  | sex NASA Female other Female
+136 - 440 - 1 Gy Fe +/- | SRR7749752 -> ENA 134 - 437 - 1 Gy Fe +/- lib 134_S2 | other animal differs in:  | sex NASA Female other Female
+139 - 446 - 1 Gy Fe +/- | SRR7749753 -> ENA 133 - 438 - 1 Gy Fe +/- lib 133_S1 | other animal differs in:  | sex NASA Female other Female
+165 - 518 - 1 Gy Fe +/- | SRR7749754 -> ENA 136 - 440 - 1 Gy Fe +/- lib 136_S4 | other animal differs in:  | sex NASA Female other Female
+171 - 445 - 1 Gy Fe +/- | SRR7749755 -> ENA 135 - 351 - 1 Gy Fe +/- lib 135_S3 | other animal differs in:  | sex NASA Female other Female
+175 - 866 - 1 Gy G +/+ | SRR7749708 -> ENA 176 - 835 - 1 Gy G +/+ lib 176_S19 | other animal differs in:  | sex NASA Female other Female
+176 - 835 - 1 Gy G +/+ | SRR7749709 -> ENA 175 - 866 - 1 Gy G +/+ lib 175_S18 | other animal differs in:  | sex NASA Female other Female
+51 - 836 - 1 Gy G +/- | SRR7749713 -> ENA 181 - 800 - 1 Gy G +/- lib 181_S24 | other animal differs in: sex | sex NASA Female other Male
+80 - 611 - 1 Gy G +/- | SRR7749714 -> ENA 180 - 758 - 1 Gy G +/- lib 180_S23 | other animal differs in: sex | sex NASA Female other Male
+97 - 960 - 1 Gy G +/- | SRR7749722 -> ENA 51 - 836 - 1 Gy G +/- lib 51_S9 | other animal differs in: sex | sex NASA Male other Female
+103 - 785 - 1 Gy G +/- | SRR7749724 -> ENA 137 - 612 - 1 Gy G +/- lib 137_S5 | other animal differs in: sex | sex NASA Male other Female
+110 - 777 - 1 Gy G +/- | SRR7749727 -> ENA 103 - 785 - 1 Gy G +/- lib 103_2_S16 | other animal differs in: sex | sex NASA Female other Male
+115 - 734 - 1 Gy G +/- | SRR7749731 -> ENA 97 - 960 - 1 Gy G +/- lib 97_S13 | other animal differs in: sex | sex NASA Female other Male
+116 - 733 - 1 Gy G +/- | SRR7749736 -> ENA 110 - 777 - 1 Gy G +/- lib 110_2_S19 | other animal differs in:  | sex NASA Female other Female
+137 - 612 - 1 Gy G +/- | SRR7749741 -> ENA 138 - 613 - 1 Gy G +/- lib 138_S6 | other animal differs in:  | sex NASA Female other Female
+138 - 613 - 1 Gy G +/- | SRR7749746 -> ENA 115 - 734 - 1 Gy G +/- lib 115_2_S22 | other animal differs in:  | sex NASA Female other Female
+180 - 758 - 1 Gy G +/- | SRR7749749 -> ENA 116 - 733 - 1 Gy G +/- lib 116_2_S23 | other animal differs in: sex | sex NASA Male other Female
+181 - 800 - 1 Gy G +/- | SRR7749756 -> ENA 80 - 611 - 1 Gy G +/- lib 80_S11 | other animal differs in: sex | sex NASA Male other Female
+177 - 1340 - 2.5 Gy G +/+ | SRR7749706 -> ENA 178 - 1391 - 2.5 Gy G +/+ lib 178_S21 | other animal differs in:  | sex NASA Female other Female
+178 - 1391 - 2.5 Gy G +/+ | SRR7749707 -> ENA 177 - 1340 - 2.5 Gy G +/+ lib 177_S20 | other animal differs in:  | sex NASA Female other Female
+23 - 395 - sham +/+ | SRR7749710 -> ENA 174 - 674 - sham +/+ lib 174_S17 | other animal differs in: sex | sex NASA Male other Female
+167 - 745 - sham +/+ | SRR7749721 -> ENA 23 - 395 - sham +/+ lib 23_S8 | other animal differs in:  | sex NASA Male other Male
+174 - 674 - sham +/+ | SRR7749734 -> ENA 167 - 745 - sham +/+ lib 167_S13 | other animal differs in: sex | sex NASA Female other Male
+21 - 394 - sham +/- | SRR7749705 -> ENA 179 - 684 - sham +/- lib 179_S22 | other animal differs in:  | sex NASA Male other Male
+100 - 666 - sham +/- | SRR7749720 -> ENA 21 - 394 - sham +/- lib 21_S4 | other animal differs in:  | sex NASA Male other Male
+101 - 885 - sham +/- | SRR7749732 -> ENA 100 - 666 - sham +/- lib 100_2_S7 | other animal differs in:  | sex NASA Male other Male
+164 - 360 - sham +/- | SRR7749733 -> ENA 101 - 885 - sham +/- lib 101_S14 | other animal differs in: sex | sex NASA Female other Male
+179 - 684 - sham +/- | SRR7749745 -> ENA 164 - 360 - sham +/- lib 164_S11 | other animal differs in: sex | sex NASA Male other Female
+differ in sex 16 genotype 0 radiation 0 dose 0 any 16
+ENA rows where alias/title/library animal ids disagree among themselves: 0 []
+animals with >1 NASA row []
+ENA runs per animal duplicates []
+BioSamples read 52
+rows checked 52 BioSample isolate == ENA sample_title (animal id) 52 ; BioSample sex differs from NASA row sex: 16
+NASA sex for animal id equals BioSample sex of that animal id: 52 of 52

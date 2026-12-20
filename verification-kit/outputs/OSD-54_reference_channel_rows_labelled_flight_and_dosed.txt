@@ -1,0 +1,25 @@
+====================================================================================================
+LA08  OSD-54  --  12 reference-RNA channel rows are labelled Space Flight or Ground Control and given a radiation dose
+script run: 2026-12-20 01:56:00 UTC
+====================================================================================================
+Rows: 24; rows whose own description is a reference RNA: 12; of these labelled Space Flight or Ground Control: 12
+  sample                Spaceflight     dose
+  GSM1310312 extract 1  Space Flight    4.02
+  GSM1310310 extract 1  Ground Control  0   
+  GSM1310315 extract 1  Ground Control  0   
+  GSM1310307 extract 1  Ground Control  0   
+  GSM1310313 extract 1  Space Flight    4.02
+  GSM1310316 extract 1  Space Flight    4.02
+  GSM1310317 extract 1  Space Flight    4.02
+  GSM1310314 extract 1  Ground Control  0   
+  rows of the sample table: 24   [the report states: 24]  agrees
+  reference-RNA rows labelled Space Flight: 6   [the report states: 6]  agrees
+  reference-RNA rows labelled Ground Control: 6   [the report states: 6]  agrees
+  doses on the Space Flight reference rows: ['4.02']   [the report states: ['4.02']]  agrees
+  doses on the Ground Control reference rows: ['0']   [the report states: ['0']]  agrees
+
+Test applied: all 12 reference-RNA rows (of 24) carry a flight or ground label
+Counts compared with the report: 5 of 5 agree.
+(downloaded 0.04 MB in 4 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

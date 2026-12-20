@@ -1,0 +1,30 @@
+                                   skeletal_muscle   heart  pancreas  kidney  adipose  total_counts                                   condition
+Mmus_C57-6T_LVR_BSL_ISS-T_Rep9_B8           1.1209  0.0170    0.0006  0.0002   0.0036   84477503.83  Basal.Control...1.day...On.Earth...Carcass
+Mmus_C57-6T_LVR_FLT_ISS-T_Rep1_F5           0.1146  0.0022    0.0006  0.0001   0.0006   86452858.77   Space.Flight....60.day...On.ISS...Carcass
+Mmus_C57-6T_LVR_FLT_ISS-T_Rep3_F9           0.0956  0.0021    0.0003  0.0000   0.0006   81273606.80   Space.Flight....60.day...On.ISS...Carcass
+top muscle shares:
+                                   skeletal_muscle                                            condition
+Mmus_C57-6T_LVR_BSL_ISS-T_Rep9_B8          1.12092           Basal.Control...1.day...On.Earth...Carcass
+Mmus_C57-6T_LVR_FLT_ISS-T_Rep1_F5          0.11462            Space.Flight....60.day...On.ISS...Carcass
+Mmus_C57-6T_LVR_FLT_ISS-T_Rep3_F9          0.09563            Space.Flight....60.day...On.ISS...Carcass
+Mmus_C57-6T_LVR_GC_ISS-T_Rep5_G8           0.00159        Ground.Control....60.day...On.Earth...Carcass
+Mmus_C57-6T_LVR_BSL_ISS-T_Rep4_B6          0.00035           Basal.Control...1.day...On.Earth...Carcass
+Mmus_C57-6T_LVR_FLT_LAR_Rep10_F5           0.00034  Space.Flight....30.day...On.Earth...Upon.euthanasia
+                                   pancreas  skeletal_muscle    heart                                              condition  total_counts
+Mmus_C57-6T_CLN_FLT_LAR_Rep10_F10  15.36674          0.00140  0.00156    Space.Flight....30.day...On.Earth...Upon.euthanasia   65218741.92
+Mmus_C57-6T_CLN_BSL_LAR_Rep7_B8     8.21223          0.00162  0.00229     Basal.Control...1.day...On.Earth...Upon.euthanasia   68736790.63
+Mmus_C57-6T_CLN_BSL_LAR_Rep8_B9     3.59837          0.00175  0.00185     Basal.Control...1.day...On.Earth...Upon.euthanasia   68587199.65
+Mmus_C57-6T_CLN_BSL_LAR_Rep6_B7     0.46636          0.00119  0.00188     Basal.Control...1.day...On.Earth...Upon.euthanasia   43974278.62
+Mmus_C57-6T_CLN_BSL_LAR_Rep2_B2     0.29108          0.00224  0.00438     Basal.Control...1.day...On.Earth...Upon.euthanasia   60505693.11
+Mmus_C57-6T_CLN_BSL_LAR_Rep9_B10    0.24118          0.00160  0.00224     Basal.Control...1.day...On.Earth...Upon.euthanasia   63936420.75
+Mmus_C57-6T_CLN_FLT_LAR_Rep7_F7     0.12801          0.00109  0.00184    Space.Flight....30.day...On.Earth...Upon.euthanasia   53248710.92
+Mmus_C57-6T_CLN_GC_LAR_Rep4_G5      0.05346          0.00214  0.00301  Ground.Control....30.day...On.Earth...Upon.euthanasia   77225909.81
+n samples 54
+                                   skeletal_muscle  ...  total_counts
+Mmus_C57-6T_LVR_BSL_ISS-T_Rep9_B8           1.4483  ...      63349269
+Mmus_C57-6T_LVR_FLT_ISS-T_Rep1_F5           0.1549  ...      63068468
+Mmus_C57-6T_LVR_FLT_ISS-T_Rep3_F9           0.1275  ...      59830159
+Mmus_C57-6T_LVR_GC_ISS-T_Rep5_G8            0.0021  ...      74712235
+Mmus_C57-6T_LVR_BSL_ISS-T_Rep4_B6           0.0006  ...      53145296
+
+[5 rows x 6 columns]

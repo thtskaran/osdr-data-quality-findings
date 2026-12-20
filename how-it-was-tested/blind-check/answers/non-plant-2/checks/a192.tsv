@@ -1,0 +1,13 @@
+1=Sample Name 10=Raw Data File 
+statocyst1 control 2015	GLDS-192_transcriptomics_SRR5991567.fastq.gz
+statocyst2 control 2015	GLDS-192_transcriptomics_SRR5991568.fastq.gz
+statocyst3 control 2015	GLDS-192_transcriptomics_SRR5991565.fastq.gz
+statocyst4 control 2015	GLDS-192_transcriptomics_SRR5991566.fastq.gz
+st experiment 4.1 space	GLDS-192_transcriptomics_SRR5991572.fastq.gz
+st experiment 4.2 space	GLDS-192_transcriptomics_SRR5991571.fastq.gz
+st experiment 5.1 space	GLDS-192_transcriptomics_SRR5991570.fastq.gz
+st experiment 5.2 space	GLDS-192_transcriptomics_SRR5991569.fastq.gz
+st k14.2 control space	GLDS-192_transcriptomics_SRR5991563.fastq.gz
+st k3.2 control space	GLDS-192_transcriptomics_SRR5991573.fastq.gz
+st k7 control space	GLDS-192_transcriptomics_SRR5991574.fastq.gz
+st k8 control space	GLDS-192_transcriptomics_SRR5991564.fastq.gz

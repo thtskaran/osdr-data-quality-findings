@@ -1,0 +1,55 @@
+ENA runs 90 distinct samples 90
+rows 63 isolate name matches archive's isolate of that SRR: 17 | NASA BioSample == archive BioSample of the SRR: 17
+isolates without any ENA run under their own name: 0
+          isolate                 nasa_organism     nasa_srr archive_isolate_of_that_srr        archive_species_of_srr archive_srr_of_isolate
+2    179-I 9D2 HS          Bacillus altitudinis  SRR14491921               179-D 10A1 HS          Bacillus altitudinis            SRR14491894
+3    179-K 3C3 HS          Bacillus altitudinis  SRR14491894                179-I 9D2 HS          Bacillus altitudinis            SRR14491875
+4   179-D 10A1 HS          Bacillus altitudinis  SRR14491875                179-K 3C3 HS          Bacillus altitudinis            SRR14491921
+7    179-J 6A2 HS        Bacillus licheniformis  SRR14491905                179-I 3A1 HS        Bacillus licheniformis            SRR14491893
+9    179-I 3A1 HS        Bacillus licheniformis  SRR14491893                179-J 6A2 HS        Bacillus licheniformis            SRR14491905
+11   179-K 9B1 HS    Bacillus paralicheniformis  SRR14491910                179-I 1C1 HS    Bacillus paralicheniformis            SRR14491882
+12   179-I 1C1 HS    Bacillus paralicheniformis  SRR14491882                179-K 9B1 HS    Bacillus paralicheniformis            SRR14491910
+15   179-K 2D1 HS              Bacillus pumilus  SRR14491924                179-D 9B5 HS              Bacillus pumilus            SRR14491884
+16   179-F 7A1 HS              Bacillus pumilus  SRR14491922                179-E 5D1 HS              Bacillus pumilus            SRR14491912
+17   179-F 6C1 HS              Bacillus pumilus  SRR14491923                179-E 7A1 HS              Bacillus pumilus            SRR14491913
+19   179-E 5D1 HS              Bacillus pumilus  SRR14491913                179-F 6C1 HS              Bacillus pumilus            SRR14491922
+20   179-K 7B4 HS              Bacillus pumilus  SRR14491912                179-F 7A1 HS              Bacillus pumilus            SRR14491885
+22   179-K 3C2 HS              Bacillus pumilus  SRR14491885                179-K 7B4 HS              Bacillus pumilus            SRR14491878
+23   179-M 4C1 HS              Bacillus pumilus  SRR14491884                179-K 2D1 HS              Bacillus pumilus            SRR14491876
+24   179-D 9B5 HS              Bacillus pumilus  SRR14491878                179-K 3C2 HS              Bacillus pumilus            SRR14491924
+25   179-E 7A1 HS              Bacillus pumilus  SRR14491876                179-M 4C1 HS              Bacillus pumilus            SRR14491923
+26   179-I 2B2 HS             Bacillus safensis  SRR14491908                179-I 2B1 HS             Bacillus safensis            SRR14491907
+27   179-I 2B3 HS             Bacillus safensis  SRR14491907                179-I 2B2 HS             Bacillus safensis            SRR14491906
+28   179-I 2B1 HS             Bacillus safensis  SRR14491906                179-I 2B3 HS             Bacillus safensis            SRR14491908
+29   179-I 4D1 HS             Bacillus subtilis  SRR14491932                   179-A4 HS             Bacillus subtilis            SRR14491902
+30  179-F 10A1 HS             Bacillus subtilis  SRR14491887                 179-C6.1 HS             Bacillus subtilis            SRR14491911
+31   179-F 1A1 HS             Bacillus subtilis  SRR14491871                179-D 3C1 HS             Bacillus subtilis            SRR14491917
+32  179-J 10A2 HS             Bacillus subtilis  SRR14491929                179-D 8B1 HS             Bacillus subtilis            SRR14491897
+33   179-I 7B1 HS             Bacillus subtilis  SRR14491917                179-F 1A1 HS             Bacillus subtilis            SRR14491899
+34   179-I 6A2 HS             Bacillus subtilis  SRR14491911               179-F 10A1 HS             Bacillus subtilis            SRR14491904
+35   179-D 3C1 HS             Bacillus subtilis  SRR14491902                179-I 4D1 HS             Bacillus subtilis            SRR14491871
+36   179-D 8B1 HS             Bacillus subtilis  SRR14491904                179-I 6A2 HS             Bacillus subtilis            SRR14491929
+37      179-A4 HS             Bacillus subtilis  SRR14491899                179-I 7B1 HS             Bacillus subtilis            SRR14491932
+38    179-C6.1 HS             Bacillus subtilis  SRR14491897               179-J 10A2 HS             Bacillus subtilis            SRR14491887
+43   179-K 6B2 HS            Micrococcus luteus  SRR14491925                179-D 9B4 HS            Micrococcus luteus            SRR14491890
+44   179-K 6B5 HS            Micrococcus luteus  SRR14491890                179-K 6B2 HS            Micrococcus luteus            SRR14491889
+45   179-K 7B3 HS            Micrococcus luteus  SRR14491889                179-K 6B5 HS            Micrococcus luteus            SRR14491886
+46   179-D 9B4 HS            Micrococcus luteus  SRR14491886                179-K 7B3 HS            Micrococcus luteus            SRR14491925
+48  179-K 10A1 HS           Priestia megaterium  SRR14491931                  179-B9C HS           Priestia megaterium            SRR14491881
+50     179-B9C HS           Priestia megaterium  SRR14491881               179-K 10A1 HS           Priestia megaterium            SRR14491931
+52   179-I 5A2 HS  Virgibacillus pantothenticus  SRR14491898                 179-C4.1 HS  Virgibacillus pantothenticus            SRR14491903
+53   179-I 6A1 HS  Virgibacillus pantothenticus  SRR14491870                179-D 5C1 HS  Virgibacillus pantothenticus            SRR14491900
+54   179-I 8A1 HS  Virgibacillus pantothenticus  SRR14491928                179-D 6C1 HS  Virgibacillus pantothenticus            SRR14491895
+55    179-C4.1 HS  Virgibacillus pantothenticus  SRR14491927                179-D 7D1 HS  Virgibacillus pantothenticus            SRR14491898
+56   179-D 5C1 HS  Virgibacillus pantothenticus  SRR14491926                179-D 9B1 HS  Virgibacillus pantothenticus            SRR14491870
+57   179-E 4C1 HS  Virgibacillus pantothenticus  SRR14491930                179-D 9B3 HS  Virgibacillus pantothenticus            SRR14491920
+58   179-E 7A2 HS  Virgibacillus pantothenticus  SRR14491920                179-E 4C1 HS  Virgibacillus pantothenticus            SRR14491918
+59   179-D 9B1 HS  Virgibacillus pantothenticus  SRR14491918                179-E 7A2 HS  Virgibacillus pantothenticus            SRR14491926
+60   179-D 7D1 HS  Virgibacillus pantothenticus  SRR14491903                179-I 5A2 HS  Virgibacillus pantothenticus            SRR14491927
+61   179-D 6C1 HS  Virgibacillus pantothenticus  SRR14491900                179-I 6A1 HS  Virgibacillus pantothenticus            SRR14491928
+62   179-D 9B3 HS  Virgibacillus pantothenticus  SRR14491895                179-I 8A1 HS  Virgibacillus pantothenticus            SRR14491930
+mismatched rows: 46  of which SRR's archive species != NASA organism field: 0
+SRRs used by NASA unique: 63 ; archive runs not used by NASA: ['SRR29842777', 'SRR29842778', 'SRR29842779', 'SRR29842780', 'SRR29842781', 'SRR29842782', 'SRR29842783', 'SRR29842784', 'SRR29842785', 'SRR29842786', 'SRR29842787', 'SRR29842788', 'SRR29842789', 'SRR29842790', 'SRR29842791', 'SRR29842792', 'SRR29842793', 'SRR29842794', 'SRR29842795', 'SRR29842796', 'SRR29842797', 'SRR29842798', 'SRR29842799', 'SRR29842800', 'SRR29842801', 'SRR29842802', 'SRR29842803']
+NASA sample-table BioSample == archive BioSample of the isolate (by name): 63 of 63
+matching isolates: ['179-B10A HS', '179-C2.2 HS', '179-C7.2 HS', '179-D 1D1 HS', '179-F 3A1 HS', '179-F 3A2 HS', '179-F 5B1 HS', '179-I 10B1 HS', '179-I 5A1 HS', '179-K 1C1 HS', '179-K 2A2 HS', '179-K 2B1 HS', '179-K 3C1 HS', '179-K 5D5 HS', '179-K 6B1 HS', '179-M 8A1 HS', '179-M 9A2 HS']
+closed chains among mismatched isolates (isolate -> owner of the run it carries): [2, 2, 2, 3, 3, 3, 4, 5, 5, 8, 9] all targets inside the NASA 63: True

@@ -1,0 +1,32 @@
+====================================================================================================
+LP01  OSD-301  --  treatment values 'Dry' and 'CAAT' exchanged on all 18 of 18 seed samples
+script run: 2026-12-20 01:59:47 UTC
+====================================================================================================
+ENA PRJNA606141: 18 runs; example library names: ['Earth-WS_15d_rep1', 'Earth-WS_15d_rep2', 'Earth-WS_15d_rep3', 'Earth-WS_ds_rep1']
+  sample name                         source name                                   NASA Treatment  name implies       
+  Eves_Miller_Seeds_CTRL_noCAAT_Rep1  Eruca sativa dry seeds Earth-WS replicate 1   CAAT            Dry           WRONG
+  Eves_Miller_Seeds_CTRL_noCAAT_Rep2  Eruca sativa dry seeds Earth-WS replicate 2   CAAT            Dry           WRONG
+  Eves_Miller_Seeds_CTRL_noCAAT_Rep3  Eruca sativa dry seeds Earth-WS replicate 3   CAAT            Dry           WRONG
+  Eves_Miller_Seeds_GC_noCAAT_Rep1    Eruca sativa dry seeds Earth replicate 1      CAAT            Dry           WRONG
+  Eves_Miller_Seeds_GC_noCAAT_Rep2    Eruca sativa dry seeds Earth replicate 2      CAAT            Dry           WRONG
+  Eves_Miller_Seeds_GC_noCAAT_Rep3    Eruca sativa dry seeds Earth replicate 3      CAAT            Dry           WRONG
+  Eves_Miller_Seeds_FLT_noCAAT_Rep1   Eruca sativa dry seeds Space replicate 1      CAAT            Dry           WRONG
+  Eves_Miller_Seeds_FLT_noCAAT_Rep2   Eruca sativa dry seeds Space replicate 2      CAAT            Dry           WRONG
+  Eves_Miller_Seeds_FLT_noCAAT_Rep3   Eruca sativa dry seeds Space replicate 3      CAAT            Dry           WRONG
+  Eves_Miller_Seeds_CTRL_CAAT_Rep1    Eruca sativa CAAT 15d seeds Earth-WS replica  Dry             CAAT          WRONG
+  Eves_Miller_Seeds_CTRL_CAAT_Rep2    Eruca sativa CAAT 15d seeds Earth-WS replica  Dry             CAAT          WRONG
+  Eves_Miller_Seeds_CTRL_CAAT_Rep3    Eruca sativa CAAT 15d seeds Earth-WS replica  Dry             CAAT          WRONG
+  Eves_Miller_Seeds_GC_CAAT_Rep1      Eruca sativa CAAT 15d seeds Earth replicate   Dry             CAAT          WRONG
+  Eves_Miller_Seeds_GC_CAAT_Rep2      Eruca sativa CAAT 15d seeds Earth replicate   Dry             CAAT          WRONG
+  Eves_Miller_Seeds_GC_CAAT_Rep3      Eruca sativa CAAT 15d seeds Earth replicate   Dry             CAAT          WRONG
+  Eves_Miller_Seeds_FLT_CAAT_Rep1     Eruca sativa CAAT 15d seeds Space replicate   Dry             CAAT          WRONG
+  Eves_Miller_Seeds_FLT_CAAT_Rep2     Eruca sativa CAAT 15d seeds Space replicate   Dry             CAAT          WRONG
+  Eves_Miller_Seeds_FLT_CAAT_Rep3     Eruca sativa CAAT 15d seeds Space replicate   Dry             CAAT          WRONG
+
+Archive library names by kind: 9 dry-seed, 9 aged-seed libraries.
+Count: 18 of 18 rows have a Treatment that contradicts the row's own names.
+
+Test applied: all 18 rows carry the opposite Treatment from the one their own sample and source names state
+(downloaded 0.05 MB in 6 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

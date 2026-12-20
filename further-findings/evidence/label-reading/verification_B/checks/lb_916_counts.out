@@ -1,0 +1,7 @@
+('FL-LAR', 'Space Flight', 'On Earth') 4
+('FL-TERM', 'Space Flight', 'On ISS') 4
+('HGC-LAR', 'Ground Control', 'On Earth') 4
+('HGC-TERM', 'Ground Control', 'On Earth') 5
+('VGC-LAR', 'Vivarium Control', 'On Earth') 4
+('VGC-TERM', 'Vivarium Control', 'On Earth') 3
+('VGC-TERM', 'Vivarium Control', 'On ISS') 1

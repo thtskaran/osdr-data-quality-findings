@@ -1,0 +1,8 @@
+claim,study,verdict,tier,rows_wrong,rows_total,who_is_wrong,live_service_2026-12-19
+E1,OSD-61,CONFIRMED,1,6,6,NASA assay table/runsheet/processed tables (deposit and s_ table correct),unchanged since 2024-07-20
+E2,OSD-29,CONFIRMED,1,3,8,NASA assay table/runsheet/processed table (GEO correct),unchanged since 2024-08-09
+E3,OSD-720,CONFIRMED,1,8,60,NASA GSM-to-SRS mapping (archive consistent),unchanged since 2026-04-23
+E4,OSD-871,CONFIRMED,1,13,23,NASA GSM-to-SRS mapping (archive consistent),unchanged since 2025-09-09
+E5,OSD-825,CONFIRMED,1,11,40,NASA GSM-to-SRS mapping (same fault as OSD-720),unchanged since 2026-04-22
+E6,OSD-455,CONFIRMED,1,2 duplicated columns (GSM3537693 and GSM3537708 hold neighbours' data),248,NASA runsheet/assay table (wrong file for two samples),unchanged since 2024-11-12
+E7,OSD-391,CONFIRMED,1,46,63,NASA assay table (run per isolate); all displaced isolates same species,unchanged since 2021-12-30

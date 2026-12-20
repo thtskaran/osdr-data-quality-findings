@@ -1,0 +1,6 @@
+claim,study,verdict,tier,who_is_wrong,correction,confidence
+C1,OSD-3,CONFIRMED,1,NASA assay table / run sheet (a_ file) links sample names to the GEO arrays in reverse order (1<->18); GEO and s_ file correct,Relink samples to their own GSM; regenerate processed tables,High
+C2,OSD-426,CONFIRMED,1,Depositing laboratory (EU190 / SRR13535298 not mouse RNA; mostly human genomic sequence); NASA copied and kept it in a group,Flag and exclude EU190; rerun normalisation and DE (n=2 in group) or obtain correct FASTQ,High (identity as human genomic: medium-high)
+C3,OSD-245,CONFIRMED,2,Laboratory/dissection (BSL_ISS-T_Rep9_B8 1.12% muscle reads; FLT_ISS-T_Rep1_F5 0.115% borderline),QC note on the sample records; no value wrong,High for B8; medium for F5
+C4,OSD-247,CONFIRMED,2,"Laboratory/dissection (pancreas in colon: F10 15.4%, B8 8.2%, B9 3.6%; B7 0.47%, B2 0.29%)",QC note; consider exclusion,High
+C5,OSD-245/511/720/759,CONFIRMED,3,"NASA (checksum list vs served file; one file per study: RSEM_Unnormalized_Counts in 245 and 511, qc_metrics in 720 and 759)",Regenerate the md5 lists or re-issue files,High

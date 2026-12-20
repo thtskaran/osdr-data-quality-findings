@@ -1,0 +1,6 @@
+file	reads	%smallRNA_adapter	%Nextera	%TruSeq_adapter	median_len_before_smallRNA_adapter	frac_inserts_15-35nt
+SRR13535288_1	80000	0.14	42.38	0.0	26	0.1
+SRR13535294_1	80000	0.09	36.9	0.01	34	0.05
+SRR13535294_2	39438	0.0	41.26	0.0	None	0.0
+SRR13535298_1	80000	0.11	42.2	0.01	31	0.07
+SRR13535298_2	80000	0.0	46.15	0.0	None	0.0

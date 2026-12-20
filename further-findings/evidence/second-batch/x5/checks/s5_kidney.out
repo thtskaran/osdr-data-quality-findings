@@ -1,0 +1,35 @@
+kidney samples: (57278, 80)
+
+== NASA sample table: group -> cohort composition (who is in each group)
+cohort                                 ISS-T  LAR
+nasa                                             
+Basal.Control...12.week...On.Earth         5    5
+Basal.Control...29.week...On.Earth         5    5
+Ground.Control...12.week...On.Earth        5    5
+Ground.Control...29.week...On.Earth        5    5
+Space.Flight...12.week...On.Earth          0    5
+Space.Flight...12.week...On.ISS            5    0
+Space.Flight...29.week...On.Earth          0    5
+Space.Flight...29.week...On.ISS            5    0
+Vivarium.Control...12.week...On.Earth      5    5
+Vivarium.Control...29.week...On.Earth      5    5
+
+== NASA group vs name-derived age (YNG=12 wk, OLD=29 wk)
+age                                    OLD  YNG
+nasa                                           
+Basal.Control...12.week...On.Earth       0   10
+Basal.Control...29.week...On.Earth      10    0
+Ground.Control...12.week...On.Earth      3    7
+Ground.Control...29.week...On.Earth      7    3
+Space.Flight...12.week...On.Earth        3    2
+Space.Flight...12.week...On.ISS          0    5
+Space.Flight...29.week...On.Earth        2    3
+Space.Flight...29.week...On.ISS          5    0
+Vivarium.Control...12.week...On.Earth    2    8
+Vivarium.Control...29.week...On.Earth    8    2
+{'tissue': 'kidney', 'age': 'YNG', 'n_ISS_T_GC': 5, 'n_LAR_GC': 5, 'deseq2_padj05': 3730, 'deseq2_padj01': 2436, 'welch_p001': 916, 'null_p001_median': 6.0, 'null_p001_95pct': 28.0, 'perm_p_count': 0.00398406374501992, 'n_perm': 250}
+{'tissue': 'kidney', 'age': 'OLD', 'n_ISS_T_GC': 5, 'n_LAR_GC': 5, 'deseq2_padj05': 2263, 'deseq2_padj01': 1321, 'welch_p001': 468, 'null_p001_median': 6.0, 'null_p001_95pct': 43.0, 'perm_p_count': 0.00398406374501992, 'n_perm': 250}
+{'tissue': 'kidney', 'age': 'YNG', 'flight_cohort': 'ISS-T', 'n_flight': 5, 'n_GC_matched': 5, 'deseq2_padj05_matched': 858, 'n_GC_pooled': 10, 'deseq2_padj05_pooled': 712, 'n_GC_other_cohort_only': 5, 'deseq2_padj05_other_cohort_only': 3364, 'overlap_matched_pooled': 322, 'only_matched': 536, 'only_pooled': 390, 'nasa_published_padj05_nasa_groups': None}
+{'tissue': 'kidney', 'age': 'YNG', 'flight_cohort': 'LAR', 'n_flight': 5, 'n_GC_matched': 5, 'deseq2_padj05_matched': 25, 'n_GC_pooled': 10, 'deseq2_padj05_pooled': 2, 'n_GC_other_cohort_only': 5, 'deseq2_padj05_other_cohort_only': 2071, 'overlap_matched_pooled': 1, 'only_matched': 24, 'only_pooled': 1, 'nasa_published_padj05_nasa_groups': None}
+{'tissue': 'kidney', 'age': 'OLD', 'flight_cohort': 'ISS-T', 'n_flight': 5, 'n_GC_matched': 5, 'deseq2_padj05_matched': 622, 'n_GC_pooled': 10, 'deseq2_padj05_pooled': 304, 'n_GC_other_cohort_only': 5, 'deseq2_padj05_other_cohort_only': 1009, 'overlap_matched_pooled': 166, 'only_matched': 456, 'only_pooled': 138, 'nasa_published_padj05_nasa_groups': None}
+{'tissue': 'kidney', 'age': 'OLD', 'flight_cohort': 'LAR', 'n_flight': 5, 'n_GC_matched': 5, 'deseq2_padj05_matched': 43, 'n_GC_pooled': 10, 'deseq2_padj05_pooled': 2, 'n_GC_other_cohort_only': 5, 'deseq2_padj05_other_cohort_only': 1222, 'overlap_matched_pooled': 0, 'only_matched': 43, 'only_pooled': 2, 'nasa_published_padj05_nasa_groups': None}

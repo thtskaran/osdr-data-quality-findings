@@ -1,0 +1,31 @@
+====================================================================================================
+TP11  OSD-147  --  wild-type rows: canister and position wrong on 6 of 10, source description on 8, sample description on 10
+script run: 2026-12-20 01:56:41 UTC
+====================================================================================================
+Rows: 18 (10 wild type, 8 other genotype); every wild-type row has canister: ['A1']
+  source name  spaceflight     NASA canister  canister in own name  canister wrong  source text differs from GEO  sample text differs from GEO  NASA sample description           
+  FA1          Space Flight    A1             A1                                                                  YES                           tissue source: derived from hypoco
+  FA1.2        Space Flight    A1             A1                                                                  YES                           tissue source: derived from hypoco
+  FA2          Space Flight    A1             A2                    YES             YES                           YES                           tissue source: derived from hypoco
+  FB1          Space Flight    A1             B1                    YES             YES                           YES                           tissue source: derived from hypoco
+  FB2          Space Flight    A1             B2                    YES             YES                           YES                           tissue source: derived from hypoco
+  GCA1         Ground Control  A1             A1                                    YES                           YES                           tissue source: derived from hypoco
+  GCA1.2       Ground Control  A1             A1                                    YES                           YES                           tissue source: derived from hypoco
+  GCA2         Ground Control  A1             A2                    YES             YES                           YES                           tissue source: derived from hypoco
+  GCB1         Ground Control  A1             B1                    YES             YES                           YES                           tissue source: derived from hypoco
+  GCB2         Ground Control  A1             B2                    YES             YES                           YES                           tissue source: derived from hypoco
+
+--- Counts against the 10 wild-type rows and the 8 other (ARG1-knockout) rows
+  wild-type rows: 10   [the report states: 10]  agrees
+  wild-type rows with canister and position contradicted by the row's own Original Submitted Sample Name: 6   [the report states: 6]  agrees
+  wild-type rows whose source description differs from GEO's source name: 8   [the report states: 8]  agrees
+  wild-type rows whose sample description names the ARG1 knockout line (GEO: wild-type hypocotyls): 10   [the report states: 10]  agrees
+  wild-type ground-control rows whose source description says 'space_flown': 5   [the report states: 5]  agrees
+  other (knockout) rows: 8   [the report states: 8]  agrees
+  knockout rows wrong in any of the three columns: 0   [the report states: 0]  agrees
+
+Test applied: 6 of the 10 wild-type rows have a canister contradicted by their own sample name, 8 a source description that differs from GEO, 10 a sample description naming the ARG1 knockout, and 0 of the 8 knockout rows are wrong
+Counts compared with the report: 7 of 7 agree.
+(downloaded 0.18 MB in 7 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

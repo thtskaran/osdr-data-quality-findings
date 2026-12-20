@@ -1,0 +1,26 @@
+NASA SampleTable group sizes: {'JSC.1A.lunar.simulant': 8, 'Apollo.11.regolith': 4, 'Apollo.12.regolith': 4, 'Apollo.17.regolith': 4}
+authors' by-site sheet: 666 gene rows; per-sample columns: ['P1J4JSC1', 'P1L12075', 'P1L2105', 'P1L3159', 'P2J4JSC1', 'P2L12076', 'P2L299', 'P2L3160', 'P3J4JSC1', 'P3L12077', 'P3L2106', 'P3L3161', 'P4J4JSC1', 'P4L12078', 'P4L2109', 'P4L3162', 'P5J4JSC2', 'P6J4JSC2', 'P7J4JSC2', 'P8J4JSC2']
+
+Apollo 11: authors' column L1vsJSC1_logFC; candidate sample sets (control = JSC plates 1-4 unless stated)
+   all 4                  r=0.8117  median|diff|=0.338   | with all 8 JSC as control: r=0.7449 median|diff|=0.685  (n=666 genes)
+   without P1L12075       r=0.7857  median|diff|=0.494   | with all 8 JSC as control: r=0.7171 median|diff|=0.858  (n=666 genes)
+   without P2L12076       r=0.7892  median|diff|=0.411   | with all 8 JSC as control: r=0.7292 median|diff|=0.682  (n=666 genes)
+   without P3L12077       r=0.7430  median|diff|=0.566   | with all 8 JSC as control: r=0.6827 median|diff|=0.692  (n=666 genes)
+   without P4L12078       r=0.9322  median|diff|=0.080   | with all 8 JSC as control: r=0.8407 median|diff|=0.585  (n=666 genes)
+
+Apollo 12: authors' column L2vsJSC1_logFC; candidate sample sets (control = JSC plates 1-4 unless stated)
+   all 4                  r=0.9361  median|diff|=0.091   | with all 8 JSC as control: r=0.8441 median|diff|=0.521  (n=666 genes)
+   without P1L2105        r=0.9321  median|diff|=0.135   | with all 8 JSC as control: r=0.8473 median|diff|=0.551  (n=666 genes)
+   without P2L299         r=0.9139  median|diff|=0.141   | with all 8 JSC as control: r=0.8137 median|diff|=0.575  (n=666 genes)
+   without P3L2106        r=0.9299  median|diff|=0.146   | with all 8 JSC as control: r=0.8412 median|diff|=0.555  (n=666 genes)
+   without P4L2109        r=0.7989  median|diff|=0.277   | with all 8 JSC as control: r=0.6928 median|diff|=0.573  (n=666 genes)
+
+Apollo 17: authors' column L3vsJSC1_logFC; candidate sample sets (control = JSC plates 1-4 unless stated)
+   all 4                  r=0.9277  median|diff|=0.066   | with all 8 JSC as control: r=0.7679 median|diff|=0.514  (n=665 genes)
+   without P1L3159        r=0.8855  median|diff|=0.345   | with all 8 JSC as control: r=0.6954 median|diff|=0.499  (n=665 genes)
+   without P2L3160        r=0.9111  median|diff|=0.176   | with all 8 JSC as control: r=0.7912 median|diff|=0.493  (n=665 genes)
+   without P3L3161        r=0.8600  median|diff|=0.156   | with all 8 JSC as control: r=0.6843 median|diff|=0.577  (n=665 genes)
+   without P4L3162        r=0.8799  median|diff|=0.107   | with all 8 JSC as control: r=0.7305 median|diff|=0.591  (n=665 genes)
+authors' sheet A11: rows with Q<0.05 and |logFC|>=1: 467
+authors' sheet A12: rows with Q<0.05 and |logFC|>=1: 263
+authors' sheet A17: rows with Q<0.05 and |logFC|>=1: 113

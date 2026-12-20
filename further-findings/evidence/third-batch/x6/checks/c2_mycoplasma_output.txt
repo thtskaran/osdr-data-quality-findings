@@ -1,0 +1,7 @@
+M. arginini reference length 665929 kmers 1299906
+file	reads	%reads_with_>=1_Mycoplasma_arginini_24mer	%reads_with_>=10
+SRR13535288_1	80000	7.54	6.07
+SRR13535294_1	80000	4.56	3.81
+SRR13535294_2	39438	4.74	4.01
+SRR13535298_1	80000	0.18	0.15
+SRR13535298_2	80000	0.17	0.14

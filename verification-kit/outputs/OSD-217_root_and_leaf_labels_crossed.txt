@@ -1,0 +1,25 @@
+====================================================================================================
+TP09  OSD-217  --  root and leaf labels of six libraries are crossed (first report, finding A1)
+script run: 2026-12-20 01:57:06 UTC
+====================================================================================================
+Markers found: 6 of 6. Threshold (midpoint of root_GC and leaf_FLT means): 6.68
+  NASA column    leaf-minus-root score  behaves as               
+  root_GC_Rep1   -1.67                  root-like                
+  root_GC_Rep2   -1.22                  root-like                
+  root_GC_Rep3   -1.29                  root-like                
+  root_FLT_Rep1  15.71                  leaf-like   LABEL CROSSED
+  root_FLT_Rep2  15.71                  leaf-like   LABEL CROSSED
+  root_FLT_Rep3  15.38                  leaf-like   LABEL CROSSED
+  leaf_GC_Rep1   -0.78                  root-like   LABEL CROSSED
+  leaf_GC_Rep2   0.01                   root-like   LABEL CROSSED
+  leaf_GC_Rep3   -1.37                  root-like   LABEL CROSSED
+  leaf_FLT_Rep1  14.20                  leaf-like                
+  leaf_FLT_Rep2  15.74                  leaf-like                
+  leaf_FLT_Rep3  14.29                  leaf-like                
+
+Columns whose behaviour contradicts their label: ['root_FLT_Rep1', 'root_FLT_Rep2', 'root_FLT_Rep3', 'leaf_GC_Rep1', 'leaf_GC_Rep2', 'leaf_GC_Rep3']
+
+Test applied: exactly the 3 root_FLT and 3 leaf_GC columns contradict their labels
+(downloaded 4.98 MB in 12 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

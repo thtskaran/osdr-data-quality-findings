@@ -1,0 +1,36 @@
+====================================================================================================
+LP24  OSD-476  --  harvest age 21 days on 16 of 20 plants; NASA's own protocol text says day 20
+script run: 2026-12-20 02:01:28 UTC
+====================================================================================================
+  sample      NASA age (days)  GEO source says (days)  GEO source text                               
+  GSM5691012  21               20                      plant grown in A11 Lunar regolith, 20 day-old 
+  GSM5691013  21               20                      plant grown in A12 Lunar regolith, 20 day-old 
+  GSM5691014  21               20                      plant grown in A17 Lunar regolith, 20 day-old 
+  GSM5691016  21               20                      plant grown in A11 Lunar regolith, 20 day-old 
+  GSM5691017  21               20                      plant grown in A12 Lunar regolith, 20 day-old 
+  GSM5691018  21               20                      plant grown in A17 Lunar regolith, 20 day-old 
+  GSM5691020  21               20                      plant grown in A11 Lunar regolith, 20 day-old 
+  GSM5691021  21               20                      plant grown in A12 Lunar regolith, 20 day-old 
+  GSM5691022  21               20                      plant grown in A17 Lunar regolith, 20 day-old 
+  GSM5691024  21               20                      plant grown in A11 Lunar regolith, 20 day-old 
+  GSM5691025  21               20                      plant grown in A12 Lunar regolith, 20 day-old 
+  GSM5691026  21               20                      plant grown in A17 Lunar regolith, 20 day-old 
+  GSM5691027  21               20                      plant grown in JSC-1A Lunar simulant, 20 day-o
+  GSM5691028  21               20                      plant grown in JSC-1A Lunar simulant, 20 day-o
+  GSM5691029  21               20                      plant grown in JSC-1A Lunar simulant, 20 day-o
+  GSM5691030  21               20                      plant grown in JSC-1A Lunar simulant, 20 day-o
+
+Count: 16 of 20 plants have a NASA harvest age that differs from the age in GEO's source text.
+
+Split of the 16 plants: 12 Apollo-regolith plants (judged wrong: day 20 by protocol, paper and GEO source names) and 4 JSC-1A plants GSM5691027 to GSM5691030 (right value open).
+NASA's protocol sentence in i_Investigation.txt: On day 20 the aerial portions of the plants (leaves and hypocotyl) were harvested by cutting at soil-level with scissors to labeled micro-centrifuge tubes and snap-frozen in liquid nitrogen
+  plants with NASA age 21 against GEO source text 20: 16   [the report states: 16]  agrees
+    Apollo-regolith plants: 12   [the report states: 12]  agrees
+    JSC-1A plants 5 to 8: 4   [the report states: 4]  agrees
+  NASA's protocol sentence 'On day 20 the aerial portions of the plants ... were harvested' found: True   [the report states: True]  agrees
+
+Test applied: 16 of 20 plants: NASA 21 days, GEO source text 20 days
+Counts compared with the report: 4 of 4 agree.
+(downloaded 0.80 MB in 15 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

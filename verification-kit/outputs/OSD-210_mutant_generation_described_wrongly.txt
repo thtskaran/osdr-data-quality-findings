@@ -1,0 +1,17 @@
+====================================================================================================
+LP16  OSD-210  --  genotype text of 2 of 5 mutants gives balloon M0 plants; they are particle-beam M1 plants
+script run: 2026-12-20 01:56:36 UTC
+====================================================================================================
+  sample      NASA genotype text                              GEO title                GEO text                  
+  GSM3426324  Mutant #1, from the M0 generation of ANT plant  Mutant1-M0ANT_W3-2 D7                              
+  GSM3426325  Mutant #2, from the M0 generation of ANT plant  Mutant2-M0ANT_H16-2 K9                             
+  GSM3426326  Mutant #4, from the M0 generation of ANT plant  Mutant4-M1BNL_H13-1 H10  M1/BNL in GEO  CONTRADICTS
+  GSM3426327  Mutant #5, from the M0 generation of ANT plant  Mutant5-M1BNL_P18-3 F3   M1/BNL in GEO  CONTRADICTS
+  GSM3426328  Mutant Pools #7&8, from the M0 generation of A  Mutant78-M0ANT_Pooled                              
+
+Samples where NASA says M0/ANT and GEO says M1/BNL: ['GSM3426326', 'GSM3426327']
+
+Test applied: exactly GSM3426326 and GSM3426327 are M0/ANT at NASA and M1/BNL in GEO
+(downloaded 0.07 MB in 6 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

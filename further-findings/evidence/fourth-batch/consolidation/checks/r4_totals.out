@@ -1,0 +1,13 @@
+second-batch {('CONFIRMED', '1'): 4, ('CONFIRMED', '2'): 7, ('CONFIRMED', '3'): 17, ('CONFIRMED IN PART', '1'): 1, ('CONFIRMED IN PART', '2'): 5, ('CONFIRMED IN PART', '3'): 21}
+third-batch {('CONFIRMED', '1'): 6, ('CONFIRMED', '2'): 4, ('CONFIRMED', '3'): 3, ('CONFIRMED IN PART', '2'): 1, ('CONFIRMED IN PART', '3'): 9}
+fourth-batch {('CONFIRMED', '1'): 7, ('CONFIRMED', '2'): 6, ('CONFIRMED', '3'): 6, ('CONFIRMED IN PART', '1'): 1, ('CONFIRMED IN PART', '2'): 1, ('CONFIRMED IN PART', '3'): 1}
+CONFIRMED all batches by tier {'1': 17, '2': 17, '3': 26}
+CONFIRMED IN PART all batches by tier {'1': 2, '2': 7, '3': 31}
+CONFIRMED distinct findings by tier Counter({'3': 26, '2': 17, '1': 16})
+tier 1 studies 17
+tier 2 studies 18
+tier 3 studies 31
+studies tier1 17 ['OSD-3', 'OSD-29', 'OSD-38', 'OSD-61', 'OSD-217', 'OSD-289', 'OSD-426', 'OSD-455', 'OSD-476', 'OSD-510', 'OSD-532', 'OSD-561', 'OSD-562', 'OSD-702', 'OSD-720', 'OSD-825', 'OSD-871']
+studies tier1 or 2 35
+studies any confirmed 59
+Counter({('third-batch', 'NOT CONFIRMED'): 15, ('second-batch', 'NOT CONFIRMED'): 12, ('fourth-batch', 'KNOWN (not counted)'): 7, ('fourth-batch', 'NOT CONFIRMED'): 6, ('third-batch', 'UNVERIFIED'): 5, ('second-batch', 'CANNOT DETERMINE'): 4, ('third-batch', 'NOT TESTED'): 1})

@@ -1,0 +1,49 @@
+[('Sensitivity Calculations', 'A1:J219'), ('Combined Data', 'A1:M287'), ('Binned Data', 'A1:H57')]
+              sample animal  trial    mic master_group       isa_group
+0   M30QUL2_Trial1_1    M30      1  0.984           SF    Space Flight
+1   M30QUL2_Trial1_2    M30      1  0.705           SF    Space Flight
+2   M30QUL2_Trial1_3    M30      1  0.373           SF    Space Flight
+3   M30QUL1_Trial2_1    M30      2  0.667           SF    Space Flight
+4   M30QUL1_Trial2_2    M30      2  0.558           SF    Space Flight
+5   M30QUL1_Trial2_3    M30      2  0.887           SF    Space Flight
+6   M30QUL1_Trial2_4    M30      2  0.882           SF    Space Flight
+7   M30QUL1_Trial2_5    M30      2  0.214           SF    Space Flight
+8   M39QUL1_Trial2_1    M39      2  0.200           GC  Ground Control
+9   M39QUL1_Trial2_2    M39      2  0.185           GC  Ground Control
+10  M39QUL1_Trial2_3    M39      2  0.375           GC  Ground Control
+11  M39QUL1_Trial2_4    M39      2  0.528           GC  Ground Control
+12  M39QUL1_Trial2_5    M39      2  0.597           GC  Ground Control
+13  M29QUL2_Trial3_1    M29      3  0.258           SF    Space Flight
+14  M29QUL2_Trial3_2    M29      3  0.053           SF    Space Flight
+15  M29QUL2_Trial3_3    M29      3  0.516           SF    Space Flight
+16  M29QUL2_Trial3_4    M29      3  0.059           SF    Space Flight
+17  M29QUL2_Trial3_5    M29      3  0.358           SF    Space Flight
+18  M34QUL2_Trial3_1    M34      3  0.843           GC    Space Flight
+19  M34QUL2_Trial3_2    M34      3  0.827           GC  Ground Control
+20  M34QUL2_Trial3_3    M34      3  0.549           GC  Ground Control
+21  M34QUL2_Trial3_4    M34      3  0.669           GC  Ground Control
+22  M34QUL2_Trial3_5    M34      3  0.522           GC  Ground Control
+23  M25QUL2_Trial6_1    M25      6  0.564           SF  Ground Control
+24  M25QUL2_Trial6_2    M25      6  0.985           SF    Space Flight
+25  M25QUL2_Trial6_3    M25      6  0.062           SF    Space Flight
+26  M25QUL2_Trial6_4    M25      6  0.784           SF    Space Flight
+27  M25QUL2_Trial6_5    M25      6  0.104           SF    Space Flight
+28  M40QUL2_Trial6_1    M40      6  0.912           GC    Space Flight
+29  M40QUL2_Trial6_2    M40      6  0.259           GC  Ground Control
+30  M40QUL2_Trial6_3    M40      6  0.345           GC  Ground Control
+31  M40QUL2_Trial6_4    M40      6  0.774           GC  Ground Control
+32  M40QUL2_Trial6_5    M40      6  0.707           GC  Ground Control
+33  M24QUL2_Trial5_1    M24      5  0.483           SF  Ground Control
+34  M24QUL2_Trial5_2    M24      5  0.181           SF  Ground Control
+35  M24QUL2_Trial5_3    M24      5  0.291           SF  Ground Control
+36  M24QUL2_Trial5_4    M24      5  0.593           SF  Ground Control
+37  M24QUL2_Trial5_5    M24      5  0.074           SF  Ground Control
+       master_group                    isa_group
+animal                                          
+M24              SF               Ground Control
+M25              SF  Ground Control,Space Flight
+M29              SF                 Space Flight
+M30              SF                 Space Flight
+M34              GC  Ground Control,Space Flight
+M39              GC               Ground Control
+M40              GC  Ground Control,Space Flight

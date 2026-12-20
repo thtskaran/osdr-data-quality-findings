@@ -1,0 +1,12 @@
+id,study,verdict,tier,who_is_wrong,correction_one_line,confidence,already_reported
+TP01,OSD-38,CONFIRMED,1,NASA metadata and processing,"Separate the RNAlater preservative-test samples rl1-3 (and n2-1..3) from the BRIC-20 ground controls by a factor; regenerate flight v ground as 3 v 3; flag the copied hardware, dates and growth time on the rl/n2 rows",high,no
+TP02,OSD-476,CONFIRMED (JSC-1A part); Apollo 11 part confirmed as fact but deposit-level,1 (JSC-1A); 3 (Apollo 11 note),NASA metadata and processing (JSC-1A); original deposit (Apollo 11),"Carry GEO's note that JSC-1A replicates 5-8 (GSM5691027-030, plates 5-8, 'JSC2') were not used; separate them; regenerate contrasts with plates 1-4; note that GSM5691024 was excluded by the authors",high (JSC-1A); high-medium (which Apollo 11 plant),no
+TP03,OSD-510,CONFIRMED,1,NASA metadata and processing,"Restore the collection time of the 24 mock rows (from Source Name and GEO 'time after ir'); add time-matched contrasts",high,no
+TP04,OSD-136; OSD-134,NOT CONFIRMED,-,nobody,"None (age is recorded in both; OSD-134 unprocessed like 10 other Arabidopsis microarray studies); optional: add PMID 28443120 to OSD-134",high,no
+TP05,OSD-147; OSD-205,CONFIRMED,as D3,NASA metadata,"As D3: shared-samples note; add NASA's own identical md5 values as evidence",high,yes (D3)
+TP06,OSD-281; OSD-218 (OSD-193),CONFIRMED IN PART,2 (OSD-281 wrong paper); 3 (OSD-218 missing paper),NASA metadata,"OSD-281: replace PMID 28662188 by 32194611 (Califar et al. 2020); OSD-218: add 32194611. The starting statement's 'linked to OSD-218' is not right: OSDR links the paper to OSD-193",high,partly (x3 NEW-2 noted the OSD-281 link; not in the report)
+TP07,OSD-223 (OSD-437),NOT CONFIRMED,-,nobody,"None; the paper is linked by DOI (PubMed ID 38259952 missing; optional addition)",high,no
+TP08,"OSD-37, 38 and the cell-culture studies OSD-17, 147, 205, 8",NOT CONFIRMED,-,nobody,"None; TOAST is a reuse paper, linked from OSD-37 and OSD-38 only; consistency suggestion",high,no
+TP09,OSD-217,CONFIRMED,as A1,original deposit copied by NASA,"As A1 (six labels crossed; not duplication, not wrong files)",high,yes (A1)
+TP10,OSD-205,CONFIRMED (NEW),2,NASA metadata,"HSFA2 rows: replace cited accessions GSM2152582-587 (ARG1-KO samples of GSE81442 and one deleted record) by GSM2509682-687",high,no
+TP11,OSD-147,CONFIRMED (NEW),2 (canister); 3 (descriptions),NASA metadata,"Wild-type rows: canister A2/B1/B2 for 6 rows, source description and tissue source as in GEO for 10 rows",high,no

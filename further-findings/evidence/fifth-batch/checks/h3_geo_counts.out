@@ -1,0 +1,13 @@
+(56941, 80) [('Xist', True), ('Ddx3y', True), ('Eif2s3y', True), ('Kdm5d', True), ('Uty', True)]
+F38:
+Xist            120.26
+Ddx3y             0.00
+Eif2s3y           0.00
+Kdm5d             0.00
+Uty               0.00
+total      17104320.00
+Females (n=40) with Xist cpm<5: ['F37']
+Males with Xist>5: [] Males with Ddx3y<5: []
+Females with any Y>0.5 cpm: []
+Xist female median 132.5 min 0.1; Ddx3y male median 56.1
+raw counts F38: Xist 2057 Ddx3y 0 library total 17104320

@@ -1,0 +1,53 @@
+ena_alias,ena_biosample,ena_library,ena_title,lib_animal_eq_nasa,nasa_animal,nasa_dose,nasa_geno,nasa_rad,nasa_sample,nasa_sex,other_diff,other_dose,other_geno,other_rad,other_sample,other_sex,run,same_alias,same_animal
+7 - 449 - 0.1 Fe +/+,SAMN09907077,7_S6,7,True,7,0.1,Mlh1+/+,Fe-56 ion radiation,7 - 449 - 0.1 Fe +/+,Male,,,,,,,SRR7749717,True,True
+15 - 320 - 0.1 Fe +/+,SAMN09907078,15_S2,15,True,15,0.1,Mlh1+/+,Fe-56 ion radiation,15 - 320 - 0.1 Fe +/+,Male,,,,,,,SRR7749718,True,True
+17 - 318 - 0.1 Fe +/+,SAMN09907079,17_2_S3,17,True,17,0.1,Mlh1+/+,Fe-56 ion radiation,17 - 318 - 0.1 Fe +/+,Male,,,,,,,SRR7749744,True,True
+152 - 500 - 0.1 Gy Fe +/+,SAMN09907110,152_S10,152,True,152,0.1,Mlh1+/+,Fe-56 ion radiation,152 - 500 - 0.1 Gy Fe +/+,Female,,,,,,,SRR7749743,True,True
+170 - 409 - 0.1 Gy Fe +/-,SAMN09907115,170_S15,170,False,112,0.1,Mlh1+/-,Fe-56 ion radiation,112 - 502 - 0.1 Gy Fe +/-,Male,,0.1,Mlh1+/-,Fe-56 ion radiation,170 - 409 - 0.1 Gy Fe +/-,Male,SRR7749712,False,False
+140 - 430 - 0.1 Gy Fe +/-,SAMN09907108,140_S8,140,False,114,0.1,Mlh1+/-,Fe-56 ion radiation,114 - 378 - 0.1 Gy Fe +/-,Female,,0.1,Mlh1+/-,Fe-56 ion radiation,140 - 430 - 0.1 Gy Fe +/-,Female,SRR7749725,False,False
+112 - 502 - 0.1 Gy Fe +/-,SAMN09907094,112_2_S20,112,False,117,0.1,Mlh1+/-,Fe-56 ion radiation,117 - 428 - 0.1 Gy Fe +/-,Male,,0.1,Mlh1+/-,Fe-56 ion radiation,112 - 502 - 0.1 Gy Fe +/-,Male,SRR7749737,False,False
+143 - 432 - 0.1 Gy Fe +/-,SAMN09907109,143_S9,143,False,131,0.1,Mlh1+/-,Fe-56 ion radiation,131 - 501 - 0.1 Gy Fe +/-,Female,,0.1,Mlh1+/-,Fe-56 ion radiation,143 - 432 - 0.1 Gy Fe +/-,Female,SRR7749742,False,False
+114 - 378 - 0.1 Gy Fe +/-,SAMN09907095,114_2_S21,114,False,140,0.1,Mlh1+/-,Fe-56 ion radiation,140 - 430 - 0.1 Gy Fe +/-,Female,,0.1,Mlh1+/-,Fe-56 ion radiation,114 - 378 - 0.1 Gy Fe +/-,Female,SRR7749747,False,False
+117 - 428 - 0.1 Gy Fe +/-,SAMN09907098,117_2_S24,117,False,143,0.1,Mlh1+/-,Fe-56 ion radiation,143 - 432 - 0.1 Gy Fe +/-,Female,sex,0.1,Mlh1+/-,Fe-56 ion radiation,117 - 428 - 0.1 Gy Fe +/-,Male,SRR7749748,False,False
+131 - 501 - 0.1 Gy Fe +/-,SAMN09907099,131_S25,131,False,170,0.1,Mlh1+/-,Fe-56 ion radiation,170 - 409 - 0.1 Gy Fe +/-,Male,sex,0.1,Mlh1+/-,Fe-56 ion radiation,131 - 501 - 0.1 Gy Fe +/-,Female,SRR7749751,False,False
+1 - 376 - 1Gy Fe +/+,SAMN09907075,1_S1,1,True,1,1,Mlh1+/+,Fe-56 ion radiation,1 - 376 - 1Gy Fe +/+,Male,,,,,,,SRR7749715,True,True
+5 - 415 - 1 Gy Fe +/+,SAMN09907076,5_S5,5,True,5,1,Mlh1+/+,Fe-56 ion radiation,5 - 415 - 1 Gy Fe +/+,Male,,,,,,,SRR7749716,True,True
+62 - 366 - 1 Gy Fe +/+,SAMN09907083,62_2_S10,62,True,62,1,Mlh1+/+,Fe-56 ion radiation,62 - 366 - 1 Gy Fe +/+,Male,,,,,,,SRR7749723,True,True
+171 - 445 - 1 Gy Fe +/-,SAMN09907116,171_S16,171,False,94,1,Mlh1+/-,Fe-56 ion radiation,94 - 455 - 1 Gy Fe +/-,Female,,1,Mlh1+/-,Fe-56 ion radiation,171 - 445 - 1 Gy Fe +/-,Female,SRR7749711,False,False
+139 - 446 - 1 Gy Fe +/-,SAMN09907107,139_S7,139,False,107,1,Mlh1+/-,Fe-56 ion radiation,107 - 367 - 1 Gy Fe +/-,Male,sex,1,Mlh1+/-,Fe-56 ion radiation,139 - 446 - 1 Gy Fe +/-,Female,SRR7749719,False,False
+107 - 367 - 1 Gy Fe +/-,SAMN09907091,107_2_S17,107,False,108,1,Mlh1+/-,Fe-56 ion radiation,108 - 331 - 1 Gy Fe +/-,Male,,1,Mlh1+/-,Fe-56 ion radiation,107 - 367 - 1 Gy Fe +/-,Male,SRR7749728,False,False
+108 - 331 - 1 Gy Fe +/-,SAMN09907092,108_2_S18,108,False,132,1,Mlh1+/-,Fe-56 ion radiation,132 - 447 - 1 Gy Fe +/-,Female,sex,1,Mlh1+/-,Fe-56 ion radiation,108 - 331 - 1 Gy Fe +/-,Male,SRR7749729,False,False
+94 - 455 - 1 Gy Fe +/-,SAMN09907085,94_S12,94,False,133,1,Mlh1+/-,Fe-56 ion radiation,133 - 438 - 1 Gy Fe +/-,Female,,1,Mlh1+/-,Fe-56 ion radiation,94 - 455 - 1 Gy Fe +/-,Female,SRR7749730,False,False
+165 - 518 - 1 Gy Fe +/-,SAMN09907112,165_S12,165,False,134,1,Mlh1+/-,Fe-56 ion radiation,134 - 437 - 1 Gy Fe +/-,Female,,1,Mlh1+/-,Fe-56 ion radiation,165 - 518 - 1 Gy Fe +/-,Female,SRR7749740,False,False
+132 - 447 - 1 Gy Fe +/-,SAMN09907100,132_S26,132,False,135,1,Mlh1+/-,Fe-56 ion radiation,135 - 351 - 1 Gy Fe +/-,Female,,1,Mlh1+/-,Fe-56 ion radiation,132 - 447 - 1 Gy Fe +/-,Female,SRR7749750,False,False
+134 - 437 - 1 Gy Fe +/-,SAMN09907102,134_S2,134,False,136,1,Mlh1+/-,Fe-56 ion radiation,136 - 440 - 1 Gy Fe +/-,Female,,1,Mlh1+/-,Fe-56 ion radiation,134 - 437 - 1 Gy Fe +/-,Female,SRR7749752,False,False
+133 - 438 - 1 Gy Fe +/-,SAMN09907101,133_S1,133,False,139,1,Mlh1+/-,Fe-56 ion radiation,139 - 446 - 1 Gy Fe +/-,Female,,1,Mlh1+/-,Fe-56 ion radiation,133 - 438 - 1 Gy Fe +/-,Female,SRR7749753,False,False
+136 - 440 - 1 Gy Fe +/-,SAMN09907104,136_S4,136,False,165,1,Mlh1+/-,Fe-56 ion radiation,165 - 518 - 1 Gy Fe +/-,Female,,1,Mlh1+/-,Fe-56 ion radiation,136 - 440 - 1 Gy Fe +/-,Female,SRR7749754,False,False
+135 - 351 - 1 Gy Fe +/-,SAMN09907103,135_S3,135,False,171,1,Mlh1+/-,Fe-56 ion radiation,171 - 445 - 1 Gy Fe +/-,Female,,1,Mlh1+/-,Fe-56 ion radiation,135 - 351 - 1 Gy Fe +/-,Female,SRR7749755,False,False
+176 - 835 - 1 Gy G +/+,SAMN09907119,176_S19,176,False,175,1,Mlh1+/+,cesium-137 gamma radiation,175 - 866 - 1 Gy G +/+,Female,,1,Mlh1+/+,cesium-137 gamma radiation,176 - 835 - 1 Gy G +/+,Female,SRR7749708,False,False
+175 - 866 - 1 Gy G +/+,SAMN09907118,175_S18,175,False,176,1,Mlh1+/+,cesium-137 gamma radiation,176 - 835 - 1 Gy G +/+,Female,,1,Mlh1+/+,cesium-137 gamma radiation,175 - 866 - 1 Gy G +/+,Female,SRR7749709,False,False
+181 - 800 - 1 Gy G +/-,SAMN09907124,181_S24,181,False,51,1,Mlh1+/-,cesium-137 gamma radiation,51 - 836 - 1 Gy G +/-,Female,sex,1,Mlh1+/-,cesium-137 gamma radiation,181 - 800 - 1 Gy G +/-,Male,SRR7749713,False,False
+180 - 758 - 1 Gy G +/-,SAMN09907123,180_S23,180,False,80,1,Mlh1+/-,cesium-137 gamma radiation,80 - 611 - 1 Gy G +/-,Female,sex,1,Mlh1+/-,cesium-137 gamma radiation,180 - 758 - 1 Gy G +/-,Male,SRR7749714,False,False
+51 - 836 - 1 Gy G +/-,SAMN09907082,51_S9,51,False,97,1,Mlh1+/-,cesium-137 gamma radiation,97 - 960 - 1 Gy G +/-,Male,sex,1,Mlh1+/-,cesium-137 gamma radiation,51 - 836 - 1 Gy G +/-,Female,SRR7749722,False,False
+137 - 612 - 1 Gy G +/-,SAMN09907105,137_S5,137,False,103,1,Mlh1+/-,cesium-137 gamma radiation,103 - 785 - 1 Gy G +/-,Male,sex,1,Mlh1+/-,cesium-137 gamma radiation,137 - 612 - 1 Gy G +/-,Female,SRR7749724,False,False
+103 - 785 - 1 Gy G +/-,SAMN09907090,103_2_S16,103,False,110,1,Mlh1+/-,cesium-137 gamma radiation,110 - 777 - 1 Gy G +/-,Female,sex,1,Mlh1+/-,cesium-137 gamma radiation,103 - 785 - 1 Gy G +/-,Male,SRR7749727,False,False
+97 - 960 - 1 Gy G +/-,SAMN09907086,97_S13,97,False,115,1,Mlh1+/-,cesium-137 gamma radiation,115 - 734 - 1 Gy G +/-,Female,sex,1,Mlh1+/-,cesium-137 gamma radiation,97 - 960 - 1 Gy G +/-,Male,SRR7749731,False,False
+110 - 777 - 1 Gy G +/-,SAMN09907093,110_2_S19,110,False,116,1,Mlh1+/-,cesium-137 gamma radiation,116 - 733 - 1 Gy G +/-,Female,,1,Mlh1+/-,cesium-137 gamma radiation,110 - 777 - 1 Gy G +/-,Female,SRR7749736,False,False
+138 - 613 - 1 Gy G +/-,SAMN09907106,138_S6,138,False,137,1,Mlh1+/-,cesium-137 gamma radiation,137 - 612 - 1 Gy G +/-,Female,,1,Mlh1+/-,cesium-137 gamma radiation,138 - 613 - 1 Gy G +/-,Female,SRR7749741,False,False
+115 - 734 - 1 Gy G +/-,SAMN09907096,115_2_S22,115,False,138,1,Mlh1+/-,cesium-137 gamma radiation,138 - 613 - 1 Gy G +/-,Female,,1,Mlh1+/-,cesium-137 gamma radiation,115 - 734 - 1 Gy G +/-,Female,SRR7749746,False,False
+116 - 733 - 1 Gy G +/-,SAMN09907097,116_2_S23,116,False,180,1,Mlh1+/-,cesium-137 gamma radiation,180 - 758 - 1 Gy G +/-,Male,sex,1,Mlh1+/-,cesium-137 gamma radiation,116 - 733 - 1 Gy G +/-,Female,SRR7749749,False,False
+80 - 611 - 1 Gy G +/-,SAMN09907084,80_S11,80,False,181,1,Mlh1+/-,cesium-137 gamma radiation,181 - 800 - 1 Gy G +/-,Male,sex,1,Mlh1+/-,cesium-137 gamma radiation,80 - 611 - 1 Gy G +/-,Female,SRR7749756,False,False
+178 - 1391 - 2.5 Gy G +/+,SAMN09907121,178_S21,178,False,177,2.5,Mlh1+/+,cesium-137 gamma radiation,177 - 1340 - 2.5 Gy G +/+,Female,,2.5,Mlh1+/+,cesium-137 gamma radiation,178 - 1391 - 2.5 Gy G +/+,Female,SRR7749706,False,False
+177 - 1340 - 2.5 Gy G +/+,SAMN09907120,177_S20,177,False,178,2.5,Mlh1+/+,cesium-137 gamma radiation,178 - 1391 - 2.5 Gy G +/+,Female,,2.5,Mlh1+/+,cesium-137 gamma radiation,177 - 1340 - 2.5 Gy G +/+,Female,SRR7749707,False,False
+182 - 1502 - 2.5 Gy G +/-,SAMN09907125,182_S25,182,True,182,2.5,Mlh1+/-,cesium-137 gamma radiation,182 - 1502 - 2.5 Gy G +/-,Male,,,,,,,SRR7749738,True,True
+184 - control,SAMN09907126,184_S26,184,True,184,0,Mlh1+/+,cesium-137 gamma radiation,184 - control,Male,,,,,,,SRR7749739,True,True
+174 - 674 - sham +/+,SAMN09907117,174_S17,174,False,23,0,Mlh1+/+,sham-irradiated,23 - 395 - sham +/+,Male,sex,0,Mlh1+/+,sham-irradiated,174 - 674 - sham +/+,Female,SRR7749710,False,False
+23 - 395 - sham +/+,SAMN09907081,23_S8,23,False,167,0,Mlh1+/+,sham-irradiated,167 - 745 - sham +/+,Male,,0,Mlh1+/+,sham-irradiated,23 - 395 - sham +/+,Male,SRR7749721,False,False
+167 - 745 - sham +/+,SAMN09907113,167_S13,167,False,174,0,Mlh1+/+,sham-irradiated,174 - 674 - sham +/+,Female,sex,0,Mlh1+/+,sham-irradiated,167 - 745 - sham +/+,Male,SRR7749734,False,False
+179 - 684 - sham +/-,SAMN09907122,179_S22,179,False,21,0,Mlh1+/-,sham-irradiated,21 - 394 - sham +/-,Male,,0,Mlh1+/-,sham-irradiated,179 - 684 - sham +/-,Male,SRR7749705,False,False
+21 - 394 - sham +/-,SAMN09907080,21_S4,21,False,100,0,Mlh1+/-,sham-irradiated,100 - 666 - sham +/-,Male,,0,Mlh1+/-,sham-irradiated,21 - 394 - sham +/-,Male,SRR7749720,False,False
+100 - 666 - sham +/-,SAMN09907087,100_2_S7,100,False,101,0,Mlh1+/-,sham-irradiated,101 - 885 - sham +/-,Male,,0,Mlh1+/-,sham-irradiated,100 - 666 - sham +/-,Male,SRR7749732,False,False
+101 - 885 - sham +/-,SAMN09907088,101_S14,101,False,164,0,Mlh1+/-,sham-irradiated,164 - 360 - sham +/-,Female,sex,0,Mlh1+/-,sham-irradiated,101 - 885 - sham +/-,Male,SRR7749733,False,False
+169 - 917 - sham +/-,SAMN09907114,169_S14,169,True,169,0,Mlh1+/-,sham-irradiated,169 - 917 - sham +/-,Male,,,,,,,SRR7749735,True,True
+164 - 360 - sham +/-,SAMN09907111,164_S11,164,False,179,0,Mlh1+/-,sham-irradiated,179 - 684 - sham +/-,Male,sex,0,Mlh1+/-,sham-irradiated,164 - 360 - sham +/-,Female,SRR7749745,False,False
+102 - 896 - sham +/-,SAMN09907089,102_S15,102,True,102,0,Mlh1+/-,sham-irradiated,102 - 896 - sham +/-;,Male,,,,,,,SRR7749726,False,True

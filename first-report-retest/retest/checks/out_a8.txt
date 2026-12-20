@@ -1,0 +1,39 @@
+I4-FP1 | header: (R+1) vs (L-92, L-44, L-3) | num ['R+1'] den ['L-92', 'L-44', 'L-3'] | note2: Positive logFC = higher abundance at (R+1); Negative logFC = lower abu | ncols num/den 4 12
+    fc col ('I4-FP1', 'AH', 10227, np.float64(0.234), np.float64(1.0), 62)
+    fc col ('I4-FP1', 'AK', 10069, np.float64(0.771), np.float64(0.964), 530)
+I4-FP2 | header: (R+1, R+45, R+82) vs (L-92, L-44, L-3) | num ['R+1', 'R+45', 'R+82'] den ['L-92', 'L-44', 'L-3'] | note2: Positive logFC = higher abundance at (R+1, R+45, R+82); Negative logFC | ncols num/den 12 12
+    fc col ('I4-FP2', 'AX', 10848, np.float64(0.174), np.float64(1.0), 2)
+    fc col ('I4-FP2', 'BA', 10681, np.float64(0.691), np.float64(0.979), 97)
+I4-FP3 | header: (R+1, R+45, R+82, R+194) vs (L-92, L-44, L-3) | num ['R+1', 'R+45', 'R+82', 'R+194'] den ['L-92', 'L-44', 'L-3'] | note2: Positive logFC = higher abundance at (R+1, R+45, R+82, R+194); Negativ | ncols num/den 16 12
+    fc col ('I4-FP3', 'BF', 11037, np.float64(0.174), np.float64(1.0), 7)
+    fc col ('I4-FP3', 'BI', 10865, np.float64(0.709), np.float64(0.922), 179)
+I4-RP1 | header: (R+45) vs (R+1) | num ['R+45'] den ['R+1'] | note2: Positive logFC = higher abundance at (R+45); Negative logFC = lower ab | ncols num/den 4 4
+    fc col ('I4-RP1', 'R', 8592, np.float64(-0.891), np.float64(0.009), 1524)
+    fc col ('I4-RP1', 'U', 8472, np.float64(-0.765), np.float64(0.034), 1505)
+I4-RP2 | header: (R+82) vs (R+1) | num ['R+82'] den ['R+1'] | note2: Positive logFC = higher abundance at (R+82); Negative logFC = lower ab | ncols num/den 4 4
+    fc col ('I4-RP2', 'R', 7581, np.float64(-0.905), np.float64(0.287), 6852)
+    fc col ('I4-RP2', 'U', 7473, np.float64(-0.902), np.float64(0.273), 6840)
+I4-RP4 | header: (R+194) vs (R+1) | num ['R+194'] den ['R+1'] | note2: Positive logFC = higher abundance at (R+194); Negative logFC = lower a | ncols num/den 4 4
+    fc col ('I4-RP4', 'R', 7882, np.float64(-0.51), np.float64(0.147), 719)
+    fc col ('I4-RP4', 'U', 7758, np.float64(-0.887), np.float64(0.21), 5351)
+I4-RP5 | header: (R+82, R+194) vs (R+1) | num ['R+82', 'R+194'] den ['R+1'] | note2: Positive logFC = higher abundance at (R+82, R+194); Negative logFC = l | ncols num/den 8 4
+    fc col ('I4-RP5', 'Z', 8356, np.float64(-0.886), np.float64(0.29), 6939)
+    fc col ('I4-RP5', 'AC', 8225, np.float64(-0.877), np.float64(0.273), 6934)
+I4-RP6 | header: (R+45, R+82, R+194) vs (R+1) | num ['R+45', 'R+82', 'R+194'] den ['R+1'] | note2: Positive logFC = higher abundance at (R+45, R+82, R+194); Negative log | ncols num/den 12 4
+    fc col ('I4-RP6', 'AH', 9382, np.float64(-0.875), np.float64(0.078), 4816)
+    fc col ('I4-RP6', 'AK', 9247, np.float64(-0.801), np.float64(0.093), 4810)
+I4-LP1 | header: (R+45) vs (L-92, L-44, L-3) | num ['R+45'] den ['L-92', 'L-44', 'L-3'] | note2: Positive logFC = higher abundance at (R+45); Negative logFC = lower ab | ncols num/den 4 12
+    fc col ('I4-LP1', 'AH', 10036, np.float64(0.827), np.float64(1.0), 515)
+    fc col ('I4-LP1', 'AK', 9879, np.float64(0.714), np.float64(0.976), 490)
+I4-LP2 | header: (R+82) vs (L-92, L-44, L-3) | num ['R+82'] den ['L-92', 'L-44', 'L-3'] | note2: Positive logFC = higher abundance at (R+82); Negative logFC = lower ab | ncols num/den 4 12
+    fc col ('I4-LP2', 'AH', 9576, np.float64(0.883), np.float64(0.699), 7612)
+    fc col ('I4-LP2', 'AK', 9428, np.float64(0.843), np.float64(0.8), 7611)
+I4-LP4 | header: (R+194) vs (L-92, L-44, L-3) | num ['R+194'] den ['L-92', 'L-44', 'L-3'] | note2: Positive logFC = higher abundance at (R+194); Negative logFC = lower a | ncols num/den 4 12
+    fc col ('I4-LP4', 'AH', 9706, np.float64(0.172), np.float64(1.0), 68)
+    fc col ('I4-LP4', 'AK', 9556, np.float64(0.827), np.float64(0.956), 3826)
+I4-LP5 | header: (R+82, R+194) vs (L-92, L-44, L-3) | num ['R+82', 'R+194'] den ['L-92', 'L-44', 'L-3'] | note2: Positive logFC = higher abundance at (R+82, R+194); Negative logFC = l | ncols num/den 8 12
+    fc col ('I4-LP5', 'AP', 9910, np.float64(0.865), np.float64(0.829), 6013)
+    fc col ('I4-LP5', 'AS', 9763, np.float64(0.798), np.float64(0.883), 6246)
+I4-LP6 | header: (R+45, R+82, R+194) vs (L-92, L-44, L-3) | num ['R+45', 'R+82', 'R+194'] den ['L-92', 'L-44', 'L-3'] | note2: Positive logFC = higher abundance at (R+45, R+82, R+194); Negative log | ncols num/den 12 12
+    fc col ('I4-LP6', 'AX', 10457, np.float64(0.328), np.float64(1.0), 271)
+    fc col ('I4-LP6', 'BA', 10300, np.float64(0.72), np.float64(0.975), 1705)

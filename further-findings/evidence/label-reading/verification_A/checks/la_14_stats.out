@@ -1,0 +1,8 @@
+PA0762_algU_at H [10.39, 9.58, 9.72] V [11.48, 11.37] RPM [10.98, 10.86, 10.67]
+  Welch t V vs H: TtestResult(statistic=np.float64(6.001706740900216), pvalue=np.float64(0.020862072778248898), df=np.float64(2.212842447345816))  RPM vs H: 0.05  RPM vs V: 0.012
+PA3540_algD_at H [7.3, 7.33, 7.25] V [7.19, 7.19] RPM [7.21, 7.17, 6.96]
+  Welch t V vs H: TtestResult(statistic=np.float64(-4.822785125843671), pvalue=np.float64(0.040343336710112095), df=np.float64(2.0015685022619656))  RPM vs H: 0.139  RPM vs V: 0.429
+12 alg operon probesets; H>V in 12 ; RPM>V in 7 ; RPM>H in 0
+Paer_PA01_cells_RPoM_Rep1 RMS dist to H centroid 0.179, to V centroid 0.219
+Paer_PA01_cells_RPoM_Rep2 RMS dist to H centroid 0.172, to V centroid 0.225
+Paer_PA01_cells_RPoM_Rep3 RMS dist to H centroid 0.337, to V centroid 0.449

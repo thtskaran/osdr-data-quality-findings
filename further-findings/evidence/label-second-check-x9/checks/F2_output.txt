@@ -1,0 +1,6 @@
+91 rows; with BioSample 91
+biosample same in ENA and NASA assay: 91
+Counter({('post-flight', 'post'): 39, ('pre-flight', 'pre'): 25, ('during flight', 'in'): 22, ('pre-flight', 'in'): 3, ('not applicable', 'post control 1'): 1, ('not applicable', 'post control 2'): 1})
+source vs flight_time_ref mismatches Counter({('negative control 1', ''): 1, ('negative control 2', ''): 1})
+subject Counter({('1', '1'): 15, ('5', '5'): 12, ('4', '4'): 11, ('7', '7'): 11, ('2', '2'): 9, ('3', '3'): 8, ('6', '6'): 7, ('8', '8'): 7, ('9', '9'): 6, ('10', '10'): 3, ('', ''): 2})
+Counter({('post', 'USA', '29.5593 N 95.0900 W'): 39, ('pre', 'USA', '29.5593 N 95.0900 W'): 25, ('in', 'USA: International Space Station', ''): 24, ('in', 'USA', '29.5593 N 95.0900 W'): 1, ('post control 1', 'USA', '34.1978 N 118.1754 W'): 1, ('post control 2', 'USA', '34.1978 N 118.1754 W'): 1})

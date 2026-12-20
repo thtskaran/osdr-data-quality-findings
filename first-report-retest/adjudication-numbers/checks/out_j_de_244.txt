@@ -1,0 +1,12 @@
+244 all ERCC drop alpha 0.1 samples 54 genes 36159 sig05 5573
+244 all ERCC drop alpha 0.05 samples 54 genes 36159 sig05 5748
+244 all ERCC keep alpha 0.1 samples 54 genes 36251 sig05 5621
+244 all ERCC keep alpha 0.05 samples 54 genes 36251 sig05 5786
+244 minus2 ERCC drop alpha 0.1 samples 52 genes 35951 sig05 258
+244 minus2 ERCC drop alpha 0.05 samples 52 genes 35951 sig05 1149
+244 minus2 ERCC keep alpha 0.1 samples 52 genes 36043 sig05 364
+244 minus2 ERCC keep alpha 0.05 samples 52 genes 36043 sig05 1201
+244 minus4 ERCC drop alpha 0.1 samples 50 genes 35673 sig05 22
+244 minus4 ERCC drop alpha 0.05 samples 50 genes 35673 sig05 23
+244 minus4 ERCC keep alpha 0.1 samples 50 genes 35765 sig05 46
+244 minus4 ERCC keep alpha 0.05 samples 50 genes 35765 sig05 46

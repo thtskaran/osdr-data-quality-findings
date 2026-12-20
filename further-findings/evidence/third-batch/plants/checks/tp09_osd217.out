@@ -1,0 +1,15 @@
+leaf-minus-root marker score, log2 units; threshold = midpoint of the two control groups (root GC -1.39, leaf FLT 14.74) = 6.68
+  Atha_Ws_root_GC_Rep1       label organ root  score   -1.67 -> looks like root
+  Atha_Ws_root_GC_Rep2       label organ root  score   -1.22 -> looks like root
+  Atha_Ws_root_GC_Rep3       label organ root  score   -1.29 -> looks like root
+  Atha_Ws_root_FLT_Rep1      label organ root  score   15.71 -> looks like leaf
+  Atha_Ws_root_FLT_Rep2      label organ root  score   15.71 -> looks like leaf
+  Atha_Ws_root_FLT_Rep3      label organ root  score   15.38 -> looks like leaf
+  Atha_Ws_leaf_GC_Rep1       label organ leaf  score   -0.78 -> looks like root
+  Atha_Ws_leaf_GC_Rep2       label organ leaf  score    0.01 -> looks like root
+  Atha_Ws_leaf_GC_Rep3       label organ leaf  score   -1.37 -> looks like root
+  Atha_Ws_leaf_FLT_Rep1      label organ leaf  score   14.20 -> looks like leaf
+  Atha_Ws_leaf_FLT_Rep2      label organ leaf  score   15.74 -> looks like leaf
+  Atha_Ws_leaf_FLT_Rep3      label organ leaf  score   14.29 -> looks like leaf
+
+highest Pearson r between any two different columns: 0.99113 ; any identical columns: False

@@ -1,0 +1,199 @@
+<p><!--
+QBlastInfoBegin
+	Status=READY
+QBlastInfoEnd
+--><p>
+<PRE>
+
+BLASTN 2.18.0+
+Reference: Zheng Zhang, Scott Schwartz, Lukas Wagner, and
+Webb Miller (2000), "A greedy algorithm for aligning DNA
+sequences", J Comput Biol 2000; 7(1-2):203-14.
+
+
+Reference for database indexing: Aleksandr Morgulis, George
+Coulouris, Yan Raytselis, Thomas L. Madden, Richa Agarwala,
+Alejandro A. Schaffer (2008), "Database Indexing for
+Production MegaBLAST Searches", Bioinformatics 24:1757-1764.
+
+
+RID: JCM1E6ND014
+
+
+Database: Core nucleotide BLAST database
+           133,840,724 sequences; 1,113,745,853,336 total letters
+Query= s0
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+XR_016534094.1 PREDICTED: Megascapheus bottae 28S ribosomal RN...  169     9e-38  98%       
+XR_015046331.1 PREDICTED: Mus caroli 28S ribosomal RNA (LOC146...  169     9e-38  98%       
+Query= s1
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+AC040165.6 Homo sapiens chromosome 16 clone RP11-420O6, comple...  145     1e-30  99%       
+XM_063668104.1 PREDICTED: Pongo pygmaeus nicotinamide nucleoti...  121     2e-23  97%       
+Query= s2
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+XM_054342386.1 PREDICTED: Homo sapiens WD repeat containing pl...  185     9e-43  100%      
+NG_028144.2 Homo sapiens WD repeat containing planar cell pola...  185     9e-43  100%      
+Query= s3
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+CP034522.1 Eukaryotic synthetic construct chromosome 19            143     5e-30  100%      
+AC008798.10 Homo sapiens chromosome 19 clone CTD-2057D4, compl...  143     5e-30  100%      
+Query= s4
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+AL158841.6 Human DNA sequence from clone RP11-183M13 on chromo...  132     1e-26  100%      
+AC202728.4 Rhesus Macaque BAC CH250-345C1 complete sequence     67.6    3e-07  95%       
+Query= s5
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+AP024277.1 Streptococcus parasuis SUT-380 DNA, complete genome     99.0    1e-16  100%      
+LC663092.1 Bacterium ARSSAG-00002548 DNA, putative prophage re...  93.5    5e-15  98%       
+Query= s6
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+OK040671.1 Mus musculus musculus strain C57BL/10 chromosome 18...  185     9e-43  100%      
+CP034496.1 Eukaryotic synthetic construct chromosome 18            185     9e-43  100%      
+Query= s7
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+CP034516.1 Eukaryotic synthetic construct chromosome 13            178     1e-40  99%       
+NG_009370.2 Homo sapiens glypican 5 (GPC5), RefSeqGene on chro...  178     1e-40  99%       
+Query= s8
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+AC091611.5 Homo sapiens chromosome 1 clone RP11-369L17, comple...  183     3e-42  100%      
+Query= s9
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+LC056275.1 Escherichia coli plasmid pV097-a DNA, contig: V097-...  111     1e-20  98%       
+AP024277.1 Streptococcus parasuis SUT-380 DNA, complete genome     110     5e-20  100%      
+Query= s10
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+AC079748.5 Homo sapiens BAC clone RP11-6C14 from 4, complete s...  174     2e-39  100%      
+Query= s11
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+BX088702.10 Human DNA sequence from clone RP11-49E18 on chromo...  154     2e-33  96%       
+AC116618.4 Homo sapiens BAC clone RP11-98L17 from 4, complete ...  154     2e-33  96%       
+Query= s12
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+CP034516.1 Eukaryotic synthetic construct chromosome 13            180     4e-41  99%       
+Query= s13
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+AC027694.8 Homo sapiens chromosome 17, clone CTD1-2246P4, comp...  185     9e-43  100%      
+AC194806.4 Pan troglodytes BAC clone CH251-615E20 from chromos...  180     4e-41  99%       
+Query= s14
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+AL162551.4 Human chromosome 14 DNA sequence BAC R-479H16 of li...  185     9e-43  100%      
+AL121576.5 Human chromosome 14 DNA sequence BAC R-476J6 of lib...  185     9e-43  100%      
+  Database: Core nucleotide BLAST database
+    Posted date:  Dec 12, 2026  1:21 AM
+  Number of letters in database: 1,113,745,853,336
+  Number of sequences in database:  133,840,724
+
+Lambda      K        H
+    1.33    0.621     1.12 
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+Matrix: blastn matrix:1 -2
+Gap Penalties: Existence: 0, Extension: 0
+Number of Sequences: 133840724
+Number of Hits to DB: 116121798
+Number of extensions: 19551
+Number of successful extensions: 19551
+Number of sequences better than 10: 6719
+Number of HSP's better than 10 without gapping: 0
+Number of HSP's gapped: 19551
+Number of HSP's successfully gapped: 19551
+Length of database: 1113745853336
+A: 0
+X1: 13 (25.0 bits)
+X2: 32 (59.1 bits)
+X3: 54 (99.7 bits)
+S1: 13 (25.1 bits)
+
+

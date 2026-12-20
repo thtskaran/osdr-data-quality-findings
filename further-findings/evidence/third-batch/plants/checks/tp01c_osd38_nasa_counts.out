@@ -1,0 +1,6 @@
+(Ground Control & Liquid Nitrogen)v(Ground Control & RNALater)         Adj.p<0.05:  3784 ; and |log2FC|>=1:  1739
+(Ground Control & Liquid Nitrogen)v(Space Flight & RNALater)           Adj.p<0.05:  6462 ; and |log2FC|>=1:  3126
+(Ground Control & RNALater)v(Space Flight & RNALater)                  Adj.p<0.05:  5639 ; and |log2FC|>=1:  1990
+(Ground Control & RNALater)v(Ground Control & Liquid Nitrogen)         Adj.p<0.05:  3784 ; and |log2FC|>=1:  1739
+(Space Flight & RNALater)v(Ground Control & Liquid Nitrogen)           Adj.p<0.05:  6462 ; and |log2FC|>=1:  3126
+(Space Flight & RNALater)v(Ground Control & RNALater)                  Adj.p<0.05:  5639 ; and |log2FC|>=1:  1990

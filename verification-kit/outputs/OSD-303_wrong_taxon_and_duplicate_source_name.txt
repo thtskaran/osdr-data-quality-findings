@@ -1,0 +1,22 @@
+====================================================================================================
+LA07  OSD-303  --  row SRR11948415 is named 'Thermus amyloliquefaciens'; the archive gives Bacillus amyloliquefaciens; one Source Name is used twice
+script run: 2026-12-20 01:59:53 UTC
+====================================================================================================
+Rows with organism 'Thermus amyloliquefaciens': [('SRR11948415', 'Thermus amyloliquefaciens')]
+NCBI Taxonomy hits: 'Thermus amyloliquefaciens' = 1; 'Bacillus amyloliquefaciens' = 1
+Source Names used by more than one sample: {'WGS of  ISS Bacillus : IIF7SW-P1': ['SRR11948398', 'SRR11948426']}
+ENA strain of SRR11948398: IIF7SG-B4
+ENA scientific name of SRR11948415: Bacillus amyloliquefaciens | NASA organism: Thermus amyloliquefaciens
+Note: the NCBI Taxonomy lookup above shows that 'Thermus amyloliquefaciens' exists as a taxon; the discrepancy is that NASA's organism differs from the one the archive gives for the isolate, not that the name is invalid.
+  isolates in NASA's sample table: 30   [the report states: 30]  agrees
+  rows with organism 'Thermus amyloliquefaciens': 1   [the report states: 1]  agrees
+  other rows with organism 'Bacillus amyloliquefaciens': 8   [the report states: 8]  agrees
+  ENA scientific name of SRR11948415: Bacillus amyloliquefaciens   [the report states: Bacillus amyloliquefaciens]  agrees
+  Source Names used by more than one row: 1   [the report states: 1]  agrees
+  ENA strain of SRR11948398: IIF7SG-B4   [the report states: IIF7SG-B4]  agrees
+
+Test applied: one NASA row says Thermus amyloliquefaciens where ENA says Bacillus amyloliquefaciens, exactly one Source Name is duplicated, and ENA names the duplicated row's strain IIF7SG-B4
+Counts compared with the report: 6 of 6 agree.
+(downloaded 0.07 MB in 10 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

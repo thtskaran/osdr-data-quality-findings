@@ -1,0 +1,28 @@
+====================================================================================================
+N12  OSD-702  --  8 of 38 flight/ground labels contradict the depositor's vial and data sheets
+script run: 2026-12-20 02:02:31 UTC
+====================================================================================================
+Depositor's vial workbook: 75 vials with a Tendon Group.
+  NASA sample       NASA flight/ground  workbook group  workbook implies           
+  M34QUL2_Trial3_1  Space Flight        GC              Ground Control    DISAGREES
+  M25QUL2_Trial6_1  Ground Control      SF              Space Flight      DISAGREES
+  M40QUL2_Trial6_1  Space Flight        GC              Ground Control    DISAGREES
+  M24QUL2_Trial5_1  Ground Control      SF              Space Flight      DISAGREES
+  M24QUL2_Trial5_2  Ground Control      SF              Space Flight      DISAGREES
+  M24QUL2_Trial5_3  Ground Control      SF              Space Flight      DISAGREES
+  M24QUL2_Trial5_4  Ground Control      SF              Space Flight      DISAGREES
+  M24QUL2_Trial5_5  Ground Control      SF              Space Flight      DISAGREES
+
+Count: 8 of 38 NASA rows disagree with the depositor's vial workbook (animals: ['M24', 'M25', 'M34', 'M40']).
+  rows of the sample table: 38   [the report states: 38]  agrees
+  rows NASA labels Space Flight: 19   [the report states: 19]  agrees
+  rows NASA labels Ground Control: 19   [the report states: 19]  agrees
+  rows the workbook gives Space Flight: 23   [the report states: 23]  agrees
+  rows the workbook gives Ground Control: 15   [the report states: 15]  agrees
+  rows that disagree: 8   [the report states: 8]  agrees
+
+Test applied: 8 of 38 rows disagree with the workbook (M24 x5, M25, M34, M40)
+Counts compared with the report: 6 of 6 agree.
+(downloaded 0.16 MB in 8 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

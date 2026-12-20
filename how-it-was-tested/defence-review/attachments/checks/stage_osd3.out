@@ -1,0 +1,19 @@
+found adult markers ['Cp15', 'Cp16', 'Cp18', 'Cp19', 'Cp36', 'Cp38', 'Vm26Aa', 'Vm26Ab', 'Vm34Ca'] larval ['Sgs3', 'Sgs4', 'Sgs5', 'Sgs7', 'Sgs8']
+AL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep1                       adult 7.46 larval 5.94 score 1.52 call Adult label Larva DIFFERS
+AL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep2                       adult 7.62 larval 5.54 score 2.08 call Adult label Larva DIFFERS
+AL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep3                       adult 7.74 larval 5.22 score 2.52 call Adult label Larva DIFFERS
+AL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep4                       adult 5.19 larval 13.74 score -8.55 call Larva label Larva 
+AL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep5                       adult 5.30 larval 14.07 score -8.77 call Larva label Larva 
+AL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep6                       adult 5.20 larval 14.04 score -8.84 call Larva label Larva 
+Dmel_Hml-GAL4-UAS-GFP_wo_FLT_Adult_Rep1                        adult 5.43 larval 13.31 score -7.88 call Larva label Adult DIFFERS
+Dmel_Hml-GAL4-UAS-GFP_wo_FLT_Adult_Rep2                        adult 4.97 larval 13.81 score -8.84 call Larva label Adult DIFFERS
+Dmel_Hml-GAL4-UAS-GFP_wo_FLT_Adult_Rep3                        adult 5.04 larval 13.89 score -8.85 call Larva label Adult DIFFERS
+GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep1                       adult 10.82 larval 5.44 score 5.39 call Adult label Larva DIFFERS
+GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep2                       adult 10.73 larval 5.42 score 5.31 call Adult label Larva DIFFERS
+GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep3                       adult 11.83 larval 5.30 score 6.53 call Adult label Larva DIFFERS
+GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep4                       adult 4.98 larval 13.20 score -8.22 call Larva label Larva 
+GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep5                       adult 4.98 larval 13.30 score -8.32 call Larva label Larva 
+GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep6                       adult 5.29 larval 9.59 score -4.30 call Larva label Larva 
+Dmel_Hml-GAL4-UAS-GFP_wo_GC_Adult_Rep1                         adult 5.37 larval 7.97 score -2.61 call Larva label Adult DIFFERS
+Dmel_Hml-GAL4-UAS-GFP_wo_GC_Adult_Rep2                         adult 5.37 larval 12.76 score -7.39 call Larva label Adult DIFFERS
+Dmel_Hml-GAL4-UAS-GFP_wo_GC_Adult_Rep3                         adult 5.11 larval 12.45 score -7.34 call Larva label Adult DIFFERS

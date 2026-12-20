@@ -1,0 +1,36 @@
+====================================================================================================
+LP17  OSD-565  --  root group 'Treatment 1' of 15 samples pools the time course with a separate tube set (lesser item)
+script run: 2026-12-20 02:02:15 UTC
+====================================================================================================
+  root group                                      n 
+  Plant.Roots...Treatment.1...Not.Applicable      15
+  Plant.Roots...Treatment.2...Not.Applicable      3 
+  Plant.Roots...Treatment.3...Not.Applicable      3 
+  Plant.Roots...Treatment.4...Not.Applicable      3 
+  Plant.Roots...Treatment.5...Clinorotated.for.4  3 
+  Plant.Roots...Treatment.6...Not.Applicable      3 
+
+--- GEO titles of the members of the 15-sample group
+  sample      GEO title                             
+  GSM6604838  Quiescent 1, Roots, Replicate 1       
+  GSM6604839  Quiescent 1, Roots, Replicate 2       
+  GSM6604840  Quiescent 1, Roots, Replicate 3       
+  GSM6604865  Quiescent 1, Roots, KFT A, Replicate 1
+  GSM6604866  Quiescent 1, Roots, KFT A, Replicate 2
+  GSM6604867  Quiescent 1, Roots, KFT A, Replicate 3
+  GSM6604868  Quiescent 1, Roots, KFT B, Replicate 1
+  GSM6604869  Quiescent 1, Roots, KFT B, Replicate 2
+  GSM6604870  Quiescent 1, Roots, KFT B, Replicate 3
+  GSM6604871  Quiescent 1, Roots, KFT C, Replicate 1
+  GSM6604872  Quiescent 1, Roots, KFT C, Replicate 2
+  GSM6604873  Quiescent 1, Roots, KFT C, Replicate 3
+  GSM6604874  Quiescent 1, Roots, KFT D, Replicate 1
+  GSM6604875  Quiescent 1, Roots, KFT D, Replicate 2
+  GSM6604876  Quiescent 1, Roots, KFT D, Replicate 3
+
+Group size 15; members whose GEO title says KFT (the separate set): 12
+
+Test applied: Treatment 1 has 15 samples, 12 of them KFT per GEO, and every other root group has 3
+(downloaded 0.58 MB in 10 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

@@ -1,0 +1,35 @@
+P1 rows 15 bad column counts []
+  B010 tier=2 side=NASA metadata conf=high
+  B013 tier=2 side=NASA metadata conf=high
+  B039 tier=2 side=original deposit (copied by NASA) conf=medium
+  B063 tier=2 side=NASA metadata conf=high
+  B090 tier=3 side=NASA metadata conf=high
+  B093 tier=2 side=NASA metadata conf=high
+  B101 tier=1 side=NASA metadata conf=high
+  B105 NO DISCREPANCY conf=high
+  B123 tier=3 side=nobody (pipeline difference); NASA metadata omits the depositor's annotation conf=high
+  B128 tier=1 side=NASA metadata (carried into NASA processing) conf=high
+  B141 tier=2 side=NASA metadata conf=high
+  B151 NO DISCREPANCY conf=high
+  B034 tier=2 side=NASA metadata conf=medium
+  B049 tier=2 side=NASA metadata (meaning of Run Number unknown) conf=medium
+  B109 tier=1 side=original deposit (GEO/SRA labels; copied by NASA) conf=high
+  {'DISCREPANCY': 13, 'NO DISCREPANCY': 2}
+  ids: ['B010', 'B013', 'B039', 'B063', 'B090', 'B093', 'B101', 'B105', 'B123', 'B128', 'B141', 'B151', 'B034', 'B049', 'B109'] dupes: 0
+P2 rows 14 bad column counts []
+  B113 tier=2 side=NASA metadata conf=high
+  B143 tier=2 side=NASA metadata conf=high
+  B042 tier=2 side=NASA metadata conf=high
+  B115 tier=2 side=NASA metadata conf=high
+  B014 tier=2 side=NASA metadata conf=high
+  B036 tier=3 side=NASA metadata conf=high
+  B125 NO DISCREPANCY conf=high
+  B099 tier=2 side=NASA metadata conf=high
+  B132 tier=2 side=NASA metadata conf=high
+  B142 NO DISCREPANCY conf=medium
+  B068 tier=3 side=original deposit (copied by NASA) conf=high
+  B048 NO DISCREPANCY conf=high
+  B009 tier=2 side=NASA metadata conf=high
+  B019 tier=2 side=NASA metadata conf=high
+  {'DISCREPANCY': 11, 'NO DISCREPANCY': 3}
+  ids: ['B113', 'B143', 'B042', 'B115', 'B014', 'B036', 'B125', 'B099', 'B132', 'B142', 'B068', 'B048', 'B009', 'B019'] dupes: 0

@@ -1,0 +1,10 @@
+Y kmers 58797 shared with X 308 Y-specific 58489
+test_archiveM_nasaF SRR7749713 reads 302377 Yreads 6208 per_million 20530.7
+test_archiveM_nasaF SRR7749714 reads 303431 Yreads 18726 per_million 61714.2
+test_archiveM_nasaF SRR7749727 reads 212447 Yreads 2928 per_million 13782.3
+test_archiveM_nasaF SRR7749729 reads 323703 Yreads 23082 per_million 71306.1
+test_archiveF_nasaM SRR7749710 reads 315063 Yreads 6931 per_million 21998.8
+test_archiveF_nasaM SRR7749719 reads 176233 Yreads 3455 per_million 19604.7
+test_archiveF_nasaM SRR7749722 reads 174481 Yreads 2457 per_million 14081.8
+test_archiveF_nasaM SRR7749724 reads 189830 Yreads 5039 per_million 26544.8
+ctrl_F SRR7749743 reads 37675 Yreads 740 per_million 19641.7

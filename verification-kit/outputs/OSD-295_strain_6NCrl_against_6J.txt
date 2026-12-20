@@ -1,0 +1,18 @@
+====================================================================================================
+LB26  OSD-295  --  strain C57BL/6NCrl in NASA's strain field, C57BL/6J in NASA's protocol text and in GEO
+script run: 2026-12-20 02:00:51 UTC
+====================================================================================================
+  NASA strain  GEO strain  samples
+  C57BL/6NCrl  C57BL/6J    36     
+
+Count: 36 of 36 samples are 6NCrl at NASA and 6J in GEO.
+Protocol sentence in NASA's investigation file i_Investigation.txt: 6-month and 22-24 month old male C57BL/6J mice were obtained from the National Institute on Aging rodent colony (Charles River Laboratories, Madison, WI)
+  samples with 6NCrl at NASA and 6J in GEO: 36   [the report states: 36]  agrees
+  samples: 36   [the report states: 36]  agrees
+  protocol sentence about C57BL/6J mice from the National Institute on Aging found: True   [the report states: True]  agrees
+
+Test applied: 36 of 36 samples are 6NCrl in NASA's strain field and 6J in GEO, and NASA's protocol text says C57BL/6J
+Counts compared with the report: 3 of 3 agree.
+(downloaded 0.98 MB in 18 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

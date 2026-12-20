@@ -1,0 +1,63 @@
+study,nasa_sample,run,nasa_organism,archive_species_of_run,species_from_reads,best_assembly,best_containment,second_best,n_read_kmers,reads_eq_nasa_organism,reads_eq_archive_species,claim_says_other_species
+391,179-F 5B1 HS,SRR14491914,Alkalihalobacillus clausii,Shouchella clausii,alkalihalobacillus clausii,GCF_019037585.1,0.9255,0.0035,10778,True,False,True
+391,179-C2.2 HS,SRR14491909,Alkalihalobacillus gibsonii,Alkalicoccobacillus gibsonii,alkalihalobacillus gibsonii,GCA_019038195.1,0.9342,0.7633,10939,True,False,True
+391,179-I 9D2 HS,SRR14491921,Bacillus altitudinis,Bacillus altitudinis,bacillus altitudinis,GCF_019037255.1,0.9386,0.9384,10610,True,True,False
+391,179-D 10A1 HS,SRR14491875,Bacillus altitudinis,Bacillus altitudinis,bacillus altitudinis,GCF_019036945.1,0.9244,0.7397,10539,True,True,False
+391,179-K 1C1 HS,SRR14491883,Bacillus glycinifermentans,Bacillus glycinifermentans,bacillus glycinifermentans,GCF_019036965.1,0.9331,0.0426,10527,True,True,False
+391,179-D 1D1 HS,SRR14491872,Bacillus haynesii,Bacillus haynesii,bacillus haynesii,GCF_019037925.1,0.9359,0.3969,10645,True,True,False
+391,179-J 6A2 HS,SRR14491905,Bacillus licheniformis,Bacillus licheniformis,bacillus licheniformis,GCF_019037425.1,0.9333,0.8862,10821,True,True,False
+391,179-I 10B1 HS,SRR14491896,Bacillus licheniformis,Bacillus licheniformis,bacillus licheniformis,GCF_019037225.1,0.9336,0.8806,10880,True,True,False
+391,179-I 3A1 HS,SRR14491893,Bacillus licheniformis,Bacillus licheniformis,bacillus licheniformis,GCF_019037245.1,0.9079,0.8712,11050,True,True,False
+391,179-M 8A1 HS,SRR14491873,Bacillus licheniformis,Bacillus licheniformis,bacillus licheniformis,GCF_019036885.1,0.9181,0.8482,10845,True,True,False
+391,179-K 9B1 HS,SRR14491910,Bacillus paralicheniformis,Bacillus paralicheniformis,bacillus paralicheniformis,GCF_019037485.1,0.9332,0.7862,10808,True,True,False
+391,179-I 1C1 HS,SRR14491882,Bacillus paralicheniformis,Bacillus paralicheniformis,bacillus paralicheniformis,GCF_019037035.1,0.9156,0.9,10814,True,True,False
+391,179-K 2B1 HS,SRR14491880,Bacillus paralicheniformis,Bacillus paralicheniformis,bacillus paralicheniformis,GCF_019037005.1,0.9249,0.9084,10365,True,True,False
+391,179-K 3C1 HS,SRR14491879,Bacillus paralicheniformis,Bacillus paralicheniformis,bacillus paralicheniformis,GCF_019036955.1,0.9222,0.8031,10776,True,True,False
+391,179-K 2D1 HS,SRR14491924,Bacillus pumilus,Bacillus pumilus,bacillus pumilus,GCF_019037765.1,0.9351,0.7663,10613,True,True,False
+391,179-F 7A1 HS,SRR14491922,Bacillus pumilus,Bacillus pumilus,bacillus pumilus,GCF_019037705.1,0.9098,0.7485,10789,True,True,False
+391,179-F 6C1 HS,SRR14491923,Bacillus pumilus,Bacillus pumilus,bacillus pumilus,GCF_019037685.1,0.9404,0.7875,10428,True,True,False
+391,179-F 3A2 HS,SRR14491915,Bacillus pumilus,Bacillus pumilus,bacillus pumilus,GCF_019036925.1,0.9362,0.9362,10461,True,True,False
+391,179-E 5D1 HS,SRR14491913,Bacillus pumilus,Bacillus pumilus,bacillus pumilus,GCF_019037605.1,0.9283,0.7179,10650,True,True,False
+391,179-K 7B4 HS,SRR14491912,Bacillus pumilus,Bacillus pumilus,bacillus pumilus,GCF_019037045.1,0.9259,0.9259,10645,True,True,False
+391,179-K 5D5 HS,SRR14491891,Bacillus pumilus,Bacillus pumilus,bacillus pumilus,GCF_019037045.1,0.9234,0.9233,10585,True,True,False
+391,179-K 3C2 HS,SRR14491885,Bacillus pumilus,Bacillus pumilus,bacillus pumilus,GCF_019037565.1,0.9348,0.9347,10383,True,True,False
+391,179-M 4C1 HS,SRR14491884,Bacillus pumilus,Bacillus pumilus,bacillus pumilus,GCF_019037045.1,0.9314,0.9314,10438,True,True,False
+391,179-D 9B5 HS,SRR14491878,Bacillus pumilus,Bacillus pumilus,bacillus pumilus,GCF_019036865.1,0.9291,0.7363,10394,True,True,False
+391,179-E 7A1 HS,SRR14491876,Bacillus pumilus,Bacillus pumilus,bacillus pumilus,GCF_019036845.1,0.9296,0.7579,10448,True,True,False
+391,179-I 2B2 HS,SRR14491908,Bacillus safensis,Bacillus safensis,bacillus safensis,GCF_019037445.1,0.9315,0.9312,10715,True,True,False
+391,179-I 2B3 HS,SRR14491907,Bacillus safensis,Bacillus safensis,bacillus safensis,GCF_019037495.1,0.9455,0.9454,10798,True,True,False
+391,179-I 2B1 HS,SRR14491906,Bacillus safensis,Bacillus safensis,bacillus safensis,GCF_019037495.1,0.9315,0.9314,10771,True,True,False
+391,179-I 4D1 HS,SRR14491932,Bacillus subtilis,Bacillus subtilis,bacillus subtilis,GCF_019038065.1,0.9282,0.7772,10817,True,True,False
+391,179-F 10A1 HS,SRR14491887,Bacillus subtilis,Bacillus subtilis,bacillus subtilis,GCF_019037965.1,0.9197,0.8838,10951,True,True,False
+391,179-F 1A1 HS,SRR14491871,Bacillus subtilis,Bacillus subtilis,bacillus subtilis,GCF_019037905.1,0.9365,0.7797,10790,True,True,False
+391,179-J 10A2 HS,SRR14491929,Bacillus subtilis,Bacillus subtilis,bacillus subtilis,GCF_019037825.1,0.9409,0.7862,10822,True,True,False
+391,179-I 7B1 HS,SRR14491917,Bacillus subtilis,Bacillus subtilis,bacillus subtilis,GCF_019037645.1,0.93,0.7468,10743,True,True,False
+391,179-I 6A2 HS,SRR14491911,Bacillus subtilis,Bacillus subtilis,bacillus subtilis,GCF_019037525.1,0.9246,0.9246,10878,True,True,False
+391,179-D 3C1 HS,SRR14491902,Bacillus subtilis,Bacillus subtilis,bacillus subtilis,GCF_019037305.1,0.9124,0.9123,10845,True,True,False
+391,179-D 8B1 HS,SRR14491904,Bacillus subtilis,Bacillus subtilis,bacillus subtilis,GCF_019037305.1,0.9046,0.9044,10868,True,True,False
+391,179-A4 HS,SRR14491899,Bacillus subtilis,Bacillus subtilis,bacillus subtilis,GCF_019037315.1,0.9376,0.7654,10782,True,True,False
+391,179-C6.1 HS,SRR14491897,Bacillus subtilis,Bacillus subtilis,bacillus subtilis,GCF_019037205.1,0.9346,0.8301,10780,True,True,False
+391,179-C7.2 HS,SRR14491874,Brevibacillus parabrevis,Brevibacillus parabrevis,brevibacillus parabrevis,GCF_019037975.1,0.9405,0.0022,10886,True,True,False
+391,179-I 5A1 HS,SRR14491901,Brevibacterium luteolum,Brevibacterium luteolum,brevibacterium luteolum,GCF_019037365.1,0.8964,0.005,10608,True,True,False
+391,179-K 6B1 HS,SRR14491888,Cytobacillus oceanisediminis,Cytobacillus oceanisediminis,cytobacillus oceanisediminis,GCF_019037115.1,0.9408,0.6413,10735,True,True,False
+391,179-M 9A2 HS,SRR14491877,Cytobacillus oceanisediminis,Cytobacillus oceanisediminis,cytobacillus oceanisediminis,GCF_019036895.1,0.9317,0.658,10778,True,True,False
+391,179-K 6B2 HS,SRR14491925,Micrococcus luteus,Micrococcus luteus,micrococcus luteus,GCF_019037785.1,0.9002,0.6196,10196,True,True,False
+391,179-K 6B5 HS,SRR14491890,Micrococcus luteus,Micrococcus luteus,micrococcus luteus,GCF_019037165.1,0.8997,0.6329,10100,True,True,False
+391,179-K 7B3 HS,SRR14491889,Micrococcus luteus,Micrococcus luteus,micrococcus luteus,GCF_019037105.1,0.9296,0.6602,9741,True,True,False
+391,179-D 9B4 HS,SRR14491886,Micrococcus luteus,Micrococcus luteus,micrococcus luteus,GCF_019037065.1,0.9093,0.5472,10068,True,True,False
+391,179-K 2A2 HS,SRR14491892,Oceanobacillus caeni,Oceanobacillus caeni,oceanobacillus caeni,GCF_019037185.1,0.9411,0.0051,10488,True,True,False
+391,179-K 10A1 HS,SRR14491931,Priestia megaterium,Priestia megaterium,priestia megaterium,GCF_019038045.1,0.9008,0.4859,10968,True,True,False
+391,179-F 3A1 HS,SRR14491916,Priestia megaterium,Priestia megaterium,priestia megaterium,GCF_019037625.1,0.9339,0.4887,10930,True,True,False
+391,179-B9C HS,SRR14491881,Priestia megaterium,Priestia megaterium,priestia megaterium,GCF_019037025.1,0.9326,0.476,10942,True,True,False
+391,179-B10A HS,SRR14491919,Staphylococcus saprophyticus,Staphylococcus saprophyticus,staphylococcus saprophyticus,GCF_019038025.1,0.9425,0.0029,9848,True,True,False
+391,179-I 5A2 HS,SRR14491898,Virgibacillus pantothenticus,Virgibacillus pantothenticus,virgibacillus pantothenticus,GCF_019038005.1,0.9274,0.9272,10858,True,True,False
+391,179-I 6A1 HS,SRR14491870,Virgibacillus pantothenticus,Virgibacillus pantothenticus,virgibacillus pantothenticus,GCF_019037265.1,0.9209,0.9209,10790,True,True,False
+391,179-I 8A1 HS,SRR14491928,Virgibacillus pantothenticus,Virgibacillus pantothenticus,virgibacillus pantothenticus,GCF_019037815.1,0.929,0.929,10805,True,True,False
+391,179-C4.1 HS,SRR14491927,Virgibacillus pantothenticus,Virgibacillus pantothenticus,virgibacillus pantothenticus,GCF_019037265.1,0.943,0.9425,10658,True,True,False
+391,179-D 5C1 HS,SRR14491926,Virgibacillus pantothenticus,Virgibacillus pantothenticus,virgibacillus pantothenticus,GCF_019037265.1,0.9382,0.9381,10633,True,True,False
+391,179-E 4C1 HS,SRR14491930,Virgibacillus pantothenticus,Virgibacillus pantothenticus,virgibacillus pantothenticus,GCF_019037815.1,0.9018,0.9018,10779,True,True,False
+391,179-E 7A2 HS,SRR14491920,Virgibacillus pantothenticus,Virgibacillus pantothenticus,virgibacillus pantothenticus,GCF_019037345.1,0.9359,0.9359,10656,True,True,False
+391,179-D 9B1 HS,SRR14491918,Virgibacillus pantothenticus,Virgibacillus pantothenticus,virgibacillus pantothenticus,GCF_019037265.1,0.9418,0.9417,10872,True,True,False
+391,179-D 7D1 HS,SRR14491903,Virgibacillus pantothenticus,Virgibacillus pantothenticus,virgibacillus pantothenticus,GCF_019037385.1,0.9138,0.9136,10939,True,True,False
+391,179-D 6C1 HS,SRR14491900,Virgibacillus pantothenticus,Virgibacillus pantothenticus,virgibacillus pantothenticus,GCF_019037815.1,0.915,0.915,11002,True,True,False
+391,179-D 9B3 HS,SRR14491895,Virgibacillus pantothenticus,Virgibacillus pantothenticus,virgibacillus pantothenticus,GCF_019037385.1,0.9239,0.9239,10700,True,True,False

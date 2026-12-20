@@ -1,0 +1,22 @@
+common genes 56867 of GEO 56941 NASA 57186
+genes used 11875
+NASA samples whose best-correlated GEO column is not the one the GSM title names:
+          nasa geo_title_by_gsm  r_with_titled best_geo_column  r_best  r_second  match
+8   GSM8394930               M9         0.9450             M10  0.9659    0.9563  False
+9   GSM8394931              M10         0.9436              M9  0.9668    0.9604  False
+10  GSM8394937              M16         0.9558             M15  0.9657    0.9592  False
+39  GSM8394971              F10         0.9552             F11  0.9645    0.9585  False
+52  GSM8394989              F28         0.9367             F29  0.9655    0.9507  False
+53  GSM8394990              F29         0.9407             F28  0.9669    0.9605  False
+56  GSM8394998              F37         0.9555             F38  0.9659    0.9630  False
+57  GSM8394999              F38         0.9547             F37  0.9661    0.9575  False
+matching: 52 of 60
+          nasa geo_title_by_gsm  r_with_titled best_geo_column  r_best  r_second  match
+56  GSM8394998              F37         0.9555             F38  0.9659    0.9630  False
+57  GSM8394999              F38         0.9547             F37  0.9661    0.9575  False
+             nasa_total geo_title  geo_total
+GSM8394997  16242770.83       F36   14165389
+GSM8394998  19319529.16       F37   14543229
+GSM8394999  16476149.81       F38   17104320
+GSM8395000  20316817.99       F39   17956433
+Xist/Y rows: GEO F37, F38 vs NASA 8394998/9 shown in h3 and h1 outputs

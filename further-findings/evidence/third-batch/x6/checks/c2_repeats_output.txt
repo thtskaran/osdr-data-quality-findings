@@ -1,0 +1,4 @@
+file	reads	human_Alu_core	mouse_B1_core	human_satIII_(GGAAT)n	mouse_major_satellite	mouse_minor_satellite	human_alpha_sat_(AATGG)
+SRR13535288_1	80000	0.0	0.036	0.0	0.003	0.001	0.0
+SRR13535294_1	80000	0.001	0.037	0.001	0.001	0.001	0.0
+SRR13535298_1	80000	0.884	0.0	1.165	0.0	0.0	0.0

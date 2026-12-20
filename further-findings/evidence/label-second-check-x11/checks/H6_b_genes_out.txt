@@ -1,0 +1,9 @@
+Fgf21 {'Ground-1': 4, 'Ground-2': 2, 'Ground-3': 10, 'Space-1': 5, 'Space-2': 2, 'Space-3': 0}
+Gm15562 {'Ground-1': 0, 'Ground-2': 1, 'Ground-3': 1, 'Space-1': 0, 'Space-2': 0, 'Space-3': 0}
+Bsnd {'Ground-1': 0, 'Ground-2': 0, 'Ground-3': 0, 'Space-1': 0, 'Space-2': 0, 'Space-3': 0}
+Gm7097 {'Ground-1': 0, 'Ground-2': 0, 'Ground-3': 0, 'Space-1': 0, 'Space-2': 0, 'Space-3': 0}
+Trp53 {'Ground-1': 3471, 'Ground-2': 2459, 'Ground-3': 3196, 'Space-1': 3312, 'Space-2': 2503, 'Space-3': 3578}
+Rad51 {'Ground-1': 2740, 'Ground-2': 2588, 'Ground-3': 2989, 'Space-1': 2978, 'Space-2': 2483, 'Space-3': 2880}
+Pten {'Ground-1': 2451, 'Ground-2': 1847, 'Ground-3': 2399, 'Space-1': 2668, 'Space-2': 1877, 'Space-3': 2636}
+Egfp not in table
+['ENSEMBL', 'SYMBOL', 'GENENAME', 'REFSEQ', 'ENTREZID', 'STRING_id', 'GOSLIM_IDS', 'GSM8596801', 'GSM8596802', 'GSM8596803', 'GSM8596804', 'GSM8596805', 'GSM8596806', 'Log2fc_(Ground Control)v(Space Flight)', 'Stat_(Ground Control)v(Space Flight)', 'P.value_(Ground Control)v(Space Flight)', 'Adj.p.value_(Ground Control)v(Space Flight)', 'Log2fc_(Space Flight)v(Ground Control)', 'Stat_(Space Flight)v(Ground Control)', 'P.value_(Space Flight)v(Ground Control)']

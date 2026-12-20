@@ -1,0 +1,119 @@
+samples in SampleTable: 44  columns in Normalized_Counts: 44  genes: 25520
+
+group sizes in NASA's SampleTable:
+condition
+Space.Flight...bzip28.2.bzip60.1      5
+Ground.Control...bzip28.2.bzip60.1    5
+Space.Flight...Wild.Type              5
+Ground.Control...Wild.Type            5
+Space.Flight...bzip28.2               4
+Ground.Control...bzip28.2             4
+Space.Flight...bzip60.2               4
+Ground.Control...bzip60.2             4
+Space.Flight...ire1a.4.ire1b.2        4
+Ground.Control...ire1a.4.ire1b.2      4
+
+genes with mean normalised count >= 10: 20048
+
+== correlation with leave-one-out mean of own group (Pearson, log2)
+Ground.Control...Wild.Type               GSM4486070 r=0.98283 (MADs from group median +1.0)
+Ground.Control...Wild.Type               GSM4486071 r=0.96630 (MADs from group median -3.2) lowest
+Ground.Control...Wild.Type               GSM4486072 r=0.98358 (MADs from group median +1.2)  <- marked not used by depositor
+Ground.Control...Wild.Type               GSM4486073 r=0.97893 (MADs from group median +0.0)
+Ground.Control...Wild.Type               GSM4486074 r=0.97816 (MADs from group median -0.2)
+Ground.Control...bzip28.2                GSM4486035 r=0.95496 (MADs from group median -2.4) lowest
+Ground.Control...bzip28.2                GSM4486036 r=0.96302 (MADs from group median -0.8)
+Ground.Control...bzip28.2                GSM4486037 r=0.97101 (MADs from group median +0.8)
+Ground.Control...bzip28.2                GSM4486038 r=0.97326 (MADs from group median +1.2)
+Ground.Control...bzip28.2.bzip60.1       GSM4486052 r=0.98175 (MADs from group median +1.0)
+Ground.Control...bzip28.2.bzip60.1       GSM4486053 r=0.97959 (MADs from group median +0.0)
+Ground.Control...bzip28.2.bzip60.1       GSM4486054 r=0.97509 (MADs from group median -2.1) lowest
+Ground.Control...bzip28.2.bzip60.1       GSM4486055 r=0.97810 (MADs from group median -0.7)  <- marked not used by depositor
+Ground.Control...bzip28.2.bzip60.1       GSM4486056 r=0.98370 (MADs from group median +1.9)
+Ground.Control...bzip60.2                GSM4486043 r=0.98433 (MADs from group median +2.3)
+Ground.Control...bzip60.2                GSM4486044 r=0.97189 (MADs from group median -1.8) lowest
+Ground.Control...bzip60.2                GSM4486045 r=0.97671 (MADs from group median -0.2)
+Ground.Control...bzip60.2                GSM4486046 r=0.97806 (MADs from group median +0.2)
+Ground.Control...ire1a.4.ire1b.2         GSM4486061 r=0.95175 (MADs from group median -1.7) lowest
+Ground.Control...ire1a.4.ire1b.2         GSM4486062 r=0.95946 (MADs from group median -0.5)
+Ground.Control...ire1a.4.ire1b.2         GSM4486063 r=0.97330 (MADs from group median +1.5)
+Ground.Control...ire1a.4.ire1b.2         GSM4486064 r=0.96697 (MADs from group median +0.5)
+Space.Flight...Wild.Type                 GSM4486065 r=0.98785 (MADs from group median -0.1)
+Space.Flight...Wild.Type                 GSM4486066 r=0.98796 (MADs from group median +0.0)
+Space.Flight...Wild.Type                 GSM4486067 r=0.98872 (MADs from group median +1.0)
+Space.Flight...Wild.Type                 GSM4486068 r=0.99076 (MADs from group median +3.6)
+Space.Flight...Wild.Type                 GSM4486069 r=0.98658 (MADs from group median -1.8) lowest  <- marked not used by depositor
+Space.Flight...bzip28.2                  GSM4486031 r=0.98674 (MADs from group median -1.6) lowest
+Space.Flight...bzip28.2                  GSM4486032 r=0.98778 (MADs from group median -0.5)
+Space.Flight...bzip28.2                  GSM4486033 r=0.98959 (MADs from group median +1.5)
+Space.Flight...bzip28.2                  GSM4486034 r=0.98861 (MADs from group median +0.5)
+Space.Flight...bzip28.2.bzip60.1         GSM4486047 r=0.99300 (MADs from group median +2.2)
+Space.Flight...bzip28.2.bzip60.1         GSM4486048 r=0.98913 (MADs from group median -2.6) lowest
+Space.Flight...bzip28.2.bzip60.1         GSM4486049 r=0.99040 (MADs from group median -1.0)
+Space.Flight...bzip28.2.bzip60.1         GSM4486050 r=0.99121 (MADs from group median +0.0)
+Space.Flight...bzip28.2.bzip60.1         GSM4486051 r=0.99195 (MADs from group median +0.9)  <- marked not used by depositor
+Space.Flight...bzip60.2                  GSM4486039 r=0.98946 (MADs from group median -1.6) lowest
+Space.Flight...bzip60.2                  GSM4486040 r=0.99013 (MADs from group median -0.4)
+Space.Flight...bzip60.2                  GSM4486041 r=0.99057 (MADs from group median +0.4)
+Space.Flight...bzip60.2                  GSM4486042 r=0.99155 (MADs from group median +2.2)
+Space.Flight...ire1a.4.ire1b.2           GSM4486057 r=0.98838 (MADs from group median -1.4) lowest
+Space.Flight...ire1a.4.ire1b.2           GSM4486058 r=0.99239 (MADs from group median +2.2)
+Space.Flight...ire1a.4.ire1b.2           GSM4486059 r=0.99066 (MADs from group median +0.6)
+Space.Flight...ire1a.4.ire1b.2           GSM4486060 r=0.98923 (MADs from group median -0.6)
+
+== distance to own-group centroid against the opposite flight/ground group of the same genotype
+GSM4486051 Space.Flight...bzip28.2.bzip60.1: distance to own group (others) 40.2; to Ground.Control...bzip28.2.bzip60.1 145.9
+GSM4486055 Ground.Control...bzip28.2.bzip60.1: distance to own group (others) 75.8; to Space.Flight...bzip28.2.bzip60.1 169.4
+GSM4486069 Space.Flight...Wild.Type: distance to own group (others) 52.8; to Ground.Control...Wild.Type 164.5
+GSM4486072 Ground.Control...Wild.Type: distance to own group (others) 65.7; to Space.Flight...Wild.Type 150.4
+
+== genotype genes (normalised counts)
+                                         group  bZIP28  bZIP60   IRE1A  IRE1B
+GSM4486031             Space.Flight...bzip28.2  4225.6   605.5  1773.0  442.4
+GSM4486032             Space.Flight...bzip28.2  4128.1   796.6  1855.9  448.5
+GSM4486033             Space.Flight...bzip28.2  4798.0   719.3  1977.1  474.4
+GSM4486034             Space.Flight...bzip28.2  5562.8   730.7  1935.8  501.4
+GSM4486035           Ground.Control...bzip28.2  3472.4  1520.3  2971.6  582.9
+GSM4486036           Ground.Control...bzip28.2  4804.5  1499.6  3248.4  504.8
+GSM4486037           Ground.Control...bzip28.2  2877.0  1795.0  3219.1  571.8
+GSM4486038           Ground.Control...bzip28.2  4443.7  1471.7  3254.9  515.3
+GSM4486039             Space.Flight...bzip60.2  1025.1   273.8  1964.3  521.4
+GSM4486040             Space.Flight...bzip60.2   987.7   338.0  1776.8  476.5
+GSM4486041             Space.Flight...bzip60.2   971.4   261.9  1793.5  414.6
+GSM4486042             Space.Flight...bzip60.2  1028.2   314.1  1871.2  445.8
+GSM4486043           Ground.Control...bzip60.2  1526.8   291.7  3010.2  543.1
+GSM4486044           Ground.Control...bzip60.2  1550.0   306.1  2958.2  417.7
+GSM4486045           Ground.Control...bzip60.2  1359.0   360.8  2617.3  519.4
+GSM4486046           Ground.Control...bzip60.2  1565.9   272.4  3182.0  545.0
+GSM4486047    Space.Flight...bzip28.2.bzip60.1   209.2   249.7  1998.6  500.0
+GSM4486048    Space.Flight...bzip28.2.bzip60.1   211.6   312.1  1960.3  445.5
+GSM4486049    Space.Flight...bzip28.2.bzip60.1   199.6   308.6  1801.6  489.3
+GSM4486050    Space.Flight...bzip28.2.bzip60.1   220.8   318.2  1854.9  455.0
+GSM4486051    Space.Flight...bzip28.2.bzip60.1   198.0   261.4  1990.1  484.9
+GSM4486052  Ground.Control...bzip28.2.bzip60.1   174.3   267.2  3022.3  457.1
+GSM4486053  Ground.Control...bzip28.2.bzip60.1   167.4   350.8  2824.4  533.6
+GSM4486054  Ground.Control...bzip28.2.bzip60.1   130.9   242.8  3247.0  400.2
+GSM4486055  Ground.Control...bzip28.2.bzip60.1   131.0   360.3  2914.9  575.2
+GSM4486056  Ground.Control...bzip28.2.bzip60.1   138.6   240.9  3049.4  532.5
+GSM4486057      Space.Flight...ire1a.4.ire1b.2  1018.7   581.1    65.2  236.1
+GSM4486058      Space.Flight...ire1a.4.ire1b.2  1057.8   610.6    68.3  219.2
+GSM4486059      Space.Flight...ire1a.4.ire1b.2  1025.4   505.4    65.4  200.4
+GSM4486060      Space.Flight...ire1a.4.ire1b.2  1005.5   521.0    60.1  256.0
+GSM4486061    Ground.Control...ire1a.4.ire1b.2  1746.5  1054.5    77.7  155.7
+GSM4486062    Ground.Control...ire1a.4.ire1b.2  1643.0  1160.2   125.7  172.7
+GSM4486063    Ground.Control...ire1a.4.ire1b.2  1614.8  1154.1   121.2  232.7
+GSM4486064    Ground.Control...ire1a.4.ire1b.2  1727.2  1462.3   108.0  218.6
+GSM4486065            Space.Flight...Wild.Type   934.6   640.9  1725.0  407.9
+GSM4486066            Space.Flight...Wild.Type   937.4   695.7  1895.4  502.1
+GSM4486067            Space.Flight...Wild.Type  1028.6   740.4  2031.0  513.9
+GSM4486068            Space.Flight...Wild.Type   992.6   679.1  1716.1  443.9
+GSM4486069            Space.Flight...Wild.Type  1047.4   698.6  1903.1  509.0
+GSM4486070          Ground.Control...Wild.Type  1666.1  1763.2  2934.8  541.6
+GSM4486071          Ground.Control...Wild.Type  1914.7  1775.7  3244.7  462.5
+GSM4486072          Ground.Control...Wild.Type  1535.3  1285.9  3244.6  554.8
+GSM4486073          Ground.Control...Wild.Type  1710.8  1663.5  3180.0  603.5
+GSM4486074          Ground.Control...Wild.Type  1730.9  1778.7  3259.1  510.9
+
+== flight v ground, Welch t-test, genes at BH q < 0.05
+Wild.Type: all 5 v 5: 11635; depositor's 4 v 4 (without GSM4486069, GSM4486072): 9619; other 24 drop-one-each sets: min 9126, median 9527, max 10756
+bzip28.2.bzip60.1: all 5 v 5: 11386; depositor's 4 v 4 (without GSM4486051, GSM4486055): 9186; other 24 drop-one-each sets: min 9069, median 9298, max 10212

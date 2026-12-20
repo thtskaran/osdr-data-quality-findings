@@ -1,0 +1,44 @@
+nasa (20 samples, JSC n=8): A11 vs JSC: 7017
+nasa (20 samples, JSC n=8): A12 vs JSC: 2178
+nasa (20 samples, JSC n=8): A17 vs JSC: 3741
+elapsed 96 s
+split (20 samples, J14 and J58 separate, n=4 each): A11 vs J14: 2361
+split (20 samples, J14 and J58 separate, n=4 each): A12 vs J14: 166
+split (20 samples, J14 and J58 separate, n=4 each): A17 vs J14: 151
+split (20 samples, J14 and J58 separate, n=4 each): A11 vs J58: 11533
+split (20 samples, J14 and J58 separate, n=4 each): A12 vs J58: 9493
+split (20 samples, J14 and J58 separate, n=4 each): A17 vs J58: 10658
+split (20 samples, J14 and J58 separate, n=4 each): J58 vs J14: 8543
+elapsed 122 s
+only14 (16 samples): A11 vs JSC reps 1-4: 1617
+only14 (16 samples): A12 vs JSC reps 1-4: 127
+only14 (16 samples): A17 vs JSC reps 1-4: 74
+elapsed 97 s
+only58 (16 samples): A11 vs JSC reps 5-8: 10723
+only58 (16 samples): A12 vs JSC reps 5-8: 8583
+only58 (16 samples): A17 vs JSC reps 5-8: 9790
+elapsed 101 s
+mix0 (16 samples, control ['GSM5691011', 'GSM5691015', 'GSM5691027', 'GSM5691028']): A11 vs mixed JSC: 3882
+mix0 (16 samples, control ['GSM5691011', 'GSM5691015', 'GSM5691027', 'GSM5691028']): A12 vs mixed JSC: 442
+mix0 (16 samples, control ['GSM5691011', 'GSM5691015', 'GSM5691027', 'GSM5691028']): A17 vs mixed JSC: 1044
+elapsed 120 s
+mix1 (16 samples, control ['GSM5691019', 'GSM5691023', 'GSM5691029', 'GSM5691030']): A11 vs mixed JSC: 4842
+mix1 (16 samples, control ['GSM5691019', 'GSM5691023', 'GSM5691029', 'GSM5691030']): A12 vs mixed JSC: 1213
+mix1 (16 samples, control ['GSM5691019', 'GSM5691023', 'GSM5691029', 'GSM5691030']): A17 vs mixed JSC: 2208
+elapsed 112 s
+mix2 (16 samples, control ['GSM5691011', 'GSM5691019', 'GSM5691027', 'GSM5691029']): A11 vs mixed JSC: 4947
+mix2 (16 samples, control ['GSM5691011', 'GSM5691019', 'GSM5691027', 'GSM5691029']): A12 vs mixed JSC: 1342
+mix2 (16 samples, control ['GSM5691011', 'GSM5691019', 'GSM5691027', 'GSM5691029']): A17 vs mixed JSC: 2324
+elapsed 124 s
+mix3 (16 samples, control ['GSM5691015', 'GSM5691023', 'GSM5691028', 'GSM5691030']): A11 vs mixed JSC: 3722
+mix3 (16 samples, control ['GSM5691015', 'GSM5691023', 'GSM5691028', 'GSM5691030']): A12 vs mixed JSC: 291
+mix3 (16 samples, control ['GSM5691015', 'GSM5691023', 'GSM5691028', 'GSM5691030']): A17 vs mixed JSC: 915
+elapsed 110 s
+mix4 (16 samples, control ['GSM5691011', 'GSM5691023', 'GSM5691027', 'GSM5691030']): A11 vs mixed JSC: 3869
+mix4 (16 samples, control ['GSM5691011', 'GSM5691023', 'GSM5691027', 'GSM5691030']): A12 vs mixed JSC: 357
+mix4 (16 samples, control ['GSM5691011', 'GSM5691023', 'GSM5691027', 'GSM5691030']): A17 vs mixed JSC: 941
+elapsed 122 s
+mix5 (16 samples, control ['GSM5691015', 'GSM5691019', 'GSM5691028', 'GSM5691029']): A11 vs mixed JSC: 4631
+mix5 (16 samples, control ['GSM5691015', 'GSM5691019', 'GSM5691028', 'GSM5691029']): A12 vs mixed JSC: 1044
+mix5 (16 samples, control ['GSM5691015', 'GSM5691019', 'GSM5691028', 'GSM5691029']): A17 vs mixed JSC: 2017
+elapsed 113 s

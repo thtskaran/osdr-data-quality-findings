@@ -1,0 +1,20 @@
+NASA table: probesets with adj.p<0.05 per contrast
+  0 (adult & Ground Control)v(adult & Space Flight)
+  0 (adult & Ground Control)v(third instar larva stage & Ground Control)
+  0 (adult & Ground Control)v(third instar larva stage & Space Flight)
+  0 (adult & Space Flight)v(third instar larva stage & Ground Control)
+  0 (adult & Space Flight)v(third instar larva stage & Space Flight)
+  0 (third instar larva stage & Ground Control)v(third instar larva stage & Space Flight)
+  0 (adult & Space Flight)v(adult & Ground Control)
+  0 (third instar larva stage & Ground Control)v(adult & Ground Control)
+  0 (third instar larva stage & Space Flight)v(adult & Ground Control)
+  0 (third instar larva stage & Ground Control)v(adult & Space Flight)
+  0 (third instar larva stage & Space Flight)v(adult & Space Flight)
+  0 (third instar larva stage & Space Flight)v(third instar larva stage & Ground Control)
+
+Own t-test on raw values with GEO labels (BH over 18952 probesets): larval FL v GL  FDR<0.05: 2429 ; adult F1 v G1 FDR<0.05: 0
+corr(nasa_larva_FLTvGC, raw_larva) = -0.678
+corr(nasa_larva_FLTvGC, raw_adult) = -0.675
+corr(nasa_adult_FLTvGC, raw_larva) = -0.867
+corr(nasa_adult_FLTvGC, raw_adult) = -0.021
+paper genes (36 probesets) with own FDR<0.05 under GEO labels: 30 of 36

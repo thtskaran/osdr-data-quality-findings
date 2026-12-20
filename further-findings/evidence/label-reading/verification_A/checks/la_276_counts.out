@@ -1,0 +1,4 @@
+NASA labels starting_reads pearson r=0.883 spearman=0.868
+NASA labels dada2_filtered pearson r=0.925 spearman=0.954
+archive labels (SP7/SP8 exchanged) starting_reads pearson r=0.872 spearman=0.825
+archive labels (SP7/SP8 exchanged) dada2_filtered pearson r=0.914 spearman=0.911

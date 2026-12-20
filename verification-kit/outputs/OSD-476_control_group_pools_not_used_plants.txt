@@ -1,0 +1,23 @@
+====================================================================================================
+TP02  OSD-476  --  JSC-1A control group of 8 includes 4 plants the depositor marked as not used
+script run: 2026-12-20 02:01:18 UTC
+====================================================================================================
+  group                  n
+  JSC.1A.lunar.simulant  8
+  Apollo.11.regolith     4
+  Apollo.12.regolith     4
+  Apollo.17.regolith     4
+
+--- GEO descriptions of the control-group members that say 'not included'
+  sample      GEO title                           GEO description                               
+  GSM5691027  Col-0, Leaves, JSC-1A, replicate 5  P5J4JSC2 | Not included in the processed data 
+  GSM5691028  Col-0, Leaves, JSC-1A, replicate 6  P6J4JSC2 | Not included in the processed data 
+  GSM5691029  Col-0, Leaves, JSC-1A, replicate 7  P7J4JSC2 | Not included in the processed data 
+  GSM5691030  Col-0, Leaves, JSC-1A, replicate 8  P8J4JSC2 | Not included in the processed data 
+
+Control group: 8 samples; GEO marks 4 of them as not used for the analyses.
+
+Test applied: the JSC-1A group has 8 members and exactly GSM5691027-030 are marked 'not included' by GEO
+(downloaded 0.33 MB in 10 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

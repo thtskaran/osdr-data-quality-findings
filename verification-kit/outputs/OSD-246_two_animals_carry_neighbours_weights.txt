@@ -1,0 +1,12 @@
+====================================================================================================
+N30  OSD-246  --  two animals carry the carcass weights of animals absent from the study
+script run: 2026-12-20 01:58:19 UTC
+====================================================================================================
+  animal (source name)  weight in OSD-246  weights in OSD-243, 244, 245         
+  ISS-T Flight 7        36.7               28.8, 28.8, 28.8              DIFFERS
+  ISS-T GC 6            22.3               28, 28, 28                    DIFFERS
+
+Test applied: both animals have a weight in OSD-246 that differs from the single value given by the three sibling studies
+(downloaded 3.14 MB in 41 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

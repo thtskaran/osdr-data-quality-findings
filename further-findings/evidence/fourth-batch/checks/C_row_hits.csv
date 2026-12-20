@@ -1,0 +1,209 @@
+study,runsheet,row,sample_name,kind,runsheet_value,isa_value
+OSD-87,GLDS-87_array_microarray_v0_runsheet.csv,2,Mmus_C57-6CR_RTN_GC_Rep1,source_name,AEM 16,AEM Control 16
+OSD-87,GLDS-87_array_microarray_v0_runsheet.csv,3,Mmus_C57-6CR_RTN_GC_Rep2,source_name,AEM 18,AEM Control 18
+OSD-87,GLDS-87_array_microarray_v0_runsheet.csv,4,Mmus_C57-6CR_RTN_GC_Rep3,source_name,AEM 20,AEM Control 20
+OSD-87,GLDS-87_array_microarray_v0_runsheet.csv,5,Mmus_C57-6CR_RTN_FLT_Rep1,source_name,STS135 52,Flight 52
+OSD-87,GLDS-87_array_microarray_v0_runsheet.csv,6,Mmus_C57-6CR_RTN_FLT_Rep2,source_name,STS135 54,Flight 54
+OSD-87,GLDS-87_array_microarray_v0_runsheet.csv,7,Mmus_C57-6CR_RTN_FLT_Rep3,source_name,STS135 58,Flight 58
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,2,F08,factor:Factor Value[Spaceflight],0.76G In-flight Control,Space Flight
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,2,F08,factor:Factor Value[Altered Gravity],0.76 G,0.76G by centrifugation
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,3,F18,factor:Factor Value[Spaceflight],0.76G In-flight Control,Space Flight
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,3,F18,factor:Factor Value[Altered Gravity],0.76 G,0.76G by centrifugation
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,4,F03,factor:Factor Value[Spaceflight],0.76G In-flight Control,Space Flight
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,4,F03,factor:Factor Value[Altered Gravity],0.76 G,0.76G by centrifugation
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,5,F13,factor:Factor Value[Spaceflight],0.76G In-flight Control,Space Flight
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,5,F13,factor:Factor Value[Altered Gravity],0.76 G,0.76G by centrifugation
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,6,F28,factor:Factor Value[Altered Gravity],0 G,uG
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,7,F38,factor:Factor Value[Altered Gravity],0 G,uG
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,8,F23,factor:Factor Value[Altered Gravity],0 G,uG
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,9,F33,factor:Factor Value[Altered Gravity],0 G,uG
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,10,F48,factor:Factor Value[Spaceflight],0.76G In-flight Control,Space Flight
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,10,F48,factor:Factor Value[Altered Gravity],0.76 G,0.76G by centrifugation
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,11,F58,factor:Factor Value[Spaceflight],0.76G In-flight Control,Space Flight
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,11,F58,factor:Factor Value[Altered Gravity],0.76 G,0.76G by centrifugation
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,12,F43,factor:Factor Value[Spaceflight],0.76G In-flight Control,Space Flight
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,12,F43,factor:Factor Value[Altered Gravity],0.76 G,0.76G by centrifugation
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,13,F53,factor:Factor Value[Spaceflight],0.76G In-flight Control,Space Flight
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,13,F53,factor:Factor Value[Altered Gravity],0.76 G,0.76G by centrifugation
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,14,F68,factor:Factor Value[Altered Gravity],0 G,uG
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,15,F78,factor:Factor Value[Altered Gravity],0 G,uG
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,16,F63,factor:Factor Value[Altered Gravity],0 G,uG
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,17,F73,factor:Factor Value[Altered Gravity],0 G,uG
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,18,GC14,factor:Factor Value[Altered Gravity],1 G,1G on Earth
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,19,GC16,factor:Factor Value[Altered Gravity],1 G,1G on Earth
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,20,GC01,factor:Factor Value[Altered Gravity],1 G,1G on Earth
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,21,GC13,factor:Factor Value[Altered Gravity],1 G,1G on Earth
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,22,FLS18,factor:Factor Value[Spaceflight],0.76G In-flight Control,Space Flight
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,22,FLS18,factor:Factor Value[Altered Gravity],0.76 G,0.76G by centrifugation
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,23,FLS13,factor:Factor Value[Spaceflight],0.76G In-flight Control,Space Flight
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,23,FLS13,factor:Factor Value[Altered Gravity],0.76 G,0.76G by centrifugation
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,24,FLS28,factor:Factor Value[Altered Gravity],0 G,uG
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,25,FLS38,factor:Factor Value[Altered Gravity],0 G,uG
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,26,FLS23,factor:Factor Value[Altered Gravity],0 G,uG
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,27,FLS33,factor:Factor Value[Altered Gravity],0 G,uG
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,28,FLS48,factor:Factor Value[Spaceflight],0.76G In-flight Control,Space Flight
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,28,FLS48,factor:Factor Value[Altered Gravity],0.76 G,0.76G by centrifugation
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,29,FLS58,factor:Factor Value[Spaceflight],0.76G In-flight Control,Space Flight
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,29,FLS58,factor:Factor Value[Altered Gravity],0.76 G,0.76G by centrifugation
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,30,FLS43,factor:Factor Value[Spaceflight],0.76G In-flight Control,Space Flight
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,30,FLS43,factor:Factor Value[Altered Gravity],0.76 G,0.76G by centrifugation
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,31,FLS53,factor:Factor Value[Spaceflight],0.76G In-flight Control,Space Flight
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,31,FLS53,factor:Factor Value[Altered Gravity],0.76 G,0.76G by centrifugation
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,32,FLS68,factor:Factor Value[Altered Gravity],0 G,uG
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,33,FLS78,factor:Factor Value[Altered Gravity],0 G,uG
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,34,FLS63,factor:Factor Value[Altered Gravity],0 G,uG
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,35,FLS73,factor:Factor Value[Altered Gravity],0 G,uG
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,36,GCS14,factor:Factor Value[Altered Gravity],1 G,1G on Earth
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,37,GCS1,factor:Factor Value[Altered Gravity],1 G,1G on Earth
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,38,GCS13,factor:Factor Value[Altered Gravity],1 G,1G on Earth
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,39,GCS2,factor:Factor Value[Altered Gravity],1 G,1G on Earth
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,40,GCS18,factor:Factor Value[Altered Gravity],1 G,1G on Earth
+OSD-223,GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv,41,GCS17,factor:Factor Value[Altered Gravity],1 G,1G on Earth
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,2,Mmus_C57-6T_LVR_BSL_LAR_Rep1_B2,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,3,Mmus_C57-6T_LVR_BSL_LAR_Rep2_B4,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,4,Mmus_C57-6T_LVR_BSL_LAR_Rep3_B5,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,5,Mmus_C57-6T_LVR_BSL_LAR_Rep4_B10,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,6,Mmus_C57-6T_LVR_BSL_LAR_Rep5_B6,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,7,Mmus_C57-6T_LVR_BSL_LAR_Rep6_B7,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,8,Mmus_C57-6T_LVR_BSL_LAR_Rep7_B8,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,9,Mmus_C57-6T_LVR_BSL_LAR_Rep8_B9,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,10,Mmus_C57-6T_LVR_BSL_LAR_Rep9_B1,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,11,Mmus_C57-6T_LVR_BSL_LAR_Rep10_B3,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,31,Mmus_C57-6T_LVR_BSL_ISS-T_Rep1_B1,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,32,Mmus_C57-6T_LVR_BSL_ISS-T_Rep2_B3,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,33,Mmus_C57-6T_LVR_BSL_ISS-T_Rep3_B4,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,34,Mmus_C57-6T_LVR_BSL_ISS-T_Rep4_B6,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,35,Mmus_C57-6T_LVR_BSL_ISS-T_Rep5_B9,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,36,Mmus_C57-6T_LVR_BSL_ISS-T_Rep6_B10,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,37,Mmus_C57-6T_LVR_BSL_ISS-T_Rep7_B5,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,38,Mmus_C57-6T_LVR_BSL_ISS-T_Rep8_B7,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,39,Mmus_C57-6T_LVR_BSL_ISS-T_Rep9_B8,factor:Factor Value[Duration],1 day,0|0 day
+OSD-245,GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv,40,Mmus_C57-6T_LVR_BSL_ISS-T_Rep10_B2,factor:Factor Value[Duration],1 day,0|0 day
+OSD-246,GLDS-246_rna_seq_bulkRNASeq_v2_runsheet.csv,2,Mmus_C57-6T_SPL_BSL_LAR_Rep1_B3,source_name,LAR Baseline 3 ,LAR Baseline 3
+OSD-246,GLDS-246_rna_seq_bulkRNASeq_v2_runsheet.csv,11,Mmus_C57-6T_SPL_BSL_LAR_Rep10_B2,source_name,LAR Baseline 2 ,LAR Baseline 2
+OSD-246,GLDS-246_rna_seq_bulkRNASeq_v2_runsheet.csv,21,Mmus_C57-6T_SPL_GC_LAR_Rep7_G9,source_name,LAR GC 9 ,LAR GC 9
+OSD-246,GLDS-246_rna_seq_bulkRNASeq_v2_runsheet.csv,22,Mmus_C57-6T_SPL_GC_LAR_Rep8_G10,source_name,LAR GC 10 ,LAR GC 10
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,2,Mmus_C3H-HeJ_KDN_BSL_0days_Rep1_B2,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,3,Mmus_C3H-HeJ_KDN_BSL_0days_Rep2_B4,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,4,Mmus_C3H-HeJ_KDN_BSL_0days_Rep3_B6,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,5,Mmus_C3H-HeJ_KDN_BSL_0days_Rep4_B8,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,6,Mmus_C3H-HeJ_KDN_BSL_0days_Rep5_B12,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,7,Mmus_C3H-HeJ_KDN_BSL_0days_Rep6_B14,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,8,Mmus_C3H-HeJ_KDN_BSL_0days_Rep7_B16,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,9,Mmus_C3H-HeJ_KDN_BSL_0days_Rep8_B18,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,10,Mmus_C3H-HeJ_KDN_BSL_0days_Rep9_B20,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,31,Mmus_C3H-HeJ_KDN_VIV_25days_Rep1_V2,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,32,Mmus_C3H-HeJ_KDN_VIV_25days_Rep2_V6,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,33,Mmus_C3H-HeJ_KDN_VIV_25days_Rep3_V10,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,34,Mmus_C3H-HeJ_KDN_VIV_25days_Rep4_V14,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,35,Mmus_C3H-HeJ_KDN_VIV_25days_Rep5_V18,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,36,Mmus_C3H-HeJ_KDN_VIV_75days_Rep1_V4,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,37,Mmus_C3H-HeJ_KDN_VIV_75days_Rep2_V8,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,38,Mmus_C3H-HeJ_KDN_VIV_75days_Rep3_V12,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,39,Mmus_C3H-HeJ_KDN_VIV_75days_Rep4_V16,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,40,Mmus_C3H-HeJ_KDN_VIV_75days_Rep5_V20,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,41,Mmus_C57-6J_KDN_BSL_0days_Rep1_B1,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,42,Mmus_C57-6J_KDN_BSL_0days_Rep2_B3,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,43,Mmus_C57-6J_KDN_BSL_0days_Rep3_B7,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,44,Mmus_C57-6J_KDN_BSL_0days_Rep4_B9,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,45,Mmus_C57-6J_KDN_BSL_0days_Rep5_B11,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,46,Mmus_C57-6J_KDN_BSL_0days_Rep6_B13,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,47,Mmus_C57-6J_KDN_BSL_0days_Rep7_B15,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,48,Mmus_C57-6J_KDN_BSL_0days_Rep8_B17,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,49,Mmus_C57-6J_KDN_BSL_0days_Rep9_B19,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,69,Mmus_C57-6J_KDN_VIV_25days_Rep1_V1,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,70,Mmus_C57-6J_KDN_VIV_25days_Rep2_V5,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,71,Mmus_C57-6J_KDN_VIV_25days_Rep3_V9,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,72,Mmus_C57-6J_KDN_VIV_25days_Rep4_V13,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,73,Mmus_C57-6J_KDN_VIV_25days_Rep5_V17,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,74,Mmus_C57-6J_KDN_VIV_75days_Rep1_V3,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,75,Mmus_C57-6J_KDN_VIV_75days_Rep2_V7,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,76,Mmus_C57-6J_KDN_VIV_75days_Rep3_V11,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,77,Mmus_C57-6J_KDN_VIV_75days_Rep4_V15,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,78,Mmus_C57-6J_KDN_VIV_75days_Rep5_V19,factor:Factor Value[Treatment],NA,Not Applicable
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,79,RR7_KDN_GCrerun_25days_Blue_Rep1_GR01,source_name,GR01,GCRerun_01
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,80,RR7_KDN_GCrerun_25days_Blue_Rep1_GR02,source_name,GR02,GCRerun_02
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,81,RR7_KDN_GCrerun_25days_White_Rep1_GR03,source_name,GR03,GCRerun_03
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,82,RR7_KDN_GCrerun_25days_White_Rep1_GR04,source_name,GR04,GCRerun_04
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,83,RR7_KDN_GCrerun_75days_Blue_Rep1_GR05,source_name,GR05,GCRerun_05
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,84,RR7_KDN_GCrerun_75days_Blue_Rep1_GR06,source_name,GR06,GCRerun_06
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,85,RR7_KDN_GCrerun_75days_White_Rep1_GR07,source_name,GR07,GCRerun_07
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,86,RR7_KDN_GCrerun_75days_White_Rep1_GR08,source_name,GR08,GCRerun_08
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,87,RR7_KDN_GCrerun_25days_White_Rep2_GR12,source_name,GR12,GCRerun_12
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,88,RR7_KDN_GCrerun_75days_Blue_Rep2_GR14,source_name,GR14,GCRerun_14
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,89,RR7_KDN_GCrerun_75days_White_Rep2_GR15,source_name,GR15,GCRerun_15
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,90,RR7_KDN_GCrerun_75days_White_Rep2_GR16,source_name,GR16,GCRerun_16
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,91,RR7_KDN_GCrerun_25days_Blue_Rep3_GR17,source_name,GR17,GCRerun_17
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,92,RR7_KDN_GCrerun_25days_Blue_Rep3_GR18,source_name,GR18,GCRerun_18
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,93,RR7_KDN_GCrerun_25days_White_Rep3_GR19,source_name,GR19,GCRerun_19
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,94,RR7_KDN_GCrerun_25days_White_Rep3_GR20,source_name,GR20,GCRerun_20
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,95,RR7_KDN_GCrerun_75days_Blue_Rep3_GR21,source_name,GR21,GCRerun_21
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,96,RR7_KDN_GCrerun_75days_Blue_Rep3_GR22,source_name,GR22,GCRerun_22
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,97,RR7_KDN_GCrerun_75days_White_Rep3_GR23,source_name,GR23,GCRerun_23
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,98,RR7_KDN_GCrerun_75days_White_Rep3_GR24,source_name,GR24,GCRerun_24
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,99,RR7_KDN_GCrerun_25days_Blue_Rep4_GR25,source_name,GR25,GCRerun_25
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,100,RR7_KDN_GCrerun_25days_Blue_Rep4_GR26,source_name,GR26,GCRerun_26
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,101,RR7_KDN_GCrerun_25days_White_Rep4_GR27,source_name,GR27,GCRerun_27
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,102,RR7_KDN_GCrerun_25days_White_Rep4_GR28,source_name,GR28,GCRerun_28
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,103,RR7_KDN_GCrerun_75days_Blue_Rep4_GR29,source_name,GR29,GCRerun_29
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,104,RR7_KDN_GCrerun_75days_Blue_Rep4_GR30,source_name,GR30,GCRerun_30
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,105,RR7_KDN_GCrerun_75days_White_Rep4_GR31,source_name,GR31,GCRerun_31
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,106,RR7_KDN_GCrerun_75days_White_Rep4_GR32,source_name,GR32,GCRerun_32
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,107,RR7_KDN_GCrerun_25days_Blue_Rep5_GR33,source_name,GR33,GCRerun_33
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,108,RR7_KDN_GCrerun_25days_Blue_Rep5_GR34,source_name,GR34,GCRerun_34
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,109,RR7_KDN_GCrerun_25days_White_Rep5_GR35,source_name,GR35,GCRerun_35
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,110,RR7_KDN_GCrerun_25days_White_Rep5_GR36,source_name,GR36,GCRerun_36
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,111,RR7_KDN_GCrerun_75days_Blue_Rep5_GR38,source_name,GR38,GCRerun_38
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,112,RR7_KDN_GCrerun_75days_White_Rep5_GR39,source_name,GR39,GCRerun_39
+OSD-253,GLDS-253_rna_seq_bulkRNASeq_v2_runsheet.csv,113,RR7_KDN_GCrerun_75days_White_Rep5_GR40,source_name,GR40,GCRerun_40
+OSD-270,GLDS-270_rna_seq_bulkRNASeq_v2_runsheet.csv,2,RR3_HRT_FLT_F1,source_name,False,RR3_FLT_F1
+OSD-270,GLDS-270_rna_seq_bulkRNASeq_v2_runsheet.csv,3,RR3_HRT_FLT_F2,source_name,False,RR3_FLT_F2
+OSD-270,GLDS-270_rna_seq_bulkRNASeq_v2_runsheet.csv,4,RR3_HRT_FLT_F9,source_name,False,RR3_FLT_F9
+OSD-270,GLDS-270_rna_seq_bulkRNASeq_v2_runsheet.csv,5,RR3_HRT_GC_G7,source_name,False,RR3_GC_G7
+OSD-270,GLDS-270_rna_seq_bulkRNASeq_v2_runsheet.csv,6,RR3_HRT_GC_G8,source_name,False,RR3_GC_G8
+OSD-272,GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv,5,Mmus_C57-6J_SPL_I_GF_FirstSet_Rep4_M4,factor:Factor Value[Order of Preservation],First set of animals processed in a day of operations,Second set of animals processed in a day of operations
+OSD-272,GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv,9,Mmus_C57-6J_SPL_I_GF_SecondSet_Rep4_M7,factor:Factor Value[Order of Preservation],Second set of animals processed in a day of operations,Third set of animals processed in a day of operations
+OSD-272,GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv,13,Mmus_C57-6J_SPL_I_GF_ThirdSet_Rep4_M25,factor:Factor Value[Order of Preservation],Third set of animals processed in a day of operations,Liquid Nitrogen Control Set
+OSD-272,GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv,17,Mmus_C57-6J_SPL_I_LN2_CTRLSet_Rep4_M9,factor:Factor Value[Order of Preservation],Liquid Nitrogen Control Set,First set of animals processed in a day of operations
+OSD-272,GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv,20,Mmus_C57-6J_SPL_PCar_CryoC_FirstSet_Rep3_M57,factor:Factor Value[Order of Preservation],First set of animals processed in a day of operations,Second set of animals processed in a day of operations
+OSD-272,GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv,24,Mmus_C57-6J_SPL_PCar_CryoC_SecondSet_Rep4_M81,factor:Factor Value[Order of Preservation],Second set of animals processed in a day of operations,Third set of animals processed in a day of operations
+OSD-272,GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv,27,Mmus_C57-6J_SPL_PCar_CryoC_ThirdSet_Rep3_M59,factor:Factor Value[Order of Preservation],Third set of animals processed in a day of operations,Fourth set of animals processed in a day of operations
+OSD-272,GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv,31,Mmus_C57-6J_SPL_PCar_CryoC_FourthSet_Rep4_M72,factor:Factor Value[Order of Preservation],Fourth set of animals processed in a day of operations,Dry Ice Control Set
+OSD-272,GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv,34,Mmus_C57-6J_SPL_PCar_DI_CTRLSet_Rep3_M67,factor:Factor Value[Order of Preservation],Dry Ice Control Set,Liquid Nitrogen Control Set
+OSD-272,GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv,38,Mmus_C57-6J_SPL_PCar_LN2_CTRLSet_Rep4_M70,factor:Factor Value[Order of Preservation],Liquid Nitrogen Control Set,First set of animals processed in a day of operations
+OSD-272,GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv,42,Mmus_C57-6J_SPL_WCar_CryoC_FirstSet_Rep4_M83,factor:Factor Value[Order of Preservation],First set of animals processed in a day of operations,Second set of animals processed in a day of operations
+OSD-272,GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv,46,Mmus_C57-6J_SPL_WCar_CryoC_SecondSet_Rep4_M62,factor:Factor Value[Order of Preservation],Second set of animals processed in a day of operations,Third set of animals processed in a day of operations
+OSD-272,GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv,49,Mmus_C57-6J_SPL_WCar_CryoC_ThirdSet_Rep3_M46,factor:Factor Value[Order of Preservation],Third set of animals processed in a day of operations,Fourth set of animals processed in a day of operations
+OSD-272,GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv,52,Mmus_C57-6J_SPL_WCar_CryoC_FourthSet_Rep3_M73,factor:Factor Value[Order of Preservation],Fourth set of animals processed in a day of operations,Dry Ice Control Set
+OSD-272,GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv,56,Mmus_C57-6J_SPL_WCar_DI_CTRLSet_Rep4_M77,factor:Factor Value[Order of Preservation],Dry Ice Control Set,Liquid Nitrogen Control Set
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,20,Atha_Col-0_sl_WT_305nm-4d_CTRL_Rep1,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,21,Atha_Col-0_sl_WT_305nm-4d_CTRL_Rep2,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,22,Atha_Col-0_sl_WT_305nm-4d_CTRL_Rep3,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,23,Atha_Col-0_sl_WT_345nm-4d_CTRL_Rep1,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,24,Atha_Col-0_sl_WT_345nm-4d_CTRL_Rep2,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,25,Atha_Col-0_sl_WT_345nm-4d_CTRL_Rep3,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,26,Atha_Col-0_sl_cop1_345nm-4d_CTRL_Rep1,factor:Factor Value[Light],UV-B light regimen (345 nm),UV-B light regimen (305 nm)
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,26,Atha_Col-0_sl_cop1_345nm-4d_CTRL_Rep1,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,27,Atha_Col-0_sl_cop1_345nm-4d_CTRL_Rep2,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,28,Atha_Col-0_sl_cop1_345nm-4d_CTRL_Rep3,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,29,Atha_Col-0_sl_cop1_305nm-4d_CTRL_Rep1,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,30,Atha_Col-0_sl_cop1_305nm-4d_CTRL_Rep2,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,31,Atha_Col-0_sl_cop1_305nm-4d_CTRL_Rep3,factor:Factor Value[Light],UV-B light regimen (305 nm),UV-B light regimen (345 nm)
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,31,Atha_Col-0_sl_cop1_305nm-4d_CTRL_Rep3,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,32,Atha_Col-0_sl_uvr8_345nm-4d_CTRL_Rep1,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,33,Atha_Col-0_sl_uvr8_345nm-4d_CTRL_Rep2,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,34,Atha_Col-0_sl_uvr8_345nm-4d_CTRL_Rep3,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,35,Atha_Col-0_sl_uvr8_305nm-4d_CTRL_Rep1,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,36,Atha_Col-0_sl_uvr8_305nm-4d_CTRL_Rep2,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-296,GLDS-296_array_microarray_v0_runsheet.csv,37,Atha_Col-0_sl_uvr8_305nm-4d_CTRL_Rep3,factor:Factor Value[Time],0 hour,|Not Applicable
+OSD-331,GLDS-331_rna_seq_bulkRNASeq_v1_runsheet.csv,2,GSM2123857,factor:Factor Value[Microgravity Simulation],1G Control,1G on Earth
+OSD-331,GLDS-331_rna_seq_bulkRNASeq_v1_runsheet.csv,3,GSM2123858,factor:Factor Value[Microgravity Simulation],Simulated microgravity with clinostat,uG by clinostat
+OSD-418,GLDS-418_rna_seq_bulkRNASeq_v1_runsheet.csv,7,MM_GST_PWB40_571577,file_other_sample,mm_gst_pwb100_571576_r1_raw.fastq.gz,mm_gst_pwb40_571577_r1_raw.fastq.gz ## file belongs to assay row of: MM_GST_PWB100_571576
+OSD-719,GLDS-641_rna_seq_bulkRNASeq_v2_runsheet.csv,6,16,file_other_sample,d29_s11_l001_r1_raw.fastq.gz;d29_s11_l001_r2_raw.fastq.gz,d56_s3_l001_r1_raw.fastq.gz;d56_s3_l001_r2_raw.fastq.gz ## file belongs to assay row of: 18
+OSD-719,GLDS-641_rna_seq_bulkRNASeq_v2_runsheet.csv,7,17,file_other_sample,d33_s7_l001_r1_raw.fastq.gz;d33_s7_l001_r2_raw.fastq.gz,d60_s4_l001_r1_raw.fastq.gz;d60_s4_l001_r2_raw.fastq.gz ## file belongs to assay row of: 19
+OSD-719,GLDS-641_rna_seq_bulkRNASeq_v2_runsheet.csv,8,18,file_other_sample,d45_s8_l001_r1_raw.fastq.gz;d45_s8_l001_r2_raw.fastq.gz,d29_s11_l001_r1_raw.fastq.gz;d29_s11_l001_r2_raw.fastq.gz ## file belongs to assay row of: 20
+OSD-719,GLDS-641_rna_seq_bulkRNASeq_v2_runsheet.csv,9,19,file_other_sample,d65_s5_l001_r1_raw.fastq.gz;d65_s5_l001_r2_raw.fastq.gz,d33_s7_l001_r1_raw.fastq.gz;d33_s7_l001_r2_raw.fastq.gz ## file belongs to assay row of: 23
+OSD-719,GLDS-641_rna_seq_bulkRNASeq_v2_runsheet.csv,10,20,file_other_sample,d73_s1_l001_r1_raw.fastq.gz;d73_s1_l001_r2_raw.fastq.gz,d45_s8_l001_r1_raw.fastq.gz;d45_s8_l001_r2_raw.fastq.gz ## file belongs to assay row of: 24
+OSD-719,GLDS-641_rna_seq_bulkRNASeq_v2_runsheet.csv,11,22,file_other_sample,d56_s3_l001_r1_raw.fastq.gz;d56_s3_l001_r2_raw.fastq.gz,d57_s12_l001_r1_raw.fastq.gz;d57_s12_l001_r2_raw.fastq.gz ## file belongs to assay row of: 16
+OSD-719,GLDS-641_rna_seq_bulkRNASeq_v2_runsheet.csv,12,23,file_other_sample,d60_s4_l001_r1_raw.fastq.gz;d60_s4_l001_r2_raw.fastq.gz,d65_s5_l001_r1_raw.fastq.gz;d65_s5_l001_r2_raw.fastq.gz ## file belongs to assay row of: 17
+OSD-719,GLDS-641_rna_seq_bulkRNASeq_v2_runsheet.csv,13,24,file_other_sample,d57_s12_l001_r1_raw.fastq.gz;d57_s12_l001_r2_raw.fastq.gz,d73_s1_l001_r1_raw.fastq.gz;d73_s1_l001_r2_raw.fastq.gz ## file belongs to assay row of: 22

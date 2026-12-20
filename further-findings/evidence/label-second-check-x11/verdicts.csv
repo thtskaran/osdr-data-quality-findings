@@ -1,0 +1,7 @@
+claim,study,verdict,tier,who_is_wrong,one_line
+H1,OSD-192,CONFIRMED,1 (4 ST rows) / 3 (4.2 vs 5.1 run link),NASA metadata (controls); NASA vs ENA (run link),statocyst1-4 control 2015 are the starvation (ST) group in BioSample and paper but Naive/no food-water deprivation/standard housing at NASA; SRR5991570 and SRR5991571 link to 5.1 and 4.2 at NASA but 4.2 and 5.1 at ENA; k-sample identity unresolved
+H2,OSD-276,CONFIRMED,2,NASA metadata,SP7 and SP8 sample locations exchanged (SP7 should be lab aft air vent; SP8 STBD crew quarters air vent)
+H3,OSD-128,CONFIRMED,1,NASA metadata,Time factor crossed: GSM502123 should be 24 h (NASA 4) and GSM502332 should be 4 h (NASA 24)
+H4,OSD-936,NOT CONFIRMED (exclusion documented),3,nobody,1g_2 deliberately excluded and documented in protocol text; QC shows 81.7% rRNA 12.3% unique mapping; only a flag is missing
+H5,OSD-350,CONFIRMED (extra runs) plus NEW larger finding,3 (extra runs) / 1 (run-sample links),NASA assay file,two extra runs SRR12825363 (IIF4SW-F3) and SRR12825367 (IF1SW-F4) are real isolates absent from paper and NASA; and 27 of 30 NASA sample-to-run links differ from paper Table 1 and ENA
+H6,OSD-901,CONFIRMED IN PART,1 if titles are right (85-90% probable),archive self-contradicts; NASA followed the characteristics,6 of 6 GSM have title Space/Ground opposite to treatment field; depositor count table paper directions and lab's other deposits follow titles; cannot be proven without depositor

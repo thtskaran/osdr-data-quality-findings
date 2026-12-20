@@ -1,0 +1,27 @@
+====================================================================================================
+T12  OSD-247  --  three of 54 colon samples contain 2.8% to 11.9% pancreatic enzyme transcripts
+script run: 2026-12-20 01:57:41 UTC
+====================================================================================================
+NASA table: GLDS-247_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv (10.3 MB), read once.
+Samples: 54; marker genes found: 12 of 12; median share 0.0186 %
+  sample column                      pancreas share of counted reads %
+  Mmus_C57-6T_CLN_FLT_LAR_Rep10_F10  11.92                            
+  Mmus_C57-6T_CLN_BSL_LAR_Rep7_B8    6.26                             
+  Mmus_C57-6T_CLN_BSL_LAR_Rep8_B9    2.77                             
+  Mmus_C57-6T_CLN_BSL_LAR_Rep6_B7    0.36                             
+  Mmus_C57-6T_CLN_BSL_LAR_Rep2_B2    0.22                             
+  Mmus_C57-6T_CLN_BSL_LAR_Rep9_B10   0.19                             
+
+Samples above 1%: ['B8', 'B9', 'F10']
+  samples (columns): 54   [the report states: 54]  agrees
+  F10 (LAR column) share of counted reads (%, 1 decimal): 11.9   [the report states: 11.9]  agrees
+  B8 (LAR column) share (%, 1 decimal): 6.3   [the report states: 6.3]  agrees
+  B9 (LAR column) share (%, 1 decimal): 2.8   [the report states: 2.8]  agrees
+  median share (%, 3 decimals): 0.019   [the report states: 0.019]  agrees
+  shares of the ISS-T columns with the short names F10, B8, B9: all below 0.04%: True   [the report states: True]  agrees
+
+Test applied: exactly B8, B9 and F10 exceed 1% of counted reads (all others below)
+Counts compared with the report: 6 of 6 agree.
+(downloaded 11.46 MB in 29 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

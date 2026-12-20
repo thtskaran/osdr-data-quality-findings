@@ -1,0 +1,4 @@
+(a) 12-sample model, NASA grouping, FLT vs GC1-3+rl1-3 (n=3 vs 6): 5727
+(b) 12-sample model, rl as own group, FLT vs GC1-3 (n=3 vs 3): 4342
+(c) 12-sample model, rl as own group, FLT vs rl1-3 (n=3 vs 3; power control): 7248
+elapsed 220 s

@@ -1,0 +1,10 @@
+NASA {'lf': [588948, 588947, 588946, 588945, 588944, 588943], 'lg': [588939, 588938, 588937, 588936, 588935, 588934], 'af': [588942, 588941, 588940], 'ag': [588933, 588932, 588931]}
+NASA larva BH<0.05: 0 BH<0.01: 0 p<0.001: 61 of 18952
+NASA adult BH<0.05: 1 BH<0.01: 0 p<0.001: 74 of 18952
+corrected larva BH<0.05: 1866 BH<0.01: 274 p<0.001: 813 of 18952
+corrected adult BH<0.05: 0 BH<0.01: 0 p<0.001: 10 of 18952
+36 paper probe sets found
+NASA larva: pearson -0.913 spearman -0.880 sign 1/36, paper genes with BH<0.05: 0
+corrected larva: pearson 0.955 spearman 0.945 sign 36/36, paper genes with BH<0.05: 28
+perm null r: mean -0.013 sd 0.720; 95% |r| 0.937; P(r>=corrected)=0.0040; P(r<=NASA)=0.0715
+corrected vs NASA larval fc, all probe sets: r=-0.774

@@ -1,0 +1,95 @@
+GEO GSE81442 samples: 18 ; GSE95388 samples: 16 ; GSM in both: ['GSM2152569', 'GSM2152570', 'GSM2152571', 'GSM2152572', 'GSM2152573', 'GSM2152574', 'GSM2152575', 'GSM2152576', 'GSM2152577', 'GSM2152578']
+
+TP05 raw CEL files: NASA OSD-205 copies (downloaded 19 Dec) against NASA's OSD-147 md5 list
+  control OSD-147 download GSM2152569_11894_Ferl_FA1_ATH1-121501_.CEL.gz: md5 92dfeee278135d419a1ec496bd466308 ; NASA list 92dfeee278135d419a1ec496bd466308 ; match True
+  control OSD-147 download GSM2152578_11910_Ferl_GCB2_ATH1-121501_.CEL.gz: md5 a9d7493d84904f43ff43d45cf6fe9425 ; NASA list a9d7493d84904f43ff43d45cf6fe9425 ; match True
+  control OSD-147 download GSM2152582_11898_Ferl_FA5_ATH1-121501_.CEL.gz: md5 d01870d5c05fe6552d6227b06968e7ca ; NASA list d01870d5c05fe6552d6227b06968e7ca ; match True
+  OSD-205 GSM2152569_11894_Ferl_FA1_ATH1-121501_.CEL.gz  md5 92dfeee278135d419a1ec496bd466308  size 1688065  -> identical OSD-147 file: GSM2152569_11894_Ferl_FA1_ATH1-121501_.CEL.gz
+  OSD-205 GSM2152570_11987_Ferl_FA1.2_ATH1-121501_.CEL.gz  md5 eac06ec001e7711ee582bacb5006fe74  size 1638397  -> identical OSD-147 file: GSM2152570_11987_Ferl_FA1.2_ATH1-121501_.CEL.gz
+  OSD-205 GSM2152571_11895_Ferl_FA2_ATH1-121501_.CEL.gz  md5 735dbfbd275924e517bbe048159cfbc8  size 1739286  -> identical OSD-147 file: GSM2152571_11895_Ferl_FA2_ATH1-121501_.CEL.gz
+  OSD-205 GSM2152572_11904_Ferl_FB1_ATH1-121501_.CEL.gz  md5 305bb0bfd8d30577dd8c722087555c7e  size 1741630  -> identical OSD-147 file: GSM2152572_11904_Ferl_FB1_ATH1-121501_.CEL.gz
+  OSD-205 GSM2152573_11905_Ferl_FB2_ATH1-121501_.CEL.gz  md5 18a1c683d4202de11b5f2455f50b8478  size 1584024  -> identical OSD-147 file: GSM2152573_11905_Ferl_FB2_ATH1-121501_.CEL.gz
+  OSD-205 GSM2152574_11899_Ferl_GCA1_ATH1-121501_.CEL.gz  md5 92e7b0d31ccfe4c7f7dec70c96cc9172  size 1674745  -> identical OSD-147 file: GSM2152574_11899_Ferl_GCA1_ATH1-121501_.CEL.gz
+  OSD-205 GSM2152575_11988_Ferl_GCA1.2_ATH1-121501_.CEL.gz  md5 2f801afcd6fac99a0dd888933ab9cb9a  size 1629508  -> identical OSD-147 file: GSM2152575_11988_Ferl_GCA1.2_ATH1-121501_.CEL.gz
+  OSD-205 GSM2152576_11900_Ferl_GCA2_ATH1-121501_.CEL.gz  md5 cf45ba329c84a3bfd3892eef3c397f5a  size 1769187  -> identical OSD-147 file: GSM2152576_11900_Ferl_GCA2_ATH1-121501_.CEL.gz
+  OSD-205 GSM2152577_11909_Ferl_GCB1_ATH1-121501_.CEL.gz  md5 2e670ac57785515794c106a6529f6b62  size 1572412  -> identical OSD-147 file: GSM2152577_11909_Ferl_GCB1_ATH1-121501_.CEL.gz
+  OSD-205 GSM2152578_11910_Ferl_GCB2_ATH1-121501_.CEL.gz  md5 a9d7493d84904f43ff43d45cf6fe9425  size 1592906  -> identical OSD-147 file: GSM2152578_11910_Ferl_GCB2_ATH1-121501_.CEL.gz
+  OSD-205 GSM2509682_11991_Ferl_FB3.2_ATH1-121501_.CEL.gz  md5 5da75419a94a475dd31dcb5ff02a03d7  size 1617237  -> identical OSD-147 file: none
+  OSD-205 GSM2509683_11907_Ferl_FB4_ATH1-121501_.CEL.gz  md5 25783c4b13a4796f12dffef857cc319a  size 1563132  -> identical OSD-147 file: none
+  OSD-205 GSM2509684_11908_Ferl_FB5_ATH1-121501_.CEL.gz  md5 96ada13e6ad898ecab8aebf9769ee487  size 1727856  -> identical OSD-147 file: none
+  OSD-205 GSM2509685_11911_Ferl_GCB3_ATH1-121501_.CEL.gz  md5 56f53c1b24cb66c71a2ae690d65d9ff3  size 1564949  -> identical OSD-147 file: none
+  OSD-205 GSM2509686_11992_Ferl_GCB3.2_ATH1-121501_.CEL.gz  md5 ff107c76d06afb98c6a33c76b7b0f111  size 1594766  -> identical OSD-147 file: none
+  OSD-205 GSM2509687_11994_Ferl_GCB5.2_ATH1-121501_.CEL.gz  md5 83cb854060f26feba766d8c2220167bb  size 1593353  -> identical OSD-147 file: none
+  OSD-205 CEL files byte-identical to an OSD-147 file: 10 of 16 downloaded
+
+TP05 expression: 22810 probesets in both tables; OSD-147 18 columns, OSD-205 16 columns
+  same-named wild-type columns: identical? Pearson r, max |difference| (log2 units)
+   Atha_Col-0_HypocotylCC_WT_FLT_Rep1       identical=False r=0.99764 max|d|=1.444 median|d|=0.205
+   Atha_Col-0_HypocotylCC_WT_FLT_Rep2       identical=False r=0.99748 max|d|=1.465 median|d|=0.208
+   Atha_Col-0_HypocotylCC_WT_FLT_Rep3       identical=False r=0.99773 max|d|=1.397 median|d|=0.205
+   Atha_Col-0_HypocotylCC_WT_FLT_Rep4       identical=False r=0.99770 max|d|=1.438 median|d|=0.207
+   Atha_Col-0_HypocotylCC_WT_FLT_Rep5       identical=False r=0.99738 max|d|=1.537 median|d|=0.209
+   Atha_Col-0_HypocotylCC_WT_GC_Rep1        identical=False r=0.99768 max|d|=1.385 median|d|=0.203
+   Atha_Col-0_HypocotylCC_WT_GC_Rep2        identical=False r=0.99748 max|d|=1.324 median|d|=0.208
+   Atha_Col-0_HypocotylCC_WT_GC_Rep3        identical=False r=0.99768 max|d|=1.331 median|d|=0.206
+   Atha_Col-0_HypocotylCC_WT_GC_Rep4        identical=False r=0.99744 max|d|=1.413 median|d|=0.208
+   Atha_Col-0_HypocotylCC_WT_GC_Rep5        identical=False r=0.99750 max|d|=1.585 median|d|=0.206
+  best match in OSD-147 for every OSD-205 column (Pearson r):
+   Atha_Col-0_HypocotylCC_WT_FLT_Rep1           -> Atha_Col-0_HypocotylCC_WT_FLT_Rep1           r=0.99764 (next best 0.99171)
+   Atha_Col-0_HypocotylCC_WT_FLT_Rep2           -> Atha_Col-0_HypocotylCC_WT_FLT_Rep2           r=0.99748 (next best 0.98847)
+   Atha_Col-0_HypocotylCC_WT_FLT_Rep3           -> Atha_Col-0_HypocotylCC_WT_FLT_Rep3           r=0.99773 (next best 0.99270)
+   Atha_Col-0_HypocotylCC_WT_FLT_Rep4           -> Atha_Col-0_HypocotylCC_WT_FLT_Rep4           r=0.99770 (next best 0.98950)
+   Atha_Col-0_HypocotylCC_WT_FLT_Rep5           -> Atha_Col-0_HypocotylCC_WT_FLT_Rep5           r=0.99738 (next best 0.98595)
+   Atha_Col-0_HypocotylCC_WT_GC_Rep1            -> Atha_Col-0_HypocotylCC_WT_GC_Rep1            r=0.99768 (next best 0.99298)
+   Atha_Col-0_HypocotylCC_WT_GC_Rep2            -> Atha_Col-0_HypocotylCC_WT_GC_Rep2            r=0.99748 (next best 0.98889)
+   Atha_Col-0_HypocotylCC_WT_GC_Rep3            -> Atha_Col-0_HypocotylCC_WT_GC_Rep3            r=0.99768 (next best 0.99265)
+   Atha_Col-0_HypocotylCC_WT_GC_Rep4            -> Atha_Col-0_HypocotylCC_WT_GC_Rep4            r=0.99744 (next best 0.98874)
+   Atha_Col-0_HypocotylCC_WT_GC_Rep5            -> Atha_Col-0_HypocotylCC_WT_GC_Rep5            r=0.99750 (next best 0.98883)
+   Atha_Col-0_HypocotylCC_HSFA2-KO_FLT_Rep1     -> Atha_Col-0_HypocotylCC_ARG1-KO_GC_Rep1       r=0.98724 (next best 0.98692)
+   Atha_Col-0_HypocotylCC_HSFA2-KO_FLT_Rep2     -> Atha_Col-0_HypocotylCC_WT_FLT_Rep2           r=0.98295 (next best 0.98228)
+   Atha_Col-0_HypocotylCC_HSFA2-KO_FLT_Rep3     -> Atha_Col-0_HypocotylCC_WT_FLT_Rep3           r=0.98480 (next best 0.98473)
+   Atha_Col-0_HypocotylCC_HSFA2-KO_GC_Rep1      -> Atha_Col-0_HypocotylCC_WT_GC_Rep2            r=0.98357 (next best 0.98345)
+   Atha_Col-0_HypocotylCC_HSFA2-KO_GC_Rep2      -> Atha_Col-0_HypocotylCC_ARG1-KO_GC_Rep2       r=0.98630 (next best 0.98575)
+   Atha_Col-0_HypocotylCC_HSFA2-KO_GC_Rep3      -> Atha_Col-0_HypocotylCC_WT_FLT_Rep2           r=0.98158 (next best 0.98083)
+
+data/OSD-147/OSD-147_metadata_GLDS-147-ISA/: mentions of OSD-147/GLDS-147/GSE81442: 203 ; OSD-205/GLDS-205/GSE95388: 0 ; 'shared'/'same samples': 0
+
+data/OSD-205/OSD-205_metadata_GSE95388-ISA/: mentions of OSD-147/GLDS-147/GSE81442: 0 ; OSD-205/GLDS-205/GSE95388: 133 ; 'shared'/'same samples': 0
+
+TP10: OSD-205 rows whose cited accession differs from the accession in NASA's own raw-file name:
+  Atha_Col-0_HypocotylCC_HSFA2-KO_FLT_Rep1   cited GSM2152582 (Source Name GSM2152582; runsheet GSM2152582) | file GSM2509682 | GEO record of the cited accession: FLIGHT BRIC A PDFU-5 327 ARG1 KO [GSE81442]
+  Atha_Col-0_HypocotylCC_HSFA2-KO_FLT_Rep2   cited GSM2152583 (Source Name GSM2152583; runsheet GSM2152583) | file GSM2509683 | GEO record of the cited accession: GROUND BRIC A PDFU-3 333 ARG1 KO Rep1 [GSE81442]
+  Atha_Col-0_HypocotylCC_HSFA2-KO_FLT_Rep3   cited GSM2152584 (Source Name GSM2152584; runsheet GSM2152584) | file GSM2509684 | GEO record of the cited accession: GROUND BRIC A PDFU-3 333 ARG1 KO Rep2 [GSE81442]
+  Atha_Col-0_HypocotylCC_HSFA2-KO_GC_Rep1    cited GSM2152585 (Source Name GSM2152585; runsheet GSM2152585) | file GSM2509685 | GEO record of the cited accession: GROUND BRIC A PDFU-4 334 ARG1 KO [GSE81442]
+  Atha_Col-0_HypocotylCC_HSFA2-KO_GC_Rep2    cited GSM2152586 (Source Name GSM2152586; runsheet GSM2152586) | file GSM2509686 | GEO record of the cited accession: GROUND BRIC A PDFU-5 336 ARG1 KO [GSE81442]
+  Atha_Col-0_HypocotylCC_HSFA2-KO_GC_Rep3    cited GSM2152587 (Source Name GSM2152587; runsheet GSM2152587) | file GSM2509687 | GEO record of the cited accession: not in GSE81442 or GSE95388
+  6 of 16 OSD-205 rows affected
+    GEO record for the file's accession GSM2509682: FLIGHT BRIC B PDFU-3 328 HSFA2 KO Rep2
+    GEO record for the file's accession GSM2509683: FLIGHT BRIC B PDFU-4 329 HSFA2 KO
+    GEO record for the file's accession GSM2509684: FLIGHT BRIC B PDFU-5 330 HSFA2 KO
+    GEO record for the file's accession GSM2509685: GROUND BRIC B PDFU-3 341 HSFA2 KO Rep1
+    GEO record for the file's accession GSM2509686: GROUND BRIC B PDFU-3 341 HSFA2 KO Rep2
+    GEO record for the file's accession GSM2509687: GROUND BRIC B PDFU-5 343 HSFA2 KO Rep2
+
+TP11: OSD-147 rows: NASA field against GEO record of the same GSM
+  FA3    Atha_Col-0_HypocotylCC_ARG1-KO_FLT_Rep1  geno=ARG1 KO canister NASA A3  GEO-title A3  | source desc same as GEO: True  | tissue source same as GEO: True
+  FA3.2  Atha_Col-0_HypocotylCC_ARG1-KO_FLT_Rep2  geno=ARG1 KO canister NASA A3  GEO-title A3  | source desc same as GEO: True  | tissue source same as GEO: True
+  FA4    Atha_Col-0_HypocotylCC_ARG1-KO_FLT_Rep3  geno=ARG1 KO canister NASA A4  GEO-title A4  | source desc same as GEO: True  | tissue source same as GEO: True
+  FA5    Atha_Col-0_HypocotylCC_ARG1-KO_FLT_Rep4  geno=ARG1 KO canister NASA A5  GEO-title A5  | source desc same as GEO: True  | tissue source same as GEO: True
+  GCA3   Atha_Col-0_HypocotylCC_ARG1-KO_GC_Rep1   geno=ARG1 KO canister NASA A3  GEO-title A3  | source desc same as GEO: True  | tissue source same as GEO: True
+  GCA3.2 Atha_Col-0_HypocotylCC_ARG1-KO_GC_Rep2   geno=ARG1 KO canister NASA A3  GEO-title A3  | source desc same as GEO: True  | tissue source same as GEO: True
+  GCA4   Atha_Col-0_HypocotylCC_ARG1-KO_GC_Rep3   geno=ARG1 KO canister NASA A4  GEO-title A4  | source desc same as GEO: True  | tissue source same as GEO: True
+  GCA5   Atha_Col-0_HypocotylCC_ARG1-KO_GC_Rep4   geno=ARG1 KO canister NASA A5  GEO-title A5  | source desc same as GEO: True  | tissue source same as GEO: True
+  FA1    Atha_Col-0_HypocotylCC_WT_FLT_Rep1       geno=Wild Type canister NASA A1  GEO-title A1  | source desc same as GEO: True  | tissue source same as GEO: False
+  FA1.2  Atha_Col-0_HypocotylCC_WT_FLT_Rep2       geno=Wild Type canister NASA A1  GEO-title A1  | source desc same as GEO: True  | tissue source same as GEO: False
+  FA2    Atha_Col-0_HypocotylCC_WT_FLT_Rep3       geno=Wild Type canister NASA A1  GEO-title A2  | source desc same as GEO: False | tissue source same as GEO: False
+  FB1    Atha_Col-0_HypocotylCC_WT_FLT_Rep4       geno=Wild Type canister NASA A1  GEO-title B1  | source desc same as GEO: False | tissue source same as GEO: False
+  FB2    Atha_Col-0_HypocotylCC_WT_FLT_Rep5       geno=Wild Type canister NASA A1  GEO-title B2  | source desc same as GEO: False | tissue source same as GEO: False
+  GCA1   Atha_Col-0_HypocotylCC_WT_GC_Rep1        geno=Wild Type canister NASA A1  GEO-title A1  | source desc same as GEO: False | tissue source same as GEO: False
+  GCA1.2 Atha_Col-0_HypocotylCC_WT_GC_Rep2        geno=Wild Type canister NASA A1  GEO-title A1  | source desc same as GEO: False | tissue source same as GEO: False
+  GCA2   Atha_Col-0_HypocotylCC_WT_GC_Rep3        geno=Wild Type canister NASA A1  GEO-title A2  | source desc same as GEO: False | tissue source same as GEO: False
+  GCB1   Atha_Col-0_HypocotylCC_WT_GC_Rep4        geno=Wild Type canister NASA A1  GEO-title B1  | source desc same as GEO: False | tissue source same as GEO: False
+  GCB2   Atha_Col-0_HypocotylCC_WT_GC_Rep5        geno=Wild Type canister NASA A1  GEO-title B2  | source desc same as GEO: False | tissue source same as GEO: False
+  rows with canister/position differing from the GEO title: 6 of 18
+  rows with source description differing from GEO: 8 of 18
+  rows with tissue source differing from GEO: 10 of 18

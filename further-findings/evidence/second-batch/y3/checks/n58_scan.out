@@ -1,0 +1,14 @@
+contrasts in OSD-235 with a count equal to a claimed number:
+7203 (Euthasol IP & Dry Ice & Not Applicable & Carcass & 0 day)v(Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)
+9199 (Euthasol IP & Liquid Nitrogen & Not Applicable & Carcass & 0 day)v(Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)
+3413 (Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)v(Euthasol IP & RNALater & Not Applicable & Carcass & 0 day)
+7203 (Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)v(Euthasol IP & Dry Ice & Not Applicable & Carcass & 0 day)
+9199 (Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)v(Euthasol IP & Liquid Nitrogen & Not Applicable & Carcass & 0 day)
+3413 (Euthasol IP & RNALater & Not Applicable & Carcass & 0 day)v(Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)
+largest counts:
+9199 (Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)v(Euthasol IP & Liquid Nitrogen & Not Applicable & Carcass & 0 day)
+9199 (Euthasol IP & Liquid Nitrogen & Not Applicable & Carcass & 0 day)v(Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)
+7844 (Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)v(Euthasol IP & Dry Ice & Not Applicable & Carcass & 70 day)
+7844 (Euthasol IP & Dry Ice & Not Applicable & Carcass & 70 day)v(Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)
+7203 (Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)v(Euthasol IP & Dry Ice & Not Applicable & Carcass & 0 day)
+7203 (Euthasol IP & Dry Ice & Not Applicable & Carcass & 0 day)v(Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)

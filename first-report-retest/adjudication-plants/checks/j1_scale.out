@@ -1,0 +1,29 @@
+
+== MAIN: GLDS-217_rna_seq_Normalized_Counts.csv; genes kept 20162 of 23251; filter linear mean > 20
+  Pearson log2(x+1)    same-organ n=30 min 0.962 (max 0.992) | different-organ n=36 max 0.579 (min 0.522)
+  Pearson linear       same-organ n=30 min 0.865 (max 0.998) | different-organ n=36 max 0.419 (min 0.210)
+  Spearman             same-organ n=30 min 0.966 (max 0.996) | different-organ n=36 max 0.707 (min 0.658)
+
+Organ used, with RBCS1A (AT1G67090) and PRP3 (AT3G62680) normalised counts:
+  Atha_Ws_root_GC_Rep1     root  RBCS1A       3380 PRP3     3943
+  Atha_Ws_root_GC_Rep2     root  RBCS1A       3625 PRP3     3190
+  Atha_Ws_root_GC_Rep3     root  RBCS1A       4753 PRP3     4722
+  Atha_Ws_root_FLT_Rep1    leaf  RBCS1A     727758 PRP3       11
+  Atha_Ws_root_FLT_Rep2    leaf  RBCS1A     590878 PRP3        7
+  Atha_Ws_root_FLT_Rep3    leaf  RBCS1A     605018 PRP3       15
+  Atha_Ws_leaf_GC_Rep1     root  RBCS1A       5652 PRP3     4204
+  Atha_Ws_leaf_GC_Rep2     root  RBCS1A       8091 PRP3     2915
+  Atha_Ws_leaf_GC_Rep3     root  RBCS1A       3628 PRP3     4816
+  Atha_Ws_leaf_FLT_Rep1    leaf  RBCS1A     558415 PRP3       15
+  Atha_Ws_leaf_FLT_Rep2    leaf  RBCS1A     600219 PRP3       13
+  Atha_Ws_leaf_FLT_Rep3    leaf  RBCS1A     614591 PRP3       23
+
+== SENSITIVITY: GLDS-217_rna_seq_Normalized_Counts.csv; genes kept 19240 of 23251; filter log2 mean > log2(21)
+  Pearson log2(x+1)    same-organ n=30 min 0.959 (max 0.993) | different-organ n=36 max 0.567 (min 0.506)
+  Pearson linear       same-organ n=30 min 0.865 (max 0.998) | different-organ n=36 max 0.417 (min 0.209)
+  Spearman             same-organ n=30 min 0.963 (max 0.996) | different-organ n=36 max 0.685 (min 0.635)
+
+== SENSITIVITY: GLDS-217_rna_seq_Unnormalized_Counts.csv; genes kept 20203 of 32833; filter linear mean > 20
+  Pearson log2(x+1)    same-organ n=30 min 0.964 (max 0.992) | different-organ n=36 max 0.584 (min 0.526)
+  Pearson linear       same-organ n=30 min 0.865 (max 0.998) | different-organ n=36 max 0.420 (min 0.211)
+  Spearman             same-organ n=30 min 0.966 (max 0.996) | different-organ n=36 max 0.708 (min 0.660)

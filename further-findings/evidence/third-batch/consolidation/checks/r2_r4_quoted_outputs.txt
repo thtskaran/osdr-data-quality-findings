@@ -1,0 +1,27 @@
+# Reconciliation 2 and 4: lines copied from the two checks' saved outputs (no new computation)
+## OSD-38, first check (plants/checks/tp01_osd38.out): two-group models, only the samples in the contrast
+58:  VALIDATION: our FLT v GC+RL padj<0.05: 5072 ; NASA's table: 5639 ; Pearson r of log2FC with NASA's: 0.9974 (27724 genes)
+60:  FLT v GC+RL (3 v 6): 5072   with |log2FC|>=1: 1826
+61:  FLT v GC (3 v 3):    3783   with |log2FC|>=1: 1537
+## OSD-38, second check (x7/checks/d1_b_full.out): one model of all 12 samples; and x7/checks/d1_c_chunks.out two-group lines
+(a) 12-sample model, NASA grouping, FLT vs GC1-3+rl1-3 (n=3 vs 6): 5727
+(b) 12-sample model, rl as own group, FLT vs GC1-3 (n=3 vs 3): 4342
+(c) 12-sample model, rl as own group, FLT vs rl1-3 (n=3 vs 3; power control): 7248
+elapsed 220 s
+1:subset  0: FLT(3) vs ['GC_G2S1', 'GC_G2S2', 'GC_G2S3'] n=3 rl_in_subset=0: 3783
+24:subset 20: FLT(3) vs ['GC_G2S1', 'GC_G2S2', 'GC_G2S3', 'RNAlat_rl1', 'RNAlat_rl2', 'RNAlat_rl3'] n=6 rl_in_subset=3: 5072
+## OSD-510, first check (plants/checks/tp03_osd510_de_wt.out): one model of all 48 samples
+    20 |       3716 (     1362) |     3782 (  1400) r=0.999 |         1154 (        577) |     0.713 | 2790 / 162 / 992
+    90 |       6903 (     2310) |     6993 (  2329) r=0.999 |         4284 (       1627) |     0.845 | 3328 / 619 / 3665
+  1440 |       2234 (      679) |     2276 (   682) r=0.999 |         1633 (        510) |     0.792 | 1076 / 433 / 1200
+## OSD-510, second check (x7/checks/d3_b_deseq.out): 24 wild-type samples in the model (first block) and all 48 (last block)
+pooled (24 samples; WT mocks pooled n=12): WT_IR_20min vs WT_mock: 4337
+pooled (24 samples; WT mocks pooled n=12): WT_IR_24h vs WT_mock: 2408
+matched model (24 WT samples; mocks by time n=2): IR_20min vs mock_20min: 1083  [time-matched]
+matched model (24 WT samples; mocks by time n=2): IR_20min vs mock_1h30min: 4140  [non-matched (power control)]
+matched model (24 WT samples; mocks by time n=2): IR_20min vs mock_3h: 5964  [non-matched (power control)]
+matched model (24 WT samples; mocks by time n=2): IR_20min vs mock_6h: 5391  [non-matched (power control)]
+matched model (24 WT samples; mocks by time n=2): IR_20min vs mock_12h: 4520  [non-matched (power control)]
+matched model (24 WT samples; mocks by time n=2): IR_20min vs mock_24h: 5056  [non-matched (power control)]
+pooled48 (48 samples; WT mocks pooled n=12): WT_IR_20min vs WT_mock: 3782
+pooled48 (48 samples; WT mocks pooled n=12): WT_IR_24h vs WT_mock: 2276

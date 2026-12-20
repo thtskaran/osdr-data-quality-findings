@@ -1,0 +1,16 @@
+OSD-379 GLDS-379_rna_seq_bulkRNASeq_v2_runsheet.csv live_size=60386 local_size=60386 same=True date_updated=2025-09-09
+OSD-379 GLDS-379_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv live_size=22520654 local_size=22520654 same=True date_updated=2025-09-09
+OSD-379 GLDS-379_rna_seq_differential_expression_GLbulkRNAseq.csv live_size=524614708 local_size=524614708 same=True date_updated=2025-09-09
+OSD-379 GLDS-379_rna_seq_SampleTable_GLbulkRNAseq.csv live_size=12908 local_size=12908 same=True date_updated=2025-09-09
+OSD-48 GLDS-48_rna_seq_bulkRNASeq_v2_runsheet.csv live_size=3972 local_size=3972 same=True date_updated=2025-10-21
+OSD-48 GLDS-48_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv live_size=3366928 local_size=3366928 same=True date_updated=2025-10-21
+OSD-48 GLDS-48_rna_seq_differential_expression_GLbulkRNAseq.csv live_size=35945532 local_size=35945532 same=True date_updated=2025-10-21
+OSD-48 GLDS-48_rna_seq_SampleTable_GLbulkRNAseq.csv live_size=866 local_size=866 same=True date_updated=2025-10-21
+OSD-720 GLDS-699_rna_seq_bulkRNASeq_v2_runsheet.csv live_size=20939 local_size=20939 same=True date_updated=2026-04-23
+OSD-720 GLDS-699_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv live_size=10248968 local_size=10248968 same=True date_updated=2026-04-23
+OSD-720 GLDS-699_rna_seq_differential_expression_GLbulkRNAseq.csv live_size=257566012 local_size=257566012 same=True date_updated=2026-04-23
+OSD-720 GLDS-699_rna_seq_SampleTable_GLbulkRNAseq.csv live_size=3175 local_size=3175 same=True date_updated=2026-04-23
+OSD-245 GLDS-245_rna_seq_differential_expression_GLbulkRNAseq.csv live_size=95587749 local_size=95587749 same=True date_updated=2026-09-02
+OSD-245 GLDS-245_rna_seq_SampleTable_GLbulkRNAseq.csv live_size=5017 local_size=5017 same=True date_updated=2026-09-02
+OSD-245 GLDS-245_rna_seq_bulkRNASeq_v2_runsheet.csv live_size=26656 local_size=26656 same=True date_updated=2026-09-02
+OSD-245 GLDS-245_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv live_size=10533217 local_size=10533217 same=True date_updated=2026-09-02

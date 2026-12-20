@@ -1,0 +1,76 @@
+GSM9055343 M1 Mix 50 cGy | NASA: M1 mixed radiation 50 Normal Diet Male | ok
+GSM9055344 M4 Mix 50 cGy | NASA: M4 mixed radiation 50 Normal Diet Male | ok
+GSM9055345 M5 Mix 50 cGy | NASA: M5 mixed radiation 50 Normal Diet Male | ok
+GSM9055346 M6 Sham 0 cGy | NASA: M6 sham-irradiated 0 Normal Diet Male | ok
+GSM9055347 M7 Sham 0 cGy | NASA: M7 sham-irradiated 0 Normal Diet Male | ok
+GSM9055348 M8 Sham 0 cGy | NASA: M8 sham-irradiated 0 Normal Diet Male | ok
+GSM9055349 M9 Sham 0 cGy | NASA: M9 sham-irradiated 0 Normal Diet Male | ok
+GSM9055350 M10 Sham 0 cGy | NASA: M10 sham-irradiated 0 Normal Diet Male | ok
+GSM9055351 M11 Sham 0 cGy | NASA: M11 sham-irradiated 0 Western Diet Male | ok
+GSM9055352 M12 Sham 0 cGy | NASA: M12 sham-irradiated 0 Western Diet Male | ok
+GSM9055353 M13 Sham 0 cGy | NASA: M13 sham-irradiated 0 Western Diet Male | ok
+GSM9055354 M14 Sham 0 cGy | NASA: M14 sham-irradiated 0 Western Diet Male | ok
+GSM9055355 M15 Sham 0 cGy | NASA: M15 sham-irradiated 0 Western Diet Male | ok
+GSM9055356 M16 Gamma 100 cGy | NASA: M16 cesium-137 gamma radiation 100 Normal Diet Male | ok
+GSM9055357 M17 Gamma 100 cGy | NASA: M17 cesium-137 gamma radiation 100 Normal Diet Male | ok
+GSM9055358 M18 Gamma 100 cGy | NASA: M18 cesium-137 gamma radiation 100 Normal Diet Male | ok
+GSM9055359 M19 Gamma 100 cGy | NASA: M19 cesium-137 gamma radiation 100 Normal Diet Male | ok
+GSM9055360 M20 Gamma 100 cGy | NASA: M20 cesium-137 gamma radiation 100 Normal Diet Male | ok
+GSM9055361 M21 Mix 50 cGy | NASA: M21 mixed radiation 50 Normal Diet Male | ok
+GSM9055362 M22 Mix 50 cGy | NASA: M22 mixed radiation 50 Normal Diet Male | ok
+GSM9055363 M23 Mix 50 cGy | NASA: M23 mixed radiation 50 Normal Diet Male | ok
+GSM9055364 M24 Mix 50 cGy | NASA: M24 mixed radiation 50 Normal Diet Male | ok
+GSM9055365 M25 Mix 50 cGy | NASA: M25 mixed radiation 50 Normal Diet Male | ok
+GSM9055366 M26 Sham 0 cGy | NASA: M26 sham-irradiated 0 Normal Diet Male | ok
+GSM9055367 M27 Sham 0 cGy | NASA: M27 sham-irradiated 0 Normal Diet Male | ok
+GSM9055368 M28 Sham 0 cGy | NASA: M28 sham-irradiated 0 Normal Diet Male | ok
+GSM9055369 M29 Sham 0 cGy | NASA: M29 sham-irradiated 0 Normal Diet Male | ok
+GSM9055370 M30 Sham 0 cGy | NASA: M30 sham-irradiated 0 Normal Diet Male | ok
+GSM9055371 M31 Sham 0 cGy | NASA: M31 sham-irradiated 0 Western Diet Male | ok
+GSM9055372 M32 Sham 0 cGy | NASA: M32 sham-irradiated 0 Western Diet Male | ok
+GSM9055373 M33 Sham 0 cGy | NASA: M33 sham-irradiated 0 Western Diet Male | ok
+GSM9055374 M34 Sham 0 cGy | NASA: M34 sham-irradiated 0 Western Diet Male | ok
+GSM9055375 M35 Sham 0 cGy | NASA: M35 sham-irradiated 0 Western Diet Male | ok
+GSM9055376 M36 Gamma 100 cGy | NASA: M36 cesium-137 gamma radiation 100 Normal Diet Male | ok
+GSM9055377 M37 Gamma 100 cGy | NASA: M37 cesium-137 gamma radiation 100 Normal Diet Male | ok
+GSM9055378 M38 Gamma 100 cGy | NASA: M38 cesium-137 gamma radiation 100 Normal Diet Male | ok
+GSM9055379 M39 Gamma 100 cGy | NASA: M39 cesium-137 gamma radiation 100 Normal Diet Male | ok
+GSM9055380 M40 Gamma 100 cGy | NASA: M40 cesium-137 gamma radiation 100 Normal Diet Male | ok
+GSM9055381 F1 Mix 50 cGy | NASA: F1 mixed radiation 50 Normal Diet Female | ok
+GSM9055382 F2 Mix 50 cGy | NASA: F2 mixed radiation 50 Normal Diet Female | ok
+GSM9055383 F3 Mix 50 cGy | NASA: F3 mixed radiation 50 Normal Diet Female | ok
+GSM9055384 F4 Mix 50 cGy | NASA: F4 mixed radiation 50 Normal Diet Female | ok
+GSM9055385 F5 Mix 50 cGy | NASA: F5 mixed radiation 50 Normal Diet Female | ok
+GSM9055386 F6 Sham 0 cGy | NASA: F6 sham-irradiated 0 Normal Diet Female | ok
+GSM9055387 F7 Sham 0 cGy | NASA: F7 sham-irradiated 0 Normal Diet Female | ok
+GSM9055388 F8 Sham 0 cGy | NASA: F8 sham-irradiated 0 Normal Diet Female | ok
+GSM9055389 F9 Sham 0 cGy | NASA: F9 sham-irradiated 0 Normal Diet Female | ok
+GSM9055390 F11 Sham 0 cGy | NASA: F11 sham-irradiated 0 Western Diet Female | ok
+GSM9055391 F12 Sham 0 cGy | NASA: F12 sham-irradiated 0 Western Diet Female | ok
+GSM9055392 F13 Sham 0 cGy | NASA: F13 sham-irradiated 0 Western Diet Female | ok
+GSM9055393 F14 Sham 0 cGy | NASA: F14 sham-irradiated 0 Western Diet Female | ok
+GSM9055394 F15 Sham 0 cGy | NASA: F15 sham-irradiated 0 Western Diet Female | ok
+GSM9055395 F16 Gamma 0 cGy | NASA: F16 cesium-137 gamma radiation 0 Normal Diet Female | ok
+GSM9055396 F17 Gamma 100 cGy | NASA: F17 cesium-137 gamma radiation 100 Normal Diet Female | ok
+GSM9055397 F18 Gamma 100 cGy | NASA: F18 cesium-137 gamma radiation 100 Normal Diet Female | ok
+GSM9055398 F19 Gamma 100 cGy | NASA: F19 cesium-137 gamma radiation 100 Normal Diet Female | ok
+GSM9055399 F21 Mix 50 cGy | NASA: F21 mixed radiation 50 Normal Diet Female | ok
+GSM9055400 F22 Mix 50 cGy | NASA: F22 mixed radiation 50 Normal Diet Female | ok
+GSM9055401 F23 Mix 50 cGy | NASA: F23 mixed radiation 50 Normal Diet Female | ok
+GSM9055402 F24 Mix 50 cGy | NASA: F24 mixed radiation 50 Normal Diet Female | ok
+GSM9055403 F25 Mix 50 cGy | NASA: F25 mixed radiation 50 Normal Diet Female | ok
+GSM9055404 F26 Sham 0 cGy | NASA: F26 sham-irradiated 0 Normal Diet Female | ok
+GSM9055405 F27 Sham 0 cGy | NASA: F27 sham-irradiated 0 Normal Diet Female | ok
+GSM9055406 F28 Sham 0 cGy | NASA: F28 sham-irradiated 0 Normal Diet Female | ok
+GSM9055407 F29 Sham 0 cGy | NASA: F29 sham-irradiated 0 Normal Diet Female | ok
+GSM9055408 F30 Sham 0 cGy | NASA: F30 sham-irradiated 0 Normal Diet Female | ok
+GSM9055409 F31 Sham 0 cGy | NASA: F31 sham-irradiated 0 Western Diet Female | ok
+GSM9055410 F32 Sham 0 cGy | NASA: F32 sham-irradiated 0 Western Diet Female | ok
+GSM9055411 F33 Sham 0 cGy | NASA: F33 sham-irradiated 0 Western Diet Female | ok
+GSM9055412 F34 Sham 0 cGy | NASA: F34 sham-irradiated 0 Western Diet Female | ok
+GSM9055413 F35 Sham 0 cGy | NASA: F35 sham-irradiated 0 Western Diet Female | ok
+GSM9055414 F36 Gamma 100 cGy | NASA: F36 cesium-137 gamma radiation 100 Normal Diet Female | ok
+GSM9055415 F37 Gamma 100 cGy | NASA: F37 cesium-137 gamma radiation 100 Normal Diet Female | ok
+GSM9055416 F38 Gamma 100 cGy | NASA: F38 cesium-137 gamma radiation 100 Normal Diet Female | ok
+GSM9055417 F39 Gamma 100 cGy | NASA: F39 cesium-137 gamma radiation 100 Normal Diet Female | ok
+GSM9055418 F40 Gamma 100 cGy | NASA: F40 cesium-137 gamma radiation 100 Normal Diet Female | ok

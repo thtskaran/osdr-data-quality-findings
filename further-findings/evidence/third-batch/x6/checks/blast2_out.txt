@@ -1,0 +1,96 @@
+<p><!--
+QBlastInfoBegin
+	Status=READY
+QBlastInfoEnd
+--><p>
+<PRE>
+
+BLASTN 2.18.0+
+Reference: Zheng Zhang, Scott Schwartz, Lukas Wagner, and
+Webb Miller (2000), "A greedy algorithm for aligning DNA
+sequences", J Comput Biol 2000; 7(1-2):203-14.
+
+
+Reference for database indexing: Aleksandr Morgulis, George
+Coulouris, Yan Raytselis, Thomas L. Madden, Richa Agarwala,
+Alejandro A. Schaffer (2008), "Database Indexing for
+Production MegaBLAST Searches", Bioinformatics 24:1757-1764.
+
+
+RID: JCKUWD16014
+
+
+Database: Core nucleotide BLAST database
+           133,840,724 sequences; 1,113,745,853,336 total letters
+Query= u0
+
+Length=80
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+OQ915117.1 Mus musculus clone BAC MEF_1 45S ribosomal RNA and ...  145     1e-30  100%      
+OQ915115.1 Mus musculus clone BAC JH_40 45S ribosomal RNA and ...  145     1e-30  100%      
+OQ858940.1 Mus musculus clone BAC 6_3 45S ribosomal RNA and 18...  145     1e-30  100%      
+Query= u1
+
+Length=80
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+XR_016685774.1 PREDICTED: Nomascus leucogenys 28S ribosomal RN...  143     4e-30  99%       
+XR_010971550.1 PREDICTED: Heterodontus francisci 28S ribosomal...  143     4e-30  99%       
+XR_011959405.1 PREDICTED: Chiloscyllium punctatum 28S ribosoma...  141     1e-29  99%       
+Query= u2
+
+Length=80
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+XR_012769123.1 PREDICTED: Odontesthes bonariensis 28S ribosoma...  147     3e-31  100%      
+XR_012769121.1 PREDICTED: Odontesthes bonariensis 28S ribosoma...  147     3e-31  100%      
+DQ028239.1 Photoplagios sp. Madagascar 28S ribosomal RNA gene,...  147     3e-31  100%      
+Query= u3
+
+Length=80
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+CP165990.1 Mycoplasmopsis arginini strain LGL1 chromosome, com...  143     4e-30  99%       
+CP143577.1 Mycoplasmopsis arginini strain NCTC 10129 chromosom...  137     2e-28  98%       
+LR215044.1 Mycoplasma arginini strain NCTC10129 genome assembl...  137     2e-28  98%       
+  Database: Core nucleotide BLAST database
+    Posted date:  Dec 12, 2026  1:21 AM
+  Number of letters in database: 1,113,745,853,336
+  Number of sequences in database:  133,840,724
+
+Lambda      K        H
+    1.33    0.621     1.12 
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+Matrix: blastn matrix:1 -2
+Gap Penalties: Existence: 0, Extension: 0
+Number of Sequences: 133840724
+Number of Hits to DB: 0
+Number of extensions: 0
+Number of successful extensions: 0
+Number of sequences better than 10: 5740
+Number of HSP's better than 10 without gapping: 0
+Number of HSP's gapped: 6906
+Number of HSP's successfully gapped: 6906
+Length of database: 1113745853336
+A: 0
+X1: 13 (25.0 bits)
+X2: 32 (59.1 bits)
+X3: 54 (99.7 bits)
+S1: 13 (25.1 bits)
+
+

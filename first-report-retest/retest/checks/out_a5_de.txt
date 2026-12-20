@@ -1,0 +1,6 @@
+all Space.Flight v Ground.Control n 27 padj<0.05 2233
+all Space.Flight v Vivarium.Control n 27 padj<0.05 5190
+all Ground.Control v Vivarium.Control n 27 padj<0.05 2947
+minusV1 Space.Flight v Ground.Control n 26 padj<0.05 4405
+minusV1 Space.Flight v Vivarium.Control n 26 padj<0.05 7260
+minusV1 Ground.Control v Vivarium.Control n 26 padj<0.05 4551

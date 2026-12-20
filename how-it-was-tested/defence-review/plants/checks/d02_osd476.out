@@ -1,0 +1,57 @@
+JSC ['GSM5691011', 'GSM5691015', 'GSM5691019', 'GSM5691023', 'GSM5691027', 'GSM5691028', 'GSM5691029', 'GSM5691030'] suspect ['GSM5691027', 'GSM5691028', 'GSM5691029', 'GSM5691030'] rest ['GSM5691011', 'GSM5691015', 'GSM5691019', 'GSM5691023']
+sites {'11': ['GSM5691012', 'GSM5691016', 'GSM5691020', 'GSM5691024'], '12': ['GSM5691013', 'GSM5691017', 'GSM5691021', 'GSM5691025'], '17': ['GSM5691014', 'GSM5691018', 'GSM5691022', 'GSM5691026']}
+library sizes (M): {'GSM5691011': np.float64(46.8), 'GSM5691012': np.float64(38.2), 'GSM5691013': np.float64(42.4), 'GSM5691014': np.float64(46.7), 'GSM5691015': np.float64(51.4), 'GSM5691016': np.float64(50.4), 'GSM5691017': np.float64(51.1), 'GSM5691018': np.float64(56.0), 'GSM5691019': np.float64(47.3), 'GSM5691020': np.float64(46.7), 'GSM5691021': np.float64(44.8), 'GSM5691022': np.float64(46.9), 'GSM5691023': np.float64(49.7), 'GSM5691024': np.float64(40.0), 'GSM5691025': np.float64(44.9), 'GSM5691026': np.float64(45.7), 'GSM5691027': np.float64(51.8), 'GSM5691028': np.float64(49.8), 'GSM5691029': np.float64(43.0), 'GSM5691030': np.float64(47.6)}
+
+NASA published genes Adj.p<0.05:
+  (Apollo 11 regolith)v(JSC-1A lunar simulant): 6923
+  (Apollo 12 regolith)v(JSC-1A lunar simulant): 2141
+  (Apollo 17 regolith)v(JSC-1A lunar simulant): 3631
+  (JSC-1A lunar simulant)v(Apollo 11 regolith): 6923
+  (JSC-1A lunar simulant)v(Apollo 12 regolith): 2141
+  (JSC-1A lunar simulant)v(Apollo 17 regolith): 3631
+
+1. Split test inside JSC-1A group (8 samples, 35 splits)
+  * 11+15+19+23    v rest  M1  11652 ( 3868)  T2 0.3958
+    11+27+29+30    v rest  M1      1 (    1)  T2 0.0677
+    11+15+19+27    v rest  M1      0 (    0)  T2 0.0362
+    11+15+19+28    v rest  M1      0 (    0)  T2 0.0584
+    11+15+19+29    v rest  M1      0 (    0)  T2 0.0341
+    11+15+19+30    v rest  M1      0 (    0)  T2 0.0253
+    11+15+23+27    v rest  M1      0 (    0)  T2 0.0515
+    11+15+23+28    v rest  M1      0 (    0)  T2 0.0715
+  declared rank T1 1/35, T2 1/35; T1 next highest 1; T2 next highest 0.0841; other splits' T1 median 0
+
+2. Site (4) v JSC, M1: all 8 (NASA), plates 1-4 (paper), plates 5-8, and the 70 choices of 4
+  Apollo 11: all 8 2529 (1347); plates 1-4 56 (55) r 0.802; plates 5-8 7740 (4358) r 0.957
+     sets with 1 of plates 5-8 (n=16): genes 0-18 (median 0); r 0.940-0.966
+     sets with 2 of plates 5-8 (n=36): genes 0-7 (median 0); r 0.992-0.996
+     sets with 3 of plates 5-8 (n=16): genes 0-3477 (median 8); r 0.977-0.984
+  Apollo 12: all 8 108 (77); plates 1-4 118 (83) r 0.628; plates 5-8 9265 (4083) r 0.958
+     sets with 1 of plates 5-8 (n=16): genes 1-6 (median 2); r 0.895-0.946
+     sets with 2 of plates 5-8 (n=36): genes 1-5 (median 1); r 0.986-0.994
+     sets with 3 of plates 5-8 (n=16): genes 1-3380 (median 4); r 0.972-0.983
+  Apollo 17: all 8 52 (27); plates 1-4 0 (0) r 0.700; plates 5-8 10467 (4671) r 0.973
+     sets with 1 of plates 5-8 (n=16): genes 0-0 (median 0); r 0.926-0.961
+     sets with 2 of plates 5-8 (n=36): genes 0-2 (median 0); r 0.987-0.994
+     sets with 3 of plates 5-8 (n=16): genes 2-6253 (median 2899); r 0.983-0.988
+
+3. Apollo 11 leave-one-out v JSC plates 1-4, M1
+  all four: 56 (55)
+  without GSM5691012: 2309 (1376)
+  without GSM5691016: 11 (11)
+  without GSM5691020: 0 (0)
+  without GSM5691024: 330 (217)
+
+4. M2 two-group
+  plates 5-8 v 1-4: {'fdr05': 12661, 'fdr05_lfc1': 4919}
+  Apollo 11: v all 8 5675 (2911); v plates 1-4 1644 (995)
+  Apollo 12: v all 8 2624 (1189); v plates 1-4 1075 (529)
+  Apollo 17: v all 8 4743 (1733); v plates 1-4 861 (358)
+
+5. M2, one 20-sample model with plates 1-4 and 5-8 as separate groups
+  A11 v JSCa: 2361
+  A11 v JSCb: 11533
+  A12 v JSCa: 166
+  A12 v JSCb: 9493
+  A17 v JSCa: 151
+  A17 v JSCb: 10658

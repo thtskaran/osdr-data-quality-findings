@@ -1,0 +1,42 @@
+====================================================================================================
+V1  OSD-379  --  at least eight of 141 liver samples contain skeletal-muscle transcripts; six exceed 1% of counted reads
+script run: 2026-12-20 02:00:20 UTC
+====================================================================================================
+NASA table: GLDS-379_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv (22.5 MB), read once.
+Samples: 141; median muscle share 0.00013 %; flagged (>0.1% and >10x median): 17
+  sample column   muscle share %
+  LAR_YNG_GL5     4.373         
+  ISS-T_OLD_FI17  1.647         
+  LAR_YNG_VL1     1.379         
+  ISS-T_OLD_VI14  1.104         
+  ISS-T_OLD_FI16  0.945         
+  ISS-T_OLD_VI16  0.873         
+  ISS-T_YNG_BI16  0.778         
+  LAR_OLD_BL16    0.439         
+Above 0.5%: 7; above 1%: 4; maximum 4.37 %.
+
+--- 12 muscle genes (Acta1, Ckm, Myh1, Myh2, Myh4, Myl1, Mylpf, Tnnt3, Tnni2, Tnnc2, Actn3, Atp2a1): share of counted reads
+  sample column  12-gene share of counted reads %
+  GL5            5.22                            
+  FI17           2.02                            
+  VL1            1.60                            
+  VI14           1.33                            
+  FI16           1.17                            
+  VI16           1.04                            
+  BI16           0.93                            
+  BL16           0.55                            
+Median 12-gene share: 0.00016 %
+  samples (columns): 141   [the report states: 141]  agrees
+  samples with a 12-gene share of 1% or more: 6   [the report states: 6]  agrees
+    their names: ['FI16', 'FI17', 'GL5', 'VI14', 'VI16', 'VL1']   [the report states: ['FI16', 'FI17', 'GL5', 'VI14', 'VI16', 'VL1']]  agrees
+  samples with a 12-gene share of 0.5% or more: 8   [the report states: 8]  agrees
+    their names: ['BI16', 'BL16', 'FI16', 'FI17', 'GL5', 'VI14', 'VI16', 'VL1']   [the report states: ['BI16', 'BL16', 'FI16', 'FI17', 'GL5', 'VI14', 'VI16', 'VL1']]  agrees
+  samples with a 12-gene share of 0.1% or more: 19   [the report states: 19]  agrees
+  samples with a raw Acta1 count above 10,000: 17   [the report states: 17]  agrees
+  median 12-gene share below 0.001%: True   [the report states: True]  agrees
+
+Test applied: between 15 and 25 of the 141 samples are flagged and the maximum share is above 3%
+Counts compared with the report: 8 of 8 agree.
+(downloaded 24.65 MB in 35 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

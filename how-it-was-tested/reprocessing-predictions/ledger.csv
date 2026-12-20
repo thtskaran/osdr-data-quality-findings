@@ -1,0 +1,12 @@
+claim id,claim,test,result,verdict,what would change it
+OSD-3,flight/ground arrays exchanged,corrected vs NASA reprocessing against paper Tables 1-2,r +0.955 (36/36 signs) vs -0.913 (1/36),STANDS,GEO labels also wrong in the same way
+OSD-61,arrays attached to other samples,keratin per-mouse table + 97 genes,rho 1.00 vs 0.14; r +0.761 vs -0.647,STANDS,depositor file names wrong
+OSD-29,three arrays rotated,"cell-cycle set, GEO matrix mapping",mapping 8/8 verified; test no power (17/56 null pairs),STANDS WITH A CAVEAT,depositor records wrong
+OSD-289,MHU-2 labels exchanged,correlation with MHU-1 axis,"r +0.656 corrected, -0.656 NASA; rank 2 of 20 splits",STANDS WITH A CAVEAT,a more MHU-1-like split exists
+OSD-455,two columns copies; one crosses days,raw Agilent files vs columns; day score,identical columns; own files distinct; own-708 day 3 (+6.7) vs col -28.7,STANDS,day score LOO error above 25%
+OSD-936,laminin sample non-coated,centroid test on 6 samples,"laminin; LOO 6/6, P=0.10",STANDS WITH A CAVEAT,more samples
+OSD-178,array in direct instead of bystander,"p53 score, 14 genes",-0.42 vs direct 1.0-1.5; AUC 1.0 P=0.003,STANDS,score places it with direct arrays
+OSD-14,gravity labels reversed,alginate set and RPM similarity,readouts disagree,CANNOT TEST,full text with orientation or gene tables
+OSD-561,euthanasia location wrong,route signature,gate failed LOO 2/7,CANNOT TEST,larger young LAR set
+OSD-562,euthanasia location wrong,route signature,gate failed; ground ISS-T also ISS-T side,CANNOT TEST,location-specific marker
+OSD-720,reads of other animals,outlier and radiation tests,rank 22 and 13 of 60; LOO 3/7,CANNOT TEST,undisputed Western-diet animals

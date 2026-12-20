@@ -1,0 +1,14 @@
+('during flight', 'FD', 'in') 19
+('during flight', 'R-14', 'in') 1
+('during flight', 'R-other', 'in') 2
+('not applicable', 'no', 'post control 1') 1
+('not applicable', 'no', 'post control 2') 1
+('post-flight', 'R+', 'post') 39
+('pre-flight', 'L-', 'pre') 25
+('pre-flight', 'R-14', 'in') 3
+R-14 samples:
+('SRR8985928', 'during flight', '1', 'SAMN11515262', 'in', 'USA: International Space Station')
+('SRR8985925', 'pre-flight', '5', 'SAMN11515304', 'in', 'USA: International Space Station')
+('SRR8985945', 'pre-flight', '6', 'SAMN11515313', 'in', 'USA: International Space Station')
+('SRR8985898', 'pre-flight', '7', 'SAMN11515323', 'in', 'USA: International Space Station')
+NASA pre-flight total 28 during flight total 22

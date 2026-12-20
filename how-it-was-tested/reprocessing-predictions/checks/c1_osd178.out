@@ -1,0 +1,44 @@
+72 arrays; group
+(He-4 ion radiation & directly irradiated (outer dish) & 4 hour)      5
+(He-4 ion radiation & bystander (inner dish) & 0.5 hour)              4
+(sham-irradiated & Not Applicable & 0.5 hour)                         4
+(He-4 ion radiation & bystander (inner dish) & 1 hour)                4
+(sham-irradiated & Not Applicable & 1 hour)                           4
+(He-4 ion radiation & bystander (inner dish) & 2 hour)                4
+(sham-irradiated & Not Applicable & 2 hour)                           4
+(sham-irradiated & Not Applicable & 4 hour)                           4
+(He-4 ion radiation & bystander (inner dish) & 6 hour)                4
+(sham-irradiated & Not Applicable & 6 hour)                           4
+(He-4 ion radiation & bystander (inner dish) & 24 hour)               4
+(sham-irradiated & Not Applicable & 24 hour)                          4
+(He-4 ion radiation & directly irradiated (outer dish) & 0.5 hour)    4
+(He-4 ion radiation & directly irradiated (outer dish) & 1 hour)      4
+(He-4 ion radiation & directly irradiated (outer dish) & 2 hour)      4
+(He-4 ion radiation & directly irradiated (outer dish) & 6 hour)      4
+(He-4 ion radiation & directly irradiated (outer dish) & 24 hour)     4
+(He-4 ion radiation & bystander (inner dish) & 4 hour)                3
+genes found ['BAX', 'BBC3', 'CDKN1A', 'DDB2', 'FDXR', 'GADD45A', 'MDM2', 'PHLDA3', 'PPM1D', 'RRM2B', 'SESN1', 'TNFRSF10B', 'TP53INP1', 'ZMAT3'] probes 50
+          gsm nasa_label hour     score      truth
+28  GSM526651       sham    4 -1.063268       sham
+26  GSM526649  bystander    4 -0.927648  bystander
+27  GSM526650       sham    4 -0.607000       sham
+24  GSM526646  bystander    4 -0.419616  bystander
+63  GSM526647     direct    4 -0.419135  bystander
+30  GSM526653       sham    4 -0.013637       sham
+29  GSM526652       sham    4  0.204506       sham
+25  GSM526648  bystander    4  0.318808  bystander
+62  GSM526645     direct    4  1.013215     direct
+59  GSM526642     direct    4  1.305604     direct
+60  GSM526643     direct    4  1.327361     direct
+61  GSM526644     direct    4  1.507832     direct
+LOO error direct vs not-direct, all 71 undisputed arrays (all time points): 21/71
+4 h only LOO errors 2/11
+hour 0.5 {'bystander': -0.03, 'direct': -0.05, 'sham': -0.45}
+hour 1 {'bystander': -0.37, 'direct': -0.27, 'sham': -0.43}
+hour 2 {'bystander': -0.38, 'direct': 0.64, 'sham': -0.36}
+hour 4 {'bystander': -0.34, 'direct': 1.29, 'sham': -0.37}
+hour 6 {'bystander': -0.23, 'direct': 0.98, 'sham': -0.28}
+hour 24 {'bystander': 0.04, 'direct': 0.68, 'sham': -0.04}
+4h: direct mean 1.289 non-direct mean -0.358 midpoint 0.465; GSM526647 score -0.419 -> not direct
+disputed score exceeds 0 of 4 direct and 4 of 7 non-direct at 4 h
+4 h AUC direct vs non-direct on undisputed: 1.000; exact permutation p = 0.0030 (of 330 labelings)

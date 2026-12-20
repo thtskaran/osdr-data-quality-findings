@@ -1,0 +1,12 @@
+== OSD-455 duplicate columns (normalized expression)
+GLDS-455_array_normalized_expression_GLmicroarray.csv n samples 248 rows 44397
+GSM3537692 GSM3537693 r=1.000000 maxabsdiff=0
+GSM3537707 GSM3537708 r=1.000000 maxabsdiff=0
+GSM3537691 GSM3537692 r=0.953896 maxabsdiff=10.6865
+GSM3537693 GSM3537694 r=0.968478 maxabsdiff=10.7969
+GSM3537706 GSM3537707 r=0.964589 maxabsdiff=7.6092
+identical column pairs in OSD-455: [('GSM3537692', 'GSM3537693'), ('GSM3537707', 'GSM3537708')]
+== OSD-900 duplicate columns (normalized counts)
+GLDS-729_rna_seq_Normalized_Counts_GLbulkRNAseq.csv 42 29789
+identical column pairs: []
+columns containing V2: ['RR10_LNG_VIV_WT_V2']

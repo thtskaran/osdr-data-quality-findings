@@ -1,0 +1,43 @@
+== OSD-476 s_ table: Sample Name | Treatment | Age at sample harvest (columns 2, 16, 59-60)
+GSM5691011 | JSC-1A lunar simulant | 20 day
+GSM5691012 | Apollo 11 regolith | 21 day
+GSM5691013 | Apollo 12 regolith | 21 day
+GSM5691014 | Apollo 17 regolith | 21 day
+GSM5691015 | JSC-1A lunar simulant | 20 day
+GSM5691016 | Apollo 11 regolith | 21 day
+GSM5691017 | Apollo 12 regolith | 21 day
+GSM5691018 | Apollo 17 regolith | 21 day
+GSM5691019 | JSC-1A lunar simulant | 20 day
+GSM5691020 | Apollo 11 regolith | 21 day
+GSM5691021 | Apollo 12 regolith | 21 day
+GSM5691022 | Apollo 17 regolith | 21 day
+GSM5691023 | JSC-1A lunar simulant | 20 day
+GSM5691024 | Apollo 11 regolith | 21 day
+GSM5691025 | Apollo 12 regolith | 21 day
+GSM5691026 | Apollo 17 regolith | 21 day
+GSM5691027 | JSC-1A lunar simulant | 21 day
+GSM5691028 | JSC-1A lunar simulant | 21 day
+GSM5691029 | JSC-1A lunar simulant | 21 day
+GSM5691030 | JSC-1A lunar simulant | 21 day
+
+== GEO records (<downloaded copy, not redistributed>/GSE188852.txt): title | source | age characteristic
+GSM5691011 | plant grown in JSC-1A Lunar simulant, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 20 day-old plants, 16/8 hr light/ dark cycle
+GSM5691012 | plant grown in A11 Lunar regolith, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 21 day-old plants, 16/8 hr light/ dark cycle
+GSM5691013 | plant grown in A12 Lunar regolith, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 21 day-old plants, 16/8 hr light/ dark cycle
+GSM5691014 | plant grown in A17 Lunar regolith, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 21 day-old plants, 16/8 hr light/ dark cycle
+GSM5691015 | plant grown in JSC-1A Lunar simulant, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 20 day-old plants, 16/8 hr light/ dark cycle
+GSM5691016 | plant grown in A11 Lunar regolith, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 21 day-old plants, 16/8 hr light/ dark cycle
+GSM5691017 | plant grown in A12 Lunar regolith, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 21 day-old plants, 16/8 hr light/ dark cycle
+GSM5691018 | plant grown in A17 Lunar regolith, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 21 day-old plants, 16/8 hr light/ dark cycle
+GSM5691019 | plant grown in JSC-1A Lunar simulant, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 20 day-old plants, 16/8 hr light/ dark cycle
+GSM5691020 | plant grown in A11 Lunar regolith, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 21 day-old plants, 16/8 hr light/ dark cycle
+GSM5691021 | plant grown in A12 Lunar regolith, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 21 day-old plants, 16/8 hr light/ dark cycle
+GSM5691022 | plant grown in A17 Lunar regolith, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 21 day-old plants, 16/8 hr light/ dark cycle
+GSM5691023 | plant grown in JSC-1A Lunar simulant, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 20 day-old plants, 16/8 hr light/ dark cycle
+GSM5691024 | plant grown in A11 Lunar regolith, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 21 day-old plants, 16/8 hr light/ dark cycle
+GSM5691025 | plant grown in A12 Lunar regolith, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 21 day-old plants, 16/8 hr light/ dark cycle
+GSM5691026 | plant grown in A17 Lunar regolith, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 21 day-old plants, 16/8 hr light/ dark cycle
+GSM5691027 | plant grown in JSC-1A Lunar simulant, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 21 day-old plants, 16/8 hr light/ dark cycle
+GSM5691028 | plant grown in JSC-1A Lunar simulant, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 21 day-old plants, 16/8 hr light/ dark cycle
+GSM5691029 | plant grown in JSC-1A Lunar simulant, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 21 day-old plants, 16/8 hr light/ dark cycle
+GSM5691030 | plant grown in JSC-1A Lunar simulant, 20 day-old plants harvested and flash frozen in Liquid Nitrogen | age: 21 day-old plants, 16/8 hr light/ dark cycle

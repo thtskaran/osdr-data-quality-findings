@@ -1,0 +1,52 @@
+511 genes (20729, 43) panel genes found: {'liver': 15, 'muscle': 10, 'pancreas': 11, 'brain': 8, 'heart': 7, 'kidney': 7, 'lung': 6, 'intestine': 5, 'skin': 4, 'mammary_epi': 12, 'adipose': 8, 'cerebellum': 5}
+                            liver  muscle  ...  cerebellum  foreign_total
+RRRM1_MG_FLT_LAR_OLD_FL3   0.0009  0.0002  ...      0.0001         0.0013
+RRRM1_MG_FLT_LAR_OLD_FL4   0.0019  0.0150  ...      0.0001         0.0173
+RRRM1_MG_FLT_LAR_OLD_FL8   0.0017  0.0128  ...      0.0001         0.0148
+RRRM1_MG_FLT_LAR_OLD_FL11  0.0019  0.0006  ...      0.0001         0.0028
+RRRM1_MG_FLT_LAR_OLD_FL15  0.0025  0.0008  ...      0.0001         0.0035
+RRRM1_MG_FLT_LAR_YNG_FL2   0.0011  0.0006  ...      0.0001         0.0020
+RRRM1_MG_FLT_LAR_YNG_FL5   0.0023  0.0000  ...      0.0001         0.0028
+RRRM1_MG_FLT_LAR_YNG_FL6   0.0013  0.0053  ...      0.0002         0.0070
+RRRM1_MG_FLT_LAR_YNG_FL14  0.0026  0.0026  ...      0.0001         0.0054
+RRRM1_MG_FLT_LAR_YNG_FL17  0.0019  0.0004  ...      0.0001         0.0025
+RRRM1_MG_GC_LAR_OLD_GL3    0.0021  0.0025  ...      0.0001         0.0048
+RRRM1_MG_GC_LAR_OLD_GL4    0.0019  0.0013  ...      0.0002         0.0035
+RRRM1_MG_GC_LAR_OLD_GL7    0.0014  0.0001  ...      0.0002         0.0017
+RRRM1_MG_GC_LAR_OLD_GL8    0.0014  0.0125  ...      0.0001         0.0143
+RRRM1_MG_GC_LAR_OLD_GL11   0.0021  0.0005  ...      0.0001         0.0030
+RRRM1_MG_GC_LAR_OLD_GL12   0.0022  0.0003  ...      0.0001         0.0029
+RRRM1_MG_GC_LAR_OLD_GL16   0.0008  0.0008  ...      0.0002         0.0019
+RRRM1_MG_GC_LAR_YNG_GL1    0.0011  0.0007  ...      0.0002         0.0021
+RRRM1_MG_GC_LAR_YNG_GL2    0.0011  0.0005  ...      0.0001         0.0019
+RRRM1_MG_GC_LAR_YNG_GL5    0.0014  0.0010  ...      0.0002         0.0028
+RRRM1_MG_GC_LAR_YNG_GL6    0.0016  0.0004  ...      0.0001         0.0022
+RRRM1_MG_GC_LAR_YNG_GL13   0.0019  0.0001  ...      0.0002         0.0024
+RRRM1_MG_GC_LAR_YNG_GL14   0.0023  0.0008  ...      0.0001         0.0035
+RRRM1_MG_GC_LAR_YNG_GL17   0.0027  0.0002  ...      0.0002         0.0031
+RRRM1_MG_GC_LAR_YNG_GL18   0.0023  0.0005  ...      0.0001         0.0031
+RRRM1_MG_VIV_LAR_OLD_VL3   0.0014  0.0001  ...      0.0001         0.0018
+RRRM1_MG_VIV_LAR_OLD_VL4   0.0023  0.0049  ...      0.0001         0.0074
+RRRM1_MG_VIV_LAR_OLD_VL7   0.0021  0.0001  ...      0.0002         0.0026
+RRRM1_MG_VIV_LAR_OLD_VL8   0.0020  0.0008  ...      0.0001         0.0031
+RRRM1_MG_VIV_LAR_OLD_VL11  0.0014  0.0059  ...      0.0002         0.0076
+RRRM1_MG_VIV_LAR_OLD_VL12  0.0036  0.0077  ...      0.0001         0.0116
+RRRM1_MG_VIV_LAR_OLD_VL15  0.0031  0.0005  ...      0.0001         0.0040
+RRRM1_MG_VIV_LAR_OLD_VL16  0.0022  0.0008  ...      0.0001         0.0034
+RRRM1_MG_VIV_LAR_OLD_VL19  0.0024  0.0009  ...      0.0002         0.0036
+RRRM1_MG_VIV_LAR_OLD_VL20  0.0027  0.0003  ...      0.0001         0.0033
+RRRM1_MG_VIV_LAR_YNG_VL1   0.0013  0.0003  ...      0.0001         0.0020
+RRRM1_MG_VIV_LAR_YNG_VL2   0.0026  0.0006  ...      0.0001         0.0036
+RRRM1_MG_VIV_LAR_YNG_VL5   0.0027  0.0005  ...      0.0001         0.0035
+RRRM1_MG_VIV_LAR_YNG_VL6   0.0020  0.0002  ...      0.0001         0.0025
+RRRM1_MG_VIV_LAR_YNG_VL9   0.0022  0.0003  ...      0.0001         0.0033
+RRRM1_MG_VIV_LAR_YNG_VL10  0.0028  0.0010  ...      0.0001         0.0041
+RRRM1_MG_VIV_LAR_YNG_VL13  0.0040  0.0008  ...      0.0001         0.0050
+RRRM1_MG_VIV_LAR_YNG_VL17  0.0023  0.0004  ...      0.0002         0.0030
+
+[43 rows x 13 columns]
+own-panel top? {'adipose': 43}
+FLAGS [('RRRM1_MG_FLT_LAR_OLD_FL4', 'muscle', np.float64(0.01496), np.float64(4.0))]
+foreign_total >0.05: []
+SPIKE 0.01 liver frac in RRRM1_MG_FLT_LAR_OLD_FL3 0.0015 flags: [] other-sample flags: [('RRRM1_MG_FLT_LAR_OLD_FL4', 'muscle', np.float64(0.01496), np.float64(4.0))]
+SPIKE 0.05 liver frac in RRRM1_MG_FLT_LAR_OLD_FL3 0.004 flags: [] other-sample flags: [('RRRM1_MG_FLT_LAR_OLD_FL4', 'muscle', np.float64(0.01496), np.float64(4.0))]

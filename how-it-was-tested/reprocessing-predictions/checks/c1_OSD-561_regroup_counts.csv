@@ -1,0 +1,6 @@
+comparison,n_a,n_b,n_BH05
+NASA 29wk flight On Earth v ground On Earth,7,6,0
+corrected ISS-T old flight v ISS-T old ground,4,3,0
+LAR old flight v LAR old ground,3,3,0
+route: ISS-T old flight v LAR old flight,4,3,0
+route: ISS-T old ground v LAR old ground,3,3,0

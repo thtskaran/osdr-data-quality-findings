@@ -1,0 +1,180 @@
+# Claim sheets part 1 (flags graded "sure" first). Each entry: dict of fields used by make_claims.py
+C = []
+def add(**k): C.append(k)
+
+add(id='LA02', study='OSD-14', reader='R2', conf='sure', rows='8 (5 flagged)',
+ flag='Two groups exchanged: horizontal RWV (NASA uG by RWV, GEO "normal gravity (NG)") and vertical RWV (NASA 1G by RWV, GEO LSMMG); GSM424829-33',
+ record="NASA ISA s_OSD-14.txt: Factor Value[Microgravity Simulation] = 'uG by RWV' for Paer_PA01_cells_RWV-H_Rep1-3 (GSM424829-31) and '1G by RWV' for RWV-V_Rep1-2 (GSM424832-33); the SampleTable and the contrasts of GLDS-14 use these two groups (data/OSD-14/GLDS-14_array_SampleTable_GLmicroarray.csv).",
+ archive="GEO GSE16970: titles 'RWV horizontal' (source 'normal gravity', characteristic 'culture: ... horizontal position (NG)') and 'RWV vertical' (characteristic '... vertical position (LSMMG)'). The depositors' own treatment protocol (same record): 'Identical bioreactors were mounted in triplicate on (i) a RWV device in vertical position (LSMMG) (Cellon), (ii) a RWV device in horizontal position (NG) and (iii) ... RPM'. The paper abstract: LSMMG of the RWV 'compared with the normal gravity control (NG)'; 'the global transcriptional response of P. aeruginosa grown in the RPM was highly similar to that in NG' (PMID 20236169).",
+ should="Horizontal-position arrays (GSM424829-31) = normal gravity (1G by RWV); vertical-position arrays (GSM424832-33) = LSMMG (uG by RWV), as the depositors state. NASA's own OSD-15 labels the same two vertical arrays (GSM424832-33) 'uG by rotating wall vessel' (s_OSD-15.txt), the opposite of OSD-14.",
+ how="1. Four fields of the GEO record (title, source, characteristic, protocol) agree with each other; NASA's factor follows only the word 'horizontal' (the reading of the standard RWV, where a horizontal axis gives low shear). The depositors use 'vertical/horizontal' for the position of the device. 2. NASA contradicts itself: OSD-15 GSM424832/33 = uG, OSD-14 GSM424832/33 = 1G. 3. Label-free test on NASA's probeset table (checks/la_14_test.py, la_14_stats.py, outputs .out): stated before running: if the lab labels are right the RPM profile (paper: ~NG) should be closer to the horizontal arrays. All-gene Pearson r of group means: RPM~H 0.976, RPM~V 0.956; each RPM replicate is closer to the H centroid (RMS 0.179, 0.172, 0.337 against 0.219, 0.225, 0.449); over the 200 genes that differ most between H and V the mean absolute difference is 0.33 (RPM vs H) against 0.87 (RPM vs V). algU (PA0762) is higher in V (11.43) than H (9.90), Welch p 0.02 (n 3 v 2): AlgU is the paper's LSMMG finding. Against: the 12 probesets of the alginate operon (algD-algA) are lower in V than in H (12 of 12; about 0.1-0.3 log2), which would favour NASA's labelling; effects are small and V has two arrays. Overall the evidence leans to the depositors' labels, it does not prove them.",
+ who="NASA's factor assignment in OSD-14 (it contradicts the deposit and NASA's own OSD-15). The deposit is consistent with itself.",
+ effect="NASA's processed contrasts in OSD-14 (uG by RWV v 1G by RWV, and each v RPM) have the sign of the gravity effect reversed if the depositors are right: 5 of 8 arrays (3 horizontal, 2 vertical) sit in the wrong gravity group. Tier 1 (group assignment). Medium confidence on the direction; high confidence that OSD-14 and OSD-15 disagree about the same two arrays.",
+ five="Open s_OSD-14.txt and s_OSD-15.txt: GSM424832 is '1G by RWV' in one and 'uG by rotating wall vessel' in the other. Open GEO GSE16970 sample GSM424832: 'vertical position (LSMMG)'.",
+ verdict='CONFIRMED', tier='1', status='new',
+ conf_note='medium (direction), high (internal contradiction)')
+
+add(id='LA03', study='OSD-276', reader='R1', conf='sure', rows='15 (2 flagged)',
+ flag='Two samples\' locations exchanged: SP7 and SP8 (aft air vent v starboard crew quarters air vent)',
+ record="s_OSD-276.txt: SP7 Sample Location 'STBD crew quarters air vent'; SP8 'lab aft air vent'.",
+ archive="BioSample SAMN06392627 (SP7) description 'lab aft air vent'; SAMN06392628 (SP8) 'STBD crew quarters air vent'; ENA sample description for SRS2042977 (SP7) 'lab aft air vent' and for SRS2042975 (SP8) 'STBD crew quarters air vent' (downloads/osd276_runs.tsv). 13 of the other 13 samples agree between NASA and the archive.",
+ should="SP7 = lab aft air vent; SP8 = STBD crew quarters air vent.",
+ how="Independent of the archive: Table 1 of the paper (Lang et al. 2017, PeerJ, PMC5827671) lists the 15 sites in an order that matches SP1..SP15 for the 13 undisputed samples (forward lab mic, robotic workstation keyboard, aft lab mic, joystick, left foothold, right foothold, then 'Aft lab vent', 'Starboard crew vent', starboard nomex, port crew vent, port nomex, node 2 mic, lab main keyboard, handrail, forward lab vent): position 7 is 'Aft lab vent' and 8 'Starboard crew vent', as in the archive. Read counts (paper Table 1 against NASA's dada2 counts, checks/la_276_counts.py) do not separate the two assignments (r 0.925 under NASA's labels, 0.914 under the archive's; the two sites have paper counts 64,782 and 63,280, too close to decide). The order argument is an inference, not a statement in the paper.",
+ who="NASA ISA sample table (the archive's two records agree with each other and with the paper's site order). The original investigator's sheet is not public, so which of NASA or the archive copied the lab's sheet wrongly is not known.",
+ effect="Sample Location is the only factor of the study: 2 of 15 samples carry each other's location (tier 2: wrong value; no group comparison is built by NASA on it, the study has 16S counts only).",
+ five="Open s_OSD-276.txt, find SP7; open BioSample SAMN06392627: 'lab aft air vent'. Compare Table 1 of PMC5827671: 7th row 'Aft lab vent'.",
+ verdict='CONFIRMED', tier='2', status='new', conf_note='medium')
+
+add(id='LA04', study='OSD-128', reader='R2', conf='sure', rows='72 (2 flagged)',
+ flag='Time factor swapped between GSM502123 (24h-1g-A) and GSM502332 (4h-mmg-A)',
+ record="s_OSD-128.txt: Source Name '24h-1g-A' (GSM502123) has Factor Value[Time] = 4 hour; Source Name '4h-mmg-A' (GSM502332) has 24 hour. All other 46 rows that carry a 4h/24h token in the name agree (24 CTR rows have no Time).",
+ archive="GEO titles '24h-1g-A' and '4h-mmg-A'; GEO source text 'irradiated ... in parallel ground conditions (1g) for 24h' and 'incubated in modelled microgravity (mmg) for 4h'.",
+ should="GSM502123: 24 hour; GSM502332: 4 hour.",
+ how="Three texts agree against NASA's factor: NASA's own Source Name, the GEO title and the GEO source description (data/OSD-128/*ISA/s_OSD-128.txt; tables/OSD-128.csv rows 7 and 8). Of the 48 rows whose name carries a 4h/24h token, 46 match the factor and exactly these 2 do not (checks/la_misc_counts.out), so this is a pair of exchanged values. A label-free test was not run: miRNA arrays, no marker with a known time response, and three agreeing texts leave no doubt.",
+ who="NASA ISA sample table.",
+ effect="NASA produced no processed group table for OSD-128 (the only table is the depositor's GSE20120 series matrix), so no NASA comparison is changed; anyone filtering the ISA table by Time gets 2 wrong rows (one 1g 24 h sample listed at 4 h and one mmg 4 h sample listed at 24 h). Tier 2.",
+ five="In s_OSD-128.txt filter Sample Name GSM502123: Source Name '24h-1g-A', Time '4'. Compare GEO GSM502123 title '24h-1g-A'.",
+ verdict='CONFIRMED', tier='2', status='new', conf_note='high')
+
+add(id='LA05', study='OSD-255', reader='R2', conf='sure', rows='16 of 16',
+ flag='NASA lists GEO accessions GSM3932693-GSM3932708 of an unrelated study',
+ record="s_OSD-255.txt and assay table: sample names and accessions GSM3932693..GSM3932708 (16), with SRR9158512..SRR9158527. The processed tables (GLDS-255_rna_seq_*_GLbulkRNAseq.csv) use the GSM3932xxx names as column names.",
+ archive="GEO GSM3932693 (live fetch 19 Dec 2026, checks/la_255_geo_live.out) is 'BTAG_aRBd8_MS168_103 (SingleCell005)', cell line 656BTAG, series GSE134009/GSE134010 (mouse stem-cell single-cell data). The retina samples are GSM3832693..GSM3832708 ('Retina_Ground Control_9' ... 'Retina_Flight_20', GSE131954). ENA run table PRJNA545432 (downloads/osd255_runs.tsv): SRR9158512 has sample_alias GSM3832693 ... SRR9158527 GSM3832708, 'Retina_Ground Control_9' ... 'Retina_Flight_20'.",
+ should="GSM3832693..GSM3832708, i.e. every accession is exactly 100,000 too high (digit '8' typed as '9' in the fourth digit). The SRR run accessions, the sample source names (GC9...F20) and the Flight/Ground labels are right.",
+ how="NASA's own SRR numbers identify the data as the retina run: ENA maps SRR9158512-27 to the retina samples, in the same order as NASA's rows (GC9,11,15-20; F9,11,15-20 = GEO titles 'Retina_Ground Control_9' ... 'Retina_Flight_20'). Label-free tissue test (checks/la_255_markers.py/.out): stated threshold retina markers > 100 x ESC/PGC markers; Rho 219,002-300,109 normalised counts, Crx 9,591-12,078, Nrl 12,170-20,452 in all 16 samples; Prdm1 99-166, Dppa5a 0-48, Dppa3/Nanog/Pou5f1 absent from the table; 16 of 16 retina. So the expression data are retina, the label (accession) is the error.",
+ who="NASA ISA sample and assay tables (copied a mistyped accession), carried into the names of the processed columns. Group labels are not affected.",
+ effect="A user following NASA's accession to GEO lands on single-cell stem-cell records (wrong study) for 16 of 16 samples; nothing changes in the flight/ground groups. Tier 2. Different from the existing third-batch item T18 (OSD-255 eye dissection).",
+ five="Open GEO GSM3932693: it is a 656BTAG stem-cell record. Open GSM3832693: 'Retina_Ground Control_9', and ENA SRR9158512: sample alias GSM3832693.",
+ verdict='CONFIRMED', tier='2', status='new', conf_note='high')
+
+add(id='LA06', study='OSD-132', reader='R2', conf='sure', rows='8 (4 changed in meaning)',
+ flag='Organism names of SAMN06076679, 680, 682, 684 differ from BioSample (A. terreus v A. aff. floccosus; A. pullulans v Scedosporium; C. cladosporioides v Byssochlamys; F. solani v F. oxysporum)',
+ record="s_OSD-132.txt Characteristics[Organism]: Aspergillus niger, A. terreus, Aureobasidium pullulans, Beauveria bassiana, Cladosporium cladosporioides, C. sphaerospermum, Fusarium solani, Trichoderma virens.",
+ archive="BioSample titles/organism today: Aspergillus niger; Aspergillus aff. floccosus IMV 01167; Scedosporium sp. IMV 00882; Beauveria sp. IMV 00265; Byssochlamys sp. IMV 00236; Cladosporium sp. IMV 00045; Fusarium oxysporum; Trichoderma sp. IMV 00454. NCBI Assembly (eutils, checks/la_132_assembly.out): the 2017 assemblies v1 carry NASA's names for 681-685 (Beauveria bassiana, Cladosporium cladosporioides, C. sphaerospermum, Fusarium solani) and v2 carry the revised names; 679 and 680 exist only with the revised names.",
+ should="The current species names of the depositing laboratory: the 2017 paper (PMC5391430, Table 1) used NASA's names; the same laboratory's 2021 paper (PMC8638604, 'Reliable identification of environmental fungi requires multigene-based phylogenetic analyses') re-identifies the strains (IMV 01167 Aspergillus aff. floccosus; IMV 00882 Scedosporium sp.; IMV 00293 Fusarium oxysporum; IMV 00236 listed with a different name there again).",
+ how="Chain: NASA = names in the 2017 genome announcement (published Table 1, same strain numbers); archive = names after the laboratory's own re-identification. So NASA is out of date, not mistyped. One caveat: in the 2021 table IMV 00236 is shown as 'Cladosporiaceae sp.' and IMV 00045 as 'Byssochlamys sp.', whereas BioSample gives IMV 00236 Byssochlamys and IMV 00045 Cladosporium; the archive itself is therefore not certain for those two.",
+ who="NASA's record is superseded by the depositor's later correction (nobody erred in 2017). For IMV 00236/00045 the current naming is itself unsettled.",
+ effect="Wrong species in the organism field for 4 of 8 samples (tier 2: a user filtering by species or fetching a reference genome gets the wrong taxon). The other three differences (681 B. bassiana v Beauveria sp.; 683 C. sphaerospermum v Cladosporium sp.; 685 T. virens v Trichoderma sp.) are genus-level generalisations, not contradictions.",
+ five="s_OSD-132.txt row SAMN06076680: Aureobasidium pullulans. BioSample SAMN06076680: 'Scedosporium sp. IMV 00882'.",
+ verdict='CONFIRMED IN PART', tier='2', status='new', conf_note='medium: NASA follows the original publication')
+
+add(id='LA07', study='OSD-303', reader='R2', conf='sure', rows='30 (1 + 1 flagged)',
+ flag='SRR11948415: organism "Thermus amyloliquefaciens"; SRR11948398: strain IIF7SG-B4 against source name IIF7SW-P1',
+ record="s_OSD-303.txt: row SRR11948415 Characteristics[Organism] 'Thermus amyloliquefaciens' (strain IIF7SW-P5); row SRR11948398 has Source Name 'WGS of ISS Bacillus : IIF7SW-P1' but Strain and Factor Strain 'IIF7SG-B4'; row SRR11948426 also has source name 'IIF7SW-P1'.",
+ archive="BioSample of SRR11948415: Bacillus amyloliquefaciens, strain IIF7SW-P5; BioSample of SRR11948398: Bacillus thuringiensis, strain IIF7SG-B4; SRR11948426: Bacillus amyloliquefaciens IIF7SW-P1.",
+ should="Organism 'Bacillus amyloliquefaciens' (ENA gives the isolate as Bacillus amyloliquefaciens; 'Thermus amyloliquefaciens' exists in NCBI Taxonomy (taxid 1449080) but is the wrong organism for this isolate; the other 8 amyloliquefaciens rows say Bacillus). Source Name of SRR11948398 should be 'IIF7SG-B4' (the same source name now sits on two different organisms).",
+ how="Read directly from NASA's table and the BioSample for both rows (tables/OSD-303.csv rows 0, 17, 28). The organism error is self-evident within NASA's own file (8 of 8 other B. amyloliquefaciens rows). The strain/source-name duplication: NASA's own Strain and Factor columns already say IIF7SG-B4, only the Source Name is wrong.",
+ who="NASA ISA sample table (two typing errors).",
+ effect="Organism: 1 of 30 rows carries a taxon name that ENA contradicts (tier 2: wrong value, breaks a filter by organism). Source Name duplicate: 1 of 30, cosmetic (tier 3). No processed groups.",
+ five="Filter s_OSD-303.txt Organism for 'Thermus': one row. BioSample of its SRR says Bacillus amyloliquefaciens.",
+ verdict='CONFIRMED', tier='2', status='new', conf_note='high')
+
+add(id='LA08', study='OSD-54', reader='R1', conf='sure', rows='24 (12 reference-channel rows)',
+ flag='Two-colour array: reference-RNA channel carries "Spaceflight" and a radiation dose',
+ record="s_OSD-54.txt: 24 rows = 12 arrays x 2 channels. The 12 'extract 1' rows have Material Type 'reference RNA' (Stratagene Universal Human Reference RNA, Cy3 per the assay table) and carry Factor Value[Spaceflight] = Space Flight (6) or Ground Control (6); the 6 flight reference rows also carry Parameter ionizing radiation = 'space radiation', 4.02 (min 2.81, max 4.71 mGy).",
+ archive="GEO: channel 1 is 'Stratagene Universal Human Reference RNA', channel 2 the HMVEC cells of the flown/ground sample (tables/OSD-54.csv). The reference RNA is a commercial pool; it was never flown or irradiated.",
+ should="Spaceflight 'Not Applicable' and no radiation dose on the 12 reference-channel rows (as NASA does for the channel-2 rows of OSD-396); the flight/ground factor belongs to the 12 cell rows only.",
+ how="Counted in checks (data/OSD-54 s_ file): extract 1 rows 12 of 12 reference RNA, 6 Space Flight, 6 Ground Control; extract 2 rows 12 of 12 cells with Time/Treatment. The assay table gives Cy3 for extract 1 and Cy5 for extract 2.",
+ who="NASA ISA sample table (the sample's factor and dose were copied to the reference channel).",
+ effect="A user counting Space Flight samples gets 12 instead of 6, 6 of them commercial RNA with a space-radiation dose; no NASA group table exists. Tier 2.",
+ five="Open s_OSD-54.txt, filter Material Type 'reference RNA': Spaceflight 'Space Flight' on 6 rows.",
+ verdict='CONFIRMED', tier='2', status='new', conf_note='high')
+
+add(id='LA09', study='OSD-20', reader='R1', conf='sure', rows='16',
+ flag='Duplicate accession: each of 8 GSM on one Ground and one Space Flight sample',
+ record="s_OSD-20.txt: each GSM appears twice (extract 1, extract 2) with opposite Spaceflight labels.",
+ archive="Two-colour arrays: 'Ground GAP 10, FPA 1 [channel 2: Flight GAP 10, FPA 1]' for the forward arrays and the reverse text for the dye-swap arrays (titles 'ground vs flight - rep n dye swap').",
+ should="Forward arrays: extract 1 = Ground, extract 2 = Flight; dye-swap arrays: extract 1 = Flight, extract 2 = Ground.",
+ how="Checked all 16 rows against the channel text (tables/OSD-20.csv): 16 of 16 NASA labels equal the channel's own condition (4 forward arrays: extract 1 Ground, extract 2 Flight; 4 dye-swap arrays: extract 1 Flight, extract 2 Ground).",
+ who="Nobody: design (one array, two channels).",
+ effect="None; the duplicated accession is the two channels. The only consequence is that array counts are half the row counts.",
+ five="s_OSD-20.txt: GSM1231690 extract 1 Ground, extract 2 Space Flight; GEO GSM1231690 channel 1 Ground, channel 2 Flight.",
+ verdict='NOT CONFIRMED', tier='n/a', status='by design', conf_note='high')
+
+add(id='LA10', study='OSD-28', reader='R1', conf='sure', rows='4',
+ flag='Duplicate accession: each of 2 GSM on two NASA samples (4 of 4)',
+ record="s_OSD-28.txt has 4 rows (2 accessions x extract 1/2) and no Factor Value columns.",
+ archive="Two-colour arrays: 'Space-exposed spores [channel 2: Earth control spores]' and 'Simulated Mars-exposed spores [channel 2: Earth control spores]'.",
+ should="Two channels per array; no factor to check.",
+ how="NASA gives no factor values to compare (4 of 4 rows without factors), so there is no channel label that could be wrong. The absence of a Spaceflight/treatment factor in the table is a documentation gap (study has no factors in the ISA), not a contradiction.",
+ who="Nobody (design); factor columns missing in the NASA file.",
+ effect="None for groups. Tier n/a.",
+ five="s_OSD-28.txt: 4 rows, GSM911187 twice.",
+ verdict='NOT CONFIRMED', tier='n/a', status='by design', conf_note='high')
+
+add(id='LA11', study='OSD-31', reader='R1', conf='sure', rows='20',
+ flag='Duplicate accession: 3 GSM shared by 20 samples with different labels',
+ record="s_OSD-31.txt: GSM355008, 355009, 355010 each on 6-8 rows (extract 1 and extract 2, replicates).",
+ archive="Each array: channel 1 'grown during a 10 day ground control experiment', channel 2 'space flight in ISS' (355008), 'simulation of space ionizing radiation' (355009) or 'simulation of space microgravity' (355010).",
+ should="Extract 1 = ground control; extract 2 = the test condition of that array.",
+ how="All 20 rows checked (tables/OSD-31.csv): extract 1 rows: Ground Control / non-irradiated / 1G on Earth (10 of 10); extract 2 rows: Space Flight + space radiation + uG for 355008 (3), 'mixed radiation field' for 355009 (4), 'uG by 3D clinostat' for 355010 (3); Spaceflight 'Not Applicable' for the two simulations. All 20 match the channel text.",
+ who="Nobody: design.",
+ effect="None.",
+ five="Compare s_OSD-31.txt rows of GSM355010 with the GEO channel-2 text 'simulation of space microgravity'.",
+ verdict='NOT CONFIRMED', tier='n/a', status='by design', conf_note='high')
+
+add(id='LA12', study='OSD-396', reader='R1', conf='sure', rows='30',
+ flag='Duplicate accession: each of 15 GSM on two NASA samples',
+ record="s_OSD-396.txt: 'GSMxxxxxx 1' with full factors (treatment, flight/ground) and 'GSMxxxxxx 2' with Treatment 'Not Available' and Spaceflight 'Not Applicable'.",
+ archive="Two-colour arrays: 'Callus [channel 2: ...]'.",
+ should="Channel 1 = sample, channel 2 = reference/pairing.",
+ how="30 of 30 rows: the 15 'extract 2' rows carry 'Not Applicable'/'Not Available', the 15 'extract 1' rows carry the factors; no reference channel carries a flight label.",
+ who="Nobody.",
+ effect="None.",
+ five="s_OSD-396.txt: GSM4910870 1 v GSM4910870 2.",
+ verdict='NOT CONFIRMED', tier='n/a', status='by design', conf_note='high')
+
+add(id='LA13', study='OSD-21', reader='R1', conf='sure', rows='8 (4+4); 23 for age',
+ flag='GEO descriptions of the ground (AEM) and flight groups appear exchanged; NASA follows the titles. Also age 65 day v 77 days (guess)',
+ record="NASA: GSM266049-52 (titles 'Muscle AEM 1-4') = Ground Control; GSM266053-56 ('Muscle spaceflight 8-11') = Space Flight. Age at Launch 65 day.",
+ archive="GEO: titles and source names agree with NASA ('gastrocnemius, animal enclosure module on earth' v 'spaceflight'), but the free-text description of the AEM samples reads 'SF animals were flown on the middeck of the space shuttle ...' and that of the spaceflight samples 'AEM animals were housed at ... Hangar L ...'. Characteristic 'Age: 77 days'.",
+ should="No change: the description lines look exchanged in GEO.",
+ how="NASA follows 2 of the 3 GEO text fields per sample (title and source, 8 of 8). Label-free test (checks/la_21_test.py/.out): same-laboratory hindlimb-unloading arrays in the same series give an unloading signature; if NASA's flight arrays are the flown ones, (flight - ground) should correlate positively with (HLU - control). Over the 300 genes with the largest HLU effect r = +0.42 (a swap would give -0.42); over all 22,690 probesets r = 0.04, so the test is supportive, not strong. Age: flight 65 day at launch + 11.8-day flight = 77 days at sacrifice: the two ages are the same animals at two time points (23 of 23 NASA rows say 65 at launch, the archive 77 at sampling).",
+ who="GEO description field (internal inconsistency of the archive); NASA is not wrong.",
+ effect="None on NASA's groups. A reader of the GEO description would reverse the groups.",
+ five="GEO GSM266049: title 'Muscle AEM 1', description 'SF animals were flown ...'.",
+ verdict='NOT CONFIRMED', tier='n/a', status='archive internal', conf_note='medium')
+
+add(id='LA14', study='OSD-113', reader='R1', conf='sure', rows='6',
+ flag='GEO description of Ground_001-003 says "Gene expression in space flight" and of Flight_001-003 "in ground control"',
+ record="NASA: GSM1845027-29 Ground control, GSM1845030-32 Space Flight (follows titles and sample descriptions).",
+ archive="Titles Ground_001-003 / Flight_001-003 and 'Ground control sample, replicate n' / 'Space flight sample, replicate n' agree with NASA; the series-description line is crossed.",
+ should="No change by evidence available.",
+ how="NASA follows title and sample description (6 of 6) against one crossed description line. No independent evidence was found: the paper is not linked in the record (no PMID) and no label-free marker of C. elegans spaceflight exposure was validated here. What would settle it: the depositor's sample sheet or a known flight signature from another ICE-First dataset.",
+ who="Undetermined; most likely the description line in GEO.",
+ effect="If NASA were wrong the whole 3 v 3 contrast would be inverted (tier 1); the evidence we have favours NASA.",
+ five="GEO GSM1845027: title Ground_001; read the description line.",
+ verdict='CANNOT DETERMINE', tier='n/a', status='n/a', conf_note='low')
+
+add(id='LA15', study='OSD-11', reader='R2', conf='sure (3 flags)', rows='48 (6 + 24 + 6)',
+ flag='(a) growth medium LB v M9 for GSM341670-75; (b) GSM341673-75 source "on ground" v characteristic "after exposure to space flight"; (c) reference channel rows carry the same GSM',
+ record="s_OSD-11.txt: 48 rows (24 arrays x 2 channels). Growth Medium 'Lennox broth' on every row; Spaceflight factor copied to both channel rows.",
+ archive="GEO GSM341670-75: sample channel 'X3339 total RNA after microgravity in flight/on ground on M9 minimal media', characteristic 'grown in M9 minimal media'; channel 2 'Typhimurium X3339 gDNA from overnight cultures in LB'. For GSM341673-75 the source reads 'on ground' but the characteristic reads 'harvested after exposure to space flight' (copied from the flight samples); titles G43, G514, G412 and growth environment 'Earth surface' show ground.",
+ should="(a) Growth medium 'M9 minimal medium' for the six channel-1 rows of GSM341670-75 (6 of 24 sample rows; 12 flagged in the run's count includes the reference rows for which LB is correct). (b) Ground Control stays (NASA is right; the GEO characteristic is a copy error). (c) The 24 channel-2 rows are the genomic-DNA reference from an LB overnight culture: they should not carry Space Flight / Ground Control.",
+ how="(a) NASA row GSM341670 1: Growth Medium LB, comment copied from GEO says 'grown in M9 minimal media' (NASA's own comment contradicts its parameter). (b) 3 of 4 fields (title G, source, environment) say ground. (c) channel 2 of every array is gDNA (source text), counted 24 of 24.",
+ who="(a) NASA ISA (default medium applied to six samples); (b) GEO characteristic (archive copy error), NASA right; (c) NASA ISA (channel rows labelled with the sample's condition).",
+ effect="(a) wrong medium on 6 rows (tier 2: a medium contrast would put M9 samples with LB); (c) 24 reference rows labelled flight/ground (tier 2, same class as OSD-54); (b) none. Tier 2 overall.",
+ five="s_OSD-11.txt GSM341670 1: Parameter 'Growth Medium: Lennox broth', Comment 'grown in M9 minimal media'.",
+ verdict='CONFIRMED IN PART', tier='2', status='new', conf_note='high')
+
+add(id='LA16', study='OSD-287', reader='R2', conf='sure', rows='8',
+ flag='One BioSample SAMN07571853 for all 8 libraries says "pooled male and female"; NASA gives sex per library',
+ record="s_OSD-287.txt: Factor Sex Male/Female per sample (4 + 4) and Treatment control/CUMS.",
+ archive="BioSample SAMN07571853 (all 8): 'sex: pooled male and female', newborn thymus. ENA experiment titles per library: 'control male newborn thymus', 'stressed female newborn thymus', etc.",
+ should="Cannot be derived from the deposit: the BioSample is one record for the study; the per-library sex comes from the ENA experiment titles (the lab's own library names Ctl_Males, CUMS_Females_2 ...).",
+ how="NASA follows the ENA library names for 8 of 8 libraries. 'Pooled male and female' may describe the study cohort. Sex-by-expression cannot be tested in a targeted TCR-beta amplicon library. What would settle it: the paper's methods or the authors' statement whether male and female pups were pooled within each library.",
+ who="Undetermined; at most a coarse BioSample.",
+ effect="If the libraries are pools of both sexes the Sex factor would be a label of the library name only (tier 2).",
+ five="BioSample SAMN07571853 attributes; ENA experiment SRX3144201 title.",
+ verdict='CANNOT DETERMINE', tier='n/a', status='n/a', conf_note='low')
+
+add(id='LA17', study='OSD-368', reader='R2', conf='sure (2 flags)', rows='12',
+ flag='NASA He-4 / 1 hour, 16 hour against archive descriptions "proton irradiated tissue model", "0 Gy-proton ... 1h ...4h"',
+ record="s_OSD-368.txt: sham-irradiated or He-4 ion radiation; Time of Sample Collection After Treatment 1 hour (6) / 16 hour (6).",
+ archive="GEO titles: 'Tissue_model_Epi_200_0.5Gy_1h_rep1' etc. (dose and time in the title), series title (NASA record) 'low dose of alpha-particles ... in 1 and 16h'. The free-text description lines say 'proton irradiated tissue model, 4h postirradiation' for all.",
+ should="No change: He-4 nuclei are alpha-particles; times 1 h and 16 h agree with the GEO titles (12 of 12).",
+ how="Compared title tokens with NASA factors for 12 rows: all agree (0 Gy or 0.5 Gy; 1h or 16h). The description lines are a template copied from a sibling series (the same text 'proton ... 4h' is on OSD-369's rows, whose title says alpha-particle bystander 4 h).",
+ who="GEO description field (copied text); NASA right.",
+ effect="None.",
+ five="GEO GSM589479: title ..._0.5Gy_1h_rep1, description 'proton ... 4h postirradiation'.",
+ verdict='NOT CONFIRMED', tier='n/a', status='archive internal', conf_note='high')

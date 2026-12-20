@@ -1,0 +1,154 @@
+brief_id,source_id,batch_of_source,is_decoy,first_verdict,tier,corrected_value,kind_of_fault
+B001,LB26,label,False,CONFIRMED,2,Strain C57BL/6J (NIA rodent colony at Charles River) (NASA: C57BL/6NCrl),strain differs from archive
+B002,LB06,label,False,CONFIRMED,3,"the comment text on rows whose time is 1 to 24 h: replace by the row's own time (NASA: ""0.5 hr"")",comment text time disagrees with time field
+B003,N47,second,False,CONFIRMED IN PART,3,none; each value carries its zone,mixed time zones in one column
+B004,LB22,label,False,CONFIRMED,2,"Ionizing Radiation 'sham-irradiated' (NASA: Cesium-137 gamma radiation, 0 gray) like the other eight day-7 controls",factor label for control animals
+B005,N44,second,False,CONFIRMED,3,22-23 Jun 2018,one sample date wrong
+B006,N20,second,False,CONFIRMED IN PART,3,neither value shown wrong,same field coded differently across sister studies
+B007,A17,fourth,False,CONFIRMED,3,...WT_V2... file names,run sheet points to files of other sample
+B008,N24,second,False,CONFIRMED,3,04/05 July 2017,arrival date inconsistent with mission timeline
+B009,LP16,label,False,CONFIRMED,2,"genotype text: Mutant #4 / #5, from the M1 generation of BNL plants (NASA describes balloon (ANT, M0) plants)",generation/plant description
+B010,LP07,label,False,CONFIRMED,2,"its own image2.jpg, as NASA's curation sheet has it",image row carries accession of other sample
+B011,LA42,label,False,CONFIRMED IN PART,3,"baseline hatchlings (GSM7892959-61): Treatment 'None / baseline', Symbiosis aposymbiotic or not applicable",baseline samples labelled as treated
+B012,LB31,label,False,CONFIRMED IN PART,3,Soleus pool (probably; NASA: Vastus Lateralis),reference-pool label
+B013,LP06,label,False,CONFIRMED,3,exchange the aligned-data and RSEM file-name cells between the two rows,GSM accessions attached to each other's rows
+B014,LP36,label,False,CONFIRMED,3,Date Photo Taken from each photograph's camera date (NASA has a rising series 2014-05-07 to 2014-08-04),date photo taken
+B015,LA04,label,False,CONFIRMED,1,GSM502123 (24h-1g-A): 24 hour; GSM502332 (4h-mmg-A): 4 hour,time factor exchanged between two samples
+B016,LA45,label,False,CONFIRMED,2,"Altered Gravity '1G by centrifugation' (the in-flight 1 g reference), not '1G by random positioning machine'",gravity condition label
+B017,LA07,label,False,CONFIRMED,2,"Organism 'Bacillus amyloliquefaciens' (NASA: 'Thermus amyloliquefaciens', a name that exists in NCBI Taxonomy (taxid 1449080) but is the wrong organism for this isolate); Source Name of SRR11948398 'IIF7SG-B4'",organism is the wrong species; duplicate source name
+B018,N08,second,False,CONFIRMED IN PART,3,9 weeks at launch,age in text differs from paper
+B019,TP06,third,False,CONFIRMED IN PART,2,OSD-281: PMID 32194611 in place of 28662188; OSD-218: add 32194611,wrong paper listed
+B020,N27,second,False,CONFIRMED,3,30 weeks,age in text differs from paper/field
+B021,LA24,label,False,CONFIRMED IN PART,3,factor wording 'medium conditioned by Fe-56-irradiated cells' for the treated samples (NASA: Fe-56 ion radiation); the 2.5 Gy belongs to the donor cells,factor describes different exposure than archive
+B022,A11,fourth,False,CONFIRMED,3,Extract names matching the sample,extract names assigned to wrong sample
+B023,LA20,label,False,CONFIRMED IN PART,2,strain C57BL/6J for the five ground-control mice (NASA: C57BL/6NCrl; archive and paper: C57BL/6J),strain differs from archive
+B024,DECOY01,decoy,True,no error known,,,decoy (with_findings; field tissue)
+B025,N69,second,False,CONFIRMED IN PART,3,one session date per sample (names do not give it),two dates in each row
+B026,N33,second,False,CANNOT DETERMINE,1 (if true),unknown; no primary source gives ground euthanasia dates,ground-arm dates against flight dates
+B027,T17,third,False,CONFIRMED IN PART,3,QC note,tissue-contaminating transcripts in samples (QC)
+B028,DECOY13,decoy,True,no error known,,,decoy (with_findings; field sex)
+B029,T16,third,False,CONFIRMED IN PART,3,QC note,tissue-contaminating transcripts in samples (QC)
+B030,LB11,label,False,CONFIRMED,2,Spaceflight 'Ground Control' or 'Not Applicable' for the Kourou clean-room samples and the laboratory negative controls (NASA: Space Flight; the study has only that level),factor level for non-station samples
+B031,DECOY09,decoy,True,no error known,,,decoy (no_findings; field factor)
+B032,DECOY08,decoy,True,no error known,,,decoy (no_findings; field strain)
+B033,LB13,label,False,CONFIRMED,2,"the date given per sample in Table 1 of the paper (verification_B/checks/lb_794_dates.csv, column paper_table1_date)",single collection date vs per-sample dates
+B034,N67,second,False,CONFIRMED IN PART,3,5 days (probably); depositor to say,growth time vs text; samples missing library
+B035,LB25,label,False,CONFIRMED,2,"2015-05-15 (NASA: 15-Mar-2015; the archive says 2015-03-04, also wrong)",collection date differs
+B036,LP26,label,False,CONFIRMED,3,irradiation source and energy Not Applicable,irradiation parameters on mock sample
+B037,A15,fourth,False,CONFIRMED,2,"The value written in the sample name (First set, Second set, Third set, Liquid Nitrogen Control Set)",factor value rotated vs sample name
+B038,LA35,label,False,CONFIRMED,2,"GSM4716101: Age 40-60 year, Middle Adult (same subject as A584); GSM4716215: developmental stage Young Adult (its Factor says 18-39)",developmental stage / age cell
+B039,LP24,label,False,CONFIRMED,2,Age at sample harvest 20 day (NASA: 21 day on 16 rows; the paper says harvest on day 20),age differs from archive and paper
+B040,N45,second,False,CONFIRMED IN PART,3,per-animal day unknown,one date for multi-day window
+B041,LA30,label,False,CONFIRMED IN PART,3,High and Low 5mC is the depositors' grouping of flight animals by a measured outcome; NASA does not record it; ground-control library names agree 6 of 6,grouping in archive not in NASA
+B042,TP10,third,False,CONFIRMED,2,GSM2509682-687 (as in NASA's own raw-file names and GEO GSE95388),GEO accessions of sample rows belong to another study
+B043,N71,second,False,CONFIRMED,3,deduplicate; state units,API returns duplicate telemetry rows
+B044,N32,second,False,CONFIRMED IN PART,3,36 (reference time not stated),age in text inconsistent within record
+B045,N62,second,False,CONFIRMED IN PART,3,none strictly,unit or meaning of field
+B046,LX01,label,False,CONFIRMED (single check),3,Parameter Value[Sample Collection Timepoint] '18 days after return',free-text timepoint cell
+B047,N60,second,False,CONFIRMED,3,WCar,one identifier spelled differently
+B048,DECOY18,decoy,True,no error known,,,decoy (no_findings; field tissue)
+B049,N66,second,False,CANNOT DETERMINE,2 (if true),Fig S4 could not be retrieved,number of sequencing runs vs paper figure
+B050,N23,second,False,CONFIRMED IN PART,3,table values,text vs table timing
+B051,A13,fourth,False,CONFIRMED,2,"C001's own metatranscriptome files, if they exist",two samples share one file pair
+B052,N51,second,False,CONFIRMED IN PART,3,none (format only),format inconsistency across sister studies
+B053,DECOY02,decoy,True,no error known,,,decoy (with_findings; field age)
+B054,N59,second,False,CONFIRMED IN PART,3,add times or reword,text mentions field that does not exist
+B055,A14,fourth,False,CONFIRMED,2,"An NG-2 file (NG1, NG3, NG4 have GLDS-614_proteomics_NG-1/3/4.raw)",proteomics file attached to wrong condition
+B056,LB37,label,False,CANNOT DETERMINE,3,"unknown: cell line 01582 (NASA, title) or 10582 (archive characteristics)",cell-line name differs
+B057,N54,second,False,CONFIRMED,3,per-animal value from OSD-580 and 771,duration field vs dates
+B058,N29,second,False,CONFIRMED IN PART,3,per-animal day not recoverable,one date for a multi-day window
+B059,N40,second,False,CANNOT DETERMINE,3 (if true),none,same date for all animals in a group
+B060,DECOY16,decoy,True,no error known,,,decoy (no_findings; field sex)
+B061,LA06,label,False,CONFIRMED IN PART,3,the depositing laboratory's later names (2021 paper): IMV 01167 Aspergillus aff. floccosus; IMV 00882 Scedosporium sp.; IMV 00293 Fusarium oxysporum; IMV 00236 and 00045 unsettled,organism names differ from BioSample
+B062,DECOY24,decoy,True,no error known,,,decoy (no_findings; field group sizes)
+B063,LP14,label,False,CONFIRMED,3,growth environment ISSES,growth environment for ground controls
+B064,N17,second,False,CONFIRMED IN PART,2,not provable from public data,dates of a few rows differ from same animals elsewhere
+B065,LB27,label,False,CONFIRMED,1,"Starvation group: Food Deprivation Yes, Water Deprivation Yes, Animal Housing crowded; Spaceflight level not 'Naive' (NASA: Naive, no deprivation)",group recorded as control rather than treated
+B066,DECOY17,decoy,True,no error known,,,decoy (no_findings; field group sizes)
+B067,N50,second,False,CONFIRMED IN PART,3,neither shown wrong,"same animals, different age text across studies"
+B068,LX02,label,False,CONFIRMED (single check),3,"Comment 'Leaves, Q4'",comment cell names other source
+B069,LA43,label,False,CANNOT DETERMINE,n/a (1 if the animal is a sham),"unknown: sham animal, or gamma animal with a mistyped dose (GEO: gamma, 0 cGy)",dose zero in radiation group
+B070,DECOY06,decoy,True,no error known,,,decoy (with_findings; field group sizes)
+B071,N56,second,False,CONFIRMED IN PART,3,none; reference point undefined,"text says one range, fields another"
+B072,N26,second,False,CONFIRMED,3,"6E50, 0302, 0023 (OSD-417)",identifier damage by spreadsheet
+B073,T14,third,False,CONFIRMED IN PART,3,Already in N52,tissue-contaminating transcripts in samples (QC)
+B074,LA28,label,False,CONFIRMED IN PART,2,(b) the 5 standard-curve rows are not zebrafish embryos and do not belong in the non-irradiated group; (a) the irradiated label belongs to the parental generation (F0),irradiated label and non-embryo records
+B075,DECOY04,decoy,True,no error known,,,decoy (no_findings; field tissue)
+B076,N61,second,False,CONFIRMED IN PART,3,none (no value wrong),unit mixing in dose column
+B077,DECOY15,decoy,True,no error known,,,decoy (with_findings; field strain)
+B078,N10,second,False,CONFIRMED,3,0.67G,gravity level written inconsistently
+B079,N43,second,False,CONFIRMED,3,9/18/2017,year typo in text
+B080,T26,third,False,CONFIRMED,3,Add the two papers to OSD-172,papers using the data not listed in study
+B081,N09,second,False,CONFIRMED,3,19-Apr (as OSD-758),one animal's date differs from group
+B082,N11,second,False,CANNOT DETERMINE,3 (if true),lab dissection times needed,text claim about timing vs recorded dates
+B083,LA14,label,False,CANNOT DETERMINE,n/a (1 if NASA were wrong),unknown,archive descriptions oppose NASA labels
+B084,LB17,label,False,CANNOT DETERMINE,1 if NASA is wrong,unknown: rapamycin or placebo (archive title says rapamycin; source name and protocol field say placebo),treatment disagreement in archive
+B085,N06,second,False,CONFIRMED IN PART,3,paper window 18 Jan-22 Mar for ground,ground-arm dates disagree with paper
+B086,DECOY21,decoy,True,no error known,,,decoy (no_findings; field tissue)
+B087,N07,second,False,CONFIRMED IN PART,2,unknown; the laboratory must say (tier 1 if the factor is the wrong one),"sample name/group says one thing, factor says another"
+B088,N13,second,False,CONFIRMED,3,see y1/claims/N13.md,pool rows carry wrong cohort metadata
+B089,LB12,label,False,CONFIRMED,2,Euthanasia Location 'On Earth' (NASA: On ISS) for the vivarium control,location field of one control
+B090,A18,fourth,False,CONFIRMED,3,"Each sample's own accession + "" LE""",same label accession in several rows
+B091,N31,second,False,CONFIRMED IN PART,3,majority dates; OSD-245 F3 22-May-2018,a few dissection dates off from group
+B092,N03,second,False,CONFIRMED IN PART,3,none (convention); N02 value as above,convention for ground-control date windows (not an error beyond N02)
+B093,TP11,third,False,CONFIRMED,2,"Canister A2 (FA2, GCA2), B1, B2; source and tissue text as in GEO",copied text fields across rows
+B094,T07,third,False,CONFIRMED IN PART,3,Annotate or remove the link from OSD-214,paper linked to study that does not hold its data
+B095,LA32,label,False,CONFIRMED IN PART,3,"comment text of the clinorotation row GSM889561: Clino Rotation; hypergravity level (3G in NASA, 10G in a GEO field) cannot be determined",hypergravity level and comment text
+B096,LA08,label,False,CONFIRMED,2,Spaceflight 'Not Applicable' and no radiation dose on the 12 reference-channel rows,reference-channel rows carry sample factors
+B097,V1,fourth,False,CONFIRMED,2,"Quality flag on the 20 samples (above 1%: GL5, FI17, VL1, VI14, FI16, VI16); note on the contrasts that carry muscle genes. No value to change",tissue-contaminating transcripts in samples (QC)
+B098,DECOY10,decoy,True,no error known,,,decoy (no_findings; field sex)
+B099,LP05,label,False,CONFIRMED,3,"growth environment ISS-US Laboratory, radiation source outer space (NASA: ground value)",growth environment value
+B100,LB30,label,False,CONFIRMED,3,comment tag [FB6] (NASA: [FB3]),tag in comment differs from archive
+B101,A16,fourth,False,CONFIRMED,3,Value matching the sample name,treatment value differs from sample name
+B102,LA16,label,False,CANNOT DETERMINE,n/a,unknown: one BioSample says pooled male and female; per-library sex comes from the ENA library names,pooled vs per-library sex
+B103,N55,second,False,CONFIRMED IN PART,3,32,typo in protocol text / sister disagreement
+B104,LB28,label,False,CONFIRMED,3,exchange the two flight-snail sample names (or the two runs),sample names against experiment titles
+B105,DECOY12,decoy,True,no error known,,,decoy (no_findings; field genotype)
+B106,N14,second,False,CONFIRMED IN PART,3,none for the dates; the sentence is wrong or loose,"text says simultaneous, dates show delay"
+B107,V4,fourth,False,CONFIRMED IN PART,3,Optional comment on the six G9 columns; no value to change,sex-marker anomaly in one animal across six studies
+B108,DECOY14,decoy,True,no error known,,,decoy (no_findings; field age)
+B109,TP09,third,False,CONFIRMED,1,As in the report,labels exchanged between root and leaf libraries
+B110,T18,third,False,CONFIRMED IN PART,3,QC note,tissue-contaminating transcripts in samples (QC)
+B111,N42,second,False,CONFIRMED,3,unknown (probably OSD-242 wrong),numeric value differs from sibling
+B112,N19,second,False,CONFIRMED,3,19-May,one date inconsistent with own duration
+B113,LP15,label,False,CONFIRMED,2,"Factor Value[Genotype] 'Wild Type' (NASA: Col-0, which splits the group)",genotype level splits group
+B114,LA03,label,False,CONFIRMED,1,SP7 = lab aft air vent; SP8 = STBD crew quarters air vent,two sample locations exchanged
+B115,TP05,third,False,CONFIRMED,3,Add a shared-samples note to both studies,same arrays in two studies with no cross-reference
+B116,N02,second,False,CONFIRMED,3,3 Nov 2016 per the paper (likely day and month swapped),date field earlier than start date (day/month order)
+B117,LB29,label,False,CONFIRMED,3,Source Name K18 (NASA: K28),one identifier differs from archive
+B118,LB32,label,False,CONFIRMED IN PART,3,each row's own SRR file names,file names assigned to groups
+B119,N05,second,False,CONFIRMED,3,unknown which table is right,numeric value differs between two studies on same animal
+B120,LA40,label,False,CANNOT DETERMINE,n/a,unknown: 10 weeks (NASA) against 11 weeks (GEO); possibly different reference points,age differs from archive
+B121,N18,second,False,CONFIRMED,3,durations from own dates and siblings; completion 22 May,durations and one completion date inconsistent with study's own dates
+B122,A10,fourth,False,CONFIRMED,2,Rep1_C1 with RMarco_Droso_C1.CEL; Rep2_F1 with RMarco_Droso_F1.CEL (as the sample table and the run sheet's own Source Name column),two arrays attached to each other's samples
+B123,LP04,label,False,CONFIRMED IN PART,3,optional comment that the depositor did not use these four; they are ordinary replicates,archive annotation not carried
+B124,LA46,label,False,CONFIRMED,2,"dose 1 gray for direct irradiated groups, 0 gray for bystander and controls (NASA has the doses assigned by micronucleus class)",dose per group
+B125,DECOY25,decoy,True,no error known,,,decoy (with_findings; field tissue)
+B126,DECOY20,decoy,True,no error known,,,decoy (with_findings; field group sizes)
+B127,A12,fourth,False,CONFIRMED,3,Files GSM4613925/26/27,raw files attributed to the wrong tissue's samples
+B128,DECOY05,decoy,True,no error known,,,decoy (with_findings; field group sizes)
+B129,N49,second,False,CONFIRMED,3,add assay rows,assay table lacks rows for processed samples
+B130,LA44,label,False,CANNOT DETERMINE,n/a,unknown: NASA 1 / 4 / 15 minute against file names instant / 1 min / 15 min,time labels differ
+B131,LA15,label,False,CONFIRMED IN PART,2,(a) growth medium M9 minimal medium for GSM341670-75; (c) reference rows without flight/ground label; (b) NASA 'Ground Control' is right (GEO characteristic is a copy error),"medium, source text, reference channels"
+B132,LP13,label,False,CONFIRMED,3,growth environment ISSES (NASA: ISS-Columbus),growth environment for ground controls
+B133,A08,fourth,False,CONFIRMED,3,"SAMD00159563 (ag1) to SAMD00159571 (gc3) in the sample's own row, as in the sample table and EBI BioSamples",extract-name accession order reversed
+B134,V2,fourth,False,CONFIRMED IN PART,2,Quality flag on M32 (and M21); re-run is not advisable (n=2 groups),tissue-contaminating transcripts in samples (QC)
+B135,LB24,label,False,CONFIRMED IN PART,2,"2015-05-15 for the six (NASA: 15-Mar-15), after confirming with the submitters",collection date differs
+B136,T13,third,False,CONFIRMED IN PART,3,QC note,tissue-contaminating transcripts in samples (QC)
+B137,DECOY22,decoy,True,no error known,,,decoy (with_findings; field group sizes)
+B138,LA25,label,False,CANNOT DETERMINE,n/a (3 if in part),unknown: 80 h in seven GEO titles is absent from NASA factors,title text absent from factors
+B139,N46,second,False,CONFIRMED IN PART,3,0455 (OSD-583); 0906 inferred only,leading zeros lost from identifiers
+B140,LX08,label,False,CONFIRMED (single check),3,'Global gene expression in response to gamma rays in mice deficient in Parp1',study title names the wrong radiation
+B141,LP11,label,False,CONFIRMED,3,Parameter Value[Raw Counts Data]: each row's own genes.results and isoforms.results,one value filled down
+B142,DECOY19,decoy,True,no error known,,,decoy (no_findings; field genotype)
+B143,LP20,label,False,CONFIRMED,3,Parameter Value[Environment]: a ground value on the 9 Ground Control rows (NASA: ISS),environment for ground controls
+B144,LB08,label,False,CANNOT DETERMINE,1 if the titles are right,unknown: GEO titles say 801-803 Space and 804-806 Ground; GEO characteristics (and NASA) say the opposite,title vs characteristics disagree in archive
+B145,T19,third,False,CONFIRMED IN PART,3,QC note (optional),tissue-contaminating transcripts in samples (QC)
+B146,T05,third,False,CONFIRMED IN PART,3,"Remove or annotate the link (same-mission association, not a data link)",paper linked to study that does not hold its data
+B147,N65,second,False,CONFIRMED IN PART,2,none; flag only,sex marker anomaly in one sample
+B148,DECOY11,decoy,True,no error known,,,decoy (with_findings; field sex)
+B149,LA23,label,False,CONFIRMED IN PART,3,C57BL/6J for the three ground controls (same mission as OSD-532),strain differs from archive
+B150,DECOY03,decoy,True,no error known,,,decoy (with_findings; field group sizes)
+B151,DECOY07,decoy,True,no error known,,,decoy (no_findings; field genotype)
+B152,LA39,label,False,CONFIRMED IN PART,2,"the factor describes where the injected bacteria were grown, not the flies: a value such as 'bacteria grown in space'",factor level fits only half the meaning
+B153,DECOY23,decoy,True,no error known,,,decoy (with_findings; field strain)

@@ -1,0 +1,63 @@
+genes kept: 21240
+
+Genes |log2FC|>=1 and Welch p<=0.01 between root groups:
+                  Q1 (time course)   Q2   Q3   Q4  C (clinostat)  Q1A  Q1B  Q1C  Q1D  Q1P (plate)
+Q1 (time course)                 0   66   47   79             70  405  499  364  538          415
+Q2                              66    0  115   37             98  417  464  409  635          493
+Q3                              47  115    0  111             20  390  495  308  356          339
+Q4                              79   37  111    0            174  464  528  453  524          464
+C (clinostat)                   70   98   20  174              0  302  393  267  436          356
+Q1A                            405  417  390  464            302    0    4    9   12           59
+Q1B                            499  464  495  528            393    4    0    6   19           61
+Q1C                            364  409  308  453            267    9    6    0   15           50
+Q1D                            538  635  356  524            436   12   19   15    0           54
+Q1P (plate)                    415  493  339  464            356   59   61   50   54            0
+
+Centroid distance between root groups:
+                  Q1 (time course)   Q2   Q3   Q4  C (clinostat)  Q1A  Q1B  Q1C  Q1D  Q1P (plate)
+Q1 (time course)                 0   87   96  109             95  123  163  152  122          131
+Q2                              87    0   92   90             80  108  148  142  112          119
+Q3                              96   92    0  106             82  120  158  147  113          125
+Q4                             109   90  106    0            113  138  167  162  136          139
+C (clinostat)                   95   80   82  113              0  100  144  136  102          115
+Q1A                            123  108  120  138            100    0   85   73   46           61
+Q1B                            163  148  158  167            144   85    0   59   90           90
+Q1C                            152  142  147  162            136   73   59    0   71           77
+Q1D                            122  112  113  136            102   46   90   71    0           56
+Q1P (plate)                    131  119  125  139            115   61   90   77   56            0
+
+Within time-course set (Q1,Q2,Q3,Q4,C) pairs: median 74, range 20-174
+Within reproducibility set (Q1A-D, Q1P) pairs: median 17, range 4-61
+Between the two sets: median 417, range 267-635
+
+PCA of 30 root samples: PC1 0.329, PC2 0.089
+  GSM6604838 Q1 (time course)   run  222 flowcell HFMJ2DSX3  PC1    -67.7 PC2      3.1
+  GSM6604839 Q1 (time course)   run  222 flowcell HFMJ2DSX3  PC1    -65.8 PC2      5.4
+  GSM6604840 Q1 (time course)   run  222 flowcell HFMJ2DSX3  PC1    -49.0 PC2    -11.7
+  GSM6604844 Q2                 run  222 flowcell HFMJ2DSX3  PC1    -52.9 PC2     11.3
+  GSM6604845 Q2                 run  222 flowcell HFMJ2DSX3  PC1    -50.0 PC2     16.7
+  GSM6604846 Q2                 run  222 flowcell HFMJ2DSX3  PC1    -49.6 PC2     -5.4
+  GSM6604850 Q3                 run  222 flowcell HFMJ2DSX3  PC1    -49.8 PC2    -13.4
+  GSM6604851 Q3                 run  222 flowcell HFMJ2DSX3  PC1    -44.2 PC2    -16.7
+  GSM6604852 Q3                 run  222 flowcell HFMJ2DSX3  PC1    -71.5 PC2    -15.2
+  GSM6604856 Q4                 run  222 flowcell HFMJ2DSX3  PC1    -68.5 PC2     80.5
+  GSM6604857 Q4                 run  222 flowcell HFMJ2DSX3  PC1    -75.1 PC2     74.9
+  GSM6604858 Q4                 run  222 flowcell HFMJ2DSX3  PC1    -54.5 PC2     29.6
+  GSM6604862 C (clinostat)      run  222 flowcell HFMJ2DSX3  PC1    -42.9 PC2    -20.0
+  GSM6604863 C (clinostat)      run  225 flowcell HHHKKDSX3  PC1    -40.3 PC2    -46.8
+  GSM6604864 C (clinostat)      run  225 flowcell HHHKKDSX3  PC1    -37.6 PC2    -23.4
+  GSM6604865 Q1A                run  273 flowcell HNHYKDSX3  PC1     24.8 PC2    -30.8
+  GSM6604866 Q1A                run  273 flowcell HNHYKDSX3  PC1     40.9 PC2    -11.5
+  GSM6604867 Q1A                run  273 flowcell HNHYKDSX3  PC1     41.5 PC2    -22.5
+  GSM6604868 Q1B                run  273 flowcell HNHYKDSX3  PC1     39.5 PC2    -24.4
+  GSM6604869 Q1B                run  273 flowcell HNHYKDSX3  PC1    114.0 PC2     54.5
+  GSM6604870 Q1B                run  273 flowcell HNHYKDSX3  PC1    100.3 PC2     42.3
+  GSM6604871 Q1C                run  273 flowcell HNHYKDSX3  PC1     33.9 PC2    -30.7
+  GSM6604872 Q1C                run  273 flowcell HNHYKDSX3  PC1     99.8 PC2     27.5
+  GSM6604873 Q1C                run  273 flowcell HNHYKDSX3  PC1     95.5 PC2     19.5
+  GSM6604874 Q1D                run  273 flowcell HNHYKDSX3  PC1     29.3 PC2    -22.1
+  GSM6604875 Q1D                run  273 flowcell HNHYKDSX3  PC1     36.9 PC2    -21.0
+  GSM6604876 Q1D                run  273 flowcell HNHYKDSX3  PC1     37.3 PC2    -19.8
+  GSM6604877 Q1P (plate)        run  273 flowcell HNHYKDSX3  PC1     30.6 PC2    -25.3
+  GSM6604878 Q1P (plate)        run  273 flowcell HNHYKDSX3  PC1     41.9 PC2     -5.8
+  GSM6604879 Q1P (plate)        run  273 flowcell HNHYKDSX3  PC1     53.2 PC2      1.1

@@ -1,0 +1,33 @@
+525 genes (19802, 26) panel genes found: {'liver': 9, 'muscle': 10, 'pancreas': 4, 'brain': 9, 'heart': 4, 'kidney': 8, 'lung': 2, 'intestine': 3, 'skin': 3, 'mammary_epi': 6, 'adipose': 6, 'cerebellum': 7}
+                         liver  muscle  ...  cerebellum  foreign_total
+RR23_Cb_FLT_F1_techrep1    0.0     0.0  ...      0.0094         0.0000
+RR23_Cb_FLT_F2             0.0     0.0  ...      0.0090         0.0000
+RR23_Cb_FLT_F3             0.0     0.0  ...      0.0087         0.0001
+RR23_Cb_FLT_F4             0.0     0.0  ...      0.0096         0.0000
+RR23_Cb_FLT_F5             0.0     0.0  ...      0.0093         0.0000
+RR23_Cb_FLT_F6             0.0     0.0  ...      0.0093         0.0001
+RR23_Cb_FLT_F7             0.0     0.0  ...      0.0085         0.0000
+RR23_Cb_FLT_F8             0.0     0.0  ...      0.0089         0.0000
+RR23_Cb_FLT_F9             0.0     0.0  ...      0.0101         0.0000
+RR23_Cb_GC_G1_techrep1     0.0     0.0  ...      0.0105         0.0000
+RR23_Cb_GC_G2              0.0     0.0  ...      0.0083         0.0000
+RR23_Cb_GC_G3              0.0     0.0  ...      0.0091         0.0000
+RR23_Cb_GC_G4              0.0     0.0  ...      0.0102         0.0000
+RR23_Cb_GC_G5              0.0     0.0  ...      0.0088         0.0000
+RR23_Cb_GC_G6              0.0     0.0  ...      0.0078         0.0000
+RR23_Cb_GC_G7              0.0     0.0  ...      0.0089         0.0001
+RR23_Cb_GC_G8              0.0     0.0  ...      0.0093         0.0000
+RR23_Cb_GC_G9              0.0     0.0  ...      0.0087         0.0000
+RR23_Cb_VIV_V1             0.0     0.0  ...      0.0076         0.0001
+RR23_Cb_VIV_V2             0.0     0.0  ...      0.0092         0.0000
+RR23_Cb_VIV_V3             0.0     0.0  ...      0.0100         0.0000
+RR23_Cb_VIV_V5_techrep1    0.0     0.0  ...      0.0090         0.0000
+RR23_Cb_VIV_V6             0.0     0.0  ...      0.0099         0.0001
+RR23_Cb_VIV_V7             0.0     0.0  ...      0.0084         0.0000
+RR23_Cb_VIV_V8             0.0     0.0  ...      0.0090         0.0001
+RR23_Cb_VIV_V9             0.0     0.0  ...      0.0081         0.0000
+
+[26 rows x 13 columns]
+own-panel top? {'brain': 26}
+FLAGS []
+foreign_total >0.05: []

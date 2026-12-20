@@ -1,0 +1,9 @@
+claim,study,verdict,tier,rows,who_is_wrong,confidence
+F1,OSD-86,CONFIRMED,1,"4 of 8 runs (SRR1781973-976): controlMe and microgHm run pairs exchanged",NASA record,high
+F2,OSD-280,CONFIRMED,1 (3 rows) and 3 (2 rows),"3 rows Time factor pre-flight should be during flight (SRR8985925, SRR8985945, SRR8985898); 2 rows text 180 days should be 18 (SRR8985910, SRR8985976)",NASA record,high
+F3,OSD-350,CONFIRMED,1,"27 of 30 strain names on another isolate's BioSample/run/assembly; 15 of 30 attached genome is a different species",NASA record,high
+F4,OSD-936,CONFIRMED,1,"1 of 16: s-microg_1h_laminin Non-coated should be Laminin coated; 8 of 20 contrasts use the mixed group",NASA record,high
+F5,OSD-178,CONFIRMED,1,"1 of 72: GSM526647 direct should be bystander; 66 of 306 contrasts affected; p53 test supports not-direct (4 h)",NASA record,high
+F6,OSD-14,CONFIRMED,1,"5 of 8 arrays (3 RWV-H, 2 RWV-V) have exchanged gravity labels; OSD-15 labels same V arrays uG (agrees with depositors)",NASA record (OSD-14),high on labels / medium on physical truth
+F7,OSD-340,CONFIRMED,1,"41 of 52 runs belong to a different animal; other animal always same genotype/radiation/dose; different sex in 16",NASA record,high
+F8,OSD-255,CONFIRMED,2,"16 of 16 GSM accessions are the true ones plus 100000 (macaque single-cell samples in GEO)",NASA record,high

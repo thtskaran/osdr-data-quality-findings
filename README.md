@@ -1,84 +1,98 @@
 # Record and data-quality findings in the NASA Open Science Data Repository
 
-A verification report on 42 findings in 87 of the 650 studies in NASA's
-[Open Science Data Repository](https://osdr.nasa.gov/bio/) (OSDR), with the evidence, scripts and saved outputs behind every one.
+This repository holds our findings of errors in records and processed tables of NASA's [Open Science Data Repository](https://osdr.nasa.gov/bio/) (OSDR).
+It contains the first report, on 42 findings, which we sent to NASA on 18 December 2026.
+It also contains a second report, dated 20 December 2026, on 101 further findings and on corrections to the first report.
+The evidence, the scripts and their saved outputs are included, with a kit of 62 scripts that repeat findings against NASA's live record.
+The folder `how-it-was-tested/` describes how the findings were tested and what did not survive.
 
-**Read the report: [OSDR-findings-verification-report.pdf](OSDR-findings-verification-report.pdf)** (1.3 MB, 42 pages). **Browse the index: [FINDINGS.md](FINDINGS.md).**
+> **Seriousness.** 1 = a sample is recorded in, or grouped with, the wrong group or condition, or a NASA processed result is built on a wrong value; 2 = a wrong value that a careful user of the record would be misled by; 3 = an inconsistency inside the record that does not mislead about the data.
+> Of the 28 findings of seriousness 1 of the second report, 17 have a NASA processed result built on them and 11 do not.
 
-## What this is
+## Status on 20 December 2026
 
-While analysing the repository for a research project we found records and tables that contradict their own data. Before reporting
-them we tested every one again from nothing, by a second analysis that had no access to the first one's code or results. This
-repository holds what survived, and what did not.
+| | First report | Second report |
+|---|---|---|
+| Findings | 42 findings in 87 studies | 101 findings in 90 studies: 37 stand and 64 stand with a caveat; seriousness 1: 28, 2: 30, 3: 43 |
+| Report | Sent to NASA on 18 December 2026 | Dated 20 December 2026, addressed to NASA's curators (173 pages). There is no embargo: the records are public. We will note NASA's responses in this repository |
+| In NASA's live record | None corrected, as of the comparison on 19 December 2026 (UTC) | The scripts found each of the findings they cover (59 findings) still present on the date of the run, 20 December 2026 (UTC) |
+| Tested | Every finding re-derived from scratch on 19 December 2026 (UTC): 32 stand exactly as written, 9 needed a number or phrase corrected, 1 (first report B2: it named five samples; at least eight are affected), none falls | A first check for every finding, a second check for 38, then five further tests, each applied to the findings it suits; no check showed a finding to be wrong, and the defence review weakened 6 of the 53 items it reviewed |
+| Corrections | 11 findings carry a corrected sentence: the 10 of the re-test and first report A8, to which the adjudication added a clarification (the metric and count set are now named). See [CORRECTIONS.md](CORRECTIONS.md) | not applicable |
+| Not counted among the findings | not applicable | 38 lesser items, 15 quality observations, 12 undetermined items, 4 withdrawn items: [further-findings/not-confirmed/](further-findings/not-confirmed/) and the lesser items in [further-findings/FINDINGS.md](further-findings/FINDINGS.md) |
 
-- **NASA's own processing is sound.** We tested the direction of every comparison in 421 of NASA's standard result tables
-  (21,736 columns) and found none reversed.
-- **10 findings change a result in a published table** (group A, below).
-- **The rest are smaller:** samples that carry another tissue (B), field values that contradict sister studies or the original
-  deposit (C), studies entered twice (D), two patterns in tooling (E), and conventions or formatting where no value is wrong (F).
-- **Where the errors entered:** 6 in the original deposit that NASA copied, 8 in the sample as
-  collected by the laboratory, 27 in NASA's records, processing or web service, 1 from a convention.
-- **We also report what we got wrong:** 8 first observations that did not survive re-testing, and
-  9 checks in which the repository proved correct.
+**Studies.** "Studies with a finding" counts the studies in whose own record a finding lies: 87 for the first report and 90 for the second. The first report's text names 107 study numbers in all, including studies named only for comparison; the second report names 115. [further-findings/studies_named.csv](further-findings/studies_named.csv) lists every one of these study numbers for both reports and says whether the study has a finding in its own record or is named for comparison or reference only.
 
-### The findings that change a published result
+## Terms
 
-| No. | Study | Finding | Consequence |
-|---|---|---|---|
-| **A1** | OSD-217 | Six sample labels are crossed, so “flight versus ground” compares leaves with roots | Both flight-versus-ground comparisons in NASA's table are organ comparisons |
-| **A2** | OSD-152, OSD-157 | Donor sex, dose and donor grouping are mislabelled for 50 human blood arrays | Dose groups in NASA's comparison tables mix irradiated and unirradiated arrays |
-| **A3** | OSD-244 | Ten thymus samples contain little thymus, and they produce most of the flight effect in NASA's table | 5,027 significant genes fall to between 22 and 258 without the affected samples |
-| **A4** | OSD-515 | Three flight thymus samples carry muscle and heart tissue and produce about 90% of the flight effect | 3,947 significant genes fall to about 370 without them |
-| **A5** | OSD-576 | One “muscle” sample contains no muscle, and its presence changes every comparison in the study | About 1,500 to 2,150 more significant genes once it is excluded |
-| **A6** | OSD-771 | The Age factor is wrong for 16 samples, so six of NASA's ten comparison groups mix young and old animals | Comparison groups in the processed tables mix two ages |
-| **A7** | OSD-418 | One sample was never processed: its column is a copy of another animal's data | Two columns of the count tables are the same animal; one group has three animals, not four |
-| **A8** | OSD-569 | Recovery-period results of the crew blood study have their direction reversed | “Higher after return” reads as “lower”, in two workbooks |
-| **A9** | OSD-246 | A results table was computed on a different set of samples from the count table it is published with | The ribosomal-RNA-removed results and counts of this study cannot be used together |
-| **A10** | OSD-719 | The run sheet assigns raw files to the wrong samples, so eight columns hold another sample's data | Sex is wrong for four processed columns and radiation group for four; the comparison tables use mixed groups |
+- **Seriousness.** See the scale above.
+- **Stands; stands with a caveat.** A finding stands when no check showed it to be wrong; the entry lists which checks were applied. It stands with a caveat when the entry states a limit on what may be claimed.
+- **Lesser item.** An item confirmed in part, or limited in what can be claimed; it carries a stated caveat and is not counted among the 101 findings.
+- **Quality observation.** Something a user should know; no record value is shown to be wrong. Not counted among the findings.
+- **Foreign-tissue items.** An item of this kind is a finding where, in at least one NASA comparison that the flagged samples enter, at least half of the marker genes of a foreign tissue are significant (adjusted p below 0.05), with fold changes in the direction that the flagged samples' counts give; otherwise it is a quality observation.
+- **Undetermined.** The record or the archive is wrong or contradicts itself, but public data cannot say which side; only the depositing laboratory can settle it. Not counted among the findings.
+- **Withdrawn.** A first observation that did not survive its checks; it is listed with the reason.
+- **R2 id; working id.** R2-001 to R2-101 number the findings of the second report (never renumbered). The working id (for example A02, LB05, TP03) is needed only to find the evidence files.
+- **OSD and GLDS numbers.** OSD-n is a study in the repository. GLDS-n names NASA's processed dataset of a study; for some studies its number differs from the OSD number, and the entry says so where it matters.
+- **The depositors' record.** The archive entry of the depositors (GEO, ENA, BioSample, ArrayExpress) or, where the study has none, the depositors' paper.
+- **Tests.** First check and second check, then five further tests: defence review, reprocessing with corrected labels, blind check, script on the live record, read-level comparison (see [METHODS.md](how-it-was-tested/METHODS.md)).
 
-The full list of 42 is in [FINDINGS.md](FINDINGS.md).
+
+## Where to start
+
+- **If you curate OSDR records:** read [further-findings/FINDINGS.md](further-findings/FINDINGS.md), which has one row per finding and the change requested, and run the scripts in [verification-kit/](verification-kit/), which repeat findings against NASA's live record. 62 scripts: 59 for findings of the second report, 2 for items not counted among the findings (a quality observation, OSD-245, and a lesser item, OSD-565) and 1 for finding A1 of the first report. For the first report start with [FINDINGS.md](FINDINGS.md) and [CORRECTIONS.md](CORRECTIONS.md).
+- **If you use OSDR data:** open "Affected studies at a glance" in [further-findings/FINDINGS.md](further-findings/FINDINGS.md) and the list of studies in [FINDINGS.md](FINDINGS.md). If your study is listed, read its finding before relying on the fields it names.
+- **If you want to check our work:** read [how-it-was-tested/METHODS.md](how-it-was-tested/METHODS.md), then [further-findings/not-confirmed/](further-findings/not-confirmed/) for what did not survive, and [CORRECTIONS.md](CORRECTIONS.md).
 
 ## What is here
 
 | Path | What it is |
 |---|---|
-| [`OSDR-findings-verification-report.pdf`](OSDR-findings-verification-report.pdf) | The report. For each finding: what is wrong, where, the evidence, how it was checked, a five-minute check that needs no code, the correction requested, and what still needs confirmation from others |
-| [`FINDINGS.md`](FINDINGS.md) | Index of all findings with links to NASA's study pages and to the evidence folders |
-| [`evidence/`](evidence) | The evidence, unpacked for browsing: 86 per-claim evidence sheets, 386 scripts with their saved outputs, result tables, and the files that build the report. Start with [`evidence/README.md`](evidence/README.md) |
-| [`OSDR-findings-supplement.zip`](OSDR-findings-supplement.zip) | The same evidence as one archive, for download |
+| [`OSDR-findings-verification-report.pdf`](OSDR-findings-verification-report.pdf) | The first report, unchanged since 18 December 2026 |
+| [`OSDR-further-findings-report.pdf`](OSDR-further-findings-report.pdf) | The second report |
+| [`FINDINGS.md`](FINDINGS.md) | Index of the first report's findings, with a dated note at the top |
+| [`CORRECTIONS.md`](CORRECTIONS.md) | Corrections to the first report |
+| [`CHANGELOG.md`](CHANGELOG.md) | What changed in this repository, by date |
+| [`evidence/`](evidence) | Evidence of the first report: 86 evidence sheets, 386 scripts with saved outputs, result tables; unchanged. Start with [`evidence/README.md`](evidence/README.md) |
+| [`first-report-retest/`](first-report-retest) | Scripts, outputs and tables of the re-test behind the corrections |
+| [`further-findings/`](further-findings) | Index, one sheet for each of the 58 findings of seriousness 1 and 2, a table of all 170 items, `not-confirmed/`, `tables/` and the working evidence |
+| [`verification-kit/`](verification-kit) | 62 scripts (Python standard library only) with saved outputs |
+| [`how-it-was-tested/`](how-it-was-tested) | The protocol, the tests with their limits, and their working files |
 
-Files worth knowing about:
+## How the findings were tested
 
-- [`evidence/v1_blood_labels/proposed_relabelling.csv`](evidence/v1_blood_labels/proposed_relabelling.csv) : a proposed relabelling of 50 human blood arrays (finding A2). A proposal, pending the depositing laboratory's records.
-- [`evidence/v6_identifiers/osd665_corrected_columns.csv`](evidence/v6_identifiers/osd665_corrected_columns.csv) : corrected tag and body-weight columns for one muscle study (finding C1).
-- [`evidence/v2_tissue_identity/all_flags.csv`](evidence/v2_tissue_identity/all_flags.csv) and [`evidence/x2_tissue_second_check/de_consequences.csv`](evidence/x2_tissue_second_check/de_consequences.csv) : tissue-identity flags and their effect on computed comparisons (findings A3 to A5, B1 to B5).
-- [`evidence/v5_duplicates/duplicate_scan.csv`](evidence/v5_duplicates/duplicate_scan.csv) : every pair of studies that share samples (findings D1 to D3).
-- [`evidence/lead_checks/`](evidence/lead_checks) : short stand-alone checks of the most consequential findings.
+[how-it-was-tested/METHODS.md](how-it-was-tested/METHODS.md) describes each test, what it can and cannot show, and its numbers. The tests, in its order:
 
-## How it was done
+- **First check**: every finding was first derived from NASA's record and the independent source by one run of the tool.
+- **Second check**: for 38 of the 101 findings a second run, which was not shown the first run's result, derived it again.
 
-The analysis was carried out with Argus ([argus.obvix.io](https://argus.obvix.io)), an AI-assisted research tool. Each candidate
-error was examined against NASA's live record, the original deposit and paper, and the raw data where that decides the matter.
-Every finding was then derived a second time by an independent analysis that was given only a one-sentence statement of the claim.
-Methods were first run on cases where the answer is certain. Findings the second analysis did not reproduce were dropped or
-narrowed. The report's second section describes this in full.
+Five further tests:
 
-Because the verification was automated, each finding comes with a five-minute check that a person can do with a browser and a
-spreadsheet, without our code.
+1. **Defence review**: a separate run argued NASA's side against the findings in three groups of studies; 53 items were reviewed, none fell and 6 were weakened.
+2. **Reprocessing with corrected labels**: 10 findings, with a prediction written before the computation (7 confirmed, 3 could not be tested, 0 failed).
+3. **Blind check**: 153 neutral questions, 128 about items that we had found and 25 about records we believed correct, answered without being told what we had found and scored against a key.
+4. **Script on the live record**: 62 stand-alone scripts; see METHODS for the dates and where they were run.
+5. **Read-level comparison**: for 7 findings that attach a sequencing file or run to a sample, the first reads of NASA's file were compared with the archive's reads.
 
-## Status and scope
+The re-derivation of the first report and the OSD-43 lead are described in METHODS; they are not counted among the tests.
 
-- The repository copy examined was downloaded on 17 and 18 December 2026 and compared with NASA's live service on 18 December 2026. Nothing listed
-  here had been corrected at that time.
-- Some points cannot be settled from public data and are marked "still to be confirmed by others" in the report and in
-  [FINDINGS.md](FINDINGS.md). Where we propose corrected values, they are proposals.
-- The list is not complete. Raw reads were examined only where a finding needed them, and several scans cover only studies whose
-  processed tables we had.
-- NASA's data and the papers are not redistributed here; each evidence sheet names the public files it used.
-- Of the 10 findings that change a published result, 6 entered before the data reached NASA, in the original deposits or in
-  the samples as collected. This report is offered to help the repository's curators and the depositing laboratories.
+## Limits
+
+- The lists are not complete. Raw reads were examined only where a finding needed them, and several scans cover only studies whose processed tables we had.
+- Some points cannot be settled from public data. Each entry says what is open for the depositing laboratory. Corrected values are requests; where the right value is not known the entry says which record would give it.
+- For several findings the archive, not NASA, could itself be the side in error; the entry says so and gives the basis of its judgement.
+- The first report examined the OSDR as downloaded on 17 and 18 December 2026 and compared with NASA's live service on 18 December 2026; the second report's findings were examined between 18 and 20 December 2026 (UTC).
+- No NASA data file, archive record or paper is copied here. Saved outputs show the fields compared; most list only the rows that differ, and some list every row of the compared fields. Sheets quote single sentences of papers where a finding rests on them.
+- The analysis was carried out with Argus (argus.obvix.io), an AI-assisted research tool. Each entry of seriousness 1 or 2 was written from NASA's files and the archive records by one run of the tool, and a separate run then checked each statement of the entry against those files and records; each such entry gives a check that a person can do without the tool. This text check is not the second check described below, which derived a finding again from the start.
+
+## Corrections and withdrawals
+
+Corrections to the first report are in [CORRECTIONS.md](CORRECTIONS.md). If a finding here is shown to be wrong we will mark it withdrawn in this repository, with the reason, and keep the record of it.
+We have not contacted the depositing laboratories. Where an entry lists a point as open for the laboratory, we ask NASA's curators to raise it with the depositor, or to tell us if they would prefer that we do.
+
+## How to cite
+
+Karan Prasad, "Further record and data-quality findings in the NASA Open Science Data Repository: second report", 20 December 2026, version 1 of the second report, https://github.com/thtskaran/osdr-data-quality-findings. The first report is "Record and data-quality findings in the NASA Open Science Data Repository: verification report", 18 December 2026, in the same repository.
 
 ## Contact
 
-Karan Prasad, [connect@obvix.io](mailto:connect@obvix.io). Corrections to this report are as welcome as the ones it
-proposes: please open an issue or write.
+Karan Prasad, [connect@obvix.io](mailto:connect@obvix.io). Corrections to anything here are welcome: please open an issue or write.

@@ -1,0 +1,69 @@
+study,rows_read,findings,verdict,remark
+OSD-1,18,0,clean,"NASA internal oddities only: end date 17/04/2006 precedes start 04/07/2006; B. bassiana flight rows say ionizing radiation non-irradiated while other flight rows say space radiation; not archive contradictions"
+OSD-3,18,1,findings,"whole-study pattern: assay_table accession of every sample is the mirror (opposite group) of its sample_table accession"
+OSD-11,48,3,findings,"two-colour arrays: each GSM on two NASA samples (channel 1 RNA and channel 2 reference gDNA); M9 medium vs NASA Lennox broth for 6 GSMs"
+OSD-14,8,3,findings,"whole-study pattern: RWV horizontal (archive: normal gravity control) labelled uG, RWV vertical (archive: LSMMG) labelled 1G"
+OSD-15,8,1,findings,"GSM424832/33 are OSD-14 accessions (other series); rest clean"
+OSD-32,8,0,clean,
+OSD-35,5,2,findings,"archive says 3G and 10G for hypergravity; NASA comment of clinorotation sample reads Space Flight"
+OSD-52,6,0,clean,"archive replicate numbers (1,5,9 / 3,8,9) differ from NASA Rep1-3 labels; not treated as contradiction"
+OSD-56,10,0,clean,
+OSD-70,90,0,clean,"all 90 rows: gravity level, simulator, temperature and O2 in archive titles/characteristics match NASA factors"
+OSD-78,15,0,clean,
+OSD-79,56,0,clean,
+OSD-88,36,0,clean,"technical chip controls (LLC cells) rows 1-6 correctly labelled"
+OSD-92,27,0,clean,
+OSD-109,15,0,clean,
+OSD-115,9,0,clean,
+OSD-132,8,4,findings,"4 of 8 archive BioSample titles name a different species or genus from NASA organism (SAMN06076679/80/82/84); other four agree at genus level"
+OSD-128,72,2,findings,"donor A: Factor Value[Time] swapped between GSM502123 (24h-1g-A) and GSM502332 (4h-mmg-A)"
+OSD-148,42,0,clean,"checked sex and dose-fraction labels for all 42 rows"
+OSD-176,12,0,clean,
+OSD-183,50,1,findings,"dose parameter 0 Gy on 10 directly irradiated bystander-positive samples; groups otherwise match archive"
+OSD-189,24,0,clean,"archive sim-ug reps are numbered 2-7 (no rep1); not a contradiction"
+OSD-198,68,0,clean,"subject, campaign, pre/post matched for all 68"
+OSD-199,4,0,clean,
+OSD-227,20,0,clean,
+OSD-255,16,1,findings,"all 16 GEO accessions point to an unrelated cell-line single-cell study; ENA retina records (alias GSM3832xxx) agree with NASA labels"
+OSD-271,19,0,clean,
+OSD-275,20,0,clean,
+OSD-287,8,1,findings,"all eight samples share one BioSample record (pooled male and female); ENA experiment labels agree with NASA"
+OSD-288,9,2,findings,"whole-study pattern: assay_table accession of each sample belongs to another group (mirror order); ground-control strain 6NCrl vs archive 6J"
+OSD-303,30,2,findings,"SRR11948415 organism Thermus vs Bacillus amyloliquefaciens; SRR11948398 source name carries strain of another sample"
+OSD-317,102,0,clean,"compared dose, time and radiation type for all 102 rows against archive characteristics"
+OSD-318,23,1,findings,"archive source name says Irradiated host for all samples including 10 sham ones; titles agree with NASA"
+OSD-319,12,0,clean,"physiological state and sex match for all 12"
+OSD-326,8,1,findings,"age 9 week (NASA) vs 6-8 weeks (archive), group labels agree"
+OSD-322,60,0,clean,"ion, time and replicate labels match for all 60"
+OSD-354,230,2,findings,"subject A584 has different age groups pre vs post in archive (NASA copies); C600 dev-stage characteristic Middle Adult vs archive young adult; rest of 230 consistent (compact comparison of age, state, title, tissue)"
+OSD-362,16,0,clean,"strain, medium and replicate labels agree; ENA titles say replicate 1 for both GMM replicates 1 and 2 (archive-internal, not reported)"
+OSD-368,12,2,findings,"archive description says proton, 4 h and 0/0.1 Gy against title 1h/16h 0.5Gy; NASA says He-4"
+OSD-369,6,1,findings,"archive description says proton, 0.1 Gy against 0.5Gy title; NASA He-4"
+OSD-391,63,0,clean,"archive taxon names are current/old synonyms (Shouchella/Alkalihalobacillus clausii, Alkalicoccobacillus/Alkalihalobacillus gibsonii); NASA sample location has no archive counterpart"
+OSD-397,17,0,clean,"each sample has an RRBS and an RNA-Seq archive record (M30 RNA-Seq only, M39 RRBS only); eye side, condition, sex consistent"
+OSD-401,12,0,clean,"NASA source names GC2-ISST etc. are shared by gastrocnemius and quadriceps samples of the same animal"
+OSD-400,94,0,clean,"organism and strain match ENA/BioSample records for all 94 (programmatic aid plus reading rows 1-50)"
+OSD-457,192,0,clean,"genotype, flight/ground, tissue and animal id compared programmatically for all 192 rows and consistent per animal; rows 17-19 archive title carries a GSM prefix only"
+OSD-509,4,0,clean,"red colonies = ADE2 mutant, white = wild type in both"
+OSD-532,17,2,findings,"MHU1_MG6 labelled 1G on Earth though archive treatment is Microgravity; ground-control strain 6NCrl vs 6J"
+OSD-536,12,0,clean,
+OSD-542,30,0,clean,
+OSD-546,13,1,findings,"archive source name says osteogenic medium on 3 ground standard-medium samples"
+OSD-590,5,0,clean,
+OSD-682,12,0,clean,
+OSD-690,24,0,clean,"genotype per animal agrees with OSD-457 listing of the same animals"
+OSD-722,96,1,findings,"93 rows: gravity, treatment, time match archive titles programmatically; 3 hatchling rows labelled inoculated/symbiotic by NASA"
+OSD-810,6,0,clean,
+OSD-888,6,0,clean,
+OSD-918,8,0,clean,"age 3/8 month and condition match archive"
+OSD-920,8,0,clean,
+OSD-926,7,0,clean,
+OSD-992,6,0,clean,
+OSD-825,40,1,findings,"ENA sample records reached via assay accession are exchanged for 5 pairs and M15 points to M16; only F10/F11 pair crosses diet group"
+OSD-881,76,1,findings,"sex, diet, radiation field, ages and titles compared programmatically for all 76; one gamma sample with 0 cGy in archive (copied by NASA)"
+OSD-904,66,0,clean,"age, group, mouse id, euthanasia location/dissection compared programmatically; rows 59-66 come from a separate Pool 1 GEO series with consistent labels"
+OSD-942,44,0,clean,"archive says after 70d bed rest, NASA time factor plus 64 day (duration vs sampling day; not reported); treatment arm, age, pre/post agree for all 44 rows"
+OSD-961,32,0,clean,
+OSD-972,48,0,clean,
+OSD-998,20,1,findings,"archive file names say instant/1min against titles 1min/4min"
+OSD-1005,23,1,findings,"SEG (simulated Earth gravity) vs NASA 1G by random positioning machine on two flight samples; rest consistent"

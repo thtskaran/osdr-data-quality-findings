@@ -1,0 +1,20 @@
+['1g_1', '1g_2', 's-microg_1h', 's-microg_24h', 's-microg_1h_laminin', 's-microg_24h_laminin', '1g_laminin_1', '1g_laminin_2']
+                 sample  rrna_contamination  raw_total_sequences_f  uniquely_mapped_percent  raw_percent_gc_f
+0                  1g_1                0.88             40847080.0                    53.26              47.0
+1                  1g_2               81.72            363096488.0                    12.28              62.0
+2           s-microg_1h                0.88             64542698.0                    54.92              47.0
+3          s-microg_24h                1.42             56351956.0                    58.98              48.0
+4   s-microg_1h_laminin                0.48             67951512.0                    47.21              49.0
+5  s-microg_24h_laminin                0.57             65578384.0                    47.27              49.0
+6          1g_laminin_1                0.55             69845386.0                    47.55              48.0
+7          1g_laminin_2                0.61             61920886.0                    48.38              49.0
+['rrna_contamination']
+             sample  rrna_contamination  raw_total_sequences_f  uniquely_mapped_percent  raw_percent_gc_f
+0      1g_24h_ISS_1               28.71             76874712.0                    54.87              57.0
+1      1g_24h_ISS_2               22.93             49797828.0                    60.49              55.0
+2      1g_48h_ISS_1               27.20             44950872.0                    58.11              57.0
+3      1g_48h_ISS_2               23.49             43564296.0                    60.64              54.0
+4  microg_24h_ISS_1               32.39             63423187.0                    51.28              59.0
+5  microg_24h_ISS_2               34.79             65361921.0                    51.17              60.0
+6  microg_48h_ISS_1               33.50             48702235.0                    52.04              58.0
+7  microg_48h_ISS_2               38.31             44466542.0                    47.46              60.0

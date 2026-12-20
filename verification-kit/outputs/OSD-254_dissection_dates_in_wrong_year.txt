@@ -1,0 +1,21 @@
+====================================================================================================
+N35  OSD-254  --  28 of 80 dissection dates carry year 2020 or 2021 instead of 2019
+script run: 2026-12-20 01:59:01 UTC
+====================================================================================================
+  year in OSD-254  rows
+  2019             52  
+  2020             7   
+  2021             21  
+
+Rows with a year other than 2019: 28 of 80; of these, 27 also appear in OSD-253, and in 27 of them OSD-253 gives the same day and month in 2019.
+  rows with year 2020: 7   [the report states: 7]  agrees
+  rows with year 2021: 21   [the report states: 21]  agrees
+  rows with year 2019: 52   [the report states: 52]  agrees
+  of the 28, rows also in OSD-253: 27   [the report states: 27]  agrees
+  of these, rows with the same day and month in 2019 in OSD-253: 27   [the report states: 27]  agrees
+
+Test applied: 28 of 80 rows are dated 2020 or 2021 and every comparable row in OSD-253 has the same day and month in 2019
+Counts compared with the report: 5 of 5 agree.
+(downloaded 2.79 MB in 28 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

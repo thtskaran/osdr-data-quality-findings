@@ -1,0 +1,20 @@
+['GSM8596801', 'GSM8596802', 'GSM8596803', 'GSM8596804', 'GSM8596805', 'GSM8596806'] (57186, 6) (32285, 7)
+common genes 32091
+          GSM8596801  GSM8596802  ...  GSM8596805  GSM8596806
+Ground-1      0.9856      0.9872  ...      0.9869      0.9854
+Ground-2      0.9867      0.9881  ...      0.9950      0.9870
+Ground-3      0.9887      0.9868  ...      0.9867      0.9952
+Space-1       0.9954      0.9869  ...      0.9864      0.9886
+Space-2       0.9872      0.9950  ...      0.9881      0.9870
+Space-3       0.9859      0.9872  ...      0.9870      0.9854
+
+[6 rows x 6 columns]
+exact equal columns (raw counts identical):
+best NASA sample for each depositor column:
+Ground-1    GSM8596804
+Ground-2    GSM8596805
+Ground-3    GSM8596806
+Space-1     GSM8596801
+Space-2     GSM8596802
+Space-3     GSM8596803
+dtype: str

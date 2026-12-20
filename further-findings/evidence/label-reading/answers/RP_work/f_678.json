@@ -1,0 +1,1 @@
+{"study": "OSD-678", "rows_read": 36, "verdict": "clean", "remark": "Ecotype, genotype (WT / phyD), flight vs ground and light vs dark agree with BioSample and ENA on all 36 rows. (NASA gives seed source SALK_027956C to every sample, WT and Ws included; the archive has no seed source, so not compared.)", "findings": []}

@@ -1,0 +1,15 @@
+====================================================================================================
+LB22  OSD-455  --  two of ten day-7 controls are labelled gamma radiation while the other eight are sham-irradiated
+script run: 2026-12-20 02:01:54 UTC
+====================================================================================================
+Zero-dose day-7 rows: 10; by Ionizing Radiation value: {'sham-irradiated': 8, 'Cesium-137 gamma radiation': 2}
+Rows not recorded as sham: ['GSM3537826', 'GSM3537827']
+  zero-dose day-7 rows: 10   [the report states: 10]  agrees
+    recorded sham-irradiated: 8   [the report states: 8]  agrees
+    recorded Cesium-137 gamma radiation: 2   [the report states: 2]  agrees
+
+Test applied: of 10 zero-dose day-7 controls, 8 are sham-irradiated and exactly GSM3537826 and GSM3537827 are 'gamma radiation'
+Counts compared with the report: 3 of 3 agree.
+(downloaded 0.61 MB in 7 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

@@ -1,0 +1,18 @@
+OSD-235 liver (paper Table 2: 3798 / 784 / 2118 ; NASA DESeq2 table: 6619 / 4397 / 2255)
+  Euth_C_DI v Euth_I_LN2: n=6 v 6  Welch+BH FDR<0.05: 16  (and |log2FC|>1.5: 7)
+  Euth_C_LN2 v Euth_I_LN2: n=5 v 6  Welch+BH FDR<0.05: 1490  (and |log2FC|>1.5: 401)
+  Euth_C_RL v Euth_I_LN2: n=5 v 6  Welch+BH FDR<0.05: 174  (and |log2FC|>1.5: 109)
+OSD-236 quadriceps standard-normalised (paper Table 3: 2 / 36 / 2); group sizes: {'CO2_C_DI_ext2': np.int64(6), 'Euth_C_DI_ext2': np.int64(6), 'Euth_C_LN2_ext2': np.int64(6), 'Euth_C_RNAlat_ext2': np.int64(6), 'Euth_I_DI': np.int64(6), 'Euth_I_LN2': np.int64(6), 'Euth_I_RNAlat': np.int64(6), 'Ket.Xyl_C_DI_ext2': np.int64(6), 'Euth_C_DI_ext1': np.int64(4), 'Euth_C_LN2_ext1': np.int64(4), 'Euth_C_RNAlat_ext1': np.int64(4), 'Ket.Xyl_C_DI_ext1': np.int64(2), 'CO2_C_DI_ext1': np.int64(1)}
+  Euth_C_DI_ext1 v Euth_I_LN2: n=4 v 6  Welch+BH FDR<0.05: 0  (|log2FC|>1.5: 0)
+  Euth_C_LN2_ext1 v Euth_I_LN2: n=4 v 6  Welch+BH FDR<0.05: 462  (|log2FC|>1.5: 27)
+  Euth_C_RNAlat_ext1 v Euth_I_LN2: n=4 v 6  Welch+BH FDR<0.05: 0  (|log2FC|>1.5: 0)
+  Euth_C_DI_ext2 v Euth_I_LN2: n=6 v 6  Welch+BH FDR<0.05: 1  (|log2FC|>1.5: 0)
+  Euth_C_LN2_ext2 v Euth_I_LN2: n=6 v 6  Welch+BH FDR<0.05: 951  (|log2FC|>1.5: 105)
+  Euth_C_RNAlat_ext2 v Euth_I_LN2: n=6 v 6  Welch+BH FDR<0.05: 0  (|log2FC|>1.5: 0)
+OSD-236 quadriceps ERCC-normalised (paper Table 3: 2 / 36 / 2); group sizes: {'CO2_C_DI_ext2': np.int64(6), 'Euth_C_DI_ext2': np.int64(6), 'Euth_C_LN2_ext2': np.int64(6), 'Euth_C_RNAlat_ext2': np.int64(6), 'Euth_I_DI': np.int64(6), 'Euth_I_LN2': np.int64(6), 'Euth_I_RNAlat': np.int64(6), 'Ket.Xyl_C_DI_ext2': np.int64(6), 'Euth_C_DI_ext1': np.int64(4), 'Euth_C_LN2_ext1': np.int64(4), 'Euth_C_RNAlat_ext1': np.int64(4), 'Ket.Xyl_C_DI_ext1': np.int64(2), 'CO2_C_DI_ext1': np.int64(1)}
+  Euth_C_DI_ext1 v Euth_I_LN2: n=4 v 6  Welch+BH FDR<0.05: 0  (|log2FC|>1.5: 0)
+  Euth_C_LN2_ext1 v Euth_I_LN2: n=4 v 6  Welch+BH FDR<0.05: 0  (|log2FC|>1.5: 0)
+  Euth_C_RNAlat_ext1 v Euth_I_LN2: n=4 v 6  Welch+BH FDR<0.05: 0  (|log2FC|>1.5: 0)
+  Euth_C_DI_ext2 v Euth_I_LN2: n=6 v 6  Welch+BH FDR<0.05: 0  (|log2FC|>1.5: 0)
+  Euth_C_LN2_ext2 v Euth_I_LN2: n=6 v 6  Welch+BH FDR<0.05: 0  (|log2FC|>1.5: 0)
+  Euth_C_RNAlat_ext2 v Euth_I_LN2: n=6 v 6  Welch+BH FDR<0.05: 0  (|log2FC|>1.5: 0)

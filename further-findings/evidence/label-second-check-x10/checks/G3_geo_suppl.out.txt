@@ -1,0 +1,15 @@
+== GSE214377_Q1R_Q2R_RNAseq_results.xlsx sheets: ['Sheet1']
+    ['RNAseq analysis based on the Arabidopsis thaliana genome (version: TAIR10.51)']
+    ['The total genes with padj<=0.01: 256']
+    ['The total genes with padj<=0.05: 489']
+    []
+    rows: 24538
+== GSE214377_Q1P_Q1A_RNAseq_results.xlsx sheets: ['Sheet1']
+    ['RNAseq analysis based on the Arabidopsis thaliana genome (version: TAIR10.51)']
+    ['The total genes with padj<=0.01: 165']
+    ['The total genes with padj<=0.05: 294']
+    []
+    rows: 26184
+
+Q1R_Q2R columns: ['RNAseq analysis based on the Arabidopsis thaliana genome (version: TAIR10.51)', '', '', '', '', '', '', '', '', '', '', '', '']
+using: None None None

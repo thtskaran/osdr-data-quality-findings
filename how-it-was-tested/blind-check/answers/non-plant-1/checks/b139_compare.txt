@@ -1,0 +1,9 @@
+== OSD-478 vs OSD-583 (string compare)
+DIFF F20 OSD-478=455 OSD-583=0455
+DIFF F4 OSD-478=2C39 OSD-583=2C38
+54 compared; 52 same
+== OSD-242 vs OSD-583 (string compare)
+10 compared; 10 same
+== OSD-242 vs OSD-478 (string compare)
+DIFF F4 OSD-242=2C38 OSD-478=2C39
+11 compared; 10 same

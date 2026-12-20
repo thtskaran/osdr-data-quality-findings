@@ -1,0 +1,130 @@
+batch,id,study,tier,final_verdict,kind,is_plant,claim_sheet
+second,N02,OSD-714,3,CONFIRMED,date field earlier than start date (day/month order),False,second-batch/y1/claims/N02.md
+second,N03,OSD-289; OSD-714,3,CONFIRMED IN PART,convention for ground-control date windows (not an error beyond N02),False,second-batch/y1/claims/N03.md
+second,N05,OSD-238; OSD-239,3,CONFIRMED,numeric value differs between two studies on same animal,False,second-batch/y1/claims/N05.md
+second,N06,OSD-238; OSD-239; OSD-289; OSD-686,3,CONFIRMED IN PART,ground-arm dates disagree with paper,False,second-batch/y1/claims/N06.md
+second,N07,OSD-289,2,CONFIRMED IN PART,"sample name/group says one thing, factor says another",False,second-batch/y1/claims/N07.md
+second,N08,OSD-238; OSD-239; OSD-686,3,CONFIRMED IN PART,age in text differs from paper,False,second-batch/y1/claims/N08.md
+second,N09,OSD-758; OSD-759,3,CONFIRMED,one animal's date differs from group,False,second-batch/y1/claims/N09.md
+second,N10,OSD-758; OSD-759; OSD-1003,3,CONFIRMED,gravity level written inconsistently,False,second-batch/y1/claims/N10.md
+second,N11,OSD-758; OSD-759,3 (if true),CANNOT DETERMINE,text claim about timing vs recorded dates,False,second-batch/y1/claims/N11.md
+second,N13,OSD-48,3,CONFIRMED,pool rows carry wrong cohort metadata,False,second-batch/y1/claims/N13.md
+second,N14,OSD-397; OSD-419; OSD-164,3,CONFIRMED IN PART,"text says simultaneous, dates show delay",False,second-batch/y1/claims/N14.md
+second,N17,OSD-270,2,CONFIRMED IN PART,dates of a few rows differ from same animals elsewhere,False,second-batch/y1/claims/N17.md
+second,N18,OSD-162,3,CONFIRMED,durations and one completion date inconsistent with study's own dates,False,second-batch/y1/claims/N18.md
+second,N19,OSD-137; OSD-163; OSD-161,3,CONFIRMED,one date inconsistent with own duration,False,second-batch/y1/claims/N19.md
+second,N20,OSD-163 (RR-3); OSD-245 vs five sister studies (RR-6),3,CONFIRMED IN PART,same field coded differently across sister studies,False,second-batch/y1/claims/N20.md
+second,N23,OSD-137,3,CONFIRMED IN PART,text vs table timing,False,second-batch/y1/claims/N23.md
+second,N24,OSD-240,3,CONFIRMED,arrival date inconsistent with mission timeline,False,second-batch/y2/claims/N24.md
+second,N26,OSD-240; OSD-241,3,CONFIRMED,identifier damage by spreadsheet,False,second-batch/y2/claims/N26.md
+second,N27,OSD-240; OSD-241; OSD-401,3,CONFIRMED,age in text differs from paper/field,False,second-batch/y2/claims/N27.md
+second,N29,OSD-243,3,CONFIRMED IN PART,one date for a multi-day window,False,second-batch/y2/claims/N29.md
+second,N31,OSD-244; OSD-245; OSD-246; OSD-247,3,CONFIRMED IN PART,a few dissection dates off from group,False,second-batch/y2/claims/N31.md
+second,N32,OSD-243; OSD-244; OSD-245; OSD-246; OSD-247; OSD-248,3,CONFIRMED IN PART,age in text inconsistent within record,False,second-batch/y2/claims/N32.md
+second,N33,OSD-243; OSD-244; OSD-245; OSD-246; OSD-247; OSD-248,1 (if true),CANNOT DETERMINE,ground-arm dates against flight dates,False,second-batch/y2/claims/N33.md
+second,N40,OSD-379,3 (if true),CANNOT DETERMINE,same date for all animals in a group,False,second-batch/y2/claims/N40.md
+second,N42,"OSD-242 (siblings OSD-420, OSD-421)",3,CONFIRMED,numeric value differs from sibling,False,second-batch/y2/claims/N42.md
+second,N43,OSD-242; OSD-420; OSD-421,3,CONFIRMED,year typo in text,False,second-batch/y2/claims/N43.md
+second,N44,OSD-242,3,CONFIRMED,one sample date wrong,False,second-batch/y2/claims/N44.md
+second,N45,OSD-242; OSD-420; OSD-421,3,CONFIRMED IN PART,one date for multi-day window,False,second-batch/y2/claims/N45.md
+second,N46,OSD-242; OSD-478; OSD-583,3,CONFIRMED IN PART,leading zeros lost from identifiers,False,second-batch/y2/claims/N46.md
+second,N47,OSD-612,3,CONFIRMED IN PART,mixed time zones in one column,False,second-batch/y3/claims/N47.md
+second,N49,OSD-462,3,CONFIRMED,assay table lacks rows for processed samples,False,second-batch/y3/claims/N49.md
+second,N50,OSD-563; OSD-564; OSD-612 vs OSD-899; OSD-900,3,CONFIRMED IN PART,"same animals, different age text across studies",False,second-batch/y3/claims/N50.md
+second,N51,OSD-900; OSD-612; OSD-462; others of RR-10,3,CONFIRMED IN PART,format inconsistency across sister studies,False,second-batch/y3/claims/N51.md
+second,N54,"OSD-613 (sister OSD-580, OSD-771)",3,CONFIRMED,duration field vs dates,False,second-batch/y3/claims/N54.md
+second,N55,"OSD-771 (siblings OSD-561, 562, 580)",3,CONFIRMED IN PART,typo in protocol text / sister disagreement,False,second-batch/y3/claims/N55.md
+second,N56,"OSD-771 (and OSD-580, 561, 562, 613)",3,CONFIRMED IN PART,"text says one range, fields another",False,second-batch/y3/claims/N56.md
+second,N59,"OSD-273 (siblings OSD-272, 274)",3,CONFIRMED IN PART,text mentions field that does not exist,False,second-batch/y3/claims/N59.md
+second,N60,OSD-273,3,CONFIRMED,one identifier spelled differently,False,second-batch/y3/claims/N60.md
+second,N61,OSD-74; OSD-117 (and two further dose columns),3,CONFIRMED IN PART,unit mixing in dose column,False,second-batch/y3/claims/N61.md
+second,N62,OSD-95; OSD-225,3,CONFIRMED IN PART,unit or meaning of field,False,second-batch/y3/claims/N62.md
+second,N65,OSD-759,2,CONFIRMED IN PART,sex marker anomaly in one sample,False,second-batch/y1/claims/N65.md
+second,N66,OSD-480,2 (if true),CANNOT DETERMINE,number of sequencing runs vs paper figure,True,second-batch/y3/claims/N66.md
+second,N67,OSD-480,3,CONFIRMED IN PART,growth time vs text; samples missing library,True,second-batch/y3/claims/N67.md
+second,N69,OSD-65,3,CONFIRMED IN PART,two dates in each row,False,second-batch/y3/claims/N69.md
+second,N71,"NASA Environmental Data Application (EDA) API, mission RR-7 telemetry",3,CONFIRMED,API returns duplicate telemetry rows,False,second-batch/y3/claims/N71.md
+third,T05,OSD-25; PMC3777930,3,CONFIRMED IN PART,paper linked to study that does not hold its data,False,third-batch/claims/T05.md
+third,T07,OSD-201; OSD-214; PMC6336310,3,CONFIRMED IN PART,paper linked to study that does not hold its data,False,third-batch/claims/T07.md
+third,T13,OSD-464 (RR-23 lung),3,CONFIRMED IN PART,tissue-contaminating transcripts in samples (QC),False,third-batch/claims/T13.md
+third,T14,OSD-512 (RR-23 adrenal),3,CONFIRMED IN PART,tissue-contaminating transcripts in samples (QC),False,third-batch/claims/T14.md
+third,T16,OSD-511 (RRRM-1 mammary),3,CONFIRMED IN PART,tissue-contaminating transcripts in samples (QC),False,third-batch/claims/T16.md
+third,T17,OSD-397 (RR-1 retina),3,CONFIRMED IN PART,tissue-contaminating transcripts in samples (QC),False,third-batch/claims/T17.md
+third,T18,OSD-255 (mouse eye),3,CONFIRMED IN PART,tissue-contaminating transcripts in samples (QC),False,third-batch/claims/T18.md
+third,T19,OSD-525 (RR-23 cerebellum),3,CONFIRMED IN PART,tissue-contaminating transcripts in samples (QC),False,third-batch/claims/T19.md
+third,T26,OSD-172; PMC6358763; PMC6164947,3,CONFIRMED,papers using the data not listed in study,False,third-batch/claims/T26.md
+third,TP05,OSD-147; OSD-205,3,CONFIRMED,same arrays in two studies with no cross-reference,True,third-batch/plants/claims/TP05.md
+third,TP06,OSD-281; OSD-218; OSD-193,2,CONFIRMED IN PART,wrong paper listed,True,third-batch/plants/claims/TP06.md
+third,TP09,OSD-217,1,CONFIRMED,labels exchanged between root and leaf libraries,True,third-batch/plants/claims/TP09.md
+third,TP10,OSD-205,2,CONFIRMED,GEO accessions of sample rows belong to another study,True,third-batch/plants/claims/TP10.md
+third,TP11,OSD-147,2,CONFIRMED,copied text fields across rows,True,third-batch/plants/claims/TP11.md
+fourth,A01,OSD-3,1,CONFIRMED,assay table pairs array file with wrong sample (positive control),False,fourth-batch/claims/A01.md
+fourth,A08,OSD-288,3,CONFIRMED,extract-name accession order reversed,False,fourth-batch/claims/A08.md
+fourth,A10,OSD-36,2,CONFIRMED,two arrays attached to each other's samples,False,fourth-batch/claims/A10.md
+fourth,A11,OSD-137,3,CONFIRMED,extract names assigned to wrong sample,False,fourth-batch/claims/A11.md
+fourth,A12,OSD-457,3,CONFIRMED,raw files attributed to the wrong tissue's samples,False,fourth-batch/claims/A12.md
+fourth,A13,OSD-572,2,CONFIRMED,two samples share one file pair,False,fourth-batch/claims/A13.md
+fourth,A14,OSD-683,2,CONFIRMED,proteomics file attached to wrong condition,False,fourth-batch/claims/A14.md
+fourth,A15,OSD-272,2,CONFIRMED,factor value rotated vs sample name,False,fourth-batch/claims/A15.md
+fourth,A16,OSD-296,3,CONFIRMED,treatment value differs from sample name,True,fourth-batch/claims/A16.md
+fourth,A17,OSD-900,3,CONFIRMED,run sheet points to files of other sample,False,fourth-batch/claims/A17.md
+fourth,A18,OSD-434,3,CONFIRMED,same label accession in several rows,True,fourth-batch/claims/A18.md
+fourth,V1,OSD-379 (RR-8 liver),2,CONFIRMED,tissue-contaminating transcripts in samples (QC),False,fifth-batch/claims/V1.md
+fourth,V2,OSD-48 (RR-1 liver),2,CONFIRMED IN PART,tissue-contaminating transcripts in samples (QC),False,fifth-batch/claims/V2.md
+fourth,V4,RR-6 ground animal G9 (OSD-243 to 248),3,CONFIRMED IN PART,sex-marker anomaly in one animal across six studies,False,fifth-batch/claims/V4.md
+label,LA03,OSD-276,1,CONFIRMED,two sample locations exchanged,False,label-reading/verification_A/claims/LA03.md
+label,LA04,OSD-128,1,CONFIRMED,time factor exchanged between two samples,False,label-reading/verification_A/claims/LA04.md
+label,LA06,OSD-132,3,CONFIRMED IN PART,organism names differ from BioSample,False,label-reading/verification_A/claims/LA06.md
+label,LA07,OSD-303,2,CONFIRMED,organism is the wrong species; duplicate source name,False,label-reading/verification_A/claims/LA07.md
+label,LA08,OSD-54,2,CONFIRMED,reference-channel rows carry sample factors,False,label-reading/verification_A/claims/LA08.md
+label,LA14,OSD-113,n/a (1 if NASA were wrong),CANNOT DETERMINE,archive descriptions oppose NASA labels,False,label-reading/verification_A/claims/LA14.md
+label,LA15,OSD-11,2,CONFIRMED IN PART,"medium, source text, reference channels",False,label-reading/verification_A/claims/LA15.md
+label,LA16,OSD-287,n/a,CANNOT DETERMINE,pooled vs per-library sex,False,label-reading/verification_A/claims/LA16.md
+label,LA20,OSD-532,2,CONFIRMED IN PART,strain differs from archive,False,label-reading/verification_A/claims/LA20.md
+label,LA23,OSD-288,3,CONFIRMED IN PART,strain differs from archive,False,label-reading/verification_A/claims/LA23.md
+label,LA24,OSD-9,3,CONFIRMED IN PART,factor describes different exposure than archive,False,label-reading/verification_A/claims/LA24.md
+label,LA25,OSD-34,n/a (3 if in part),CANNOT DETERMINE,title text absent from factors,False,label-reading/verification_A/claims/LA25.md
+label,LA28,OSD-524,2,CONFIRMED IN PART,irradiated label and non-embryo records,False,label-reading/verification_A/claims/LA28.md
+label,LA30,OSD-793,3,CONFIRMED IN PART,grouping in archive not in NASA,False,label-reading/verification_A/claims/LA30.md
+label,LA32,OSD-35,3,CONFIRMED IN PART,hypergravity level and comment text,False,label-reading/verification_A/claims/LA32.md
+label,LA35,OSD-354,2,CONFIRMED,developmental stage / age cell,False,label-reading/verification_A/claims/LA35.md
+label,LA39,OSD-278,2,CONFIRMED IN PART,factor level fits only half the meaning,False,label-reading/verification_A/claims/LA39.md
+label,LA40,OSD-548,n/a,CANNOT DETERMINE,age differs from archive,False,label-reading/verification_A/claims/LA40.md
+label,LA42,OSD-722,3,CONFIRMED IN PART,baseline samples labelled as treated,False,label-reading/verification_A/claims/LA42.md
+label,LA43,OSD-881,n/a (1 if the animal is a sham),CANNOT DETERMINE,dose zero in radiation group,False,label-reading/verification_A/claims/LA43.md
+label,LA44,OSD-998,n/a,CANNOT DETERMINE,time labels differ,False,label-reading/verification_A/claims/LA44.md
+label,LA45,OSD-1005,2,CONFIRMED,gravity condition label,False,label-reading/verification_A/claims/LA45.md
+label,LA46,OSD-183,2,CONFIRMED,dose per group,False,label-reading/verification_A/claims/LA46.md
+label,LB08,OSD-901,1 if the titles are right,CANNOT DETERMINE,title vs characteristics disagree in archive,False,label-reading/verification_B/claims/LB08.md
+label,LB13,OSD-794,2,CONFIRMED,single collection date vs per-sample dates,False,label-reading/verification_B/claims/LB13.md
+label,LB17,OSD-432,1 if NASA is wrong,CANNOT DETERMINE,treatment disagreement in archive,False,label-reading/verification_B/claims/LB17.md
+label,LB22,OSD-455,2,CONFIRMED,factor label for control animals,False,label-reading/verification_B/claims/LB22.md
+label,LB24,OSD-311,2,CONFIRMED IN PART,collection date differs,False,label-reading/verification_B/claims/LB24.md
+label,LB25,OSD-302,2,CONFIRMED,collection date differs,False,label-reading/verification_B/claims/LB25.md
+label,LB06,OSD-178,3,CONFIRMED,comment text time disagrees with time field,False,label-reading/verification_B/claims/LB06.md
+label,LB11,OSD-279,2,CONFIRMED,factor level for non-station samples,False,label-reading/verification_B/claims/LB11.md
+label,LB12,OSD-916,2,CONFIRMED,location field of one control,False,label-reading/verification_B/claims/LB12.md
+label,LB26,OSD-295,2,CONFIRMED,strain differs from archive,False,label-reading/verification_B/claims/LB26.md
+label,LB28,OSD-192,3,CONFIRMED,sample names against experiment titles,False,label-reading/verification_B/claims/LB28.md
+label,LB29,OSD-294,3,CONFIRMED,one identifier differs from archive,False,label-reading/verification_B/claims/LB29.md
+label,LB30,OSD-258,3,CONFIRMED,tag in comment differs from archive,False,label-reading/verification_B/claims/LB30.md
+label,LB31,OSD-51,3,CONFIRMED IN PART,reference-pool label,False,label-reading/verification_B/claims/LB31.md
+label,LB32,OSD-26,3,CONFIRMED IN PART,file names assigned to groups,False,label-reading/verification_B/claims/LB32.md
+label,LB37,OSD-999,3,CANNOT DETERMINE,cell-line name differs,False,label-reading/verification_B/claims/LB37.md
+label,LB27,OSD-192,1,CONFIRMED,group recorded as control rather than treated,False,label-reading/verification_B/claims/LB27.md
+label,LP04,OSD-321,3,CONFIRMED IN PART,archive annotation not carried,True,label-reading/verification_P/claims/LP04.md
+label,LP05,OSD-321,3,CONFIRMED,growth environment value,True,label-reading/verification_P/claims/LP05.md
+label,LP06,OSD-321,3,CONFIRMED,GSM accessions attached to each other's rows,True,label-reading/verification_P/claims/LP06.md
+label,LP07,OSD-120,2,CONFIRMED,image row carries accession of other sample,True,label-reading/verification_P/claims/LP07.md
+label,LP11,OSD-427,3,CONFIRMED,one value filled down,True,label-reading/verification_P/claims/LP11.md
+label,LP13,OSD-193,3,CONFIRMED,growth environment for ground controls,True,label-reading/verification_P/claims/LP13.md
+label,LP14,OSD-625,3,CONFIRMED,growth environment for ground controls,True,label-reading/verification_P/claims/LP14.md
+label,LP15,OSD-625,2,CONFIRMED,genotype level splits group,True,label-reading/verification_P/claims/LP15.md
+label,LP16,OSD-210,2,CONFIRMED,generation/plant description,True,label-reading/verification_P/claims/LP16.md
+label,LP20,OSD-147,3,CONFIRMED,environment for ground controls,True,label-reading/verification_P/claims/LP20.md
+label,LP24,OSD-476,2,CONFIRMED,age differs from archive and paper,True,label-reading/verification_P/claims/LP24.md
+label,LP26,OSD-510,3,CONFIRMED,irradiation parameters on mock sample,True,label-reading/verification_P/claims/LP26.md
+label,LP36,OSD-120,3,CONFIRMED,date photo taken,True,label-reading/verification_P/claims/LP36.md
+label,LX01,OSD-280,3,CONFIRMED (single check),free-text timepoint cell,False,label-second-check-x9/claims/F2.md
+label,LX02,OSD-565,3,CONFIRMED (single check),comment cell names other source,True,label-second-check-x10/claims/G3.md
+label,LX08,OSD-304,3,CONFIRMED (single check),study title names the wrong radiation,False,label-reading/verification_B/claims/LB19.md

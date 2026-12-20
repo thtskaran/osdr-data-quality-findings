@@ -1,0 +1,27 @@
+markers found ['AIF1', 'C1QA', 'CD68', 'CSF1R', 'CX3CR1', 'ITGAM', 'P2RY12', 'PTPRC', 'TMEM119', 'TREM2', 'TYROBP'] 11
+reference with n=3 mean 0.317 range 0.216..0.411
+reference without n=7 mean -0.042 range -0.708..0.578
+threshold 0.138
+GSM8115911 without score -0.708 call without ref 
+GSM8115912 without score 0.578 call with ref CALL DIFFERS FROM NASA LABEL
+GSM8115913 with score 0.411 call with ref 
+GSM8115914 with score 0.031 call without same-group swap CALL DIFFERS FROM NASA LABEL
+GSM8115915 with score 0.271 call with same-group swap 
+GSM8115916 without score -0.003 call without ref 
+GSM8115917 without score -0.299 call without ref 
+GSM8115918 without score -0.441 call without same-group swap 
+GSM8115919 without score -0.791 call without TEST 
+GSM8115920 with score 0.049 call without TEST CALL DIFFERS FROM NASA LABEL
+GSM8115921 with score -0.011 call without same-group swap CALL DIFFERS FROM NASA LABEL
+GSM8115922 with score 0.089 call without same-group swap CALL DIFFERS FROM NASA LABEL
+GSM8115923 without score 0.007 call without ref 
+GSM8115924 without score 0.052 call without same-group swap 
+GSM8115925 without score 0.103 call without same-group swap 
+GSM8115926 with score 0.325 call with ref 
+GSM8115927 with score 0.216 call with ref 
+GSM8115928 without score 0.158 call with ref CALL DIFFERS FROM NASA LABEL
+GSM8115929 without score -0.025 call without ref 
+GSM8115930 without score 0.159 call with TEST CALL DIFFERS FROM NASA LABEL
+GSM8115931 without score 0.263 call with TEST CALL DIFFERS FROM NASA LABEL
+GSM8115932 with score -0.270 call without TEST CALL DIFFERS FROM NASA LABEL
+GSM8115933 with score -0.163 call without TEST CALL DIFFERS FROM NASA LABEL

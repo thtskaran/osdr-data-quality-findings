@@ -1,0 +1,29 @@
+['Mmus_C57-6T_LNG_GC_LAR_Rep3_G4', 'Mmus_C57-6T_LNG_GC_LAR_Rep5_G6', 'Mmus_C57-6T_LNG_FLT_LAR_Rep3_F3', 'Mmus_C57-6T_LNG_GC_ISS-T_Rep4_G4', 'Mmus_C57-6T_LNG_GC_ISS-T_Rep6_G6', 'Mmus_C57-6T_LNG_FLT_ISS-T_Rep3_F3']
+['Mmus_C57-6T_LNG_GC_ISS-T_Rep4_G4', 'Mmus_C57-6T_LNG_GC_ISS-T_Rep6_G6', 'Mmus_C57-6T_LNG_FLT_ISS-T_Rep3_F3']
+--- B1 OSD-248 (57278, 58)
+  Alb: median 1412 min 26 max 1897717 | _ISS-T_Rep4_G4=1145503, _ISS-T_Rep6_G6=646495, _ISS-T_Rep3_F3=1897717
+  Sftpc: median 292535 min 342 max 574622 | _ISS-T_Rep4_G4=342, _ISS-T_Rep6_G6=84387, _ISS-T_Rep3_F3=337135
+ Sftpc cpm relative to median of others: {'ep4_G4': np.float64(0.001), 'ep6_G6': np.float64(0.21), 'ep3_F3': np.float64(0.857)}
+ Sftpc minimum column Mmus_C57-6T_LNG_GC_ISS-T_Rep4_G4 342.0
+ other-named columns: {'GC_LAR_Rep3_G4': 3589, 'GC_LAR_Rep5_G6': 68, 'LT_LAR_Rep3_F3': 196}
+['RR8_LVR_FLT_ISS-T_OLD_FI16', 'RR8_LVR_FLT_ISS-T_OLD_FI17', 'RR8_LVR_GC_LAR_YNG_GL5', 'RR8_LVR_VIV_ISS-T_OLD_VI14', 'RR8_LVR_VIV_LAR_YNG_VL1', 'RR8_LVR_VIV_LAR_YNG_VL10', 'RR8_LVR_VIV_LAR_OLD_VL11', 'RR8_LVR_VIV_LAR_OLD_VL12', 'RR8_LVR_VIV_LAR_YNG_VL14', 'RR8_LVR_VIV_LAR_OLD_VL15', 'RR8_LVR_VIV_LAR_OLD_VL16', 'RR8_LVR_VIV_LAR_YNG_VL17', 'RR8_LVR_VIV_LAR_YNG_VL18']
+--- B2 OSD-379 (57278, 141)
+  Myh4: median 3 min 0 max 287111 | ISS-T_OLD_FI16=95471, ISS-T_OLD_FI17=138367, GC_LAR_YNG_GL5=287111, ISS-T_OLD_VI14=38714, IV_LAR_YNG_VL1=55056
+  Acta1: median 8 min 0 max 444722 | ISS-T_OLD_FI16=132048, ISS-T_OLD_FI17=150877, GC_LAR_YNG_GL5=444722, ISS-T_OLD_VI14=118714, IV_LAR_YNG_VL1=149495
+ typical liver sample Myh4 range others 0.0 42197.96 Acta1 0.0 81027.86
+273 ['Mmus_C57-6J_LVR_WCar_CryoC_FirstSet_Rep4_M83']
+--- B3 OSD-273 (57278, 62)
+  Ager: median 4 min 0 max 61256 | stSet_Rep4_M83=61256
+  others: median 4.0 max 15.0 2nd max col Mmus_C57-6J_LVR_WCar_CryoC_SecondSet_Rep4_M62
+274 ['Mmus_C57-6J_SLS_WCar_CryoC_FirstSet_Rep3_M63', 'Mmus_C57-6J_SLS_WCar_CryoC_ThirdSet_Rep2_M41']
+--- B3 OSD-274 (57278, 41)
+  Alb: median 14 min 4 max 767568 | stSet_Rep3_M63=767568, rdSet_Rep2_M41=732893
+  others: median 13.0 max 6411.0 2nd max col Mmus_C57-6J_SLS_WCar_CryoC_ThirdSet_Rep1_M31
+236 ['Mmus_C57-6J_Quad_Euth_I_RNAlat_Rep2_M2']
+--- B3 OSD-236 (55628, 63)
+  Alb: median 3083 min 7 max 607919 | RNAlat_Rep2_M2=607919
+  others: median 2853.5 max 272505.0 2nd max col Mmus_C57-6J_Quad_Ket-Xyl_C_DI_ext1_Rep1_M27
+['GSM7711936']
+--- B4 OSD-949 (57186, 30)
+  Adipoq: median 292 min 5 max 21705 | GSM7711936=21705
+  Cfd: median 1606 min 33 max 94503 | GSM7711936=94503

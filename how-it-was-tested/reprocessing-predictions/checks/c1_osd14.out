@@ -1,0 +1,12 @@
+alg set found: ['PA0762', 'PA3540', 'PA3541', 'PA3542', 'PA3543', 'PA3544', 'PA3545', 'PA3546', 'PA3547', 'PA3548', 'PA3549', 'PA3550', 'PA3551'] 13
+V minus H, alg set: mean -0.048; up in 1/13 genes
+{'PA0762': 1.53, 'PA3540': -0.1, 'PA3541': -0.08, 'PA3542': -0.29, 'PA3543': -0.26, 'PA3544': -0.17, 'PA3545': -0.22, 'PA3546': -0.15, 'PA3547': -0.14, 'PA3548': -0.07, 'PA3549': -0.29, 'PA3550': -0.15, 'PA3551': -0.25}
+one-sided P(random 13-set mean >= observed V-H) = 0.7808 ; P(<= observed) = 0.2192; null sd 0.084
+per-gene Welch p V v H: {'PA0762': np.float64(0.021), 'PA3540': np.float64(0.04), 'PA3541': np.float64(0.057), 'PA3542': np.float64(0.009), 'PA3543': np.float64(0.001), 'PA3544': np.float64(0.03), 'PA3545': np.float64(0.074), 'PA3546': np.float64(0.258), 'PA3547': np.float64(0.053), 'PA3548': np.float64(0.241), 'PA3549': np.float64(0.029), 'PA3550': np.float64(0.17), 'PA3551': np.float64(0.008)}
+genome-wide centred profile correlation: r(H,RPM)=-0.231 r(V,RPM)=-0.505 r(H,V)=-0.723
+mean root-square distance to RPM arrays: H 0.236  V 0.303
+number of probe sets |log2| >1 vs RPM: H 14, V 78
+OSD-15 RWV-V - GC alg set mean 0.213 up 10/13
+OSD-15 FLT - GC alg set mean 0.094 up 9/13
+identical RWV-V arrays between OSD-14 and 15? max abs diff: 
+RWV-V arrays in 14 and 15: common probe sets 5900 max abs diff 3.1744532274292103

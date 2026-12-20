@@ -1,0 +1,63 @@
+study,rows_read,findings,verdict,remark
+OSD-2,12,0,clean,"replicates, doses and cell line agree"
+OSD-4,8,0,clean,FLT/GC and replicate numbers agree
+OSD-9,6,1,findings,NASA says Fe-56 irradiated; archive says activated-medium exposure
+OSD-20,16,1,findings,each accession used twice (two-colour arrays)
+OSD-21,23,2,findings,"archive group descriptions exchanged between GC and FLT (archive-internal); NASA age 65 d vs archive 77 d (guess, explained by 12-day experiment)"
+OSD-28,4,1,findings,each accession used twice (two-colour arrays)
+OSD-31,20,1,findings,3 accessions shared across 20 samples (two-colour arrays)
+OSD-34,50,1,findings,80h samples not distinguished in NASA; otherwise labels agree
+OSD-42,6,0,clean,flight/ground and replicate agree
+OSD-43,8,0,clean,control/clinorotation and replicates agree
+OSD-54,24,1,findings,each accession used twice; reference-RNA channel labelled flight/ground
+OSD-69,14,0,clean,PMA/non-PMA matches experiment aliases
+OSD-71,16,0,clean,"doses, volunteers and time agree (NASA sample names say HZE but factor says cesium-137 gamma; archive says only 'radiation')"
+OSD-80,37,0,clean,"dose, particle, time agree in every row"
+OSD-113,6,1,findings,archive description text exchanged between ground and flight (archive-internal); NASA follows title
+OSD-124,6,0,clean,
+OSD-127,6,0,clean,
+OSD-154,30,0,clean,"dose, cell line, replicate agree"
+OSD-156,18,0,clean,dose agrees in every row
+OSD-159,48,0,clean,dose vs day of sampling agrees in every row
+OSD-160,12,0,clean,"treatment, irradiation, mouse numbers agree"
+OSD-174,60,0,clean,"astronaut, sex and flight phase agree in all rows"
+OSD-175,12,0,clean,
+OSD-188,39,0,clean,group labels and replicate numbers agree with archive titles
+OSD-195,24,0,clean,pre/post and subject numbers agree
+OSD-233,12,0,clean,"strain, group, growth time agree with BioSample/ENA"
+OSD-276,15,2,findings,SP7 and SP8 sample locations exchanged against BioSample/ENA
+OSD-278,12,1,findings,Space Flight label on flies injected with space-exposed bacteria (guess)
+OSD-283,28,0,clean,
+OSD-286,8,1,findings,CRV5/CRV6 in BioSample vs CRV1/CRV2 in ENA titles (archive-internal)
+OSD-289,18,7,findings,MHU-2 mg/ag (microgravity/artificial gravity) exchanged against NASA uG/1G-centrifuge
+OSD-306,3,1,findings,one ENA title says tumefaciens vs tomkonis (archive-internal)
+OSD-331,2,0,clean,
+OSD-340,52,18,findings,WHOLE-STUDY PATTERN: animal names shifted within groups in 41 of 52 rows; sex differs in 16
+OSD-396,30,1,findings,each accession used twice (sample + reference channel); labels otherwise agree
+OSD-431,8,0,clean,
+OSD-481,6,0,clean,
+OSD-524,41,2,findings,F1-F3 offspring labelled irradiated though archive says parental treatment; 5 standard-curve DNA samples
+OSD-539,18,1,findings,GSM6238910 title letter c vs ParabolicFlight (archive-internal)
+OSD-540,31,0,clean,subject and condition agree
+OSD-548,6,1,findings,age 10 wk vs 11 wk (guess)
+OSD-685,12,0,clean,
+OSD-686,9,0,clean,
+OSD-781,8,0,clean,
+OSD-734,962,0,clean,"checked by script on all 962 rows: sample name, location, sample type and module agree with BioSample/ENA; technical replicates (rep1/rep2) share a BioSample in 5 rows (not a contradiction)"
+OSD-793,16,2,findings,NASA lacks High/Low 5mC flight groups; ground-control code names possibly crossed (guess); each NASA sample maps to two archive samples (RNA-seq and bisulfite)
+OSD-871,23,14,findings,WHOLE-STUDY PATTERN: ENA sample for the NASA GSM is a different organoid sample in 13 of 23 (6 cross microglia condition); GEO titles agree with NASA
+OSD-812,4,0,clean,
+OSD-876,9,0,clean,
+OSD-880,18,0,clean,
+OSD-910,47,0,clean,"first 24 rows read; all 47 checked by script (group, location, dissection, age, mouse id, sex, library name)"
+OSD-911,68,0,clean,"all rows read: group, location, dissection, age, mouse id agree"
+OSD-915,65,0,clean,"all rows read; group, age, location, mouse id agree"
+OSD-929,8,0,clean,
+OSD-931,8,0,clean,
+OSD-935,20,0,clean,
+OSD-940,8,0,clean,
+OSD-946,44,1,findings,"post-bed-rest 64 day vs archive 70d (guess); groups, ages agree"
+OSD-955,13,0,clean,each NASA sample lists two GEO records (RNA and Ribo); treatment and time agree; controls carry no time in archive
+OSD-973,12,0,clean,
+OSD-990,60,0,clean,duration and incubation agree with titles; Ctrl60 description says 'Ctrl_plus_HEPES' (archive-internal wording only)
+OSD-993,21,0,clean,treatment group and dose agree

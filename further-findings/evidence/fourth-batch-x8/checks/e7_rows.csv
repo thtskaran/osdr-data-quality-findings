@@ -1,0 +1,64 @@
+isolate,nasa_organism,nasa_biosample,nasa_srr,archive_isolate_of_that_srr,archive_biosample_of_srr,archive_species_of_srr,archive_srr_of_isolate,archive_biosample_of_isolate,archive_species_of_isolate,alias_ok,biosample_ok,species_of_srr_eq_nasa_org,reads_srr
+179-F 5B1 HS,Alkalihalobacillus clausii,SAMN19102899,SRR14491914,179-F 5B1 HS,SAMN19102899,Shouchella clausii,SRR14491914,SAMN19102899,Shouchella clausii,True,True,False,7673003
+179-C2.2 HS,Alkalihalobacillus gibsonii,SAMN19102900,SRR14491909,179-C2.2 HS,SAMN19102900,Alkalicoccobacillus gibsonii,SRR14491909,SAMN19102900,Alkalicoccobacillus gibsonii,True,True,False,10755162
+179-I 9D2 HS,Bacillus altitudinis,SAMN19102897,SRR14491921,179-D 10A1 HS,SAMN19102896,Bacillus altitudinis,SRR14491894,SAMN19102897,Bacillus altitudinis,False,False,True,9726937
+179-K 3C3 HS,Bacillus altitudinis,SAMN19102898,SRR14491894,179-I 9D2 HS,SAMN19102897,Bacillus altitudinis,SRR14491875,SAMN19102898,Bacillus altitudinis,False,False,True,4610567
+179-D 10A1 HS,Bacillus altitudinis,SAMN19102896,SRR14491875,179-K 3C3 HS,SAMN19102898,Bacillus altitudinis,SRR14491921,SAMN19102896,Bacillus altitudinis,False,False,True,9842846
+179-K 1C1 HS,Bacillus glycinifermentans,SAMN19102901,SRR14491883,179-K 1C1 HS,SAMN19102901,Bacillus glycinifermentans,SRR14491883,SAMN19102901,Bacillus glycinifermentans,True,True,True,14908217
+179-D 1D1 HS,Bacillus haynesii,SAMN19102902,SRR14491872,179-D 1D1 HS,SAMN19102902,Bacillus haynesii,SRR14491872,SAMN19102902,Bacillus haynesii,True,True,True,9279886
+179-J 6A2 HS,Bacillus licheniformis,SAMN19102906,SRR14491905,179-I 3A1 HS,SAMN19102904,Bacillus licheniformis,SRR14491893,SAMN19102906,Bacillus licheniformis,False,False,True,8319842
+179-I 10B1 HS,Bacillus licheniformis,SAMN19102905,SRR14491896,179-I 10B1 HS,SAMN19102905,Bacillus licheniformis,SRR14491896,SAMN19102905,Bacillus licheniformis,True,True,True,6782437
+179-I 3A1 HS,Bacillus licheniformis,SAMN19102904,SRR14491893,179-J 6A2 HS,SAMN19102906,Bacillus licheniformis,SRR14491905,SAMN19102904,Bacillus licheniformis,False,False,True,4594364
+179-M 8A1 HS,Bacillus licheniformis,SAMN19102910,SRR14491873,179-M 8A1 HS,SAMN19102910,Bacillus licheniformis,SRR14491873,SAMN19102910,Bacillus licheniformis,True,True,True,9832913
+179-K 9B1 HS,Bacillus paralicheniformis,SAMN19102907,SRR14491910,179-I 1C1 HS,SAMN19102903,Bacillus paralicheniformis,SRR14491882,SAMN19102907,Bacillus paralicheniformis,False,False,True,7558105
+179-I 1C1 HS,Bacillus paralicheniformis,SAMN19102903,SRR14491882,179-K 9B1 HS,SAMN19102907,Bacillus paralicheniformis,SRR14491910,SAMN19102903,Bacillus paralicheniformis,False,False,True,9505954
+179-K 2B1 HS,Bacillus paralicheniformis,SAMN19102908,SRR14491880,179-K 2B1 HS,SAMN19102908,Bacillus paralicheniformis,SRR14491880,SAMN19102908,Bacillus paralicheniformis,True,True,True,12280494
+179-K 3C1 HS,Bacillus paralicheniformis,SAMN19102909,SRR14491879,179-K 3C1 HS,SAMN19102909,Bacillus paralicheniformis,SRR14491879,SAMN19102909,Bacillus paralicheniformis,True,True,True,9719631
+179-K 2D1 HS,Bacillus pumilus,SAMN19102924,SRR14491924,179-D 9B5 HS,SAMN19102916,Bacillus pumilus,SRR14491884,SAMN19102924,Bacillus pumilus,False,False,True,6367335
+179-F 7A1 HS,Bacillus pumilus,SAMN19102921,SRR14491922,179-E 5D1 HS,SAMN19102917,Bacillus pumilus,SRR14491912,SAMN19102921,Bacillus pumilus,False,False,True,6367844
+179-F 6C1 HS,Bacillus pumilus,SAMN19102920,SRR14491923,179-E 7A1 HS,SAMN19102918,Bacillus pumilus,SRR14491913,SAMN19102920,Bacillus pumilus,False,False,True,8571549
+179-F 3A2 HS,Bacillus pumilus,SAMN19102919,SRR14491915,179-F 3A2 HS,SAMN19102919,Bacillus pumilus,SRR14491915,SAMN19102919,Bacillus pumilus,True,True,True,5633712
+179-E 5D1 HS,Bacillus pumilus,SAMN19102917,SRR14491913,179-F 6C1 HS,SAMN19102920,Bacillus pumilus,SRR14491922,SAMN19102917,Bacillus pumilus,False,False,True,5315969
+179-K 7B4 HS,Bacillus pumilus,SAMN19102923,SRR14491912,179-F 7A1 HS,SAMN19102921,Bacillus pumilus,SRR14491885,SAMN19102923,Bacillus pumilus,False,False,True,6495486
+179-K 5D5 HS,Bacillus pumilus,SAMN19102922,SRR14491891,179-K 5D5 HS,SAMN19102922,Bacillus pumilus,SRR14491891,SAMN19102922,Bacillus pumilus,True,True,True,9949638
+179-K 3C2 HS,Bacillus pumilus,SAMN19102925,SRR14491885,179-K 7B4 HS,SAMN19102923,Bacillus pumilus,SRR14491878,SAMN19102925,Bacillus pumilus,False,False,True,10382361
+179-M 4C1 HS,Bacillus pumilus,SAMN19102926,SRR14491884,179-K 2D1 HS,SAMN19102924,Bacillus pumilus,SRR14491876,SAMN19102926,Bacillus pumilus,False,False,True,10357417
+179-D 9B5 HS,Bacillus pumilus,SAMN19102916,SRR14491878,179-K 3C2 HS,SAMN19102925,Bacillus pumilus,SRR14491924,SAMN19102916,Bacillus pumilus,False,False,True,9703829
+179-E 7A1 HS,Bacillus pumilus,SAMN19102918,SRR14491876,179-M 4C1 HS,SAMN19102926,Bacillus pumilus,SRR14491923,SAMN19102918,Bacillus pumilus,False,False,True,12079959
+179-I 2B2 HS,Bacillus safensis,SAMN19102928,SRR14491908,179-I 2B1 HS,SAMN19102927,Bacillus safensis,SRR14491907,SAMN19102928,Bacillus safensis,False,False,True,6794755
+179-I 2B3 HS,Bacillus safensis,SAMN19102929,SRR14491907,179-I 2B2 HS,SAMN19102928,Bacillus safensis,SRR14491906,SAMN19102929,Bacillus safensis,False,False,True,5998393
+179-I 2B1 HS,Bacillus safensis,SAMN19102927,SRR14491906,179-I 2B3 HS,SAMN19102929,Bacillus safensis,SRR14491908,SAMN19102927,Bacillus safensis,False,False,True,9069542
+179-I 4D1 HS,Bacillus subtilis,SAMN19102936,SRR14491932,179-A4 HS,SAMN19102930,Bacillus subtilis,SRR14491902,SAMN19102936,Bacillus subtilis,False,False,True,8315534
+179-F 10A1 HS,Bacillus subtilis,SAMN19102935,SRR14491887,179-C6.1 HS,SAMN19102931,Bacillus subtilis,SRR14491911,SAMN19102935,Bacillus subtilis,False,False,True,8034685
+179-F 1A1 HS,Bacillus subtilis,SAMN19102934,SRR14491871,179-D 3C1 HS,SAMN19102932,Bacillus subtilis,SRR14491917,SAMN19102934,Bacillus subtilis,False,False,True,8322973
+179-J 10A2 HS,Bacillus subtilis,SAMN19102939,SRR14491929,179-D 8B1 HS,SAMN19102933,Bacillus subtilis,SRR14491897,SAMN19102939,Bacillus subtilis,False,False,True,8795372
+179-I 7B1 HS,Bacillus subtilis,SAMN19102938,SRR14491917,179-F 1A1 HS,SAMN19102934,Bacillus subtilis,SRR14491899,SAMN19102938,Bacillus subtilis,False,False,True,6638746
+179-I 6A2 HS,Bacillus subtilis,SAMN19102937,SRR14491911,179-F 10A1 HS,SAMN19102935,Bacillus subtilis,SRR14491904,SAMN19102937,Bacillus subtilis,False,False,True,7562275
+179-D 3C1 HS,Bacillus subtilis,SAMN19102932,SRR14491902,179-I 4D1 HS,SAMN19102936,Bacillus subtilis,SRR14491871,SAMN19102932,Bacillus subtilis,False,False,True,3520168
+179-D 8B1 HS,Bacillus subtilis,SAMN19102933,SRR14491904,179-I 6A2 HS,SAMN19102937,Bacillus subtilis,SRR14491929,SAMN19102933,Bacillus subtilis,False,False,True,5194843
+179-A4 HS,Bacillus subtilis,SAMN19102930,SRR14491899,179-I 7B1 HS,SAMN19102938,Bacillus subtilis,SRR14491932,SAMN19102930,Bacillus subtilis,False,False,True,5883403
+179-C6.1 HS,Bacillus subtilis,SAMN19102931,SRR14491897,179-J 10A2 HS,SAMN19102939,Bacillus subtilis,SRR14491887,SAMN19102931,Bacillus subtilis,False,False,True,5519546
+179-C7.2 HS,Brevibacillus parabrevis,SAMN19102940,SRR14491874,179-C7.2 HS,SAMN19102940,Brevibacillus parabrevis,SRR14491874,SAMN19102940,Brevibacillus parabrevis,True,True,True,10201633
+179-I 5A1 HS,Brevibacterium luteolum,SAMN19102941,SRR14491901,179-I 5A1 HS,SAMN19102941,Brevibacterium luteolum,SRR14491901,SAMN19102941,Brevibacterium luteolum,True,True,True,5333105
+179-K 6B1 HS,Cytobacillus oceanisediminis,SAMN19102914,SRR14491888,179-K 6B1 HS,SAMN19102914,Cytobacillus oceanisediminis,SRR14491888,SAMN19102914,Cytobacillus oceanisediminis,True,True,True,10108271
+179-M 9A2 HS,Cytobacillus oceanisediminis,SAMN19102915,SRR14491877,179-M 9A2 HS,SAMN19102915,Cytobacillus oceanisediminis,SRR14491877,SAMN19102915,Cytobacillus oceanisediminis,True,True,True,11972277
+179-K 6B2 HS,Micrococcus luteus,SAMN19102943,SRR14491925,179-D 9B4 HS,SAMN19102942,Micrococcus luteus,SRR14491890,SAMN19102943,Micrococcus luteus,False,False,True,7700663
+179-K 6B5 HS,Micrococcus luteus,SAMN19102944,SRR14491890,179-K 6B2 HS,SAMN19102943,Micrococcus luteus,SRR14491889,SAMN19102944,Micrococcus luteus,False,False,True,12497606
+179-K 7B3 HS,Micrococcus luteus,SAMN19102945,SRR14491889,179-K 6B5 HS,SAMN19102944,Micrococcus luteus,SRR14491886,SAMN19102945,Micrococcus luteus,False,False,True,7758490
+179-D 9B4 HS,Micrococcus luteus,SAMN19102942,SRR14491886,179-K 7B3 HS,SAMN19102945,Micrococcus luteus,SRR14491925,SAMN19102942,Micrococcus luteus,False,False,True,9642494
+179-K 2A2 HS,Oceanobacillus caeni,SAMN19102946,SRR14491892,179-K 2A2 HS,SAMN19102946,Oceanobacillus caeni,SRR14491892,SAMN19102946,Oceanobacillus caeni,True,True,True,4415370
+179-K 10A1 HS,Priestia megaterium,SAMN19102913,SRR14491931,179-B9C HS,SAMN19102911,Priestia megaterium,SRR14491881,SAMN19102913,Priestia megaterium,False,False,True,8137217
+179-F 3A1 HS,Priestia megaterium,SAMN19102912,SRR14491916,179-F 3A1 HS,SAMN19102912,Priestia megaterium,SRR14491916,SAMN19102912,Priestia megaterium,True,True,True,3561314
+179-B9C HS,Priestia megaterium,SAMN19102911,SRR14491881,179-K 10A1 HS,SAMN19102913,Priestia megaterium,SRR14491931,SAMN19102911,Priestia megaterium,False,False,True,8846071
+179-B10A HS,Staphylococcus saprophyticus,SAMN19102947,SRR14491919,179-B10A HS,SAMN19102947,Staphylococcus saprophyticus,SRR14491919,SAMN19102947,Staphylococcus saprophyticus,True,True,True,7031519
+179-I 5A2 HS,Virgibacillus pantothenticus,SAMN19102956,SRR14491898,179-C4.1 HS,SAMN19102948,Virgibacillus pantothenticus,SRR14491903,SAMN19102956,Virgibacillus pantothenticus,False,False,True,7511268
+179-I 6A1 HS,Virgibacillus pantothenticus,SAMN19102957,SRR14491870,179-D 5C1 HS,SAMN19102949,Virgibacillus pantothenticus,SRR14491900,SAMN19102957,Virgibacillus pantothenticus,False,False,True,6561639
+179-I 8A1 HS,Virgibacillus pantothenticus,SAMN19102958,SRR14491928,179-D 6C1 HS,SAMN19102950,Virgibacillus pantothenticus,SRR14491895,SAMN19102958,Virgibacillus pantothenticus,False,False,True,5253290
+179-C4.1 HS,Virgibacillus pantothenticus,SAMN19102948,SRR14491927,179-D 7D1 HS,SAMN19102951,Virgibacillus pantothenticus,SRR14491898,SAMN19102948,Virgibacillus pantothenticus,False,False,True,11204856
+179-D 5C1 HS,Virgibacillus pantothenticus,SAMN19102949,SRR14491926,179-D 9B1 HS,SAMN19102952,Virgibacillus pantothenticus,SRR14491870,SAMN19102949,Virgibacillus pantothenticus,False,False,True,7218545
+179-E 4C1 HS,Virgibacillus pantothenticus,SAMN19102954,SRR14491930,179-D 9B3 HS,SAMN19102953,Virgibacillus pantothenticus,SRR14491920,SAMN19102954,Virgibacillus pantothenticus,False,False,True,8016457
+179-E 7A2 HS,Virgibacillus pantothenticus,SAMN19102955,SRR14491920,179-E 4C1 HS,SAMN19102954,Virgibacillus pantothenticus,SRR14491918,SAMN19102955,Virgibacillus pantothenticus,False,False,True,8922713
+179-D 9B1 HS,Virgibacillus pantothenticus,SAMN19102952,SRR14491918,179-E 7A2 HS,SAMN19102955,Virgibacillus pantothenticus,SRR14491926,SAMN19102952,Virgibacillus pantothenticus,False,False,True,5239775
+179-D 7D1 HS,Virgibacillus pantothenticus,SAMN19102951,SRR14491903,179-I 5A2 HS,SAMN19102956,Virgibacillus pantothenticus,SRR14491927,SAMN19102951,Virgibacillus pantothenticus,False,False,True,5389521
+179-D 6C1 HS,Virgibacillus pantothenticus,SAMN19102950,SRR14491900,179-I 6A1 HS,SAMN19102957,Virgibacillus pantothenticus,SRR14491928,SAMN19102950,Virgibacillus pantothenticus,False,False,True,5715131
+179-D 9B3 HS,Virgibacillus pantothenticus,SAMN19102953,SRR14491895,179-I 8A1 HS,SAMN19102958,Virgibacillus pantothenticus,SRR14491930,SAMN19102953,Virgibacillus pantothenticus,False,False,True,6420333

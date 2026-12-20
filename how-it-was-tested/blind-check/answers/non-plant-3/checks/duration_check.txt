@@ -1,0 +1,8 @@
+137 MISMATCH LVR_BSL_Rep1..Rep6 (6) stored=0 computed=1
+137 MISMATCH Mmus_BAL-TAL_LVR_GC_Rep3_G3 stored=40 computed=39
+137 MISMATCH Mmus_BAL-TAL_LVR_FLT_Rep6_F6 stored=41 computed=40
+161 MISMATCH ADR_BSL x10 stored=0 computed=1
+161 MISMATCH Mmus_BAL-TAL_ADR_GC_Rep2_G3 stored=40 computed=39
+161 MISMATCH Mmus_BAL-TAL_ADR_GC_Rep5_G8 stored=41 computed=42
+163 MISMATCH Mmus_BAL-TAL_KDN_GC_Rep3_G3 stored=40 computed=39
+(computed = Completion Date - Initiation Date, days)

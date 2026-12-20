@@ -1,0 +1,24 @@
+Flight_t1 1004004 1 1004004 median 80.0
+Flight_t2 1004004 1 1004004 median 79.0
+Flight_t3 1004004 1 1004004 median 86.0
+Ground_t1 1004004 1 1004004 median 67.0
+Ground_t2 1004004 1 1004004 median 69.0
+Ground_t3 1004004 1 1004004 median 76.0
+probe rows 496468 ProbeID range 1008 1001882
+                   Flight_t1  Flight_t2  ...  Ground_t2  Ground_t3
+PTN-OSF1_FLT_Rep1     0.9520     0.9461  ...     0.9480     0.9455
+PTN-OSF1_FLT_Rep2     0.9479     0.9471  ...     1.0000     0.9578
+WT_FLT_Rep1           0.9633     1.0000  ...     0.9471     0.9523
+PTN-OSF1_GC_Rep1      1.0000     0.9633  ...     0.9479     0.9515
+PTN-OSF1_GC_Rep2      0.9515     0.9523  ...     0.9578     1.0000
+WT_GC_Rep1            0.9617     0.9602  ...     0.9470     0.9489
+
+[6 rows x 6 columns]
+
+NASA column -> best-matching raw CEL | file NASA's assay table attaches | file name implied by sample table's Source Name
+PTN-OSF1_FLT_Rep1 -> Ground_t1 | attached: Ground_t1 | source-name-implied: Flight_t2
+PTN-OSF1_FLT_Rep2 -> Ground_t2 | attached: Ground_t2 | source-name-implied: Flight_t1
+WT_FLT_Rep1 -> Flight_t2 | attached: Flight_t2 | source-name-implied: Flight_t3
+PTN-OSF1_GC_Rep1 -> Flight_t1 | attached: Flight_t1 | source-name-implied: Ground_t1
+PTN-OSF1_GC_Rep2 -> Ground_t3 | attached: Ground_t3 | source-name-implied: Ground_t2
+WT_GC_Rep1 -> Flight_t3 | attached: Flight_t3 | source-name-implied: Ground_t3

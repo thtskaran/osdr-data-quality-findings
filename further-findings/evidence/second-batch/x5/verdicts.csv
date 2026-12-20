@@ -1,0 +1,13 @@
+id,verdict,scope,who_is_wrong,correct_values,one_line
+S1,CONFIRMED,8 of 38 rows,NASA metadata,"M24 x5, M25_1 Space Flight; M34_1, M40_1 Ground Control","Depositor vial list and master data sheet agree with each other, not with NASA's table"
+S2,CONFIRMED,(a) 2 of 18 rows; (b) 6 of 6 MHU-2 flight samples,NASA metadata,"SAMD00185347-49 = uG; 350-352 = 1G; F10 duplicate unresolved","md5 of raw files ties NASA FLT_1G to DDBJ mg; expression (3 v 3, rank 1 of 20) supports DDBJ"
+S3,CONFIRMED,1 of 17 samples,NASA metadata,MHU1_MG6 Altered Gravity = uG,GEO GSM6594654 says Microgravity
+S4,CONFIRMED,8 samples (561: 5; 562: 3) and processed groups,NASA metadata and processing,"FO11/12/13/15/18 (561), FO18/FY10 (562) On ISS; GO20 On Earth","ISS-T flight animals labelled On Earth, pooled with live-return animals in SampleTable and DE"
+S5,CONFIRMED (design undocumented),pooled in 4 of 4 studies; heart cohorts differ 2 of 2 age strata,NASA processing design,document or split by cohort,"Heart ISS-T vs LAR ground: 6638 and 3077 DE genes; pooling changes flight result by two thirds; kidney test not run"
+S6,CONFIRMED (512); CONFIRMED IN PART (515),512: 7 of 27 animals; 515: 3 of 27,laboratory dissection,flag samples,"Liver (>=10% of reads) in 7 adrenals; F7-F9 thymus carry neck muscle/airway epithelium but read share <10% by my panels"
+S7,CONFIRMED,9 of 9 rows,NASA metadata,ISS-T Baseline 1-9 euthanasia 09-Dec-2017,16-Jan-2018 vs 09-Dec-2017 in five sister studies
+S8,CONFIRMED,2 of 44 rows,NASA metadata,F7 28.8 g; G6 28 g,Values are F6's and G7's weights from sister studies
+S9,(a) CONFIRMED IN PART; (b) CONFIRMED,(a) 5 of 77; (b) 28 of 80,NASA metadata,"F2/6/10/14/18 euth 25-Jul-2018 (OSD-253); dissection year 2019","Sister OSD-253 disagrees on 5 dates; 28 dissection years 2020/2021 are 2019 in OSD-253"
+S10,CONFIRMED,3 of 10 flight LAR rows,NASA metadata,FL3/FL11/FL17 dissection 16-Jan-2019,18-Jan equals vivarium date; liver study 16-Jan for all
+S11,(1) NOT CONFIRMED; (2) CONFIRMED,(1) 1 duplicated 4-char value in 112; (2) 1 of 19 animals,NASA metadata (2),GC1-LAR 645 vs 646 unresolved,"Last-4-character field; coincidence expected ~9%; GC1-LAR differs between OSD-240 and 241"
+S12,Weights CONFIRMED; run sheet CONFIRMED IN PART,3 of 3 ground animals x 2 studies; 5 of 5 run-sheet rows,NASA metadata and run sheet,"G7 22.1, G8 20, G9 23.2","Two run-sheet columns swapped, sample names stay on right animals"

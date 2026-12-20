@@ -1,0 +1,13 @@
+====================================================================================================
+A10  OSD-36  --  array files of Rep1_C1 and Rep2_F1 exchanged between two samples of one group
+script run: 2026-12-20 01:55:55 UTC
+====================================================================================================
+Run-sheet rows: 21
+  sample                  Source Name          Array Data File Name                          
+  MCC_1G_no-cold_Rep1_C1  RMarco_Droso_C1.CEL  RMarco_Droso_F1.CEL   name tag C1, file tag F1
+  MCC_1G_no-cold_Rep2_F1  RMarco_Droso_F1.CEL  RMarco_Droso_C1.CEL   name tag F1, file tag C1
+
+Test applied: exactly the two rows Rep1_C1 and Rep2_F1 of 21 name each other's file
+(downloaded 0.02 MB in 4 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

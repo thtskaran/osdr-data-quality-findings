@@ -1,0 +1,133 @@
+===== OSD-561
+                              s  arm cohort  age    id                                 nasa  disputed
+0   RRRM2_Cb_FLT_ISS-T_OLD_FO12  FLT  ISS-T  OLD  FO12    29.week...Space.Flight...On.Earth      True
+1   RRRM2_Cb_FLT_ISS-T_OLD_FO13  FLT  ISS-T  OLD  FO13    29.week...Space.Flight...On.Earth      True
+2   RRRM2_Cb_FLT_ISS-T_OLD_FO15  FLT  ISS-T  OLD  FO15    29.week...Space.Flight...On.Earth      True
+3   RRRM2_Cb_FLT_ISS-T_OLD_FO18  FLT  ISS-T  OLD  FO18    29.week...Space.Flight...On.Earth      True
+4    RRRM2_Cb_GC_ISS-T_OLD_GO14   GC  ISS-T  OLD  GO14  29.week...Ground.Control...On.Earth     False
+5    RRRM2_Cb_GC_ISS-T_OLD_GO15   GC  ISS-T  OLD  GO15  29.week...Ground.Control...On.Earth     False
+6    RRRM2_Cb_GC_ISS-T_OLD_GO20   GC  ISS-T  OLD  GO20  29.week...Ground.Control...On.Earth     False
+7    RRRM2_Cb_FLT_ISS-T_YNG_FY3  FLT  ISS-T  YNG   FY3      12.week...Space.Flight...On.ISS     False
+8    RRRM2_Cb_FLT_ISS-T_YNG_FY4  FLT  ISS-T  YNG   FY4      12.week...Space.Flight...On.ISS     False
+9    RRRM2_Cb_FLT_ISS-T_YNG_FY6  FLT  ISS-T  YNG   FY6      12.week...Space.Flight...On.ISS     False
+10   RRRM2_Cb_FLT_ISS-T_YNG_FY9  FLT  ISS-T  YNG   FY9      12.week...Space.Flight...On.ISS     False
+11  RRRM2_Cb_FLT_ISS-T_YNG_FY10  FLT  ISS-T  YNG  FY10      12.week...Space.Flight...On.ISS     False
+12    RRRM2_Cb_GC_ISS-T_YNG_GY5   GC  ISS-T  YNG   GY5  12.week...Ground.Control...On.Earth     False
+13    RRRM2_Cb_GC_ISS-T_YNG_GY8   GC  ISS-T  YNG   GY8  12.week...Ground.Control...On.Earth     False
+14   RRRM2_Cb_GC_ISS-T_YNG_GY10   GC  ISS-T  YNG  GY10  12.week...Ground.Control...On.Earth     False
+15     RRRM2_Cb_FLT_LAR_OLD_FO2  FLT    LAR  OLD   FO2    29.week...Space.Flight...On.Earth     False
+16     RRRM2_Cb_FLT_LAR_OLD_FO3  FLT    LAR  OLD   FO3    29.week...Space.Flight...On.Earth     False
+17     RRRM2_Cb_FLT_LAR_OLD_FO5  FLT    LAR  OLD   FO5    29.week...Space.Flight...On.Earth     False
+18     RRRM2_Cb_GC_LAR_OLD_GO12   GC    LAR  OLD  GO12  29.week...Ground.Control...On.Earth     False
+19     RRRM2_Cb_GC_LAR_OLD_GO13   GC    LAR  OLD  GO13  29.week...Ground.Control...On.Earth     False
+20     RRRM2_Cb_GC_LAR_OLD_GO15   GC    LAR  OLD  GO15  29.week...Ground.Control...On.Earth     False
+21     RRRM2_Cb_FLT_LAR_YNG_FY7  FLT    LAR  YNG   FY7    12.week...Space.Flight...On.Earth     False
+22    RRRM2_Cb_FLT_LAR_YNG_FY10  FLT    LAR  YNG  FY10    12.week...Space.Flight...On.Earth     False
+23      RRRM2_Cb_GC_LAR_YNG_GY1   GC    LAR  YNG   GY1  12.week...Ground.Control...On.Earth     False
+24      RRRM2_Cb_GC_LAR_YNG_GY4   GC    LAR  YNG   GY4  12.week...Ground.Control...On.Earth     False
+25      RRRM2_Cb_GC_LAR_YNG_GY5   GC    LAR  YNG   GY5  12.week...Ground.Control...On.Earth     False
+genes with mean VST>=6: 14193
+train ISS-T young On ISS: 5  LAR young flight: 2
+LOO within training (young): errors 2/7
+                              s  arm cohort  age                                 nasa  disputed      score        side
+0   RRRM2_Cb_FLT_ISS-T_OLD_FO12  FLT  ISS-T  OLD    29.week...Space.Flight...On.Earth      True   9.887714  ISS-T side
+1   RRRM2_Cb_FLT_ISS-T_OLD_FO13  FLT  ISS-T  OLD    29.week...Space.Flight...On.Earth      True  -2.516497    LAR side
+2   RRRM2_Cb_FLT_ISS-T_OLD_FO15  FLT  ISS-T  OLD    29.week...Space.Flight...On.Earth      True  -4.208971    LAR side
+3   RRRM2_Cb_FLT_ISS-T_OLD_FO18  FLT  ISS-T  OLD    29.week...Space.Flight...On.Earth      True  -4.583788    LAR side
+4    RRRM2_Cb_GC_ISS-T_OLD_GO14   GC  ISS-T  OLD  29.week...Ground.Control...On.Earth     False  -8.534719    LAR side
+5    RRRM2_Cb_GC_ISS-T_OLD_GO15   GC  ISS-T  OLD  29.week...Ground.Control...On.Earth     False  -2.276333    LAR side
+6    RRRM2_Cb_GC_ISS-T_OLD_GO20   GC  ISS-T  OLD  29.week...Ground.Control...On.Earth     False  -1.780697    LAR side
+12    RRRM2_Cb_GC_ISS-T_YNG_GY5   GC  ISS-T  YNG  12.week...Ground.Control...On.Earth     False  -3.743067    LAR side
+13    RRRM2_Cb_GC_ISS-T_YNG_GY8   GC  ISS-T  YNG  12.week...Ground.Control...On.Earth     False  -3.144779    LAR side
+14   RRRM2_Cb_GC_ISS-T_YNG_GY10   GC  ISS-T  YNG  12.week...Ground.Control...On.Earth     False  -3.576234    LAR side
+15     RRRM2_Cb_FLT_LAR_OLD_FO2  FLT    LAR  OLD    29.week...Space.Flight...On.Earth     False  -6.816069    LAR side
+16     RRRM2_Cb_FLT_LAR_OLD_FO3  FLT    LAR  OLD    29.week...Space.Flight...On.Earth     False  -3.785410    LAR side
+17     RRRM2_Cb_FLT_LAR_OLD_FO5  FLT    LAR  OLD    29.week...Space.Flight...On.Earth     False -10.544638    LAR side
+18     RRRM2_Cb_GC_LAR_OLD_GO12   GC    LAR  OLD  29.week...Ground.Control...On.Earth     False   5.683899  ISS-T side
+19     RRRM2_Cb_GC_LAR_OLD_GO13   GC    LAR  OLD  29.week...Ground.Control...On.Earth     False  -1.162314    LAR side
+20     RRRM2_Cb_GC_LAR_OLD_GO15   GC    LAR  OLD  29.week...Ground.Control...On.Earth     False  -6.336625    LAR side
+23      RRRM2_Cb_GC_LAR_YNG_GY1   GC    LAR  YNG  12.week...Ground.Control...On.Earth     False  -1.534072    LAR side
+24      RRRM2_Cb_GC_LAR_YNG_GY4   GC    LAR  YNG  12.week...Ground.Control...On.Earth     False  -4.483226    LAR side
+25      RRRM2_Cb_GC_LAR_YNG_GY5   GC    LAR  YNG  12.week...Ground.Control...On.Earth     False  -4.708798    LAR side
+undisputed OLD+GC samples not in training: route side correct 8/15 (by cohort name)
+disputed rows:                              s     score        side
+0  RRRM2_Cb_FLT_ISS-T_OLD_FO12  9.887714  ISS-T side
+1  RRRM2_Cb_FLT_ISS-T_OLD_FO13 -2.516497    LAR side
+2  RRRM2_Cb_FLT_ISS-T_OLD_FO15 -4.208971    LAR side
+3  RRRM2_Cb_FLT_ISS-T_OLD_FO18 -4.583788    LAR side
+NASA 29wk flight On Earth v ground On Earth: n 7 v 6; genes BH<0.05: 0; |log2FC|>0.5 & BH<0.05: 0
+corrected ISS-T old flight v ISS-T old ground: n 4 v 3; genes BH<0.05: 0; |log2FC|>0.5 & BH<0.05: 0
+LAR old flight v LAR old ground: n 3 v 3; genes BH<0.05: 0; |log2FC|>0.5 & BH<0.05: 0
+route: ISS-T old flight v LAR old flight: n 4 v 3; genes BH<0.05: 0; |log2FC|>0.5 & BH<0.05: 0
+route: ISS-T old ground v LAR old ground: n 3 v 3; genes BH<0.05: 0; |log2FC|>0.5 & BH<0.05: 0
+NASA contrast columns: ['Log2fc_(29 week & Ground Control & On Earth)v(29 week & Space Flight & On Earth)', 'Log2fc_(29 week & Space Flight & On Earth)v(29 week & Ground Control & On Earth)']
+my NASA-grouping log2FC (VST diff) vs NASA published: r=0.650 (n genes 26005); NASA contrast BH<0.05: 2
+corrected ISS-T contrast vs NASA published (flight On Earth v GC On Earth): r=0.529 ; corrected vs my NASA-grouping r=0.757
+===== OSD-562
+                               s  arm cohort  age    id                                 nasa  disputed
+0   RRRM2_HPC_FLT_ISS-T_OLD_FO11  FLT  ISS-T  OLD  FO11      29.week...Space.Flight...On.ISS     False
+1   RRRM2_HPC_FLT_ISS-T_OLD_FO12  FLT  ISS-T  OLD  FO12      29.week...Space.Flight...On.ISS     False
+2   RRRM2_HPC_FLT_ISS-T_OLD_FO13  FLT  ISS-T  OLD  FO13      29.week...Space.Flight...On.ISS     False
+3   RRRM2_HPC_FLT_ISS-T_OLD_FO15  FLT  ISS-T  OLD  FO15      29.week...Space.Flight...On.ISS     False
+4   RRRM2_HPC_FLT_ISS-T_OLD_FO18  FLT  ISS-T  OLD  FO18    29.week...Space.Flight...On.Earth      True
+5    RRRM2_HPC_GC_ISS-T_OLD_GO12   GC  ISS-T  OLD  GO12  29.week...Ground.Control...On.Earth     False
+6    RRRM2_HPC_GC_ISS-T_OLD_GO15   GC  ISS-T  OLD  GO15  29.week...Ground.Control...On.Earth     False
+7    RRRM2_HPC_GC_ISS-T_OLD_GO20   GC  ISS-T  OLD  GO20    29.week...Ground.Control...On.ISS      True
+8    RRRM2_HPC_FLT_ISS-T_YNG_FY3  FLT  ISS-T  YNG   FY3      12.week...Space.Flight...On.ISS     False
+9    RRRM2_HPC_FLT_ISS-T_YNG_FY4  FLT  ISS-T  YNG   FY4      12.week...Space.Flight...On.ISS     False
+10   RRRM2_HPC_FLT_ISS-T_YNG_FY6  FLT  ISS-T  YNG   FY6      12.week...Space.Flight...On.ISS     False
+11  RRRM2_HPC_FLT_ISS-T_YNG_FY10  FLT  ISS-T  YNG  FY10    12.week...Space.Flight...On.Earth      True
+12    RRRM2_HPC_GC_ISS-T_YNG_GY5   GC  ISS-T  YNG   GY5  12.week...Ground.Control...On.Earth     False
+13    RRRM2_HPC_GC_ISS-T_YNG_GY8   GC  ISS-T  YNG   GY8  12.week...Ground.Control...On.Earth     False
+14   RRRM2_HPC_GC_ISS-T_YNG_GY10   GC  ISS-T  YNG  GY10  12.week...Ground.Control...On.Earth     False
+15     RRRM2_HPC_FLT_LAR_OLD_FO2  FLT    LAR  OLD   FO2    29.week...Space.Flight...On.Earth     False
+16     RRRM2_HPC_FLT_LAR_OLD_FO3  FLT    LAR  OLD   FO3    29.week...Space.Flight...On.Earth     False
+17     RRRM2_HPC_FLT_LAR_OLD_FO5  FLT    LAR  OLD   FO5    29.week...Space.Flight...On.Earth     False
+18     RRRM2_HPC_GC_LAR_OLD_GO12   GC    LAR  OLD  GO12  29.week...Ground.Control...On.Earth     False
+19     RRRM2_HPC_GC_LAR_OLD_GO13   GC    LAR  OLD  GO13  29.week...Ground.Control...On.Earth     False
+20     RRRM2_HPC_GC_LAR_OLD_GO15   GC    LAR  OLD  GO15  29.week...Ground.Control...On.Earth     False
+21     RRRM2_HPC_FLT_LAR_YNG_FY6  FLT    LAR  YNG   FY6    12.week...Space.Flight...On.Earth     False
+22     RRRM2_HPC_FLT_LAR_YNG_FY7  FLT    LAR  YNG   FY7    12.week...Space.Flight...On.Earth     False
+23    RRRM2_HPC_FLT_LAR_YNG_FY10  FLT    LAR  YNG  FY10    12.week...Space.Flight...On.Earth     False
+24      RRRM2_HPC_GC_LAR_YNG_GY1   GC    LAR  YNG   GY1  12.week...Ground.Control...On.Earth     False
+25      RRRM2_HPC_GC_LAR_YNG_GY4   GC    LAR  YNG   GY4  12.week...Ground.Control...On.Earth     False
+26      RRRM2_HPC_GC_LAR_YNG_GY5   GC    LAR  YNG   GY5  12.week...Ground.Control...On.Earth     False
+genes with mean VST>=6: 14092
+train ISS-T young On ISS: 3  LAR young flight: 3
+LOO within training (young): errors 4/6
+                               s  arm cohort  age                                 nasa  disputed     score        side
+0   RRRM2_HPC_FLT_ISS-T_OLD_FO11  FLT  ISS-T  OLD      29.week...Space.Flight...On.ISS     False  1.792650  ISS-T side
+1   RRRM2_HPC_FLT_ISS-T_OLD_FO12  FLT  ISS-T  OLD      29.week...Space.Flight...On.ISS     False  4.728593  ISS-T side
+2   RRRM2_HPC_FLT_ISS-T_OLD_FO13  FLT  ISS-T  OLD      29.week...Space.Flight...On.ISS     False  1.508360  ISS-T side
+3   RRRM2_HPC_FLT_ISS-T_OLD_FO15  FLT  ISS-T  OLD      29.week...Space.Flight...On.ISS     False  1.539434  ISS-T side
+4   RRRM2_HPC_FLT_ISS-T_OLD_FO18  FLT  ISS-T  OLD    29.week...Space.Flight...On.Earth      True  0.908690  ISS-T side
+11  RRRM2_HPC_FLT_ISS-T_YNG_FY10  FLT  ISS-T  YNG    12.week...Space.Flight...On.Earth      True  0.409188  ISS-T side
+5    RRRM2_HPC_GC_ISS-T_OLD_GO12   GC  ISS-T  OLD  29.week...Ground.Control...On.Earth     False  2.156995  ISS-T side
+6    RRRM2_HPC_GC_ISS-T_OLD_GO15   GC  ISS-T  OLD  29.week...Ground.Control...On.Earth     False  1.220889  ISS-T side
+7    RRRM2_HPC_GC_ISS-T_OLD_GO20   GC  ISS-T  OLD    29.week...Ground.Control...On.ISS      True  0.306920  ISS-T side
+12    RRRM2_HPC_GC_ISS-T_YNG_GY5   GC  ISS-T  YNG  12.week...Ground.Control...On.Earth     False  2.012449  ISS-T side
+13    RRRM2_HPC_GC_ISS-T_YNG_GY8   GC  ISS-T  YNG  12.week...Ground.Control...On.Earth     False  0.433681  ISS-T side
+14   RRRM2_HPC_GC_ISS-T_YNG_GY10   GC  ISS-T  YNG  12.week...Ground.Control...On.Earth     False  1.991132  ISS-T side
+15     RRRM2_HPC_FLT_LAR_OLD_FO2  FLT    LAR  OLD    29.week...Space.Flight...On.Earth     False -7.157695    LAR side
+16     RRRM2_HPC_FLT_LAR_OLD_FO3  FLT    LAR  OLD    29.week...Space.Flight...On.Earth     False -5.755535    LAR side
+17     RRRM2_HPC_FLT_LAR_OLD_FO5  FLT    LAR  OLD    29.week...Space.Flight...On.Earth     False -5.202240    LAR side
+18     RRRM2_HPC_GC_LAR_OLD_GO12   GC    LAR  OLD  29.week...Ground.Control...On.Earth     False -4.196813    LAR side
+19     RRRM2_HPC_GC_LAR_OLD_GO13   GC    LAR  OLD  29.week...Ground.Control...On.Earth     False -2.983092    LAR side
+20     RRRM2_HPC_GC_LAR_OLD_GO15   GC    LAR  OLD  29.week...Ground.Control...On.Earth     False -4.631022    LAR side
+24      RRRM2_HPC_GC_LAR_YNG_GY1   GC    LAR  YNG  12.week...Ground.Control...On.Earth     False -4.708355    LAR side
+25      RRRM2_HPC_GC_LAR_YNG_GY4   GC    LAR  YNG  12.week...Ground.Control...On.Earth     False -4.789138    LAR side
+26      RRRM2_HPC_GC_LAR_YNG_GY5   GC    LAR  YNG  12.week...Ground.Control...On.Earth     False -6.825841    LAR side
+undisputed OLD+GC samples not in training: route side correct 18/18 (by cohort name)
+disputed rows:                                s     score        side
+4   RRRM2_HPC_FLT_ISS-T_OLD_FO18  0.908690  ISS-T side
+7    RRRM2_HPC_GC_ISS-T_OLD_GO20  0.306920  ISS-T side
+11  RRRM2_HPC_FLT_ISS-T_YNG_FY10  0.409188  ISS-T side
+NASA 29wk flight On Earth v ground On Earth: n 4 v 5; genes BH<0.05: 0; |log2FC|>0.5 & BH<0.05: 0
+corrected ISS-T old flight v ISS-T old ground: n 5 v 3; genes BH<0.05: 0; |log2FC|>0.5 & BH<0.05: 0
+LAR old flight v LAR old ground: n 3 v 3; genes BH<0.05: 0; |log2FC|>0.5 & BH<0.05: 0
+route: ISS-T old flight v LAR old flight: n 5 v 3; genes BH<0.05: 84; |log2FC|>0.5 & BH<0.05: 75
+route: ISS-T old ground v LAR old ground: n 3 v 3; genes BH<0.05: 0; |log2FC|>0.5 & BH<0.05: 0
+NASA 29wk flight On ISS v ground On Earth: n 4 v 5; genes BH<0.05: 0; |log2FC|>0.5 & BH<0.05: 0
+NASA contrast columns: ['Log2fc_(29 week & Ground Control & On Earth)v(29 week & Space Flight & On Earth)', 'Log2fc_(29 week & Space Flight & On Earth)v(29 week & Ground Control & On Earth)']
+my NASA-grouping log2FC (VST diff) vs NASA published: r=0.650 (n genes 26067); NASA contrast BH<0.05: 1
+corrected ISS-T contrast vs NASA published (flight On Earth v GC On Earth): r=0.347 ; corrected vs my NASA-grouping r=0.497

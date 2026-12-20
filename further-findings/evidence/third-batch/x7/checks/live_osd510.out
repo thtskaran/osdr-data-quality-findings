@@ -1,0 +1,59 @@
+study OSD-510 version 6 submission 30-Mar-2018 release 15-Nov-2018
+GSM3072302 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'Wild Type', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072303 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'Wild Type', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072304 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'Wild Type', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072305 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'Wild Type', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072306 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'Wild Type', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072307 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'Wild Type', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072308 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'Wild Type', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072309 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'Wild Type', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072310 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]', 'Genotype': 'Wild Type'}
+GSM3072311 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]', 'Genotype': 'Wild Type'}
+GSM3072312 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'Wild Type', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072313 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'Wild Type', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072314 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'Wild Type'}
+GSM3072315 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'Wild Type'}
+GSM3072316 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'Wild Type'}
+GSM3072317 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'Wild Type'}
+GSM3072318 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'Wild Type'}
+GSM3072319 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'Wild Type'}
+GSM3072320 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'Wild Type'}
+GSM3072321 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'Wild Type'}
+GSM3072322 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'Wild Type'}
+GSM3072323 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'Wild Type'}
+GSM3072324 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'Wild Type'}
+GSM3072325 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'Wild Type'}
+GSM3072326 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'sog1-1', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072327 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'sog1-1', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072328 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'sog1-1', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072329 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'sog1-1', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072330 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]', 'Genotype': 'sog1-1'}
+GSM3072331 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]', 'Genotype': 'sog1-1'}
+GSM3072332 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'sog1-1', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072333 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'sog1-1', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072334 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]', 'Genotype': 'sog1-1'}
+GSM3072335 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]', 'Genotype': 'sog1-1'}
+GSM3072336 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'sog1-1', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072337 | {'Ionizing Radiation': 'Cobalt-60 gamma radiation', 'Genotype': 'sog1-1', 'Time of Sample Collection After Treatment': 'None [UlU8SMNHoLA05wjGMbBtRIKrJHmTyxzxTqjKMioa]'}
+GSM3072338 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'sog1-1'}
+GSM3072339 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'sog1-1'}
+GSM3072340 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'sog1-1'}
+GSM3072341 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'sog1-1'}
+GSM3072342 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'sog1-1'}
+GSM3072343 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'sog1-1'}
+GSM3072344 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'sog1-1'}
+GSM3072345 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'sog1-1'}
+GSM3072346 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'sog1-1'}
+GSM3072347 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'sog1-1'}
+GSM3072348 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'sog1-1'}
+GSM3072349 | {'Ionizing Radiation': 'non-irradiated', 'Time of Sample Collection After Treatment': None, 'Genotype': 'sog1-1'}
+----- files (date_updated, UTC)
+OSD-510_metadata_GLDS-510-ISA.zip | updated 2026-08-15 01:18 | bytes 213567
+GLDS-510_rna_seq_bulkRNASeq_v2_runsheet.csv | updated 2026-08-15 01:18 | bytes 13007
+GLDS-510_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv | updated 2026-08-15 01:18 | bytes 5171148
+GLDS-510_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv | updated 2026-08-15 01:18 | bytes 5929896
+GLDS-510_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv | updated 2026-08-15 01:18 | bytes 5933829
+GLDS-510_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv | updated 2026-08-15 01:19 | bytes 361294560
+GLDS-510_rna_seq_differential_expression_GLbulkRNAseq.csv | updated 2026-08-15 01:19 | bytes 361552438
+GLDS-510_rna_seq_contrasts_GLbulkRNAseq.csv | updated 2026-08-15 01:19 | bytes 37035
+GLDS-510_rna_seq_SampleTable_GLbulkRNAseq.csv | updated 2026-08-15 01:19 | bytes 2939

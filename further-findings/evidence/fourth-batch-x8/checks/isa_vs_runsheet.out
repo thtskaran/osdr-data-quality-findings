@@ -1,0 +1,3 @@
+OSD-720: assay rows 60; ISA Raw Data File SRS == runsheet SRS: 60; ISA Read Depth == QC read_depth: 60
+OSD-871: assay rows 23; ISA Raw Data File SRS == runsheet SRS: 23; ISA Read Depth == QC read_depth: 23
+OSD-825: assay rows 40; ISA Raw Data File SRS == runsheet SRS: 40; ISA Read Depth == QC read_depth: 40

@@ -1,0 +1,35 @@
+OSD-321 assay table OSD-321_metadata_OSD-321-ISA/a_OSD-321_transcription-profiling_rna-sequencing-(rna-seq).txt: columns of rows GSM4486044 and GSM4486043 that hold a GSM (column number: header: value)
+== row GSM4486044
+  1: Sample Name: GSM4486044
+  4: Extract Name: GSM4486044
+  23: Raw Data File: GLDS-321_rna-seq_SRR11573277.fastq.gz
+  34: Parameter Value[Merged Sequence Data]: GLDS-321_rna_seq_GSM4486044_GLbulkRNAseq_raw.fastq.gz
+  36: Parameter Value[trimmed sequence data]: GLDS-321_rna_seq_GSM4486044_GLbulkRNAseq_trimmed.fastq.gz
+  38: Parameter Value[Trimmed Sequence Data/Trimming Reports]: GLDS-321_rna_seq_GSM4486044_GLbulkRNAseq_trimming_report.txt
+  39: Parameter Value[Aligned Sequence Data]: GLDS-321_rna_seq_GSM4486043_GLbulkRNAseq_Aligned.sortedByCoord_sorted.out.bam,GLDS-321_rna_seq_GSM4486043_GLbu
+  40: Parameter Value[Aligned Sequence Data/Alignment Logs]: GLDS-321_rna_seq_GSM4486044_GLbulkRNAseq_Log.final.out
+  42: Parameter Value[Aligned Sequence Data/Unmapped Reads]: GLDS-321_rna_seq_GSM4486044_GLbulkRNAseq_unmapped.fastq.gz
+  44: Parameter Value[Raw Counts Data]: GLDS-321_rna_seq_GSM4486043_GLbulkRNAseq.genes.results,GLDS-321_rna_seq_GSM4486043_GLbulkRNAseq.isoforms.resul
+== row GSM4486043
+  1: Sample Name: GSM4486043
+  4: Extract Name: GSM4486043
+  23: Raw Data File: GLDS-321_rna-seq_SRR11573276.fastq.gz
+  34: Parameter Value[Merged Sequence Data]: GLDS-321_rna_seq_GSM4486043_GLbulkRNAseq_raw.fastq.gz
+  36: Parameter Value[trimmed sequence data]: GLDS-321_rna_seq_GSM4486043_GLbulkRNAseq_trimmed.fastq.gz
+  38: Parameter Value[Trimmed Sequence Data/Trimming Reports]: GLDS-321_rna_seq_GSM4486043_GLbulkRNAseq_trimming_report.txt
+  39: Parameter Value[Aligned Sequence Data]: GLDS-321_rna_seq_GSM4486044_GLbulkRNAseq_Aligned.sortedByCoord_sorted.out.bam,GLDS-321_rna_seq_GSM4486044_GLbu
+  40: Parameter Value[Aligned Sequence Data/Alignment Logs]: GLDS-321_rna_seq_GSM4486043_GLbulkRNAseq_Log.final.out
+  42: Parameter Value[Aligned Sequence Data/Unmapped Reads]: GLDS-321_rna_seq_GSM4486043_GLbulkRNAseq_unmapped.fastq.gz
+  44: Parameter Value[Raw Counts Data]: GLDS-321_rna_seq_GSM4486044_GLbulkRNAseq.genes.results,GLDS-321_rna_seq_GSM4486044_GLbulkRNAseq.isoforms.resul
+
+== growth environment and related columns by group (s_OSD-321.txt columns 14,17,26,53,56,71)
+      5 Ground Control | bzip28-2 bzip60-1 | ISS Environmental Simulator | non-irradiated | Not Applicable | Not Applicable
+      4 Ground Control | bzip28-2 | ISS Environmental Simulator | non-irradiated | Not Applicable | Not Applicable
+      4 Ground Control | bzip60-2 | ISS Environmental Simulator | non-irradiated | Not Applicable | Not Applicable
+      4 Ground Control | ire1a-4 ire1b-2 | ISS Environmental Simulator | non-irradiated | Not Applicable | Not Applicable
+      5 Ground Control | Wild Type | ISS Environmental Simulator | non-irradiated | Not Applicable | Not Applicable
+      5 Space Flight | bzip28-2 bzip60-1 | ISS-US Laboratory | space radiation | ISS-US Laboratory | outer space
+      4 Space Flight | bzip28-2 | ISS-US Laboratory | space radiation | ISS-US Laboratory | outer space
+      4 Space Flight | bzip60-2 | ISS-US Laboratory | space radiation | ISS-US Laboratory | outer space
+      4 Space Flight | ire1a-4 ire1b-2 | ISS Environmental Simulator | space radiation | ISS-US Laboratory | Not Applicable
+      5 Space Flight | Wild Type | ISS-US Laboratory | space radiation | ISS-US Laboratory | outer space

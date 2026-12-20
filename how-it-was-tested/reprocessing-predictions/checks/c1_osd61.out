@@ -1,0 +1,30 @@
+shift -1 rho 1.0
+shift 0 rho 0.1224
+                          nasa_column best_raw_file  rho  second runsheet_file
+0  Mmus_C57-10J_SKN_PTN-OSF1_FLT_Rep1     Ground_t1  1.0  0.9520     Ground_t1
+1  Mmus_C57-10J_SKN_PTN-OSF1_FLT_Rep2     Ground_t2  1.0  0.9578     Ground_t2
+2        Mmus_C57-10J_SKN_WT_FLT_Rep1     Flight_t2  1.0  0.9633     Flight_t2
+3   Mmus_C57-10J_SKN_PTN-OSF1_GC_Rep1     Flight_t1  1.0  0.9633     Flight_t1
+4   Mmus_C57-10J_SKN_PTN-OSF1_GC_Rep2     Ground_t3  1.0  0.9578     Ground_t3
+5         Mmus_C57-10J_SKN_WT_GC_Rep1     Flight_t3  1.0  0.9617     Flight_t3
+NASA source->file: {'Flight Tg2': 'Ground_t1', 'Flight Tg1': 'Ground_t2', 'Flight WT3': 'Flight_t2', 'Ground Tg1': 'Flight_t1', 'Ground Tg2': 'Ground_t3', 'Ground WT3': 'Flight_t3'}
+hair genes found 12 of 13
+mean log2 hair-keratin signal per array: {'Flight_t1': np.float64(11.34), 'Flight_t2': np.float64(10.29), 'Flight_t3': np.float64(10.76), 'Ground_t1': np.float64(12.29), 'Ground_t2': np.float64(8.81), 'Ground_t3': np.float64(6.66)}
+Table 3 profile vs raw arrays: depositors identity rho=1.000 r=0.983 ; NASA identity rho=0.143 r=0.078
+exact permutation over 720 assignments (Pearson r): depositor rank 1, NASA rank 272; P(r>=depositor)=0.0014 P(r>=NASA)=0.3778
+paper genes found in array annotation: 97 of 101; missing ['Ankrd23', 'Capn3', 'Kbtbd10', 'Murc']
+                               sample                                        group
+0  Mmus_C57-10J_SKN_PTN-OSF1_FLT_Rep1    (Space Flight & over-expressing PTN/OSF1)
+1  Mmus_C57-10J_SKN_PTN-OSF1_FLT_Rep2    (Space Flight & over-expressing PTN/OSF1)
+2        Mmus_C57-10J_SKN_WT_FLT_Rep1                   (Space Flight & Wild Type)
+3   Mmus_C57-10J_SKN_PTN-OSF1_GC_Rep1  (Ground Control & over-expressing PTN/OSF1)
+4   Mmus_C57-10J_SKN_PTN-OSF1_GC_Rep2  (Ground Control & over-expressing PTN/OSF1)
+5         Mmus_C57-10J_SKN_WT_GC_Rep1                 (Ground Control & Wild Type)
+NASA flight files ['Ground_t1', 'Ground_t2', 'Flight_t2'] ground files ['Flight_t1', 'Ground_t3', 'Flight_t3']
+depositor (corrected) paper genes (97): Pearson r=0.761 Spearman=0.707 sign agree 96/97
+   probe sets with |log2FC|>=1 and p<=0.05: 133 (up 114, down 19) of 45101
+NASA paper genes (97): Pearson r=-0.647 Spearman=-0.440 sign agree 6/97
+   probe sets with |log2FC|>=1 and p<=0.05: 0 (up 0, down 0) of 45101
+all 20 splits r with paper: [-0.761 -0.684 -0.672 -0.647 -0.643 -0.632 -0.532 -0.493 -0.449 -0.331
+  0.331  0.449  0.493  0.532  0.632  0.643  0.647  0.672  0.684  0.761]
+corrected rank among 20: 1 ; NASA rank: 17

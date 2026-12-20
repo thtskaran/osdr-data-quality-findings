@@ -1,0 +1,41 @@
+====================================================================================================
+T01  OSD-3  --  all 18 arrays are listed under the sample at the mirror position
+script run: 2026-12-20 01:55:40 UTC
+====================================================================================================
+NASA file used: GLDS-3_array_microarray_v0_runsheet.csv
+GEO series GSE23880: 18 sample records read.
+
+--- What NASA's record says, and what the archive says about the array NASA attached
+  sample name                own GSM    attached GSM  NASA says     GEO says of attached       
+  FLT_3rd-Instar-Larva_Rep1  GSM588931  GSM588948     flight/larva  ground/adult          WRONG
+  FLT_3rd-Instar-Larva_Rep2  GSM588932  GSM588947     flight/larva  ground/adult          WRONG
+  FLT_3rd-Instar-Larva_Rep3  GSM588933  GSM588946     flight/larva  ground/adult          WRONG
+  FLT_3rd-Instar-Larva_Rep4  GSM588934  GSM588945     flight/larva  ground/larva          WRONG
+  FLT_3rd-Instar-Larva_Rep5  GSM588935  GSM588944     flight/larva  ground/larva          WRONG
+  FLT_3rd-Instar-Larva_Rep6  GSM588936  GSM588943     flight/larva  ground/larva          WRONG
+  FLT_Adult_Rep1             GSM588937  GSM588942     flight/adult  ground/larva          WRONG
+  FLT_Adult_Rep2             GSM588938  GSM588941     flight/adult  ground/larva          WRONG
+  FLT_Adult_Rep3             GSM588939  GSM588940     flight/adult  ground/larva          WRONG
+  GC_3rd-Instar-Larva_Rep1   GSM588940  GSM588939     ground/larva  flight/adult          WRONG
+  GC_3rd-Instar-Larva_Rep2   GSM588941  GSM588938     ground/larva  flight/adult          WRONG
+  GC_3rd-Instar-Larva_Rep3   GSM588942  GSM588937     ground/larva  flight/adult          WRONG
+  GC_3rd-Instar-Larva_Rep4   GSM588943  GSM588936     ground/larva  flight/larva          WRONG
+  GC_3rd-Instar-Larva_Rep5   GSM588944  GSM588935     ground/larva  flight/larva          WRONG
+  GC_3rd-Instar-Larva_Rep6   GSM588945  GSM588934     ground/larva  flight/larva          WRONG
+  GC_Adult_Rep1              GSM588946  GSM588933     ground/adult  flight/larva          WRONG
+  GC_Adult_Rep2              GSM588947  GSM588932     ground/adult  flight/larva          WRONG
+  GC_Adult_Rep3              GSM588948  GSM588931     ground/adult  flight/larva          WRONG
+
+Rows where the array attached is not the sample's own array: 18 of 18
+Rows where the attached array is of the other flight/ground group: 18 of 18
+Rows where the attached array is of the other developmental stage: 12 of 18
+Sum of own and attached GSM numbers (constant 1177879 if the order is exactly reversed): [1177879]
+  rows where the array attached is not the sample's own array: 18   [the report states: 18]  agrees
+  rows where the attached array is of the other flight/ground group: 18   [the report states: 18]  agrees
+  rows where the attached array is of the other developmental stage: 12   [the report states: 12]  agrees
+
+Test applied: all 18 rows have different own/attached GSM, all 18 cross the flight/ground group and 12 of 18 cross the developmental stage, by GEO's own labels
+Counts compared with the report: 3 of 3 agree.
+(downloaded 0.06 MB in 6 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

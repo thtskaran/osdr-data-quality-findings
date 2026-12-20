@@ -1,0 +1,47 @@
+rows 38 matched 38 duplicated matches 0
+              sample    mic group     animal  trial isa
+0   M30QUL2_Trial1_1  0.984    SF  M30-QU-L2    1.0  SF
+1   M30QUL2_Trial1_2  0.705    SF  M30-QU-L2    1.0  SF
+2   M30QUL2_Trial1_3  0.373    SF  M30-QU-L2    1.0  SF
+3   M30QUL1_Trial2_1  0.667    SF  M30-QU-L1    2.0  SF
+4   M30QUL1_Trial2_2  0.558    SF  M30-QU-L1    2.0  SF
+5   M30QUL1_Trial2_3  0.887    SF  M30-QU-L1    2.0  SF
+6   M30QUL1_Trial2_4  0.882    SF  M30-QU-L1    2.0  SF
+7   M30QUL1_Trial2_5  0.214    SF  M30-QU-L1    2.0  SF
+8   M39QUL1_Trial2_1  0.200    GC  M39-QU-L1    2.0  GC
+9   M39QUL1_Trial2_2  0.185    GC  M39-QU-L1    2.0  GC
+10  M39QUL1_Trial2_3  0.375    GC  M39-QU-L1    2.0  GC
+11  M39QUL1_Trial2_4  0.528    GC  M39-QU-L1    2.0  GC
+12  M39QUL1_Trial2_5  0.597    GC  M39-QU-L1    2.0  GC
+13  M29QUL2_Trial3_1  0.258    SF  M29-QU-L2    3.0  SF
+14  M29QUL2_Trial3_2  0.053    SF  M29-QU-L2    3.0  SF
+15  M29QUL2_Trial3_3  0.516    SF  M29-QU-L2    3.0  SF
+16  M29QUL2_Trial3_4  0.059    SF  M29-QU-L2    3.0  SF
+17  M29QUL2_Trial3_5  0.358    SF  M29-QU-L2    3.0  SF
+18  M34QUL2_Trial3_1  0.843    GC  M34-QU-L2    3.0  SF
+19  M34QUL2_Trial3_2  0.827    GC  M34-QU-L2    3.0  GC
+20  M34QUL2_Trial3_3  0.549    GC  M34-QU-L2    3.0  GC
+21  M34QUL2_Trial3_4  0.669    GC  M34-QU-L2    3.0  GC
+22  M34QUL2_Trial3_5  0.522    GC  M34-QU-L2    3.0  GC
+23  M25QUL2_Trial6_1  0.564    SF  M25-QU-L2    6.0  GC
+24  M25QUL2_Trial6_2  0.985    SF  M25-QU-L2    6.0  SF
+25  M25QUL2_Trial6_3  0.062    SF  M25-QU-L2    6.0  SF
+26  M25QUL2_Trial6_4  0.784    SF  M25-QU-L2    6.0  SF
+27  M25QUL2_Trial6_5  0.104    SF  M25-QU-L2    6.0  SF
+28  M40QUL2_Trial6_1  0.912    GC  M40-QU-L2    6.0  SF
+29  M40QUL2_Trial6_2  0.259    GC  M40-QU-L2    6.0  GC
+30  M40QUL2_Trial6_3  0.345    GC  M40-QU-L2    6.0  GC
+31  M40QUL2_Trial6_4  0.774    GC  M40-QU-L2    6.0  GC
+32  M40QUL2_Trial6_5  0.707    GC  M40-QU-L2    6.0  GC
+33  M24QUL2_Trial5_1  0.483    SF  M24-QU-L2    5.0  GC
+34  M24QUL2_Trial5_2  0.181    SF  M24-QU-L2    5.0  GC
+35  M24QUL2_Trial5_3  0.291    SF  M24-QU-L2    5.0  GC
+36  M24QUL2_Trial5_4  0.593    SF  M24-QU-L2    5.0  GC
+37  M24QUL2_Trial5_5  0.074    SF  M24-QU-L2    5.0  GC
+isa    GC  SF
+group        
+GC     13   2
+SF      6  17
+sample-name animal == lab Combined-Data animal: 38 of 38
+
+[exited with code 0]

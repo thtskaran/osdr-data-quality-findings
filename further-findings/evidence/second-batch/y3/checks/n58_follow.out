@@ -1,0 +1,10 @@
+
+## OSD-235 liver (ext2-equivalent groups)
+   (Euthasol IP & Dry Ice & Liquid Nitrogen & Carcass & 0 day)v(Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day) n=6v6  Spearman(NASA log2fc, mean diff A-B) = 0.907
+   (Euthasol IP & Liquid Nitrogen & Liquid Nitrogen & Carcass & 0 day)v(Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day) n=5v6  Spearman(NASA log2fc, mean diff A-B) = 0.906
+   (Euthasol IP & RNALater & Liquid Nitrogen & Carcass & 0 day)v(Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day) n=5v6  Spearman(NASA log2fc, mean diff A-B) = 0.897
+
+## OSD-236 quadriceps standard table
+   (Euth_C_DI_ext2)v(Euth_I_LN2)                                                                                                      n=6v6  Spearman(NASA log2fc, mean diff A-B) = 0.879
+   (Euth_C_LN2_ext2)v(Euth_I_LN2)                                                                                                     n=6v6  Spearman(NASA log2fc, mean diff A-B) = 0.937
+   (Euth_C_RNAlat_ext2)v(Euth_I_LN2)                                                                                                  n=6v6  Spearman(NASA log2fc, mean diff A-B) = 0.945

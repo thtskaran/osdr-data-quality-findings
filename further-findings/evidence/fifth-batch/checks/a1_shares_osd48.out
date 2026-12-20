@@ -1,0 +1,11 @@
+genes (57186, 14) {'muscle': 14, 'heart': 9, 'pancreas': 5, 'kidney': 3, 'adipose': 8, 'blood': 11}
+{'muscle': ['Acta1', 'Actn3', 'Atp2a1', 'Casq1', 'Ckm', 'Myh1', 'Myh2', 'Myh4', 'Myl1', 'Mylpf', 'Pvalb', 'Tnnc2', 'Tnni2', 'Tnnt3'], 'heart': ['Actc1', 'Myh6', 'Myl2', 'Myl3', 'Myl4', 'Myl7', 'Pln', 'Tnni3', 'Tnnt2'], 'pancreas': ['Amy2a5', 'Cela1', 'Cela2a', 'Cpb1', 'Ctrl'], 'kidney': ['Lrp2', 'Nphs1', 'Slc12a3'], 'adipose': ['Adipoq', 'Cfd', 'Cidea', 'Cidec', 'Fabp4', 'Plin1', 'Retn', 'Ucp1'], 'blood': ['Alas2', 'Car2', 'Cd3e', 'Cd79a', 'Gypa', 'Hba-a1', 'Hba-a2', 'Hbb-bt', 'Ms4a1', 'Ptprc', 'Slc4a1']}
+muscle median 0.00033 flagged 2
+heart median 0.00013 flagged 0
+pancreas median 0.00128 flagged 0
+kidney median 0.00008 flagged 0
+adipose median 0.00043 flagged 0
+blood median 0.04420 flagged 0
+                                muscle   heart  pancreas  kidney  adipose   blood  total_counts  flag_muscle  flag_heart  flag_pancreas  flag_kidney  flag_adipose  flag_blood
+Mmus_C57-6J_LVR_GC_I_Rep2_M32   0.7618  0.0151    0.0008  0.0001   0.0033  0.1361   35217567.80         True       False          False        False         False       False
+Mmus_C57-6J_LVR_FLT_I_Rep1_M21  0.1473  0.0018    0.0016  0.0001   0.0230  0.0860   40042698.06         True       False          False        False         False       False

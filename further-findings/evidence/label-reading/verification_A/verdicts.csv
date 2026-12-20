@@ -1,0 +1,46 @@
+id,study,verdict,tier,new_or_known,confidence,rows,one_line
+LA01,OSD-340,CONFIRMED,2 (not 1: groups intact); 3 for the 184 control row,new (not an instance of earlier items; same class as OSD-3 and OSD-720/825/871 but within-group),high on the mismatch; medium on direction (no independent sex evidence),"52 (41 shifted, 16 with another sex; 1 control row)","No change to group membership (genotype, radiation type, dose are identical for the two animals in every shifted pair), so NASA's comparison groups are not altered: NOT tier 1. A user who works per an"
+LA02,OSD-14,CONFIRMED,1,new,"medium (direction), high (internal contradiction)",8 (5 flagged),"NASA's processed contrasts in OSD-14 (uG by RWV v 1G by RWV, and each v RPM) have the sign of the gravity effect reversed if the depositors are right: 5 of 8 arrays (3 horizontal, 2 vertical) sit in t"
+LA03,OSD-276,CONFIRMED,2,new,medium,15 (2 flagged),"Sample Location is the only factor of the study: 2 of 15 samples carry each other's location (tier 2: wrong value; no group comparison is built by NASA on it, the study has 16S counts only)."
+LA04,OSD-128,CONFIRMED,2,new,high,72 (2 flagged),"NASA produced no processed group table for OSD-128 (the only table is the depositor's GSE20120 series matrix), so no NASA comparison is changed; anyone filtering the ISA table by Time gets 2 wrong row"
+LA05,OSD-255,CONFIRMED,2,new,high,16 of 16,A user following NASA's accession to GEO lands on single-cell stem-cell records (wrong study) for 16 of 16 samples; nothing changes in the flight/ground groups. Tier 2. Different from the existing thi
+LA06,OSD-132,CONFIRMED IN PART,2,new,medium: NASA follows the original publication,8 (4 changed in meaning),Wrong species in the organism field for 4 of 8 samples (tier 2: a user filtering by species or fetching a reference genome gets the wrong taxon). The other three differences (681 B. bassiana v Beauver
+LA07,OSD-303,CONFIRMED,2,new,high,30 (1 + 1 flagged),"Organism: 1 of 30 rows carries a taxon name that ENA contradicts (tier 2: wrong value, breaks a filter by organism). Source Name duplicate: 1 of 30, cosmetic (tier 3). No processed groups."
+LA08,OSD-54,CONFIRMED,2,new,high,24 (12 reference-channel rows),"A user counting Space Flight samples gets 12 instead of 6, 6 of them commercial RNA with a space-radiation dose; no NASA group table exists. Tier 2."
+LA09,OSD-20,NOT CONFIRMED,n/a,by design,high,16,None; the duplicated accession is the two channels. The only consequence is that array counts are half the row counts.
+LA10,OSD-28,NOT CONFIRMED,n/a,by design,high,4,None for groups. Tier n/a.
+LA11,OSD-31,NOT CONFIRMED,n/a,by design,high,20,None.
+LA12,OSD-396,NOT CONFIRMED,n/a,by design,high,30,None.
+LA13,OSD-21,NOT CONFIRMED,n/a,archive internal,medium,8 (4+4); 23 for age,None on NASA's groups. A reader of the GEO description would reverse the groups.
+LA14,OSD-113,CANNOT DETERMINE,n/a,n/a,low,6,If NASA were wrong the whole 3 v 3 contrast would be inverted (tier 1); the evidence we have favours NASA.
+LA15,OSD-11,CONFIRMED IN PART,2,new,high,48 (6 + 24 + 6),"(a) wrong medium on 6 rows (tier 2: a medium contrast would put M9 samples with LB); (c) 24 reference rows labelled flight/ground (tier 2, same class as OSD-54); (b) none. Tier 2 overall."
+LA16,OSD-287,CANNOT DETERMINE,n/a,n/a,low,8,If the libraries are pools of both sexes the Sex factor would be a label of the library name only (tier 2).
+LA17,OSD-368,NOT CONFIRMED,n/a,archive internal,high,12,None.
+LA18,OSD-3,KNOWN (re-found),as earlier sheet,known,-,18 of 18,See third-batch T01 / fourth-batch A01 (OSD-3)
+LA19,OSD-289,KNOWN (re-found),as earlier sheet,known,-,6 of 18,See second-batch N04 and fourth-batch R05 (OSD-289)
+LA20,OSD-532,CONFIRMED IN PART,2 (strain); MG6 item known,"strain new, MG6 known",medium,17 (1 known; 5 new),A false strain difference between ground and flight (5 of 17 rows; tier 2: wrong value a careful user would trip over; not a group assignment).
+LA21,OSD-825,KNOWN (re-found),as earlier sheet,known,-,11 of 40,"See fourth-batch A06 (OSD-825), second check E5"
+LA22,OSD-871,KNOWN (re-found),as earlier sheet,known,-,"13 of 23 (6 cross the microglia factor, 7 swaps inside one condition)","See fourth-batch A07 (OSD-871), second check E4"
+LA23,OSD-288,CONFIRMED IN PART,3,pattern known; strain new,low-medium,9 (3 strain),False strain difference on 3 of 9 rows (tier 2/3; the strain is not a factor).
+LA24,OSD-9,CONFIRMED IN PART,3,new,high,3 of 6,"A user selecting 'irradiated' cells gets cells that were never irradiated (3 of 6). The NASA study description is correct. Tier 3 (misleading label, correct text elsewhere in the record)."
+LA25,OSD-34,CANNOT DETERMINE,n/a (3 if confirmed in part),n/a,low,7 of 50,"If the 80-h samples are a different exposure time, 7 of 50 samples sit in groups of different duration (tier 2); otherwise nothing."
+LA26,OSD-286,NOT CONFIRMED,n/a,naming,medium,8,None; a note that CRV1/2 are the depositors' library names for the vehicles named CRV5/6 in BioSample would help.
+LA27,OSD-306,NOT CONFIRMED,n/a,archive internal,medium,3,None for NASA.
+LA28,OSD-524,CONFIRMED IN PART,2 (standards) / 3 (parental wording),new,high,41 (18 irradiated labels; 5 standards),(a) tier 3 (a careful user reads the parameter and the description). (b) 5 of 41 rows are not biological samples and sit in the 'non-irradiated' group (tier 2 for anyone counting controls). NASA has n
+LA29,OSD-539,NOT CONFIRMED,n/a,archive typo,high,18 (1),None.
+LA30,OSD-793,CONFIRMED IN PART,3,new,medium,16 (8 + 6),Tier 3 (omitted classification of flight animals; an analysis comparing flight v ground is unaffected).
+LA31,OSD-15,NOT CONFIRMED,n/a,by design,high,8 (2),None for OSD-15; the contradiction with OSD-14 is LA02.
+LA32,OSD-35,CONFIRMED IN PART,3 (comment); level CANNOT DETERMINE,new,medium,5 (2),"(1) hypergravity magnitude unsettled (tier 2 if 3G is wrong). (2) cosmetic text in a Comment column (tier 3), the factor values are right."
+LA33,OSD-318,NOT CONFIRMED,n/a,archive generic,high,23 (10),None.
+LA34,OSD-326,NOT CONFIRMED,n/a,archive wrong,high,8,None for NASA.
+LA35,OSD-354,CONFIRMED,3 (C600) / 2 (A584_post),new,medium,230 (1 + 2),"C600: 1 of 230 (tier 3, internal inconsistency). A584_post: one sample's Age factor (tier 2) puts a middle-aged subject's post-training sample in the young group; NASA has no processed table here."
+LA36,OSD-369,NOT CONFIRMED,n/a,archive internal,high,6,None.
+LA37,OSD-546,NOT CONFIRMED,n/a,archive typo,high,13 (3),None.
+LA39,OSD-278,CONFIRMED IN PART,2,new,medium,"3 of 12 (flagged), 6 by the same logic",3 flight-labelled + 3 ground-labelled infected groups: tier 2 for a user selecting 'flown flies'.
+LA40,OSD-548,CANNOT DETERMINE,n/a,n/a,low,6,1 week on 6 rows: tier 3 at most.
+LA41,OSD-946,NOT CONFIRMED,n/a,convention,high,44 (22),None.
+LA42,OSD-722,CONFIRMED IN PART,3,new,medium,96 (3),3 of 96 rows: tier 3.
+LA43,OSD-881,CANNOT DETERMINE,n/a (1 if sham),n/a,low; settle with depositor animal records,76 (1),"If F16 is a sham, the gamma v sham contrast in this stratum uses a wrong member in 1 of 4 gamma samples (tier 1); if the dose is a typo nothing changes."
+LA44,OSD-998,CANNOT DETERMINE,n/a,n/a,low,20 (8),Time value for 8 of 20 rows (tier 2 if the file names are right).
+LA45,OSD-1005,CONFIRMED,2,new,medium,23 (2),2 of 23 rows (tier 2: wrong device in an Altered Gravity factor).
+LA46,OSD-183,CONFIRMED,2,new,medium-high,50 (20),"Dose is a Parameter, the factor groups (Ionizing Radiation, Radiation Distance, Micronucleus Index) separate the five groups correctly, so NASA's group table is not changed; a user reading dose gets t"

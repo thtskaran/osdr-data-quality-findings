@@ -1,0 +1,56 @@
+### per-animal ISS-T dissection date across studies (N31)
+ISS-T Baseline 1: 244=22-May 245=21-May 247=21-May 249=21-May
+ISS-T Baseline 2: 243=22-May 244=22-May 245=22-May 248=22-May 249=22-May
+ISS-T Baseline 3: 243=22-May 244=22-May 245=22-May 247=21-May 248=22-May 249=22-May
+ISS-T Baseline 4: 243=22-May 244=22-May 245=22-May 247=21-May 248=22-May 249=22-May
+ISS-T Baseline 5: 244=22-May 245=23-May 247=23-May 248=23-May 249=23-May
+ISS-T Baseline 6: 244=22-May 245=23-May 246=23-May 247=23-May 248=23-May 249=23-May
+ISS-T Baseline 7: 243=23-May 244=22-May 245=23-May 246=23-May 247=23-May 248=23-May 249=23-May
+ISS-T Baseline 8: 243=24-May 244=22-May 245=24-May 246=24-May 247=24-May 248=24-May 249=24-May
+ISS-T Baseline 9: 243=24-May 244=22-May 245=24-May 247=24-May 248=24-May
+ISS-T Baseline 10: 245=24-May 247=24-May 248=24-May 249=24-May
+ISS-T Flight 1: 243=22-May 244=22-May 245=22-May 247=22-May 248=22-May
+ISS-T Flight 2: 243=22-May 244=22-May 245=22-May 248=22-May
+ISS-T Flight 3: 243=22-May 244=22-May 245=15-Dec 246=22-May 247=22-May 248=22-May 249=22-May
+ISS-T Flight 4: 243=23-May 244=23-May 245=23-May 246=23-May 247=23-May 248=23-May 249=23-May
+ISS-T Flight 5: 244=23-May 245=23-May 246=23-May 247=23-May 248=23-May 249=23-May
+ISS-T Flight 6: 243=23-May 244=23-May 245=23-May 247=23-May 248=23-May
+ISS-T Flight 7: 243=24-May 244=24-May 245=23-May 246=23-May 247=24-May 248=24-May 249=23-May
+ISS-T Flight 8: 243=24-May 244=24-May 245=24-May 246=24-May 247=24-May 248=24-May 249=24-May
+ISS-T Flight 9: 243=24-May 244=24-May 245=24-May 246=24-May 247=24-May 248=24-May 249=24-May
+ISS-T Flight 10: 243=24-May 244=24-May 245=24-May 246=24-May 247=24-May 248=24-May 249=24-May
+ISS-T GC 1: 243=22-May 244=22-May 245=22-May 247=22-May 248=22-May
+ISS-T GC 2: 243=22-May 244=22-May 245=22-May 247=22-May 248=22-May 249=24-May
+ISS-T GC 3: 243=22-May 244=22-May 245=22-May 246=22-May 247=22-May 248=22-May 249=22-May
+ISS-T GC 4: 243=23-May 244=22-May 245=23-May 246=23-May 247=23-May 248=23-May 249=23-May
+ISS-T GC 5: 243=23-May 244=23-May 245=23-May 246=23-May 247=23-May 248=23-May 249=23-May
+ISS-T GC 6: 243=23-May 244=23-May 245=23-May 246=23-May 247=23-May 248=23-May 249=23-May
+ISS-T GC 7: 243=23-May 244=23-May 245=23-May 247=23-May 248=23-May 249=23-May
+ISS-T GC 8: 243=24-May 244=24-May 245=24-May 246=24-May 247=24-May 248=24-May 249=24-May
+ISS-T GC 9: 243=24-May 244=24-May 245=24-May 246=24-May 247=24-May 248=24-May 249=24-May
+ISS-T GC 10: 243=24-May 244=24-May 245=24-May 246=24-May 248=24-May 249=24-May
+
+### carcass weights F6,F7,G6,G7 (N30): study | animal | rfid | weight
+243 | ISS-T GC 6 | 3E6E | 28
+243 | ISS-T GC 7 | 2A77 | 22.3
+243 | ISS-T Flight 6 | 3800 | 36.7
+243 | ISS-T Flight 7 | 326F | 28.8
+244 | ISS-T GC 6 | 3E6E | 28
+244 | ISS-T GC 7 | 2A77 | 22.3
+244 | ISS-T Flight 6 | 3800 | 36.7
+244 | ISS-T Flight 7 | 326F | 28.8
+245 | ISS-T GC 7 | 2A77 | 22.3
+245 | ISS-T GC 6 | 3E6E | 28
+245 | ISS-T Flight 7 | 326F | 28.8
+245 | ISS-T Flight 6 | 3800 | 36.7
+246 | ISS-T GC 6 | 3E6E | 22.3
+246 | ISS-T Flight 7 | 326F | 36.7
+247 | ISS-T GC 6 | 3E6E | 28
+247 | ISS-T GC 7 | 2A77 | 22.3
+248 | ISS-T GC 6 | 3E6E | 28
+248 | ISS-T GC 7 | 2A77 | 22.3
+248 | ISS-T Flight 6 | 3800 | 36.7
+248 | ISS-T Flight 7 | 326F | 28.8
+249 | ISS-T GC 6 | 3E6E | 28
+249 | ISS-T GC 7 | 3E6E | 28
+249 | ISS-T Flight 7 | 326F | 28.8

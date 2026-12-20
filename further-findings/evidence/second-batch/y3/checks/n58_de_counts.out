@@ -1,0 +1,80 @@
+
+##### OSD-235 liver, rRNA-containing table data/OSD-235/GLDS-235_rna_seq_differential_expression_GLbulkRNAseq.csv genes in table: 35707 contrast columns: 182
+  (Euthasol IP & Dry Ice & Liquid Nitrogen & Carcass & 0 day)v(Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)
+     padj<0.05:   6619   padj<0.05 & |log2FC|>1.5:   2463   non-NA padj: 26009
+  (Euthasol IP & Liquid Nitrogen & Liquid Nitrogen & Carcass & 0 day)v(Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)
+     padj<0.05:   4397   padj<0.05 & |log2FC|>1.5:    847   non-NA padj: 20473
+  (Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)v(Euthasol IP & RNALater & Liquid Nitrogen & Carcass & 0 day)
+     padj<0.05:   2255   padj<0.05 & |log2FC|>1.5:   1216   non-NA padj: 23241
+  (Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)v(Euthasol IP & Dry Ice & Liquid Nitrogen & Carcass & 0 day)
+     padj<0.05:   6619   padj<0.05 & |log2FC|>1.5:   2463   non-NA padj: 26009
+  (Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)v(Euthasol IP & Liquid Nitrogen & Liquid Nitrogen & Carcass & 0 day)
+     padj<0.05:   4397   padj<0.05 & |log2FC|>1.5:    847   non-NA padj: 20473
+  (Euthasol IP & RNALater & Liquid Nitrogen & Carcass & 0 day)v(Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)
+     padj<0.05:   2255   padj<0.05 & |log2FC|>1.5:   1216   non-NA padj: 23241
+
+##### OSD-235 liver, rRNA-removed table data/OSD-235/GLDS-235_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv genes in table: 35698 contrast columns: 182
+  (Euthasol IP & Dry Ice & Liquid Nitrogen & Carcass & 0 day)v(Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)
+     padj<0.05:   6617   padj<0.05 & |log2FC|>1.5:   2462   non-NA padj: 26002
+  (Euthasol IP & Liquid Nitrogen & Liquid Nitrogen & Carcass & 0 day)v(Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)
+     padj<0.05:   4395   padj<0.05 & |log2FC|>1.5:    845   non-NA padj: 20468
+  (Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)v(Euthasol IP & RNALater & Liquid Nitrogen & Carcass & 0 day)
+     padj<0.05:   2254   padj<0.05 & |log2FC|>1.5:   1215   non-NA padj: 23235
+  (Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)v(Euthasol IP & Dry Ice & Liquid Nitrogen & Carcass & 0 day)
+     padj<0.05:   6617   padj<0.05 & |log2FC|>1.5:   2462   non-NA padj: 26002
+  (Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)v(Euthasol IP & Liquid Nitrogen & Liquid Nitrogen & Carcass & 0 day)
+     padj<0.05:   4395   padj<0.05 & |log2FC|>1.5:    845   non-NA padj: 20468
+  (Euthasol IP & RNALater & Liquid Nitrogen & Carcass & 0 day)v(Euthasol IP & Not Applicable & Liquid Nitrogen & Upon euthanasia & 0 day)
+     padj<0.05:   2254   padj<0.05 & |log2FC|>1.5:   1215   non-NA padj: 23235
+
+##### OSD-236 quadriceps, standard table data/OSD-236/GLDS-236_rna_seq_differential_expression.csv genes in table: 26836 contrast columns: 156
+  (Euth_C_DI_ext1)v(Euth_I_LN2)
+     padj<0.05:    778   padj<0.05 & |log2FC|>1.5:     15   non-NA padj: 12777
+  (Euth_C_DI_ext2)v(Euth_I_LN2)
+     padj<0.05:    537   padj<0.05 & |log2FC|>1.5:     17   non-NA padj: 14334
+  (Euth_C_LN2_ext1)v(Euth_I_LN2)
+     padj<0.05:   2979   padj<0.05 & |log2FC|>1.5:    248   non-NA padj: 19007
+  (Euth_C_LN2_ext2)v(Euth_I_LN2)
+     padj<0.05:   2553   padj<0.05 & |log2FC|>1.5:    292   non-NA padj: 16409
+  (Euth_C_RNAlat_ext1)v(Euth_I_LN2)
+     padj<0.05:     10   padj<0.05 & |log2FC|>1.5:      7   non-NA padj: 22119
+  (Euth_C_RNAlat_ext2)v(Euth_I_LN2)
+     padj<0.05:    144   padj<0.05 & |log2FC|>1.5:      7   non-NA padj: 13817
+  (Euth_I_LN2)v(Euth_C_DI_ext1)
+     padj<0.05:    778   padj<0.05 & |log2FC|>1.5:     15   non-NA padj: 12777
+  (Euth_I_LN2)v(Euth_C_DI_ext2)
+     padj<0.05:    537   padj<0.05 & |log2FC|>1.5:     17   non-NA padj: 14334
+  (Euth_I_LN2)v(Euth_C_LN2_ext1)
+     padj<0.05:   2979   padj<0.05 & |log2FC|>1.5:    248   non-NA padj: 19007
+  (Euth_I_LN2)v(Euth_C_LN2_ext2)
+     padj<0.05:   2553   padj<0.05 & |log2FC|>1.5:    292   non-NA padj: 16409
+  (Euth_I_LN2)v(Euth_C_RNAlat_ext1)
+     padj<0.05:     10   padj<0.05 & |log2FC|>1.5:      7   non-NA padj: 22119
+  (Euth_I_LN2)v(Euth_C_RNAlat_ext2)
+     padj<0.05:    144   padj<0.05 & |log2FC|>1.5:      7   non-NA padj: 13817
+
+##### OSD-236 quadriceps, ERCC-normalised table data/OSD-236/GLDS-236_rna_seq_ERCCnorm_differential_expression.csv genes in table: 26836 contrast columns: 156
+  (Euth_C_DI_ext1)v(Euth_I_LN2)
+     padj<0.05:     97   padj<0.05 & |log2FC|>1.5:     14   non-NA padj: 15381
+  (Euth_C_DI_ext2)v(Euth_I_LN2)
+     padj<0.05:     56   padj<0.05 & |log2FC|>1.5:     16   non-NA padj: 18499
+  (Euth_C_LN2_ext1)v(Euth_I_LN2)
+     padj<0.05:    369   padj<0.05 & |log2FC|>1.5:    115   non-NA padj: 18499
+  (Euth_C_LN2_ext2)v(Euth_I_LN2)
+     padj<0.05:    776   padj<0.05 & |log2FC|>1.5:    264   non-NA padj: 19018
+  (Euth_C_RNAlat_ext1)v(Euth_I_LN2)
+     padj<0.05:      7   padj<0.05 & |log2FC|>1.5:      7   non-NA padj: 26813
+  (Euth_C_RNAlat_ext2)v(Euth_I_LN2)
+     padj<0.05:     11   padj<0.05 & |log2FC|>1.5:     10   non-NA padj: 21094
+  (Euth_I_LN2)v(Euth_C_DI_ext1)
+     padj<0.05:     97   padj<0.05 & |log2FC|>1.5:     14   non-NA padj: 15381
+  (Euth_I_LN2)v(Euth_C_DI_ext2)
+     padj<0.05:     56   padj<0.05 & |log2FC|>1.5:     16   non-NA padj: 18499
+  (Euth_I_LN2)v(Euth_C_LN2_ext1)
+     padj<0.05:    369   padj<0.05 & |log2FC|>1.5:    115   non-NA padj: 18499
+  (Euth_I_LN2)v(Euth_C_LN2_ext2)
+     padj<0.05:    776   padj<0.05 & |log2FC|>1.5:    264   non-NA padj: 19018
+  (Euth_I_LN2)v(Euth_C_RNAlat_ext1)
+     padj<0.05:      7   padj<0.05 & |log2FC|>1.5:      7   non-NA padj: 26813
+  (Euth_I_LN2)v(Euth_C_RNAlat_ext2)
+     padj<0.05:     11   padj<0.05 & |log2FC|>1.5:     10   non-NA padj: 21094

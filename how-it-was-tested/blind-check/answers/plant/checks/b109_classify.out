@@ -1,0 +1,33 @@
+validation: 152 controls, misclassified 10
+study    truth  call
+OSD-120  root   root    36
+OSD-193  root   leaf     3
+                root    29
+OSD-218  root   leaf     4
+                root    28
+OSD-281  root   leaf     3
+                root    29
+OSD-476  leaf   leaf    20
+score range by study:
+          min  median    max
+study                       
+OSD-120 -7.43  -4.850  -0.84
+OSD-193 -2.02  -0.920   0.15
+OSD-218 -2.03  -1.030   0.84
+OSD-281 -2.65  -1.445   0.83
+OSD-476  4.36  12.985  16.15
+OSD-217:
+       study                 sample truth   leaf_sum  root_sum  score  call markers_missing
+152  OSD-217   Atha_Ws_root_GC_Rep1     ?    10735.0   22778.6  -1.09  root                
+153  OSD-217   Atha_Ws_root_GC_Rep2     ?    10961.4   22016.6  -1.01  root                
+154  OSD-217   Atha_Ws_root_GC_Rep3     ?    12661.4   24259.9  -0.94  root                
+155  OSD-217  Atha_Ws_root_FLT_Rep1     ?  2108555.6     113.1  14.17  leaf                
+156  OSD-217  Atha_Ws_root_FLT_Rep2     ?  2001805.9      95.0  14.35  leaf                
+157  OSD-217  Atha_Ws_root_FLT_Rep3     ?  1936002.0     133.8  13.81  leaf                
+158  OSD-217   Atha_Ws_leaf_GC_Rep1     ?    17340.3   19417.8  -0.16  root                
+159  OSD-217   Atha_Ws_leaf_GC_Rep2     ?    23462.2   19430.8   0.27  leaf                
+160  OSD-217   Atha_Ws_leaf_GC_Rep3     ?    11330.8   22841.3  -1.01  root                
+161  OSD-217  Atha_Ws_leaf_FLT_Rep1     ?  1311536.0     135.9  13.23  leaf                
+162  OSD-217  Atha_Ws_leaf_FLT_Rep2     ?  1814959.0     125.5  13.81  leaf                
+163  OSD-217  Atha_Ws_leaf_FLT_Rep3     ?  1807073.4     152.1  13.53  leaf                
+missing markers per study: {'OSD-120': '', 'OSD-193': '', 'OSD-217': '', 'OSD-218': '', 'OSD-281': '', 'OSD-476': ''}

@@ -1,0 +1,6 @@
+panel ['CDKN1A', 'GADD45A', 'MDM2', 'BTG2', 'PLK2', 'DDB2', 'FDXR', 'SESN1', 'TP53I3', 'BAX']
+n irradiated 8 n sham 8 AUC 0.422 p 0.6454
+leave-one-out accuracy 9 of 16
+PC 1 variance share 0.51 AUC for "first 9 vs last 7 arrays" 0.349
+PC 2 variance share 0.178 AUC for "first 9 vs last 7 arrays" 0.794
+PC 3 variance share 0.07 AUC for "first 9 vs last 7 arrays" 0.683

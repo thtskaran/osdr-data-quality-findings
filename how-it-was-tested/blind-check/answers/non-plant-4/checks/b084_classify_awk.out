@@ -1,0 +1,8 @@
+scope=all n_train=39 (rapa 18) GSM1848867 score=-0.061 (positive = rapamycin-like)
+scope=all leave-one-out accuracy 22/39
+scope=Fbxw7+/+ n_train=15 (rapa 7) GSM1848867 score=-0.405 (positive = rapamycin-like)
+scope=Fbxw7+/+ leave-one-out accuracy 8/15
+
+real	1m53.427s
+user	1m52.085s
+sys	0m0.588s

@@ -1,0 +1,13 @@
+genes used 649
+Atha_Ws_root_GC_Rep1         best X01_GC1.ROOT   rho 0.912 | 2nd X05_GC3.ROOT   0.907
+Atha_Ws_root_GC_Rep2         best X03_GC2.ROOT   rho 0.909 | 2nd X01_GC1.ROOT   0.903
+Atha_Ws_root_GC_Rep3         best X05_GC3.ROOT   rho 0.914 | 2nd X01_GC1.ROOT   0.902
+Atha_Ws_root_FLT_Rep1        best X02_GC1.LEAF   rho 0.927 | 2nd X06_GC3.LEAF   0.897
+Atha_Ws_root_FLT_Rep2        best X04_GC2.LEAF   rho 0.922 | 2nd X06_GC3.LEAF   0.906
+Atha_Ws_root_FLT_Rep3        best X06_GC3.LEAF   rho 0.917 | 2nd X02_GC1.LEAF   0.889
+Atha_Ws_leaf_GC_Rep1         best X07_FT1.ROOT   rho 0.912 | 2nd X05_GC3.ROOT   0.905
+Atha_Ws_leaf_GC_Rep2         best X09_FT2.ROOT   rho 0.912 | 2nd X11_FT3.ROOT   0.895
+Atha_Ws_leaf_GC_Rep3         best X11_FT3.ROOT   rho 0.909 | 2nd X05_GC3.ROOT   0.895
+Atha_Ws_leaf_FLT_Rep1        best X08_FT1.LEAF   rho 0.911 | 2nd X10_FT2.LEAF   0.897
+Atha_Ws_leaf_FLT_Rep2        best X10_FT2.LEAF   rho 0.914 | 2nd X12_FT3.LEAF   0.894
+Atha_Ws_leaf_FLT_Rep3        best X12_FT3.LEAF   rho 0.915 | 2nd X10_FT2.LEAF   0.884

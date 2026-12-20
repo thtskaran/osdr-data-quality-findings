@@ -1,0 +1,28 @@
+
+OSD-561  (genes tested 22279)
+  age cohort-of-flight  n_flight | v pooled GC (n)  | v matched GC (n) | v other cohort GC (n) | matched-vs-pooled Spearman(t)
+  YNG ISS-T  flight n=5 |    29 ( 6) |   435 ( 3) |     1 ( 3) | nan
+  YNG LAR    flight n=2 |     0 ( 6) |     0 ( 3) |     0 ( 3) | nan
+  OLD ISS-T  flight n=4 |     0 ( 6) |     0 ( 3) |     0 ( 3) | nan
+  OLD LAR    flight n=3 |     0 ( 6) |     0 ( 3) |     0 ( 3) | nan
+
+OSD-562  (genes tested 22345)
+  age cohort-of-flight  n_flight | v pooled GC (n)  | v matched GC (n) | v other cohort GC (n) | matched-vs-pooled Spearman(t)
+  YNG ISS-T  flight n=4 |     0 ( 6) |     0 ( 3) |     0 ( 3) | nan
+  YNG LAR    flight n=3 |     0 ( 6) |     0 ( 3) |     0 ( 3) | nan
+  OLD ISS-T  flight n=5 |     0 ( 6) |     0 ( 3) |    10 ( 3) | nan
+  OLD LAR    flight n=3 |     0 ( 6) |     0 ( 3) |     0 ( 3) | nan
+
+OSD-580  (genes tested 22436)
+  age cohort-of-flight  n_flight | v pooled GC (n)  | v matched GC (n) | v other cohort GC (n) | matched-vs-pooled Spearman(t)
+  YNG ISS-T  flight n=5 |   229 (10) |    56 ( 5) |   472 ( 5) | 0.83
+  YNG LAR    flight n=5 |     0 (10) |     0 ( 5) |  1266 ( 5) | nan
+  OLD ISS-T  flight n=5 |     8 (10) |     0 ( 5) |   109 ( 5) | nan
+  OLD LAR    flight n=5 |     0 (10) |     0 ( 5) |    48 ( 5) | nan
+
+OSD-771  (genes tested 24144)
+  age cohort-of-flight  n_flight | v pooled GC (n)  | v matched GC (n) | v other cohort GC (n) | matched-vs-pooled Spearman(t)
+  YNG ISS-T  flight n=5 |     7 (10) |     0 ( 5) |   283 ( 5) | 0.77
+  YNG LAR    flight n=5 |     0 (10) |     0 ( 5) |   332 ( 5) | nan
+  OLD ISS-T  flight n=5 |     2 (10) |     0 ( 5) |     1 ( 5) | 0.80
+  OLD LAR    flight n=5 |     0 (10) |     0 ( 5) |     1 ( 5) | 0.75

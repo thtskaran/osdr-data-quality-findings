@@ -1,0 +1,28 @@
+id,study,statement,source_lead,what_would_confirm
+T01,"OSD-3 (GSE23880), Drosophila STS-121","NASA's log2 fold changes 'Space Flight v Ground Control' for third-instar larvae are near mirror images of the paper's flight-over-ground fold changes: NASA's flight and ground labels for the larval samples are exchanged (or the paper's ratio is reversed, or the paper-to-table comparison matched the wrong side)",L1,Raw CEL values labelled by GEO's own sample records reproduce the paper's direction (36 of 36 genes); NASA's column-to-CEL mapping contradicts s_OSD-3.txt and GEO; stage markers separate CELs by GEO stage not NASA stage
+T02,"PMC6358763 (HIF-1a, altered gravity) linked to OSD-188","Linked study (Jurkat T cells, sounding rocket) is not the paper's data (U937 parabolic flight)",L2,Paper's accessions GSE94256 and GSE101309 and which OSD studies hold their samples
+T03,"PMC6164947 (oxidative-stress pathways, altered gravity) linked to OSD-188",As T02,L2,As T02
+T04,PMC7002223 (irradiated-mouse mammary tumours) linked to OSD-318,OSD-318 (diet RNA-seq) is not the paper's 43-tumour microarray set,L2,Paper's accessions GSE126769 (microarray) and GSE128930 (RNA-seq) against the study sources of OSD-266 and OSD-318
+T05,PMC3777930 (thymus and spleen after STS-135) linked to OSD-25 (liver),"Linked study holds liver arrays, not the paper's thymus and spleen data",L2,"What assays the paper used, and whether any OSDR study holds them"
+T06,"PMC11166911 (spatial multiomics, RR-3 brain) linked to OSD-352",Linked study is RR-3 bulk brain; the paper's smFISH is on a separate RR-10 cohort,L2,Which assays OSD-352 holds; which part of the paper rests on RR-10
+T07,"PMC6336310 (antibody repertoire, skeletal unloading) linked to OSD-201",Linked study does not hold the paper's data,L2,Paper's own statement of the dataset; OSD-201 samples and tissue
+T08,PMC11166937 (single-cell simulated microgravity) linked to OSD-689,Linked study does not hold the paper's single-cell and Twins data,L2,"Paper's accession; OSD-689 source accession; where the reused sets (GLDS-420, GLDS-530, Twins) are"
+T09,PMC6915713 (liver lipid dysregulation) names the RR-3 dataset GLDS-47 in Results and GLDS-137 in Methods,"Two real datasets, or a slip by the authors",L3,What OSD-47 and OSD-137 are; what each passage of the paper says
+T10,OSD-245 (RR-6 liver),One sample (BSL ISS-T Rep9 B8) makes NASA's fold changes disagree with its group means; it carries skeletal-muscle transcripts (tissue contamination),L4,Leave-one-out; discordant genes; foreign-tissue read share
+T11,"OSD-426 (cell culture, SpaceX-17, nanoceria)",EU190 is a failed library included in NASA's processed groups,L4,Mapping rate and counted reads against the other 17 samples
+T12,OSD-247 (RR-6 colon),F10 (and B8) carry pancreatic transcripts at large read shares; they drive the discordance,L4,Leave-one-out; pancreas gene share
+T13,OSD-464 (RR-23 lung),"G8, F8 (skeletal muscle) and V9 (muscle and epithelial transcripts) drive the discordance",L4,Leave-one-out; foreign gene shares
+T14,OSD-512 (RR-23 adrenal),No single outlier; F5 and G1 techrep1 carry gut-type genes,L4,Leave-one-out; overlap with N52
+T15,OSD-540 (human unilateral lower limb suspension),GSM6456097 drives the discordance,L4,Leave-one-out; immune and blood markers
+T16,OSD-511 (RRRM-1 mammary),"FL2, VL9, FL3 (hair-follicle keratins) and GL16 drive the discordance",L4,Leave-one-out; keratin share; replicate similarity
+T17,OSD-397 (RR-1 retina),No single outlier,L4,Leave-one-out; ocular-surface and lens gene shares
+T18,"OSD-255 (mouse eye, SpaceX-12)","Samples carry lens, ocular-surface and muscle transcripts",L4,Leave-one-out; gene shares
+T19,OSD-525 (RR-23 cerebellum),F6 and V1 carry kidney transcripts,L4,Leave-one-out; kidney share
+T20,"OSD-759 (MHU-8, optic nerve and retina)",The weak pair comes from the older-generation table,L4,Repeat the consistency test on the current-generation table
+T21,OSD-565 (plant roots),Weak pair from an older-generation plant table,L4,Plant lead; passed over (not tested)
+T22,"OSD-720 (heart, radiation, sex)","Table or labels wrong (groups, sexes, duplicates)",L5,Runsheet against SampleTable and ISA; sex markers; duplicate columns
+T23,OSD-62 (yeast flocculation),Table or labels wrong,L5,As T22
+T24,OSD-323 (HT-29 and Salmonella),Table or labels wrong; group of one,L5,As T22
+T25,"OSD-397 (retina), the table as a whole",Table or labels wrong,L5,As T22
+T26,OSD-172 (found while settling T02/T03),OSD-172 does not list the two papers that analyse its data (GSE94253 inside their GSE94256),NEW,Paper accession against the study sources and publication lists
+T27,"OSD-245, 511, 720, 759 (found while comparing with the live service)",NASA processed-md5 list disagrees with the served file for some files,NEW,md5 of served file against the list; live re-download

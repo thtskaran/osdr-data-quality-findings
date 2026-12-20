@@ -1,0 +1,10 @@
+NEITHER OSD-96 Dmel_Can-S_wo_FLT_5th-gen-FLT-der_1.5hr GSM2350421 NASA qc reads 6180524 archive reads of its own run 11402856
+NEITHER OSD-322 GSM4368996 GSM4368996 NASA qc reads 20447232 archive reads of its own run 32278179
+NEITHER OSD-322 GSM4369002 GSM4369002 NASA qc reads 27148288 archive reads of its own run 32749059
+NEITHER OSD-720 GSM8394937 GSM8394937 NASA qc reads 23315764 archive reads of its own run 23273501
+NEITHER OSD-720 GSM8394971 GSM8394971 NASA qc reads 23833896 archive reads of its own run 23405477
+NEITHER OSD-825 GSM8394936 GSM8394936 NASA qc reads 23273501 archive reads of its own run 23315764
+{'study': 'OSD-96', 'samples': 10, 'equal_own': 9, 'equal_other': 0, 'neither': 1, 'ena_missing': 0}
+{'study': 'OSD-322', 'samples': 60, 'equal_own': 58, 'equal_other': 0, 'neither': 2, 'ena_missing': 0}
+{'study': 'OSD-720', 'samples': 60, 'equal_own': 52, 'equal_other': 6, 'neither': 2, 'ena_missing': 0}
+{'study': 'OSD-825', 'samples': 40, 'equal_own': 29, 'equal_other': 10, 'neither': 1, 'ena_missing': 0}

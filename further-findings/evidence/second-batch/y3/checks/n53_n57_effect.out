@@ -1,0 +1,76 @@
+
+##### OSD-561 (Cb) N53
+Old ISS-T flight animals present: ['Cb_FLT_ISS-T_OLD_FO12', 'Cb_FLT_ISS-T_OLD_FO13', 'Cb_FLT_ISS-T_OLD_FO15', 'Cb_FLT_ISS-T_OLD_FO18']
+  recorded group 29.week...Space.Flight...On.Earth 7
+  recorded group 29.week...Ground.Control...On.Earth 6
+  recorded group 12.week...Space.Flight...On.ISS 5
+  recorded group 12.week...Ground.Control...On.Earth 6
+  recorded group 12.week...Space.Flight...On.Earth 2
+  old: GC(On Earth) v SF(On Earth)  recorded n=6 v 7 (4 ISS-T + 3 LAR flight)  corrected: ISS-T flight n=4 v GC n=6
+     genes FDR<0.05: recorded 0  corrected 0  Jaccard 0.00  Spearman(t) 0.798
+  old: same recorded contrast v LAR-only flight n=3 v GC n=6
+     genes FDR<0.05: recorded 0  corrected 0  Jaccard 0.00  Spearman(t) 0.695
+  old: ISS-T flight (n=4) v LAR flight (n=3)  [the two flight cohorts the recorded group pools]
+     genes FDR<0.05: recorded 0  corrected 0  Jaccard 0.00  Spearman(t) 1.000
+
+##### OSD-562 (HPC) N53
+Old ISS-T flight animals present: ['HPC_FLT_ISS-T_OLD_FO11', 'HPC_FLT_ISS-T_OLD_FO12', 'HPC_FLT_ISS-T_OLD_FO13', 'HPC_FLT_ISS-T_OLD_FO15', 'HPC_FLT_ISS-T_OLD_FO18']
+  recorded group 29.week...Space.Flight...On.ISS 4
+  recorded group 29.week...Space.Flight...On.Earth 4
+  recorded group 29.week...Ground.Control...On.Earth 5
+  recorded group 29.week...Ground.Control...On.ISS 1
+  recorded group 12.week...Space.Flight...On.ISS 3
+  recorded group 12.week...Space.Flight...On.Earth 4
+  recorded group 12.week...Ground.Control...On.Earth 6
+  n=1 group in the contrasts table: 29 week & Ground Control & On ISS = ['HPC_GC_ISS-T_OLD_GO20']
+  old: GC(On Earth) v SF(On ISS)  recorded n=5 v 4  corrected n=6 v 5
+     genes FDR<0.05: recorded 0  corrected 0  Jaccard 0.00  Spearman(t) 0.895
+  old: GC(On Earth) v SF(On Earth)  recorded n=5 v 4  corrected n=6 v 3 (LAR only)
+     genes FDR<0.05: recorded 0  corrected 0  Jaccard 0.00  Spearman(t) 0.828
+  young: GC(On Earth) v SF(On ISS)  recorded n=6 v 3  corrected n=6 v 4
+     genes FDR<0.05: recorded 0  corrected 0  Jaccard 0.00  Spearman(t) 0.942
+  young: GC(On Earth) v SF(On Earth)  recorded n=6 v 4  corrected n=6 v 3 (LAR only)
+     genes FDR<0.05: recorded 0  corrected 0  Jaccard 0.00  Spearman(t) 0.911
+
+
+##### N57: are the two cohorts of ground controls different?  (Welch t, log2 norm+1; null = random re-splits of the same 10/6 animals, 200 draws)
+
+OSD-561
+  ground control OLD: ISS-T cohort v LAR cohort                  n=3v3  FDR<0.05 genes=    0 (null median 0, max 1)  p<0.001 genes=    4 (null median 4, 95th 26)
+  ground control YNG: ISS-T cohort v LAR cohort                  n=3v3  FDR<0.05 genes=    0 (null median 0, max 0)  p<0.001 genes=   29 (null median 8, 95th 29)
+  (reference) OLD: ISS-T flight v its own ISS-T ground control   n=4v3  FDR<0.05 genes=    0 (null median 0, max 1)  p<0.001 genes=    4 (null median 6, 95th 25)
+  (reference) OLD: LAR flight v its own LAR ground control       n=3v3  FDR<0.05 genes=    0 (null median 0, max 0)  p<0.001 genes=    5 (null median 5, 95th 15)
+  (reference) YNG: ISS-T flight v its own ISS-T ground control   n=5v3  FDR<0.05 genes=  435 (null median 0, max 435)  p<0.001 genes=  437 (null median 6, 95th 43)
+  (reference) YNG: LAR flight v its own LAR ground control       n=2v3  FDR<0.05 genes=    0 (null median 0, max 0)  p<0.001 genes=    7 (null median 7, 95th 51)
+
+OSD-562
+  ground control OLD: ISS-T cohort v LAR cohort                  n=3v3  FDR<0.05 genes=    0 (null median 0, max 0)  p<0.001 genes=   32 (null median 6, 95th 32)
+  ground control YNG: ISS-T cohort v LAR cohort                  n=3v3  FDR<0.05 genes=    0 (null median 0, max 0)  p<0.001 genes=   33 (null median 3, 95th 33)
+  (reference) OLD: ISS-T flight v its own ISS-T ground control   n=5v3  FDR<0.05 genes=    0 (null median 0, max 86)  p<0.001 genes=    9 (null median 12, 95th 41)
+  (reference) OLD: LAR flight v its own LAR ground control       n=3v3  FDR<0.05 genes=    0 (null median 0, max 0)  p<0.001 genes=    4 (null median 5, 95th 15)
+  (reference) YNG: ISS-T flight v its own ISS-T ground control   n=4v3  FDR<0.05 genes=    0 (null median 0, max 1)  p<0.001 genes=    6 (null median 8, 95th 81)
+  (reference) YNG: LAR flight v its own LAR ground control       n=3v3  FDR<0.05 genes=    0 (null median 0, max 0)  p<0.001 genes=    7 (null median 6, 95th 25)
+
+OSD-580
+  ground control OLD: ISS-T cohort v LAR cohort                  n=5v5  FDR<0.05 genes=   22 (null median 0, max 22)  p<0.001 genes=  211 (null median 8, 95th 19)
+  ground control YNG: ISS-T cohort v LAR cohort                  n=5v5  FDR<0.05 genes= 2382 (null median 0, max 2382)  p<0.001 genes=  952 (null median 8, 95th 31)
+  (reference) OLD: ISS-T flight v its own ISS-T ground control   n=5v5  FDR<0.05 genes=    0 (null median 0, max 1)  p<0.001 genes=   31 (null median 8, 95th 33)
+  (reference) OLD: LAR flight v its own LAR ground control       n=5v5  FDR<0.05 genes=    0 (null median 0, max 1)  p<0.001 genes=    4 (null median 9, 95th 29)
+  (reference) YNG: ISS-T flight v its own ISS-T ground control   n=5v5  FDR<0.05 genes=   56 (null median 0, max 56)  p<0.001 genes=  167 (null median 7, 95th 20)
+  (reference) YNG: LAR flight v its own LAR ground control       n=5v5  FDR<0.05 genes=    0 (null median 0, max 2)  p<0.001 genes=    4 (null median 11, 95th 51)
+  vivarium OLD: ISS-T cohort v LAR cohort                        n=5v5  FDR<0.05 genes=  232 (null median 0, max 232)  p<0.001 genes=  374 (null median 5, 95th 30)
+  basal OLD: ISS-T cohort v LAR cohort                           n=5v5  FDR<0.05 genes=    3 (null median 0, max 3)  p<0.001 genes=  141 (null median 7, 95th 30)
+  vivarium YNG: ISS-T cohort v LAR cohort                        n=3v5  FDR<0.05 genes=    5 (null median 0, max 5)  p<0.001 genes=  192 (null median 14, 95th 50)
+  basal YNG: ISS-T cohort v LAR cohort                           n=5v5  FDR<0.05 genes=    2 (null median 0, max 2)  p<0.001 genes=  133 (null median 10, 95th 26)
+
+OSD-771
+  ground control OLD: ISS-T cohort v LAR cohort                  n=5v5  FDR<0.05 genes=  258 (null median 0, max 258)  p<0.001 genes=  385 (null median 9, 95th 53)
+  ground control YNG: ISS-T cohort v LAR cohort                  n=5v5  FDR<0.05 genes= 1415 (null median 0, max 1415)  p<0.001 genes=  801 (null median 10, 95th 41)
+  (reference) OLD: ISS-T flight v its own ISS-T ground control   n=5v5  FDR<0.05 genes=    0 (null median 0, max 1)  p<0.001 genes=   58 (null median 11, 95th 57)
+  (reference) OLD: LAR flight v its own LAR ground control       n=5v5  FDR<0.05 genes=    0 (null median 0, max 1)  p<0.001 genes=    3 (null median 9, 95th 27)
+  (reference) YNG: ISS-T flight v its own ISS-T ground control   n=5v5  FDR<0.05 genes=    0 (null median 0, max 1)  p<0.001 genes=  106 (null median 11, 95th 48)
+  (reference) YNG: LAR flight v its own LAR ground control       n=5v5  FDR<0.05 genes=    0 (null median 0, max 1)  p<0.001 genes=   14 (null median 10, 95th 37)
+  vivarium OLD: ISS-T cohort v LAR cohort                        n=5v5  FDR<0.05 genes=    0 (null median 0, max 1)  p<0.001 genes=   78 (null median 12, 95th 38)
+  basal OLD: ISS-T cohort v LAR cohort                           n=5v5  FDR<0.05 genes=  713 (null median 0, max 4148)  p<0.001 genes=  542 (null median 7, 95th 29)
+  vivarium YNG: ISS-T cohort v LAR cohort                        n=5v5  FDR<0.05 genes=    0 (null median 0, max 2)  p<0.001 genes=   69 (null median 10, 95th 62)
+  basal YNG: ISS-T cohort v LAR cohort                           n=5v5  FDR<0.05 genes= 6169 (null median 0, max 6169)  p<0.001 genes= 2081 (null median 6, 95th 126)

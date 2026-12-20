@@ -1,0 +1,20 @@
+====================================================================================================
+N28  OSD-244  --  nine ISS-T baseline rows carry the ground-control euthanasia date 16-Jan-2018, not 09-Dec-2017
+script run: 2026-12-20 01:57:18 UTC
+====================================================================================================
+  study    ISS-T baseline rows  euthanasia dates recorded
+  OSD-244  9                    ['16-Jan-2018']          
+  OSD-243  6                    ['09-Dec-2017']          
+  OSD-245  10                   ['09-Dec-2017']          
+  OSD-246  3                    ['9-Dec-17']             
+  OSD-247  9                    ['09-Dec-2017']          
+  OSD-248  9                    ['09-Dec-2017']          
+
+OSD-244: 9 rows with ['16-Jan-2018']; siblings: ['09-Dec-2017']
+  'ISS-T Baseline' rows of the sibling studies 243, 245, 246, 247, 248: 37   [the report states: 37]  agrees
+
+Test applied: all 9 OSD-244 ISS-T baseline rows say 16-Jan-2018 and every sibling study says 09-Dec-2017
+Counts compared with the report: 1 of 1 agree.
+(downloaded 4.97 MB in 61 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

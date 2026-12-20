@@ -1,0 +1,19 @@
+====================================================================================================
+LB02  OSD-280  --  three samples collected 14 days before return are labelled 'pre-flight' instead of 'during flight'
+script run: 2026-12-20 02:00:36 UTC
+====================================================================================================
+sample table rows: 91; Time factor values: ['during flight', 'not applicable', 'post-flight', 'pre-flight']
+
+--- Rows with Source Name R-14: NASA's Time factor against the archive's BioSample record
+  run (sample)  NASA Time      NASA timepoint text    archive point  archive location                       
+  SRR8985928    during flight  14 days before return  in             USA: International Space Station  ok   
+  SRR8985925    pre-flight     14 days before return  in             USA: International Space Station  WRONG
+  SRR8985945    pre-flight     14 days before return  in             USA: International Space Station  WRONG
+  SRR8985898    pre-flight     14 days before return  in             USA: International Space Station  WRONG
+
+Count: 3 of 4 R-14 samples are labelled pre-flight although the archive says in flight.
+
+Test applied: 3 of the 4 R-14 samples are 'pre-flight' in NASA's table but collected in flight on the ISS per BioSample
+(downloaded 0.51 MB in 15 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

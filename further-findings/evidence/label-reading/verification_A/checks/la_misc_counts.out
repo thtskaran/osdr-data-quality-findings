@@ -1,0 +1,20 @@
+== OSD-54 reference rows
+Counter({('reference RNA', 'Space Flight'): 6, ('reference RNA', 'Ground Control'): 6, ('Cells', 'Ground Control'): 6, ('Cells', 'Space Flight'): 6})
+reference rows with space radiation: 6
+== OSD-128 name token v Time factor
+rows with token and Time: 48 mismatch: [('GSM502123', '24h-1g-A', '4 hour'), ('GSM502332', '4h-mmg-A', '24 hour')]
+== OSD-183 group v dose v distance v micronucleus
+10 ('control', 'direct irradiation (6 micron Mylar)', '', '0 gray')
+10 ('direct irradiated bystander negative', 'direct irradiation (6 micron Mylar)', 'less than 3 percent', '1 gray')
+10 ('direct irradiated bystander positive', 'direct irradiation (6 micron Mylar)', 'greater than 20 percent', '0 gray')
+10 ('irradiated bystander negative', 'bystander (34 micron Mylar)', 'less than 3 percent', '1 gray')
+10 ('irradiated bystander positive', 'bystander (34 micron Mylar)', 'greater than 20 percent', '0 gray')
+== OSD-354 stage v factor v archive
+Counter({('Young Adult', '18-39 year', 'young adult'): 192, ('Middle Adult', '40-60 year', 'middle aged adult'): 37, ('Middle Adult', '18-39 year', 'young adult'): 1})
+== OSD-722 design cells
+Counter({('Aposymbiotic', 'Non-treated', False): 48, ('Symbiotic', 'Inoculated with V. fischeri.', False): 45, ('Symbiotic', 'Inoculated with V. fischeri.', True): 3})
+== OSD-318 tags v factor
+Counter({('CAPEg', 'cesium-137 gamma radiation'): 9, ('CAPE', 'sham-irradiated'): 5, ('SHAM', 'sham-irradiated'): 5, ('GAMMA', 'cesium-137 gamma radiation'): 4})
+== OSD-11 channel-2 rows
+24 Counter({'Space Flight': 12, 'Ground Control': 12}) gDNA text in source: 24
+GSM341670-75 channel 1 rows with Growth medium LB: 6

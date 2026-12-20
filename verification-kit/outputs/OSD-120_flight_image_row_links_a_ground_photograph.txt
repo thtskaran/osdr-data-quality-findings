@@ -1,0 +1,17 @@
+====================================================================================================
+LP07  OSD-120  --  1 of 89 image rows links a ground-control plate photograph to a flight sample
+script run: 2026-12-20 01:56:28 UTC
+====================================================================================================
+Image rows: 90; 89 rows link a photograph, 1 links none ['Atha_Col-0_root_GC_Alight_Rep3_GSM2493761_Day13']
+  image rows: 90   [the report states: 90]  agrees
+  rows that link a photograph: 89   [the report states: 89]  agrees
+  rows that link none: 1   [the report states: 1]  agrees
+  row (sample name)                               raw image file listed                         
+  Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_  LSDS-33_morphometric-photography_Atha_Ws_root_
+  rows (of those that link a photograph) naming a photograph of another sample: 1   [the report states: 1]  agrees
+
+Test applied: exactly 1 of the 89 rows that link a photograph names an image of another sample (flight GSM2493794 lists the ground GSM2493773 photograph)
+Counts compared with the report: 4 of 4 agree.
+(downloaded 0.70 MB in 13 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

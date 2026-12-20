@@ -1,0 +1,4 @@
+['Log2fc_(Ground Control)v(Space Flight)', 'Adj.p.value_(Ground Control)v(Space Flight)', 'Log2fc_(Space Flight)v(Ground Control)', 'Adj.p.value_(Space Flight)v(Ground Control)']
+     SYMBOL  GSM8596801  GSM8596802  GSM8596803  GSM8596804  GSM8596805  GSM8596806  Log2fc_(Space Flight)v(Ground Control)  P.value_(Space Flight)v(Ground Control)
+7007  Fgf21     4.68752    3.364914         1.0    3.704768    3.352427   11.818657                                  1.4093                                 0.316183
+genes with adj p<0.05: 1 of 20953

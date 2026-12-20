@@ -1,0 +1,69 @@
+study,rows_read,findings,verdict,remark
+OSD-5,6,0,clean,groups and 24 h time agree on all rows
+OSD-6,6,0,clean,control and Fe-56 groups agree; dose parameters are listed for controls too in NASA's parameter column (not a contradiction by itself)
+OSD-12,12,0,clean,generation and HARV orientation agree on all rows
+OSD-13,9,0,clean,gravity and activation agree on all rows
+OSD-18,2,0,clean,control and RCCS agree; NASA lists cell type Bone Marrow Cells and strain C57BL/6 alongside cell line RAW 264.7 (archive only says RAW 264.7 cells) - noted not reported
+OSD-19,8,0,clean,loading and surgery group agree on all rows
+OSD-39,6,0,clean,two-channel dual-label arrays: each GSM appears on two NASA rows (extract 1 = channel 1 ground control; extract 2 = channel 2 flight/radiation/microgravity) and channel assignments agree with the archive
+OSD-41,18,0,clean,1G / microG / ground control agree on all rows
+OSD-51,340,1,findings,two-channel arrays: 170 GSMs each on two NASA rows (biopsy and pre-BR reference pool). Tissue; pre/post; Ct/Ex/Nu code vs Treatment all agree on 170 biopsy rows (checked by script and rows listed). One pool row has the wrong tissue (row 142 GSM370267 2)
+OSD-73,134,1,findings,time dose and particle (Fe Si) agree on all rows (checked every row); all 24 Cs-137 gamma rows are x-ray in the archive field
+OSD-75,6,0,clean,gravity and duration agree on all rows
+OSD-81,16,0,clean,two-channel design: extract 1 / extract 2 strain and pressure agree with archive channel 1 / channel 2 on all rows
+OSD-91,4,0,clean,control and simulated microgravity (12 rpm) agree; replicate numbers agree
+OSD-94,38,0,clean,two-channel: each GSM on two NASA rows (extract 1 tumor DNA; extract 2 CBA reference input) matching archive channel text; archive gives no dose or particle so NASA dose and radiation type cannot be compared
+OSD-95,21,0,clean,Space/Earth location and dose in names and factors agree with archive attributes; archive carries only strain and location
+OSD-96,10,0,clean,flight/control and time after landing agree with archive titles and descriptions; 5th-generation labels follow the parents' location per the archive description
+OSD-106,6,0,clean,1G HARV and simulated microgravity HARV agree; replicate numbers agree
+OSD-117,15,0,clean,proton 90 cGy and sham agree; time points 1/3/5/12/26 d agree on all rows (NASA sample names say HZE although particle is proton; not a contradiction with archive)
+OSD-129,20,1,findings,donor letters 1g/mmg and irradiated/control agree on all rows; archive record contradicts itself on dose (20 Gy in characteristics vs 2.0 Gy in description) in the 10 irradiated rows and NASA follows 2 Gy
+OSD-130,12,0,clean,genotype (WT/RAD51 K/D) irradiation and time agree on all rows
+OSD-133,14,3,findings,flight/ground and 2 d / 6 d agree with titles; the three 6-day ground control rows (DRR076077-79) carry the day-2 collection date 2012-10-25 in the archive attributes
+OSD-153,17,0,clean,irradiation (10 cGy / sham) genotype and 1 or 4 weeks agree on all rows
+OSD-157,75,0,clean,sex dose and time (6/24/48 h) agree on all rows; 25 six-hour and 25 24-hour rows each list two archive accessions (a 2007 and a 2013 GSM for the same donor sample) and agree between them
+OSD-172,24,0,clean,1g ground / 1g flight / 1.8g / 0g groups agree with archive titles on all rows
+OSD-182,12,0,clean,rho0 = depleted and rho+ = normal and alpha vs control agree on all rows
+OSD-225,3,0,clean,control / denervation / tail suspension groups agree with archive group names
+OSD-228,23,0,clean,loaded control / unloaded / reloading 1 d / 7 d agree with archive titles and descriptions on all rows
+OSD-258,18,1,findings,flight / post-flight / ground, line and replicate agree on all rows; only one NASA copy of the archive title has a different bracket tag (FB3 against FB6)
+OSD-297,26,0,clean,gravity condition (300 s microgravity / 75 s hypergravity / 1g hardware) inhibitor status and replicate agree with archive titles on all rows
+OSD-302,19,3,findings,organism and strain agree on all rows; the three IIF5SW strains have collection date 15-Mar-2015 at NASA against 2015-03-04 in the archive
+OSD-304,24,1,findings,genotype dose replicate and sex agree on all rows; irradiated rows are Cs-137 gamma at NASA but x-ray in the archive (title also says X rays)
+OSD-305,12,1,findings,temperature pressure and atmosphere agree on all rows; archive source name runs ATCC 27593..27603 against strain ATCC 27592 in characteristics (NASA follows the characteristics)
+OSD-316,33,0,clean,subject time point and ground/flight status agree with BioSample isolate text on all rows
+OSD-350,30,28,findings,whole-study pattern: 27 of 30 NASA strain names differ from the strain in the BioSample record NASA lists for that sample; the two sets of 30 names are identical so the labels are permuted (some neighbouring pairs swapped; some shifted); 3 rows agree
+OSD-356,88,1,findings,genotype / gravity / time agree on all 88 rows (checked against BioSample strain and ENA experiment titles by program and by reading the grouped output); one BioSample record names the plant Guizotia abyssinica as organism (row 46 SRX4966696)
+OSD-361,96,0,clean,strain and species agree with BioSample strain and organism on all 96 rows (by program plus reading); only naming difference Bacillus horneckiae at NASA / Cytobacillus horneckiae in BioSample (synonym)
+OSD-410,100,0,clean,dose time and volunteer number agree with archive title and characteristics on all 100 rows (checked by program; no mismatch in dose time volunteer sham status or title)
+OSD-425,48,0,clean,genotype generation and flight uG / flight 1G agree with archive titles and source names on all 48 rows; replicate equals NASA experiment number on all rows (checked by program plus reading)
+OSD-426,18,0,clean,each NASA sample has two GSM (mRNA and smallRNA) in one archive record; class A-F regime and nanoceria treatment agree with NASA gravity and treatment on all rows
+OSD-467,16,0,clean,control / HLU agree with archive titles on all rows
+OSD-483,42,0,clean,astronaut id and time point (L-10 / R-0 / R+3) agree with archive titles on all rows
+OSD-484,9,0,clean,untreated / L-10 / R+3 exosome groups and astronaut ids agree on all rows
+OSD-497,51,5,findings,strain names agree with BioSample strain on all 51 rows (program); species name differs on 5 rows (Cystobasidium / Phialocephala x2 / Roussoella / Xylona); 2 rows 'fungal sp.' at NASA with a named species in archive; a few spelling or synonym differences not reported
+OSD-541,6,0,clean,control / 7-day clinostat groups and clone numbers agree
+OSD-689,20,0,clean,gravity treatment and (single-cell rows) age agree on all rows
+OSD-699,12,0,clean,flight/ground and BuOE/saline agree on all rows
+OSD-720,60,0,clean,animal id sex radiation field dose and time group agree on all 60 rows (program plus reading of the grouped listing); sequencing-run attachment cannot be judged from these tables
+OSD-813,30,0,clean,neutron (archive RT) / control and miscarriage status agree on all rows
+OSD-867,12,0,clean,ground / ISS microgravity and 1 or 2 weeks agree on all rows
+OSD-901,6,8,findings,whole-study: archive titles Space-1..3 (GSM8596801-03) and Ground-1..3 (GSM8596804-06) are the opposite of the archive's own characteristics treatment (ground / space); NASA follows the characteristics. Also genotype background C57BL6 at NASA against DBA in archive
+OSD-906,68,0,clean,group (FL / HC / VC) age euthanasia place dissection condition and mouse number agree between NASA and archive titles/characteristics on all 68 rows (program check plus reading); no archive accession listed in the ISA files but records are present
+OSD-907,58,0,clean,group age euthanasia place dissection condition and mouse number agree on all 58 rows (program check plus reading of the first rows and the factor table)
+OSD-908,50,0,clean,same checks as OSD-907 on all 50 rows; no mismatch
+OSD-909,47,0,clean,same checks; only the four pooled spaceflight rows have 'LAR' instead of 'FL' in the archive title (naming only)
+OSD-912,65,0,clean,same checks as OSD-907 on all 65 rows; only the four pooled spaceflight rows say LAR instead of FL in the archive title
+OSD-914,67,0,clean,same checks as OSD-907 on all 67 rows; only the four pooled spaceflight rows say LAR instead of FL in the archive title
+OSD-919,8,0,clean,group and age agree on all rows
+OSD-921,8,0,clean,group and age agree on all rows
+OSD-922,8,0,clean,group and age agree on all rows
+OSD-923,8,0,clean,group and age agree on all rows (archive titles omit tissue name; naming only)
+OSD-924,8,0,clean,group and age agree on all rows
+OSD-933,8,0,clean,group and age agree on all rows
+OSD-936,16,1,findings,gravity duration and group agree on all rows; the 1 h laminin RPM sample is Non-coated in NASA's coating factor but laminin-coated in the archive title and characteristics
+OSD-937,30,0,clean,ground / microgravity donor age (YA / OS) electric stimulation and day agree with archive titles on all rows
+OSD-956,4,0,clean,1g centrifuge / microgravity and 4 d agree (each NASA sample has an RNA and a Ribo GSM in one archive record)
+OSD-974,12,0,clean,dose (21 / 420 / 8000 mGy) and control agree on all rows
+OSD-1012,92,0,clean,radiation type dose (neutron+gamma mixed 0.26/0.61/1.22 Gy; x-ray; control) and donor agree with archive titles and characteristics on all 92 rows
+OSD-1014,40,0,clean,subject radiation type (1 Gy proton / 1 Gy gamma / control) and villus or crypt state agree on all rows

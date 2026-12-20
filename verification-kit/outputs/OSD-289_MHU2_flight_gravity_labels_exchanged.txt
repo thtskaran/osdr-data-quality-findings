@@ -1,0 +1,21 @@
+====================================================================================================
+N04  OSD-289  --  tag MHU2_F10 is on two rows; six MHU-2 flight gravity labels contradict the deposit titles
+script run: 2026-12-20 01:59:32 UTC
+====================================================================================================
+
+--- MHU-2 flight rows: NASA's label against the depositors' BioSample title
+  NASA source name  sample id     NASA Altered Gravity  BioSample title  title implies                  
+  MHU2_F4           SAMD00185347  1G by centrifugation  MHU2_thymus_mg1  uG                    DISAGREES
+  MHU2_F5           SAMD00185348  1G by centrifugation  MHU2_thymus_mg2  uG                    DISAGREES
+  MHU2_F10          SAMD00185349  1G by centrifugation  MHU2_thymus_mg3  uG                    DISAGREES
+  MHU2_F1           SAMD00185350  uG                    MHU2_thymus_ag1  1G by centrifugation  DISAGREES
+  MHU2_F2           SAMD00185351  uG                    MHU2_thymus_ag2  1G by centrifugation  DISAGREES
+  MHU2_F10          SAMD00185352  uG                    MHU2_thymus_ag3  1G by centrifugation  DISAGREES
+
+Rows carrying the tag MHU2_F10: 2, with gravity groups ['1G by centrifugation', 'uG']
+Count: 6 of 6 MHU-2 flight rows disagree with the depositors' titles.
+
+Test applied: all 6 MHU-2 flight rows have the opposite gravity group to the BioSample title, and MHU2_F10 appears twice
+(downloaded 0.26 MB in 15 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

@@ -1,0 +1,127 @@
+== OSD-301: 37 files
+  Study Metadata Files         | 1743479605.165 | OSD-301_metadata_PRJNA606141-ISA.zip
+== OSD-416: 97 files
+  Study Metadata Files         | 1719370539.81 | OSD-416_metadata_GLDS-416-ISA.zip
+== OSD-531: 5 files
+  Study Metadata Files         | 1791339746.021 | OSD-531_metadata_OSD-531-ISA.zip
+  Microarray Data Files        | 1666306833.72 | GLDS-531_microarray_GSM1410580_up_vs_low-30_rep2.txt.gz
+  Microarray Data Files        | 1666306833.725 | GLDS-531_microarray_GSM1410579_up_vs_low-30_rep1.txt.gz
+  Microarray Data Files        | 1666306833.729 | GLDS-531_microarray_GSM1410578_up_vs_low-10_rep2.txt.gz
+  Microarray Data Files        | 1666306833.734 | GLDS-531_microarray_GSM1410577_up_vs_low-10_rep1.txt.gz
+== OSD-625: 19 files
+  Study Metadata Files         | 1717712050.907 | OSD-625_metadata_OSD-625-ISA.zip
+== OSD-210: 6 files
+  Study Metadata Files         | 1796175420.37 | OSD-210_metadata_OSD-210-ISA.zip
+== OSD-144: 4 files
+  Study Metadata Files         | 1742863321.746 | OSD-144_metadata_OSD-144-ISA.zip
+  Microarray Data Files        |  | GLDS-144_microarray_E-GEOD-60473.raw.1.zip
+  Microarray Data Files        |  | GLDS-144_microarray_E-GEOD-60473.raw.2.zip
+  Microarray Data Files        |  | GLDS-144_microarray_E-GEOD-60473.processed.1.zip
+== OSD-134: 34 files
+  Study Metadata Files         | 1724900958.49 | OSD-134_metadata_OSD-134-ISA.zip
+== OSD-8: 22 files
+  Study Metadata Files         | 1726727305.569 | OSD-8_metadata_OSD-8-ISA.zip
+  Microarray Data Files        | 1663644363.888 | GLDS-8_microarray_E-GEOD-29787.processed.1.zip
+  Microarray Data Files        | 1663644363.961 | GLDS-8_microarray_GSM738256_0923_RPM_replica3_113_10RHerranz_ct_HY5_exp-CY3_22-7-10_.gpr.gz
+  Microarray Data Files        | 1663644363.999 | GLDS-8_microarray_GSM738255_252116910914_Arabidopsis_V4_Ct-Cy3_Exp-Hyper5_Cuadrante_2.gpr.gz
+  Microarray Data Files        | 1663644364.035 | GLDS-8_microarray_GSM738254_252116910914_Arabidopsis_V4_Ct-Hyper5_Exp-Cy3_Cuadrante_1.gpr.gz
+  Microarray Data Files        | 1663644364.07 | GLDS-8_microarray_GSM738253_0922_magneto_2g_replica3_113_10RHerranz_ct_HY5_exp-CY3_22-7-10_.gpr.gz
+  Microarray Data Files        | 1663644364.104 | GLDS-8_microarray_GSM738252_Ara-V4-0901_C4_ct-CY3_Exp-Hy5_086_10RHerranz_18-6-10_.gpr.gz
+  Microarray Data Files        | 1663644364.139 | GLDS-8_microarray_GSM738251_Ara-V4-0901_C3-BIS_ct-HY5_Exp-Cy3_086_10RHerranz_18-6-10_.gpr.gz
+  Microarray Data Files        | 1663644364.173 | GLDS-8_microarray_GSM738250_0923_magneto_1.9g_replica2_113_10RHerranz_ct_CY3_exp-HY5_22-7-10_.gpr.gz
+  Microarray Data Files        | 1663644364.207 | GLDS-8_microarray_GSM738249_0923_magneto_1.9g_replica1_113_10RHerranz_ct_HY5_exp-CY3_22-7-10_.gpr.gz
+  Microarray Data Files        | 1663644364.241 | GLDS-8_microarray_GSM738248_0922_magneto_1g_replica3_113_10RHerranz_ct_HY5_exp-CY3_22-7-10_.gpr.gz
+  Microarray Data Files        | 1663644364.282 | GLDS-8_microarray_GSM738247_Ara-V4-0915_C2_ct-CY3_Exp-HY5_086_10RHerranz_24-6-10_.gpr.gz
+  Microarray Data Files        | 1663644364.318 | GLDS-8_microarray_GSM738246_Ara-V4-0915_C1_ct-HY5_Exp-Cy3_086_10RHerranz_24-6-10_.gpr.gz
+  Microarray Data Files        | 1663644364.353 | GLDS-8_microarray_GSM738245_0922_magneto_o.1g_replica3_113_10RHerranz_ct_HY5_exp-CY3_22-7-10_.gpr.gz
+  Microarray Data Files        | 1663644364.388 | GLDS-8_microarray_GSM738244_Ara-V4-0915_C4_ct-CY3_Exp-HY5_086_10RHerranz_24-6-10_.gpr.gz
+  Microarray Data Files        | 1663644364.423 | GLDS-8_microarray_GSM738243_Ara-V4-0915_C3_ct-HY5_Exp-Cy3_086_10RHerranz_24-6-10_.gpr.gz
+  Microarray Data Files        | 1663644364.459 | GLDS-8_microarray_GSM738242_0922_magneto_og_replica3_113_10RHerranz_ct_HY5_exp-CY3_22-7-10_.gpr.gz
+  Microarray Data Files        | 1663644364.494 | GLDS-8_microarray_GSM738241_Ara-V4-0901_C2_ct-CY3_Exp-Hy5_086_10RHerranz_18-6-10_.gpr.gz
+  Microarray Data Files        | 1663644364.53 | GLDS-8_microarray_GSM738240_Ara-V4-0901_C1_ct-HY5_Exp-Cy3_086_10RHerranz_18-6-10_.gpr.gz
+  Microarray Data Files        | 1663644364.565 | GLDS-8_microarray_GSM738239_0923_LDC_replica3_113_10RHerranz_ct_HY5_exp-CY3_22-7-10_.gpr.gz
+  Microarray Data Files        | 1663644364.6 | GLDS-8_microarray_GSM738238_252116910914_Arabidopsis_V4_Ct-Hyper5_Exp-Cy3_Cuadrante_3.gpr.gz
+  Microarray Data Files        | 1663644364.635 | GLDS-8_microarray_GSM738237_252116910914_Arabidopsis_V4_Ct-Cy3_Exp-Hyper5_Cuadrante_4.gpr.gz
+== OSD-45: 3 files
+  Study Metadata Files         | 1724473481.563 | OSD-45_metadata_OSD-45-ISA.zip
+  Microarray Data Files        |  | GLDS-45_microarray_A-GEOD-9553.adf.txt
+  Microarray Data Files        |  | GLDS-45_microarray_E-GEOD-39631.raw.1.zip
+== OSD-44: 24 files
+  Study Metadata Files         | 1722898695.3 | OSD-44_metadata_OSD-44-ISA.zip
+  GeneLab Processed Microarray | 1722898695.354 | GLDS-44_array_software_versions_GLmicroarray.md
+  GeneLab Processed Microarray | 1722898695.406 | GLDS-44_array_nextflow_processing_info_GLmicroarray.txt
+  GeneLab Processed Microarray | 1722898695.455 | GLDS-44_array_microarray_v0_runsheet.csv
+  GeneLab Processed Microarray | 1722898695.505 | GLDS-44_array_NF_MAAffymetrix_v1.0.5_GLmicroarray.html
+  GeneLab Processed Microarray | 1722898695.605 | GLDS-44_array_normalized_intensities_probe_GLmicroarray.csv
+  GeneLab Processed Microarray | 1722898695.655 | GLDS-44_array_normalized_expression_probeset_GLmicroarray.csv
+  GeneLab Processed Microarray | 1722898695.765 | GLDS-44_array_differential_expression_GLmicroarray.csv
+  GeneLab Processed Microarray | 1722898695.818 | GLDS-44_array_contrasts_GLmicroarray.csv
+  GeneLab Processed Microarray | 1722898695.87 | GLDS-44_array_SampleTable_GLmicroarray.csv
+  GeneLab Processed Microarray | 1722898695.921 | GLDS-44_array_processed_md5sum_GLmicroarray.tsv
+== OSD-434: 21 files
+  Study Metadata Files         | 1689636224.841 | OSD-434_metadata_GLDS-434-ISA.zip
+  GeneLab Processed Microarray | 1689636224.882 | GLDS-434_array_processed_md5sum.tsv
+  GeneLab Processed Microarray | 1689636224.922 | GLDS-434_array_software_versions.md
+  GeneLab Processed Microarray | 1689636224.962 | GLDS-434_array_nextflow_processing_info.txt
+  GeneLab Processed Microarray | 1689636225.004 | GLDS-434_array_microarray_v0_runsheet.csv
+  GeneLab Processed Microarray | 1689636225.045 | GLDS-434_array_NF_MAAffymetrix_v1.0.1.html
+  GeneLab Processed Microarray | 1689636225.086 | GLDS-434_array_normalized_intensities_probe.csv
+  GeneLab Processed Microarray | 1689636225.126 | GLDS-434_array_normalized_expression_probeset.csv
+  GeneLab Processed Microarray | 1689636225.208 | GLDS-434_array_differential_expression.csv
+  GeneLab Processed Microarray | 1689636225.249 | GLDS-434_array_contrasts.csv
+  GeneLab Processed Microarray | 1689636225.29 | GLDS-434_array_SampleTable.csv
+== OSD-136: 21 files
+  Study Metadata Files         | 1722470718.908 | OSD-136_metadata_GSE87868-ISA.zip
+  GeneLab Processed Microarray | 1722470718.973 | GLDS-136_array_software_versions_GLmicroarray.md
+  GeneLab Processed Microarray | 1722470719.035 | GLDS-136_array_nextflow_processing_info_GLmicroarray.txt
+  GeneLab Processed Microarray | 1722470719.095 | GLDS-136_array_microarray_v0_runsheet.csv
+  GeneLab Processed Microarray | 1722470719.156 | GLDS-136_array_NF_MAAffymetrix_v1.0.5_GLmicroarray.html
+  GeneLab Processed Microarray | 1722470719.278 | GLDS-136_array_normalized_intensities_probe_GLmicroarray.csv
+  GeneLab Processed Microarray | 1722470719.338 | GLDS-136_array_normalized_expression_probeset_GLmicroarray.csv
+  GeneLab Processed Microarray | 1722470719.464 | GLDS-136_array_differential_expression_GLmicroarray.csv
+  GeneLab Processed Microarray | 1722470719.526 | GLDS-136_array_contrasts_GLmicroarray.csv
+  GeneLab Processed Microarray | 1722470719.586 | GLDS-136_array_SampleTable_GLmicroarray.csv
+  GeneLab Processed Microarray | 1722470719.647 | GLDS-136_array_processed_md5sum_GLmicroarray.tsv
+== OSD-46: 56 files
+  Study Metadata Files         | 1722898435.12 | OSD-46_metadata_OSD-46-ISA.zip
+  GeneLab Processed Microarray | 1722898435.174 | GLDS-46_array_software_versions_GLmicroarray.md
+  GeneLab Processed Microarray | 1722898435.224 | GLDS-46_array_nextflow_processing_info_GLmicroarray.txt
+  GeneLab Processed Microarray | 1722898435.274 | GLDS-46_array_microarray_v0_runsheet.csv
+  GeneLab Processed Microarray | 1722898435.323 | GLDS-46_array_NF_MAAffymetrix_v1.0.5_GLmicroarray.html
+  GeneLab Processed Microarray | 1722898435.425 | GLDS-46_array_normalized_intensities_probe_GLmicroarray.csv
+  GeneLab Processed Microarray | 1722898435.476 | GLDS-46_array_normalized_expression_probeset_GLmicroarray.csv
+  GeneLab Processed Microarray | 1722898435.579 | GLDS-46_array_differential_expression_GLmicroarray.csv
+  GeneLab Processed Microarray | 1722898435.631 | GLDS-46_array_contrasts_GLmicroarray.csv
+  GeneLab Processed Microarray | 1722898435.685 | GLDS-46_array_SampleTable_GLmicroarray.csv
+  GeneLab Processed Microarray | 1722898435.739 | GLDS-46_array_processed_md5sum_GLmicroarray.tsv
+== OSD-22: 31 files
+  Study Metadata Files         | 1724797254.427 | OSD-22_metadata_OSD-22-ISA.zip
+  GeneLab Processed Microarray | 1683874059.279 | GLDS-22_array_processed_md5sum.tsv
+  GeneLab Processed Microarray | 1683874059.326 | GLDS-22_array_software_versions.md
+  GeneLab Processed Microarray | 1683874059.373 | GLDS-22_array_nextflow_processing_info.txt
+  GeneLab Processed Microarray | 1683874059.419 | GLDS-22_array_microarray_v0_runsheet.csv
+  GeneLab Processed Microarray | 1683874059.466 | GLDS-22_array_NF_MAAgilent1ch_v1.0.2.html
+  GeneLab Processed Microarray | 1683874059.512 | GLDS-22_array_normalized_expression.csv
+  GeneLab Processed Microarray | 1683874059.604 | GLDS-22_array_differential_expression.csv
+  GeneLab Processed Microarray | 1683874059.65 | GLDS-22_array_contrasts.csv
+  GeneLab Processed Microarray | 1683874059.696 | GLDS-22_array_SampleTable.csv
+  Microarray Data Files        | 1675135362.995 | GLDS-22_microarray_GSM502557.txt.gz
+  Microarray Data Files        | 1675135363.037 | GLDS-22_microarray_GSM502556.txt.gz
+  Microarray Data Files        | 1675135363.083 | GLDS-22_microarray_GSM502555.txt.gz
+  Microarray Data Files        | 1675135363.125 | GLDS-22_microarray_GSM502554.txt.gz
+  Microarray Data Files        | 1675135363.165 | GLDS-22_microarray_GSM502553.txt.gz
+  Microarray Data Files        | 1675135363.206 | GLDS-22_microarray_GSM502552.txt.gz
+  Microarray Data Files        | 1675135363.248 | GLDS-22_microarray_GSM502551.txt.gz
+  Microarray Data Files        | 1675135363.289 | GLDS-22_microarray_GSM502550.txt.gz
+  Microarray Data Files        | 1675135363.329 | GLDS-22_microarray_GSM502549.txt.gz
+  Microarray Data Files        | 1675135363.37 | GLDS-22_microarray_GSM502548.txt.gz
+  Microarray Data Files        | 1675135363.412 | GLDS-22_microarray_GSM502547.txt.gz
+  Microarray Data Files        | 1675135363.454 | GLDS-22_microarray_GSM502546.txt.gz
+  Microarray Data Files        | 1675135363.494 | GLDS-22_microarray_GSM502545.txt.gz
+  Microarray Data Files        | 1675135363.535 | GLDS-22_microarray_GSM502544.txt.gz
+  Microarray Data Files        | 1675135363.577 | GLDS-22_microarray_GSM502543.txt.gz
+  Microarray Data Files        | 1675135363.619 | GLDS-22_microarray_GSM502542.txt.gz
+  Microarray Data Files        | 1675135363.662 | GLDS-22_microarray_GSM502541.txt.gz
+  Microarray Data Files        | 1675135363.705 | GLDS-22_microarray_GSM502540.txt.gz
+  Microarray Data Files        | 1675135363.748 | GLDS-22_microarray_GSM502539.txt.gz
+  Microarray Data Files        | 1675135363.791 | GLDS-22_microarray_GSM502538.txt.gz

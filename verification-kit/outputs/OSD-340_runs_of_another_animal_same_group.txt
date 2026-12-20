@@ -1,0 +1,32 @@
+====================================================================================================
+LA01  OSD-340  --  41 of 52 exome runs are attached to another animal of the same group
+script run: 2026-12-20 02:01:18 UTC
+====================================================================================================
+  NASA sample name           run NASA lists  ENA animal of that run  run ENA gives the sample                
+  7 - 449 - 0.1 Fe +/+       SRR7749717      7                       SRR7749717                ok            
+  15 - 320 - 0.1 Fe +/+      SRR7749718      15                      SRR7749718                ok            
+  17 - 318 - 0.1 Fe +/+      SRR7749744      17                      SRR7749744                ok            
+  152 - 500 - 0.1 Gy Fe +/+  SRR7749743      152                     SRR7749743                ok            
+  112 - 502 - 0.1 Gy Fe +/-  SRR7749712      170                     SRR7749737                ANOTHER ANIMAL
+  114 - 378 - 0.1 Gy Fe +/-  SRR7749725      140                     SRR7749747                ANOTHER ANIMAL
+  117 - 428 - 0.1 Gy Fe +/-  SRR7749737      112                     SRR7749748                ANOTHER ANIMAL
+  131 - 501 - 0.1 Gy Fe +/-  SRR7749742      143                     SRR7749751                ANOTHER ANIMAL
+  140 - 430 - 0.1 Gy Fe +/-  SRR7749747      114                     SRR7749725                ANOTHER ANIMAL
+  143 - 432 - 0.1 Gy Fe +/-  SRR7749748      117                     SRR7749742                ANOTHER ANIMAL
+  170 - 409 - 0.1 Gy Fe +/-  SRR7749751      131                     SRR7749712                ANOTHER ANIMAL
+  1 - 376 - 1Gy Fe +/+       SRR7749715      1                       SRR7749715                ok            
+  5 - 415 - 1 Gy Fe +/+      SRR7749716      5                       SRR7749716                ok            
+  62 - 366 - 1 Gy Fe +/+     SRR7749723      62                      SRR7749723                ok            
+  ... (38 more rows)
+
+Count: 41 of 52 samples have a run that ENA gives to another animal.
+  samples: 52   [the report states: 52]  agrees
+  runs that belong to another animal: 41   [the report states: 41]  agrees
+  of these, the other animal has the same genotype, radiation type and dose (same group): 41   [the report states: 41]  agrees
+  of these, NASA's Sex value for the other animal differs: 16   [the report states: 16]  agrees
+
+Test applied: 41 of 52 listed runs belong to a different animal number in ENA
+Counts compared with the report: 4 of 4 agree.
+(downloaded 0.24 MB in 12 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

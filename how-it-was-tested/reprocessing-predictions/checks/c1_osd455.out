@@ -1,0 +1,21 @@
+NASA columns 248 probes 39485
+NASA columns GSM3537692 vs GSM3537693: max abs diff = 0; identical = True
+NASA columns GSM3537707 vs GSM3537708: max abs diff = 0; identical = True
+GSM3537692 own file probes matched 39429
+GSM3537693 own file probes matched 39429
+GSM3537707 own file probes matched 39429
+GSM3537708 own file probes matched 39429
+own files GSM3537692 vs GSM3537693: Spearman 0.9335 Pearson 0.9431 ; max abs diff of log2 signal 15.80
+own files GSM3537707 vs GSM3537708: Spearman 0.8097 Pearson 0.8387 ; max abs diff of log2 signal 14.48
+GSM3537692 best NASA columns: {'GSM3537692': 0.9764, 'GSM3537693': 0.9764, 'GSM3537669': 0.9529, 'GSM3537734': 0.9526} ; own-number column rho=0.9764 rank 1
+GSM3537693 best NASA columns: {'GSM3537689': 0.9572, 'GSM3537675': 0.9565, 'GSM3537691': 0.9549, 'GSM3537690': 0.9543} ; own-number column rho=0.9255 rank 47
+GSM3537707 best NASA columns: {'GSM3537708': 0.9379, 'GSM3537707': 0.9379, 'GSM3537734': 0.8892, 'GSM3537665': 0.8837} ; own-number column rho=0.9379 rank 2
+GSM3537708 best NASA columns: {'GSM3537711': 0.9602, 'GSM3537783': 0.9589, 'GSM3537777': 0.9564, 'GSM3537710': 0.9555} ; own-number column rho=0.8271 rank 137
+day score LOO error on undisputed day-2/day-3 arrays (all doses): 16/96
+--- day scores (positive = day 3, negative = day 2); undisputed range: day2 mean -7.25, day3 mean 6.41
+NASA column GSM3537708 (data = GSM3537707 per the claim): day score -28.70
+NASA column GSM3537707: day score -28.70
+own GEO file GSM3537708 (file name says 3D): day score 6.73
+own GEO file GSM3537707 (2D): day score -27.35
+GSM3537708 own file: mean rho with undisputed 10 Gy day2 arrays 0.9003, day3 arrays 0.9269
+GSM3537707 own file: mean rho with undisputed 10 Gy day2 arrays 0.8439, day3 arrays 0.8070

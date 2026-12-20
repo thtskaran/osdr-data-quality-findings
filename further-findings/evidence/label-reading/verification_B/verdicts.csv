@@ -1,0 +1,42 @@
+id,study,verdict,tier,new_or_known,rows_affected,who_is_wrong,one_line,claim_file
+LB01,OSD-86,CONFIRMED,1,new,4 of 8 runs (2 of 4 samples),NASA's assay table (the run-to-sample assignment). The archive records are consistent.,Two groups exchanged: sequencing runs of 'controlMe' and 'microgHm' are each other's,claims/LB01.md
+LB02,OSD-280,CONFIRMED,1,new,3 of 91,NASA's Factor Value[Time] for these three rows (curation of the tag R-14); the archive is right.,"Three astronaut samples 'pre-flight' at NASA, collected in flight per the archive",claims/LB02.md
+LB03,OSD-72,NOT CONFIRMED,3,archive wrong,4 of 50,,"Four mice BALB/c at NASA, C57BL/6 in the archive",claims/LB03.md
+LB05,OSD-178,CONFIRMED,1,new,"1 of 72 (and 20 comment cells, see LB06)",NASA's Radiation Distance factor for GSM526647 (probable); confidence medium because the label-free tests do not decide.,"One sample 'directly irradiated' at NASA, 'bystander' in the archive",claims/LB05.md
+LB07,OSD-350,CONFIRMED,1,new,27 of 30,NASA's sample-name-to-accession assignment. A probable cause (not proven) is that the list of sample names and the list of accessions were combined in different,27 of 30 strain names permuted against the BioSample records NASA lists,claims/LB07.md
+LB08,OSD-901,CANNOT DETERMINE,1 if the titles are right,new,6 of 6,,Archive titles Space/Ground exchanged against its own characteristics; NASA follows the characteristics,claims/LB08.md
+LB10,OSD-936,CONFIRMED,1,new,1 of 16,,Coating: 'laminin' sample recorded as Non-coated,claims/LB10.md
+LB13,OSD-794,CONFIRMED,2,new,86 of 96 (NASA); 18 of 96 (archive),,One collection date for 96 samples against 13 dates in the archive,claims/LB13.md
+LB14,OSD-129,NOT CONFIRMED,3,archive wrong,10 of 20,Archive characteristics field (10 records). NASA is right.,"Archive characteristics say 20 Gy, title and description say 2.0 Gy; NASA follows 2 Gy",claims/LB14.md
+LB15,OSD-114,NOT CONFIRMED,3,archive wrong,9 of 15,Archive description text (9 of 15 records). NASA is right.,Archive dose text inside the descriptions does not follow the group names in 9 of 15 records,claims/LB15.md
+LB16,OSD-367,NOT CONFIRMED,3,archive wrong,"10 of 16 (dose text), 9 of 16 (time text)",Archive description field. NASA follows the series design.,"Archive descriptions say proton irradiation 0, 0.1 or 2.5 Gy and 4 h or 16 h; titles and NASA say 0 or 0.5 Gy alpha, 16 h",claims/LB16.md
+LB17,OSD-432,CANNOT DETERMINE,"1 if NASA is wrong (treatment factor), 1 of 40",new,1 of 40,Undetermined. Two of three fields in the archive record agree with the data lean (placebo).,"Archive title says rapamycin, source name and protocol field say placebo (GSM1848867)",claims/LB17.md
+LB20,OSD-29,CONFIRMED,1,"known: A03 (fourth batch), re-found",3 of 8,NASA's assay table (A03).,Assay-table accessions attached to other samples (three-way rotation),claims/LB20.md
+LB21,OSD-455,CONFIRMED,1,"known: A04 (fourth batch), re-found",2 of 248,NASA's processing (A04).,Two samples list the preceding sample's archive accession,claims/LB21.md
+LB22,OSD-455,CONFIRMED,2,"new (separate from A04, same study)",2 of 248,NASA's factor value for two rows.,Two Day-7 controls carry 'Cesium-137 gamma radiation (0 gray)' while the other eight are 'sham-irradiated',claims/LB22.md
+LB24,OSD-311,CONFIRMED IN PART,2,new,"6 of 12 certain (IIF5SW-P1 to P5, IIFCSG-B1); 2 of 12 undetermined (IF2SW-F3, FJII-L5-SW-P2)",NASA for the six IIF rows (certain); the archive or NASA for the other two (undetermined).,"Collection dates: 15-Mar-15 at NASA, 2015-05-15 in the archive (and 25-Sep-18 against 2015-05-15)",claims/LB24.md
+LB25,OSD-302,CONFIRMED,2,new,3 of 19 (NASA); 3 of 19 (archive),Both (3 rows each).,"Collection date 15-Mar-2015 at NASA, 2015-03-04 in the archive (IIF5SW-B1, B2, B5)",claims/LB25.md
+LB40,OSD-356,NOT CONFIRMED,3,archive wrong (deposit),1 of 88,Deposit (BioSample SAMN10360407).,BioSample record with a plant as organism for one Vibrio sample,claims/LB40.md
+LB04,OSD-72,NOT CONFIRMED,3,archive wrong,7 of 50,,"Seven ground controls 'non-irradiated' at NASA, 'Mixed space radiation' in the archive",claims/LB04.md
+LB06,OSD-178,CONFIRMED,3,new,21 of 72,,NASA comment text says '0.5 hr' on 21 samples whose time is 1 to 24 h,claims/LB06.md
+LB09,OSD-901,NOT CONFIRMED,3,not an error,6 of 6,,"Genotype C57BL6/Tg14 at NASA, DBA/Tg14 in the archive",claims/LB09.md
+LB11,OSD-279,CONFIRMED,2,new,17 of 65,,17 non-station samples labelled Space Flight,claims/LB11.md
+LB12,OSD-916,CONFIRMED,2,new,1 of 25,,A vivarium control 'On ISS',claims/LB12.md
+LB18,OSD-73,NOT CONFIRMED,3,archive wrong,24 of 134 irradiated rows (30 of 134 including sham and non-irradiated),Archive field (loose label of the low-LET arm). NASA is right.,"Gamma at NASA, X-ray in the archive: what does the paper say?",claims/LB18.md
+LB19,OSD-304,NOT CONFIRMED,3,archive wrong (study title also),14 of 24,"The deposit (series title and dose field). NASA's factor is right; NASA's study title repeats the deposit's wrong word (side finding, tier 3: the study title co","Gamma at NASA, X-ray in the archive: what does the paper say?",claims/LB19.md
+LB23,OSD-29,NOT CONFIRMED,3,archive wrong (study has known finding A03),2 of 8,Archive characteristics field.,Archive says gravity type microgravity for two samples NASA calls 1G centrifuge control,claims/LB23.md
+LB26,OSD-295,CONFIRMED,2,new,36 of 36,"NASA's value, probably inferred from ""Charles River"" in the animal source.","Strain C57BL/6NCrl at NASA, C57BL/6J in the archive",claims/LB26.md
+LB28,OSD-192,CONFIRMED,3,new,2 of 12,NASA (probably) or the archive; undetermined which.,Sample names of two flight snails exchanged against the archive experiment titles,claims/LB28.md
+LB29,OSD-294,CONFIRMED,3,new,1 of 30,NASA's source name (typo).,"Sample K28 at NASA, K18 in the archive",claims/LB29.md
+LB30,OSD-258,CONFIRMED,3,new,1 of 18,NASA's copied comment (typo).,"Tag FB3 at NASA (comment), FB6 in the archive",claims/LB30.md
+LB31,OSD-51,CONFIRMED IN PART,3,new,1 of 170,NASA's tissue factor of the reference channel (probably); not provable from the archive.,"Channel-2 reference pool of GSM370267 is 'Vastus Lateralis' at NASA, the soleus sample's pool in the archive",claims/LB31.md
+LB32,OSD-26,CONFIRMED IN PART,3,new (NASA-internal),3 of 6 rows' trimmed/filtered file names,NASA assay table file-name cells (copy-down).,NASA location group mixes samples the archive assigns to the ISS bag (run's reading),claims/LB32.md
+LB33,OSD-30,NOT CONFIRMED,3,archive wrong,2 of 6,Archive source-name text.,RWV Static replicates labelled 'simulated microgravity' in the archive source name,claims/LB33.md
+LB34,OSD-40,NOT CONFIRMED,3,archive wrong,2 of 12,Archive characteristics field.,Characteristics field names a 10-degree sample in two 20-degree records,claims/LB34.md
+LB36,OSD-342,NOT CONFIRMED,3,not an error,2 of 10,Nobody (archive wording).,'Maintained in microgravity at Explora BioLabs' for the 14-day recovery samples,claims/LB36.md
+LB37,OSD-999,CANNOT DETERMINE,3,new (cosmetic),6 of 48,Archive (internally inconsistent); NASA follows the title.,"Cell line 01582 at NASA (title), 10582 in the archive characteristics",claims/LB37.md
+LB38,OSD-133,NOT CONFIRMED,3,archive wrong,3 of 14,Archive attribute.,Collection date for Russian day-6 ground controls,claims/LB38.md
+LB39,OSD-305,NOT CONFIRMED,3,archive wrong,11 of 12,Archive source-name text.,Archive source names count ATCC 27593 to 27603; characteristics say ATCC 27592,claims/LB39.md
+LB41,OSD-497,NOT CONFIRMED,3,taxonomic update,"5 of 51 (plus 3 spelling and synonym cases, 2 named-versus-unnamed)",Nobody (outdated name at NASA).,Species names differ for 5 strains (and 2 'fungal sp.'),claims/LB41.md
+LB27,OSD-192,CONFIRMED,2,new,4 of 12,NASA's factor values for 4 samples.,"Control group the archive calls the starvation group is recorded as Naive, no food or water deprivation",claims/LB27.md
+LB35,OSD-111,NOT CONFIRMED,3,archive wrong,2 of 18,Archive description text.,Archive description names Bion M2 / M3 for two EDL samples,claims/LB35.md

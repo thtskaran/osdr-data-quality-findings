@@ -1,0 +1,36 @@
+====================================================================================================
+A15  OSD-272  --  'Factor Value[Order of Preservation]' differs from NASA's run sheet in 15 of 58 samples
+script run: 2026-12-20 01:58:55 UTC
+====================================================================================================
+Comparing the ISA sample table with NASA's run sheet GLDS-272_rna_seq_bulkRNASeq_v2_runsheet.csv and with the set written in each sample name.
+
+--- Rows where the ISA sample table and the run sheet differ
+  sample                         ISA sample table                run sheet / processed groups    set in sample name  name = run sheet  name = sample table
+  I_GF_FirstSet_Rep4_M4          Second set of animals processe  First set of animals processed  FirstSet            yes               no                 
+  I_GF_SecondSet_Rep4_M7         Third set of animals processed  Second set of animals processe  SecondSet           yes               no                 
+  I_GF_ThirdSet_Rep4_M25         Liquid Nitrogen Control Set     Third set of animals processed  ThirdSet            yes               no                 
+  I_LN2_CTRLSet_Rep4_M9          First set of animals processed  Liquid Nitrogen Control Set     LN2_CTRLSet         yes               no                 
+  PCar_CryoC_FirstSet_Rep3_M57   Second set of animals processe  First set of animals processed  FirstSet            yes               no                 
+  PCar_CryoC_SecondSet_Rep4_M81  Third set of animals processed  Second set of animals processe  SecondSet           yes               no                 
+  PCar_CryoC_ThirdSet_Rep3_M59   Fourth set of animals processe  Third set of animals processed  ThirdSet            yes               no                 
+  PCar_CryoC_FourthSet_Rep4_M72  Dry Ice Control Set             Fourth set of animals processe  FourthSet           yes               no                 
+  PCar_DI_CTRLSet_Rep3_M67       Liquid Nitrogen Control Set     Dry Ice Control Set             DI_CTRLSet          yes               no                 
+  PCar_LN2_CTRLSet_Rep4_M70      First set of animals processed  Liquid Nitrogen Control Set     LN2_CTRLSet         yes               no                 
+  WCar_CryoC_FirstSet_Rep4_M83   Second set of animals processe  First set of animals processed  FirstSet            yes               no                 
+  WCar_CryoC_SecondSet_Rep4_M62  Third set of animals processed  Second set of animals processe  SecondSet           yes               no                 
+  WCar_CryoC_ThirdSet_Rep3_M46   Fourth set of animals processe  Third set of animals processed  ThirdSet            yes               no                 
+  WCar_CryoC_FourthSet_Rep3_M73  Dry Ice Control Set             Fourth set of animals processe  FourthSet           yes               no                 
+  WCar_DI_CTRLSet_Rep4_M77       Liquid Nitrogen Control Set     Dry Ice Control Set             DI_CTRLSet          yes               no                 
+
+Sets parsed from the sample names: ['FirstSet', 'SecondSet', 'ThirdSet', 'FourthSet', 'LN2_CTRLSet', 'DI_CTRLSet']; names with no set parsed: 0
+  samples in the sample table and the run sheet: 58   [the report states: 58]  agrees
+  rows where the sample table differs from the run sheet: 15   [the report states: 15]  agrees
+  rows where the set written in the sample name equals the run-sheet value: 58   [the report states: 58]  agrees
+  rows where the set written in the sample name differs from the sample-table value: 15   [the report states: 15]  agrees
+  names with no set parsed: 0   [the report states: 0]  agrees
+
+Test applied: 15 of 58 rows have an Order of Preservation value in the ISA sample table that differs from the run sheet, which agrees with the set written in the sample name in 58 of 58 rows
+Counts compared with the report: 5 of 5 agree.
+(downloaded 1.68 MB in 20 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

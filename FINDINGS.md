@@ -1,5 +1,7 @@
 # All findings
 
+> **Note of 20 December 2026.** The corrections to this report found by the re-test of 19 December 2026 (UTC) are in [CORRECTIONS.md](CORRECTIONS.md). Further findings that are not in this report are in [further-findings/](further-findings/FINDINGS.md). The index lines of the following findings are superseded in part by CORRECTIONS.md and should be read with it: A1, A3, A4, A5, A8, A9, A10, B2, B3, C1 and D3. The report itself ([OSDR-findings-verification-report.pdf](OSDR-findings-verification-report.pdf)) is unchanged since 18 December 2026; the index below is unchanged.
+
 42 findings in 87 studies. The report gives, for each one, the evidence, a five-minute check and the correction requested. This page is an index: what, where, and which files hold the evidence.
 
 ## A. Findings that change a computed result

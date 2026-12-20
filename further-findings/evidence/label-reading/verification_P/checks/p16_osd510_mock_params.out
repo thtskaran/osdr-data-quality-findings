@@ -1,0 +1,7 @@
+OSD-510 s_ table: Factor Value[Ionizing Radiation] (col 20) | ionizing radiation categorized by source (col 57) | energy (col 60, 61) -> count of rows
+     24 Cobalt-60 gamma radiation | gamma irradiator | 1.173:1.332 Megaelectronvolt
+      1 non-irradiated | gamma irradiator | 1.173:1.332 Megaelectronvolt
+     23 non-irradiated | Not Applicable |  Not Applicable
+
+row GSM3072338:
+gIR_vs_mock_DREMmodel_sog1-1_rep1_20min_-y | GSM3072338 | non-irradiated |  | sog1-1 | gamma irradiator | 1.173:1.332 Megaelectronvolt

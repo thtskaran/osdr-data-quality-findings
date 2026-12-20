@@ -1,0 +1,31 @@
+====================================================================================================
+TP03  OSD-510  --  all 24 mock samples lack their collection time, so contrasts pool mocks from six time points
+script run: 2026-12-20 02:02:43 UTC
+====================================================================================================
+NASA file used (the run sheet; in NASA's sample table s_OSD-510.txt the time of these rows is empty with 'Not Applicable' in the Unit column, which this script does not read): GLDS-510_rna_seq_bulkRNASeq_v2_runsheet.csv
+Rows: 48; mock rows (Source Name ends '-y'): 24; of these with time 'Not Applicable': 24
+GEO series (found in NASA's ISA files): GSE112531
+  mock sample  source name (end)         NASA time       minutes in NASA's name  GEO 'time after ir'
+  GSM3072314   EMmodel_wt_rep1_20min_-y  Not Applicable  20                      20min              
+  GSM3072315   EMmodel_wt_rep2_20min_-y  Not Applicable  20                      20min              
+  GSM3072316   model_wt_rep1_1h30min_-y  Not Applicable  90                      1h30min            
+  GSM3072317   model_wt_rep2_1h30min_-y  Not Applicable  90                      1h30min            
+  GSM3072318   _DREMmodel_wt_rep1_3h_-y  Not Applicable  180                     3h                 
+  GSM3072319   _DREMmodel_wt_rep2_3h_-y  Not Applicable  180                     3h                 
+  GSM3072320   _DREMmodel_wt_rep1_6h_-y  Not Applicable  360                     6h                 
+  GSM3072321   _DREMmodel_wt_rep2_6h_-y  Not Applicable  360                     6h                 
+  ... (16 more rows)
+
+NASA SampleTable groups that look like mock groups: {'non.irradiated...Not.Applicable...Wild.Type': 12, 'non.irradiated...Not.Applicable...sog1.1': 12}
+Mock rows whose name-time equals GEO's time: 24 of 24
+Sample table s_OSD-510.txt: mock rows with an empty time value and 'Not Applicable' in the Unit column: 24
+  mock rows in the run sheet: 24   [the report states: 24]  agrees
+  mock rows with time 'Not Applicable' in the run sheet: 24   [the report states: 24]  agrees
+  mock rows with an empty time in the sample table (Unit 'Not Applicable'): 24   [the report states: 24]  agrees
+  mock rows whose time in the name equals GEO's: 24   [the report states: 24]  agrees
+
+Test applied: 24 of 24 mocks have time 'Not Applicable' in NASA's factor but a time in their names that equals GEO's
+Counts compared with the report: 4 of 4 agree.
+(downloaded 1.79 MB in 35 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

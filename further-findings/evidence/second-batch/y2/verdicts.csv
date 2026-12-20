@@ -1,0 +1,24 @@
+id,verdict,scope,who_is_wrong,new_or_instance_of,tier_after_check,one_line
+N24,CONFIRMED,20 of 20 samples (OSD-240),NASA metadata (OSD-240),new,3,UCLA arrival June instead of July; CRS-11 splashed down 3 Jul 2017 and OSD-241 and the text say July
+N25,CONFIRMED,1 of 20 samples,NASA metadata (OSD-240),new (same mechanism as F5),2,GC1-LAR tag 645 in OSD-240 vs 646 in OSD-241; OSD-417 has 0646 and no 0645
+N26,CONFIRMED,5 of 39 rows (3 in OSD-240; 2 in OSD-241),NASA metadata (spreadsheet conversion),instance of F5 (new studies; sci-notation variant),3,6.00E+50 / 302 / 23 are 6E50 / 0302 / 0023 per OSD-417
+N27,CONFIRMED,text of 1 study (OSD-401),original deposit (GEO summary) copied by NASA,new,3,OSD-401 text says 32-week-old; paper and field say 30
+N28,CONFIRMED,9 of 57 samples (OSD-244),NASA metadata (OSD-244),new,2,ISS-T baseline euthanasia 16-Jan-2018 (LAR ground date) instead of 09-Dec-2017
+N29,CONFIRMED IN PART,19 of 53 rows (OSD-243),NASA metadata (OSD-243),new,3,single first-day date for a 4-day window; per-animal day not recoverable
+N30,CONFIRMED,2 of 44 samples (OSD-246),NASA metadata/processing (OSD-246),new,2,F7 and G6 carry the weights of absent neighbours F6 and G7; true 28.8 and 28.0 from sibling tables
+N31,CONFIRMED IN PART,10 samples (7 OSD-244; 2 OSD-247; 1 OSD-245); F7 in 245/246 unresolved,NASA metadata (244/247/245),new,3,dissection dates off by 1-2 days vs majority; OSD-245 F3 = launch day 15-Dec-2017
+N32,CONFIRMED IN PART,text of 7 studies (OSD-243..249),NASA text lacks reference time,new,3,text says 32 and 36 weeks in one record; field 36 supported; 32 maybe age on arrival
+N33,CANNOT DETERMINE,7 studies (OSD-243..249) all ground rows,undetermined,new question,1,ground dates fit the 12-Dec planned launch and the slip to 15-Dec; no primary source states ground euthanasia dates; text says same timeline
+N34,CONFIRMED,5 of 80 samples (OSD-254),NASA metadata (OSD-254),new,2,27-Jul (ground date) for flight animals; ISS reports show rodent ops 24 and 25 Jul only
+N35,CONFIRMED,28 of 80 samples (OSD-254),NASA metadata (OSD-254),new,2,BSP dissection year 2020/2021 instead of 2019; after public release date 08-Nov-2019
+N36,CONFIRMED,2 of 112 samples (OSD-253),undetermined (NASA or lab),new,2,RFID 4E12 on two animals of different strains; correct values unknown
+N37,NOT CONFIRMED,n/a,nobody,not an error,3,record itself explains carcass sectioning at KSC vs tissue dissection Feb 2019
+N38,CONFIRMED,3 of 43 samples (OSD-511),NASA metadata (OSD-511),new,2,18-Jan (vivarium date) for FL3 FL11 FL17; protocol says tissue frozen within minutes of death
+N39,NOT CONFIRMED,n/a,nobody,not an error,3,39 vs ~40 days is an explicit approximation
+N40,CANNOT DETERMINE,20 samples (OSD-379 HC_ISS),undetermined,not shown,3,no evidence either way for the single 29-Dec date
+N41,NOT CONFIRMED,n/a,nobody (wording),convention,3,LAR ground/vivarium rows carry the flight-matched interval by design; ISS rows blank
+N42,CONFIRMED,1 sample (F1),probably OSD-242 (2 vs 1) unproven,new,3,23.9 vs 23.6 g
+N43,CONFIRMED,text of 4 studies (OSD-242 420 421 250),NASA study description,new,3,9/18/2018 should be 9/18/2017
+N44,CONFIRMED,1 of 23 samples (OSD-242),NASA metadata (OSD-242),new,3,Viv3 18-Jun (ground date) vs 22-23 Jun in text and OSD-250
+N45,CONFIRMED IN PART,24 ground rows (OSD-242 420 421),undetermined,new,3,single first-day date vs 18-20 Jun window; per-animal day unknown
+N46,CONFIRMED IN PART,f20 (4 rows OSD-478); B1 (1 row OSD-242),NASA metadata,f20 = instance of C6/F5 already reported; B1 new instance of F5 mechanism,3,leading zero lost; 0455 confirmed by OSD-583; 0906 inferred only

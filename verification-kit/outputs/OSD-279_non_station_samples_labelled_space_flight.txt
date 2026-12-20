@@ -1,0 +1,41 @@
+====================================================================================================
+LB11  OSD-279  --  three Kourou clean-room swabs and one Kourou blank are labelled 'Space Flight'
+script run: 2026-12-20 01:59:15 UTC
+====================================================================================================
+Samples: 65; Spaceflight values: ['Space Flight']
+
+--- Samples taken at Kourou (not on the station) and labelled Space Flight
+  sample      sample location (NASA)          Spaceflight 
+  ERR3294840  Korou clean room floor          Space Flight
+  ERR3294841  Korou clean room REPA platform  Space Flight
+  ERR3294842  Korou clean room TAM platform   Space Flight
+  ERR3294873  Kourou negative control PCR     Space Flight
+
+--- Other negative controls labelled Space Flight (not counted in the finding)
+  sample      sample location (NASA)                primer set
+  ERR3294866  Negative Control Extraction Wipe C    universal 
+  ERR3294867  Negative Control PCR Session AC       universal 
+  ERR3294868  Negative Control  Amicon AC           universal 
+  ERR3294869  Negative Control  PCR Session B       universal 
+  ERR3294870  Negative Control  Extraction Wipe B   universal 
+  ERR3294871  Negative Control  Amicon B            universal 
+  ERR3294872  Negative Control  Extraction Wipe  A  universal 
+  ERR3294900  Negative Control Extraction Wipe C    archaeal  
+  ERR3294901  Negative Control PCR Session AC       archaeal  
+  ERR3294902  Negative Control Amicon AC            archaeal  
+  ERR3294903  Negative Control Extraction Wipe B    archaeal  
+  ERR3294904  Negative Control Amicon B             archaeal  
+  ERR3294905  Negative Control Extraction Wipe A    archaeal  
+  samples: 65   [the report states: 65]  agrees
+  Spaceflight values in the study: ['Space Flight']   [the report states: ['Space Flight']]  agrees
+  Kourou clean-room swabs labelled Space Flight: 3   [the report states: 3]  agrees
+  Kourou negative controls labelled Space Flight: 1   [the report states: 1]  agrees
+  other negative controls labelled Space Flight: 13   [the report states: 13]  agrees
+    of these, universal-primer controls: 7   [the report states: 7]  agrees
+    of these, archaeal-primer controls: 6   [the report states: 6]  agrees
+
+Test applied: the 3 Kourou clean-room swabs and the Kourou blank, 4 of 65 samples, are labelled Space Flight, the only level in the study; the 13 other negative controls are listed but not counted
+Counts compared with the report: 7 of 7 agree.
+(downloaded 0.76 MB in 17 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

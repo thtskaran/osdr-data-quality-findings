@@ -1,0 +1,25 @@
+genes,nasa,scale,method,X02_04_06,X07_09_11,all_best_both_ways,margin_min,other_organ_max
+651 (unnormalised index),CPM from unnormalised,log2,pearson,0.912-0.918,0.921-0.926,True,0.01,0.235
+651 (unnormalised index),CPM from unnormalised,log2,spearman,0.906-0.914,0.911-0.912,True,0.01,0.209
+651 (unnormalised index),CPM from unnormalised,linear,pearson,0.956-0.981,0.937-0.944,False,0.001,0.198
+651 (unnormalised index),CPM from unnormalised,linear,spearman,0.906-0.914,0.911-0.912,True,0.01,0.209
+651 (unnormalised index),CPM from unnormalised,centred log2,pearson,0.985-0.986,0.984-0.986,True,0.031,-0.712
+651 (unnormalised index),CPM from unnormalised,centred log2,spearman,0.988-0.990,0.992-0.993,True,0.039,-0.667
+651 (unnormalised index),normalised,log2,pearson,0.874-0.881,0.889-0.899,True,0.005,0.202
+651 (unnormalised index),normalised,log2,spearman,0.907-0.917,0.910-0.913,True,0.008,0.209
+651 (unnormalised index),normalised,linear,pearson,0.957-0.981,0.940-0.944,False,0.0,0.198
+651 (unnormalised index),normalised,linear,spearman,0.907-0.917,0.910-0.913,True,0.008,0.209
+651 (unnormalised index),normalised,centred log2,pearson,0.948-0.960,0.952-0.954,True,0.028,-0.713
+651 (unnormalised index),normalised,centred log2,spearman,0.973-0.983,0.980-0.983,True,0.036,-0.67
+649 (normalised index),CPM from unnormalised,log2,pearson,0.919-0.925,0.921-0.925,True,0.01,0.229
+649 (normalised index),CPM from unnormalised,log2,spearman,0.916-0.925,0.910-0.912,True,0.01,0.203
+649 (normalised index),CPM from unnormalised,linear,pearson,0.956-0.981,0.937-0.944,False,0.001,0.198
+649 (normalised index),CPM from unnormalised,linear,spearman,0.916-0.925,0.910-0.912,True,0.01,0.203
+649 (normalised index),CPM from unnormalised,centred log2,pearson,0.988-0.989,0.988-0.989,True,0.031,-0.717
+649 (normalised index),CPM from unnormalised,centred log2,spearman,0.989-0.991,0.994-0.995,True,0.039,-0.671
+649 (normalised index),normalised,log2,pearson,0.892-0.901,0.891-0.902,True,0.005,0.191
+649 (normalised index),normalised,log2,spearman,0.917-0.927,0.909-0.912,True,0.008,0.203
+649 (normalised index),normalised,linear,pearson,0.957-0.981,0.940-0.944,False,0.0,0.198
+649 (normalised index),normalised,linear,spearman,0.917-0.927,0.909-0.912,True,0.008,0.203
+649 (normalised index),normalised,centred log2,pearson,0.951-0.964,0.956-0.959,True,0.028,-0.719
+649 (normalised index),normalised,centred log2,spearman,0.976-0.985,0.984-0.987,True,0.036,-0.676

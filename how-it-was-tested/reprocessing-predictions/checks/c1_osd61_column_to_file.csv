@@ -1,0 +1,7 @@
+nasa_column,best_raw_file,rho,second,runsheet_file
+Mmus_C57-10J_SKN_PTN-OSF1_FLT_Rep1,Ground_t1,1.0,0.952,Ground_t1
+Mmus_C57-10J_SKN_PTN-OSF1_FLT_Rep2,Ground_t2,1.0,0.9578,Ground_t2
+Mmus_C57-10J_SKN_WT_FLT_Rep1,Flight_t2,1.0,0.9633,Flight_t2
+Mmus_C57-10J_SKN_PTN-OSF1_GC_Rep1,Flight_t1,1.0,0.9633,Flight_t1
+Mmus_C57-10J_SKN_PTN-OSF1_GC_Rep2,Ground_t3,1.0,0.9578,Ground_t3
+Mmus_C57-10J_SKN_WT_GC_Rep1,Flight_t3,1.0,0.9617,Flight_t3

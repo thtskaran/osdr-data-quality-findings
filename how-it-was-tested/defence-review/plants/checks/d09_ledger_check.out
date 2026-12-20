@@ -1,0 +1,3 @@
+header: ['claim_id', 'study', 'claim', 'test', 'result', 'verdict', 'what_would_change_it']
+rows: 28 field counts: Counter({7: 29})
+{'STANDS WITH A CAVEAT': 6, 'STANDS': 19, 'WEAKENED': 2, 'STANDS as a note only': 1}

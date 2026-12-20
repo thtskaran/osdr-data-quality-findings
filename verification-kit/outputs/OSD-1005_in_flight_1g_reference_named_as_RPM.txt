@@ -1,0 +1,15 @@
+====================================================================================================
+LA45  OSD-1005  --  two in-flight simulated-Earth-gravity samples are named random positioning machine samples
+script run: 2026-12-20 02:05:42 UTC
+====================================================================================================
+Samples whose GEO treatment says 'simulated Earth gravity': 2
+  sample      NASA Spaceflight  NASA Altered Gravity              GEO title         
+  GSM8954641  Space Flight      1G by random positioning machine  -NC, SEG, CR, rep1
+  GSM8954642  Space Flight      1G by random positioning machine  NC, SEG, CR, rep1 
+
+Of these, recorded by NASA as random positioning machine: ['GSM8954641', 'GSM8954642']
+
+Test applied: exactly GSM8954641 and GSM8954642 are 'simulated Earth gravity' in GEO and 'random positioning machine' at NASA
+(downloaded 0.21 MB in 7 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

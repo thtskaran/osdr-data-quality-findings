@@ -1,0 +1,16 @@
+I4-RP1 6 ['### Data Note 2', 'Positive logFC = highe', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+I4-RP1 7 ['', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'I4-RP1', 'I4-RP1', 'I4-RP1', 'I4-RP1', 'I4-RP1', 'I4-RP1']
+I4-RP1 8 ['', 'C001', 'C001', 'C002', 'C002', 'C003', 'C003', 'C004', 'C004', 'C001', 'C001', 'C002', 'C002', 'C003', 'C003', 'C004', 'C004', 'DESeq2', 'DESeq2', 'DESeq2', 'pipeline-transcriptome', 'pipeline-transcriptome', 'pipeline-transcriptome']
+I4-RP1 9 ['', 'R+1', 'R+45', 'R+1', 'R+45', 'R+1', 'R+45', 'R+1', 'R+45', 'R+1', 'R+45', 'R+1', 'R+45', 'R+1', 'R+45', 'R+1', 'R+45', 'log2FC', 'p-value', 'adjusted p-value', 'log2FC', 'p-value', 'adjusted p-value']
+I4-RP1 10 ['ENSEMBL', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+I4-RP1 11 ['ENSG00000000003.15', '0', '1', '0', '2', '0', '0', '1', '1', '0', '1', '0', '2', '0', '0', '1', '0', '-0.009', '0.459878579176326', 'NA', '-1.60109924410436', '0.510507537652504', '0.986421242804838']
+I4-RP1 12 ['ENSG00000000005.6', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', 'NA', 'NA', 'NA', 'NA', 'NA']
+I4-RP1 dims 61862 23
+I4-FP1 6 ['### Data Note 2', 'Positive logFC = highe', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+I4-FP1 7 ['', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'featureCounts', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'salmon', 'I4-FP1', 'I4-FP1', 'I4-FP1']
+I4-FP1 8 ['', 'C001', 'C001', 'C001', 'C001', 'C002', 'C002', 'C002', 'C002', 'C003', 'C003', 'C003', 'C003', 'C004', 'C004', 'C004', 'C004', 'C001', 'C001', 'C001', 'C001', 'C002', 'C002', 'C002', 'C002', 'C003', 'C003', 'C003', 'C003', 'C004', 'C004', 'C004', 'C004', 'DESeq2', 'DESeq2', 'DESeq2']
+I4-FP1 9 ['', 'L-92', 'L-44', 'L-3', 'R+1', 'L-92', 'L-44', 'L-3', 'R+1', 'L-92', 'L-44', 'L-3', 'R+1', 'L-92', 'L-44', 'L-3', 'R+1', 'L-92', 'L-44', 'L-3', 'R+1', 'L-92', 'L-44', 'L-3', 'R+1', 'L-92', 'L-44', 'L-3', 'R+1', 'L-92', 'L-44', 'L-3', 'R+1', 'log2FC', 'p-value', 'adjusted p-value']
+I4-FP1 10 ['ENSEMBL', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+I4-FP1 11 ['ENSG00000000003.15', '1', '0', '0', '0', '0', '0', '1', '0', '0', '1', '0', '0', '0', '0', '0', '1', '1', '0', '0', '0', '0', '0', '1', '0', '0', '1', '0', '0', '0', '0', '0', '1', '0', '0.921127217152956', 'NA']
+I4-FP1 12 ['ENSG00000000005.6', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', 'NA', 'NA']
+I4-FP1 dims 61862 39

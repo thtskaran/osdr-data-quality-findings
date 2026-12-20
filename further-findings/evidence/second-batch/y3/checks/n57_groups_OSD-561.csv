@@ -1,0 +1,27 @@
+,cond,cohort,agename,agefactor
+RRRM2_Cb_FLT_ISS-T_OLD_FO12,29.week...Space.Flight...On.Earth,ISS-T,OLD,29 week
+RRRM2_Cb_FLT_ISS-T_OLD_FO13,29.week...Space.Flight...On.Earth,ISS-T,OLD,29 week
+RRRM2_Cb_FLT_ISS-T_OLD_FO15,29.week...Space.Flight...On.Earth,ISS-T,OLD,29 week
+RRRM2_Cb_FLT_ISS-T_OLD_FO18,29.week...Space.Flight...On.Earth,ISS-T,OLD,29 week
+RRRM2_Cb_GC_ISS-T_OLD_GO14,29.week...Ground.Control...On.Earth,ISS-T,OLD,29 week
+RRRM2_Cb_GC_ISS-T_OLD_GO15,29.week...Ground.Control...On.Earth,ISS-T,OLD,29 week
+RRRM2_Cb_GC_ISS-T_OLD_GO20,29.week...Ground.Control...On.Earth,ISS-T,OLD,29 week
+RRRM2_Cb_FLT_ISS-T_YNG_FY3,12.week...Space.Flight...On.ISS,ISS-T,YNG,12 week
+RRRM2_Cb_FLT_ISS-T_YNG_FY4,12.week...Space.Flight...On.ISS,ISS-T,YNG,12 week
+RRRM2_Cb_FLT_ISS-T_YNG_FY6,12.week...Space.Flight...On.ISS,ISS-T,YNG,12 week
+RRRM2_Cb_FLT_ISS-T_YNG_FY9,12.week...Space.Flight...On.ISS,ISS-T,YNG,12 week
+RRRM2_Cb_FLT_ISS-T_YNG_FY10,12.week...Space.Flight...On.ISS,ISS-T,YNG,12 week
+RRRM2_Cb_GC_ISS-T_YNG_GY5,12.week...Ground.Control...On.Earth,ISS-T,YNG,12 week
+RRRM2_Cb_GC_ISS-T_YNG_GY8,12.week...Ground.Control...On.Earth,ISS-T,YNG,12 week
+RRRM2_Cb_GC_ISS-T_YNG_GY10,12.week...Ground.Control...On.Earth,ISS-T,YNG,12 week
+RRRM2_Cb_FLT_LAR_OLD_FO2,29.week...Space.Flight...On.Earth,LAR,OLD,29 week
+RRRM2_Cb_FLT_LAR_OLD_FO3,29.week...Space.Flight...On.Earth,LAR,OLD,29 week
+RRRM2_Cb_FLT_LAR_OLD_FO5,29.week...Space.Flight...On.Earth,LAR,OLD,29 week
+RRRM2_Cb_GC_LAR_OLD_GO12,29.week...Ground.Control...On.Earth,LAR,OLD,29 week
+RRRM2_Cb_GC_LAR_OLD_GO13,29.week...Ground.Control...On.Earth,LAR,OLD,29 week
+RRRM2_Cb_GC_LAR_OLD_GO15,29.week...Ground.Control...On.Earth,LAR,OLD,29 week
+RRRM2_Cb_FLT_LAR_YNG_FY7,12.week...Space.Flight...On.Earth,LAR,YNG,12 week
+RRRM2_Cb_FLT_LAR_YNG_FY10,12.week...Space.Flight...On.Earth,LAR,YNG,12 week
+RRRM2_Cb_GC_LAR_YNG_GY1,12.week...Ground.Control...On.Earth,LAR,YNG,12 week
+RRRM2_Cb_GC_LAR_YNG_GY4,12.week...Ground.Control...On.Earth,LAR,YNG,12 week
+RRRM2_Cb_GC_LAR_YNG_GY5,12.week...Ground.Control...On.Earth,LAR,YNG,12 week

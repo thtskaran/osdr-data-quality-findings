@@ -1,0 +1,20 @@
+D1 shapes (22810, 53) (22810, 53)
+['GSM1506014_1', 'GSM1506015_1', 'GSM1506016_1'] ['GSM1506014', 'GSM1506015', 'GSM1506016'] 44 44
+suffix _1 in 46: 44  in 320: 0
+['TAIR', 'SYMBOL', 'GENENAME', 'REFSEQ', 'ENTREZID', 'STRING_id', 'GOSLIM_IDS', 'ProbesetID', 'count_ENSEMBL_mappings', 'GSM1506014_1']
+common sample cols 44
+same index True values equal exactly True max abs diff 0.0
+193 218 columns 32 32 pairs >50% equal: 16 fully identical: 16
+218 281 columns 32 32 pairs >50% equal: 16 fully identical: 12
+   not identical ('SAMN06465174', 'SAMN06468828', np.float64(0.9998), 8)
+   not identical ('SAMN06465172', 'SAMN06468836', np.float64(0.9478), 1713)
+   not identical ('SAMN06465270', 'SAMN06468814', np.float64(0.9995), 16)
+   not identical ('SAMN06465268', 'SAMN06468813', np.float64(0.9284), 2352)
+313 314 columns 18 17 pairs >50% equal: 6 fully identical: 6
+720/825 md5 entries 122 82 shared md5 42
+                                         0                                 1
+0        raw_multiqc_GLbulkRNAseq_data.zip  a55c213e031aa6b08b3305f6de429fcb
+1            raw_multiqc_GLbulkRNAseq.html  9e8a0e75202f9c1da5d3310b589d3afa
+2  GSM8394983_GLbulkRNAseq_R1_raw.fastq.gz  ba23209414432129b1557ca4d52c339a
+                  ENSEMBL SYMBOL
+35189  ENSMUSG00000118841  Rn7s2

@@ -1,0 +1,116 @@
+extra qc cols: ['uniquely_mapped_percent', 'multimapped_percent', 'multimapped_toomany_percent', 'unmapped_tooshort_percent', 'unmapped_other_percent', 'overall_alignment_rate', 'aligned_none', 'aligned_one', 'aligned_multi', 'num_assigned', 'pct_assigned', 'num_unassigned_nofeatures']
+Female samples, sex markers:
+                                                     cond    Xist  Ychr_sum  X_escapee_sum  Kdm6a  Eif2s3x   Ddx3x  Kdm5c  Xlinked_sample_cpm
+GSM8394962             Female...mixed.radiation...440.day  130.84       0.0         384.04  16.67   130.37  155.61  81.39             2181.34
+GSM8394963             Female...mixed.radiation...440.day  120.47       0.0         371.61  16.95   129.72  148.69  76.26             2212.34
+GSM8394964             Female...mixed.radiation...440.day  129.96       0.0         386.81  17.86   130.16  154.64  84.15             2198.81
+GSM8394965             Female...mixed.radiation...440.day  136.73       0.0         379.68  15.93   136.41  156.39  70.95             2049.92
+GSM8394966             Female...mixed.radiation...440.day  129.89       0.0         372.44  17.87   133.23  159.71  61.63             2280.12
+GSM8394967             Female...sham.irradiated...440.day   99.34       0.0         303.63  14.27   110.70  135.25  43.41             2110.20
+GSM8394968             Female...sham.irradiated...440.day  121.29       0.0         358.66  16.26   127.96  149.50  64.94             2231.44
+GSM8394969             Female...sham.irradiated...440.day   96.78       0.0         307.01  11.22   108.47  131.67  55.65             2156.83
+GSM8394970             Female...sham.irradiated...440.day  137.24       0.0         378.70  18.73   125.74  164.73  69.49             2246.90
+GSM8394971             Female...sham.irradiated...440.day  170.32       0.0         394.26  16.11   125.60  194.29  58.26             2275.71
+GSM8394977  Female...cesium.137.gamma.radiation...440.day  113.51       0.0         372.47  16.49   131.52  162.77  61.68             2104.72
+GSM8394978  Female...cesium.137.gamma.radiation...440.day  134.28       0.0         390.78  16.01   123.66  178.64  72.47             2142.07
+GSM8394979  Female...cesium.137.gamma.radiation...440.day  138.94       0.0         371.55  18.65   124.89  168.75  59.25             2163.23
+GSM8394980  Female...cesium.137.gamma.radiation...440.day  120.77       0.0         369.76  20.93   123.73  173.79  51.32             2153.09
+GSM8394981  Female...cesium.137.gamma.radiation...440.day  132.97       0.0         396.45  23.26   131.34  177.98  63.88             2274.92
+GSM8394982             Female...mixed.radiation...550.day  116.87       0.0         351.73  17.43   124.64  152.90  56.76             2220.95
+GSM8394983             Female...mixed.radiation...550.day  119.12       0.0         380.76  19.48   133.11  167.36  60.81             2436.76
+GSM8394984             Female...mixed.radiation...550.day  182.07       0.0         263.22  13.53    89.74  113.81  46.14             1863.85
+GSM8394985             Female...mixed.radiation...550.day  137.02       0.0         256.86   9.65    99.11  105.82  42.28             1816.30
+GSM8394986             Female...mixed.radiation...550.day  228.37       0.0         167.98   9.13    53.57   67.11  38.18             1440.70
+GSM8394987             Female...sham.irradiated...550.day  104.07       0.0         340.04  14.18   125.74  146.33  53.79             2112.68
+GSM8394988             Female...sham.irradiated...550.day  133.35       0.0         357.63  17.24   125.30  162.75  52.33             2240.24
+GSM8394989             Female...sham.irradiated...550.day   94.61       0.0         267.06   9.22    93.22  102.12  62.50             1960.85
+GSM8394990             Female...sham.irradiated...550.day  105.98       0.0         343.76  16.29   124.57  152.21  50.68             2207.36
+GSM8394991             Female...sham.irradiated...550.day  131.25       0.0         379.44  16.73   129.49  165.21  68.02             2121.75
+GSM8394997  Female...cesium.137.gamma.radiation...550.day  113.34       0.0         367.27  16.07   136.33  161.12  53.75             2148.51
+GSM8394998  Female...cesium.137.gamma.radiation...550.day  111.65       0.0         380.94  18.53   129.64  174.49  58.28             2287.25
+GSM8394999  Female...cesium.137.gamma.radiation...550.day    0.12       0.0         261.70   9.77    83.68  128.55  39.69             2145.71
+GSM8395000  Female...cesium.137.gamma.radiation...550.day  119.01       0.0         399.61  19.05   141.80  176.95  61.82             2270.84
+GSM8395001  Female...cesium.137.gamma.radiation...550.day  105.53       0.0         379.24  17.80   134.38  167.71  59.35             2240.67
+Male summary:
+        Xist  Ychr_sum  X_escapee_sum  Xlinked_sample_cpm
+count  30.00     30.00          30.00               30.00
+mean    0.19    103.46         226.24             2088.62
+std     0.16     16.14          28.28              112.84
+min     0.00     73.70         167.55             1801.70
+25%     0.06     91.69         208.19             2021.11
+50%     0.21    102.00         227.04             2107.51
+75%     0.32    114.05         248.81             2151.41
+max     0.50    136.01         286.76             2368.26
+
+SAMPLE vs others:
+                                    sample  female_median    female_min    female_max   male_median
+lib_counts                    1.647615e+07   1.984772e+07  1.621326e+07  2.515586e+07  1.822375e+07
+Xist                          1.230000e-01   1.212900e+02  9.460600e+01  2.283740e+02  2.130000e-01
+Tsix                          0.000000e+00   5.400000e-02  0.000000e+00  5.130000e-01  8.100000e-02
+Ddx3y                         0.000000e+00   0.000000e+00  0.000000e+00  0.000000e+00  4.106000e+01
+Eif2s3y                       0.000000e+00   0.000000e+00  0.000000e+00  0.000000e+00  4.002200e+01
+Kdm5d                         0.000000e+00   0.000000e+00  0.000000e+00  0.000000e+00  1.035900e+01
+Uty                           0.000000e+00   0.000000e+00  0.000000e+00  0.000000e+00  1.042800e+01
+Zfy1                          0.000000e+00   0.000000e+00  0.000000e+00  0.000000e+00  0.000000e+00
+Zfy2                          0.000000e+00   0.000000e+00  0.000000e+00  0.000000e+00  0.000000e+00
+Usp9y                         0.000000e+00   0.000000e+00  0.000000e+00  0.000000e+00  0.000000e+00
+Sry                           0.000000e+00   0.000000e+00  0.000000e+00  0.000000e+00  0.000000e+00
+Ychr_sum                      0.000000e+00   0.000000e+00  0.000000e+00  0.000000e+00  1.020020e+02
+Kdm6a                         9.772000e+00   1.667100e+01  9.128000e+00  2.325500e+01  8.549000e+00
+Kdm5c                         3.969400e+01   5.935100e+01  3.817900e+01  8.414500e+01  3.440500e+01
+Eif2s3x                       8.368400e+01   1.257440e+02  5.356500e+01  1.417960e+02  7.247500e+01
+Ddx3x                         1.285490e+02   1.597100e+02  6.710600e+01  1.942940e+02  1.069350e+02
+Utx                           0.000000e+00   0.000000e+00  0.000000e+00  0.000000e+00  0.000000e+00
+X_escapee_sum                 2.616990e+02   3.716120e+02  1.679780e+02  3.996120e+02  2.270450e+02
+heart_cardiomyocyte_cpm       6.492848e+04   6.564641e+04  5.463356e+04  7.569032e+04  6.701328e+04
+skeletal_cpm                  2.268393e+03   2.047543e+03  1.686683e+03  3.721864e+03  2.218401e+03
+liver_cpm                     1.032000e+00   8.510000e-01  4.300000e-02  9.521000e+00  3.660000e-01
+blood_cpm                     1.595850e+02   4.155350e+02  1.204030e+02  4.812552e+03  4.097240e+02
+adipose_cpm                   4.749900e+02   3.777060e+02  2.981410e+02  5.124200e+02  3.837010e+02
+kidney_cpm                    1.457000e+00   1.372000e+00  8.370000e-01  2.500000e+00  1.302000e+00
+Xlinked_sample_cpm            2.145706e+03   2.181343e+03  1.440696e+03  2.436762e+03  2.107508e+03
+read_depth                    2.014994e+07   2.481244e+07  2.005247e+07  3.259153e+07  2.299230e+07
+rrna_contamination            1.750000e+00   2.640000e+00  6.300000e-01  1.182000e+01  5.490000e+00
+gene_detected_gt10            1.400600e+04   1.427000e+04  1.373900e+04  1.467500e+04  1.416250e+04
+gene_detected_gt10_pct        2.449200e+01   2.495400e+01  2.402500e+01  2.566200e+01  2.476600e+01
+raw_percent_duplicates_f      6.462400e+01   7.015500e+01  6.634400e+01  7.641200e+01  7.244800e+01
+raw_percent_gc_f              4.700000e+01   4.700000e+01  4.600000e+01  4.900000e+01  4.700000e+01
+raw_quality_score_mean_f      3.607100e+01   3.609100e+01  3.599500e+01  3.635200e+01  3.628600e+01
+trimmed_percent_duplicates_f  6.461900e+01   7.016000e+01  6.635000e+01  7.641400e+01  7.245000e+01
+uniquely_mapped_percent       7.766000e+01   7.642000e+01  7.041000e+01  7.912000e+01  7.844500e+01
+multimapped_percent           1.888000e+01   2.002000e+01  1.581000e+01  2.522000e+01  1.854500e+01
+multimapped_toomany_percent   2.000000e-02   2.000000e-02  2.000000e-02  3.000000e-02  2.000000e-02
+unmapped_tooshort_percent     3.400000e+00   4.110000e+00  1.300000e+00  5.170000e+00  3.020000e+00
+unmapped_other_percent        4.000000e-02   5.000000e-02  3.000000e-02  1.000000e-01  5.000000e-02
+overall_alignment_rate                 NaN            NaN           NaN           NaN           NaN
+aligned_none                           NaN            NaN           NaN           NaN           NaN
+aligned_one                            NaN            NaN           NaN           NaN           NaN
+aligned_multi                          NaN            NaN           NaN           NaN           NaN
+num_assigned                           NaN            NaN           NaN           NaN           NaN
+pct_assigned                           NaN            NaN           NaN           NaN           NaN
+num_unassigned_nofeatures              NaN            NaN           NaN           NaN           NaN
+genes_cpm_gt1                 1.321700e+04   1.306700e+04  1.282600e+04  1.332700e+04  1.311050e+04
+median_corr_to_others         9.700000e-01   9.700000e-01  9.120000e-01  9.760000e-01  9.680000e-01
+max_corr_to_other             9.850000e-01   9.870000e-01  9.720000e-01  9.950000e-01  9.850000e-01
+best match of sample: GSM8394991 0.9854117338515045
+sex                                            Female  Male
+cond                                                       
+Female...cesium.137.gamma.radiation...440.day       5     0
+Female...cesium.137.gamma.radiation...550.day       5     0
+Female...mixed.radiation...440.day                  5     0
+Female...mixed.radiation...550.day                  5     0
+Female...sham.irradiated...440.day                  5     0
+Female...sham.irradiated...550.day                  5     0
+Male...cesium.137.gamma.radiation...440.day         0     5
+Male...cesium.137.gamma.radiation...660.day         0     5
+Male...mixed.radiation...440.day                    0     5
+Male...mixed.radiation...660.day                    0     5
+Male...sham.irradiated...440.day                    0     5
+Male...sham.irradiated...660.day                    0     5
+lib_counts rank among 30 females (1=lowest): 3
+gene_detected_gt10 rank among 30 females (1=lowest): 7
+genes_cpm_gt1 rank among 30 females (1=lowest): 24
+median_corr_to_others rank among 30 females (1=lowest): 17
+heart_cardiomyocyte_cpm rank among 30 females (1=lowest): 13
+raw_percent_duplicates_f rank among 30 females (1=lowest): 1
+read_depth rank among 30 females (1=lowest): 2

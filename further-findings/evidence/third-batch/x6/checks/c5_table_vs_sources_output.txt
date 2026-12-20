@@ -1,0 +1,6 @@
+245 Mmus_C57-6T_LVR_BSL_LAR_Rep10_B3 genes 57278 rows differing >0.01: 0 max abs diff 0.0 table sum 82596869 genes.results sum 82596869
+245 Mmus_C57-6T_LVR_FLT_ISS-T_Rep7_F2 genes 57278 rows differing >0.01: 0 max abs diff 0.0 table sum 77681752 genes.results sum 77681752
+245 Mmus_C57-6T_LVR_GC_LAR_Rep4_G5 genes 57278 rows differing >0.01: 0 max abs diff 0.0 table sum 95433959 genes.results sum 95433959
+511 RRRM1_MG_GC_LAR_OLD_GL16 genes 57278 rows differing >0.01: 0 max abs diff 0.0 table sum 27105861 genes.results sum 27105861
+511 RRRM1_MG_GC_LAR_YNG_GL17 genes 57278 rows differing >0.01: 0 max abs diff 0.0 table sum 49129254 genes.results sum 49129254
+511 RRRM1_MG_GC_LAR_YNG_GL2 genes 57278 rows differing >0.01: 0 max abs diff 0.0 table sum 49021328 genes.results sum 49021328

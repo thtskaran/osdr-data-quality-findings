@@ -1,0 +1,154 @@
+=== OSD-38: 295 files; newest date_updated 2026-10-06 06:09 UTC (GLDS-38_rna-seq_raw_md5sum_GLbulkRNAseq.tsv)
+    category GeneLab Processed RNA-Seq Files: 224
+    category Membrane Proteomics Data Files: 9
+    category RNA-Seq: 52
+    category Soluble Proteomics Data Files: 9
+    category Study Metadata Files: 1
+    current-generation (GLbulkRNAseq/GLmicroarray) files: 224; GeneLab processed files: 224
+    non-raw files: same size 45, different 0, not in local copy 142
+    2026-10-06      124563  OSD-38_metadata_OSD-38-ISA.zip
+    2026-10-06        5310  GLDS-38_rna_seq_bulkRNASeq_v2_runsheet.csv
+    2026-10-06         735  GLDS-38_rna_seq_contrasts_GLbulkRNAseq.csv
+    2026-10-06         765  GLDS-38_rna_seq_SampleTable_GLbulkRNAseq.csv
+    2017-09-21        4164  GLDS-38_soluble_BRIC20_soluble_ISA.zip
+    2017-09-21        4198  GLDS-38_membrane_BRIC20_membrane_ISA.zip
+=== OSD-476: 457 files; newest date_updated 2026-08-15 01:15 UTC (GLDS-476_rna_seq_processed_md5sum_GLbulkRNAseq.tsv)
+    category GeneLab Processed RNA-Seq Files: 349
+    category Morphometric Photography: 65
+    category RNA-Seq: 41
+    category Study Metadata Files: 1
+    category Supplemental Materials: 1
+    current-generation (GLbulkRNAseq/GLmicroarray) files: 350; GeneLab processed files: 349
+    non-raw files: same size 54, different 0, not in local copy 183
+    2026-08-15      131800  OSD-476_metadata_OSD-476-ISA.zip
+    2026-08-15        1079  GLDS-476_rna_seq_contrasts_GLbulkRNAseq.csv
+    2026-08-15         719  GLDS-476_rna_seq_SampleTable_GLbulkRNAseq.csv
+=== OSD-510: 656 files; newest date_updated 2026-08-15 01:19 UTC (GLDS-510_rna_seq_GSM3072302_GLbulkRNAseq_Aligned.sortedByCoord_sorted.out.bam)
+    category GeneLab Processed RNA-Seq Files: 606
+    category RNA-Seq: 49
+    category Study Metadata Files: 1
+    current-generation (GLbulkRNAseq/GLmicroarray) files: 606; GeneLab processed files: 606
+    non-raw files: same size 64, different 0, not in local copy 256
+    2026-08-15      213567  OSD-510_metadata_GLDS-510-ISA.zip
+    2026-08-15       13007  GLDS-510_rna_seq_bulkRNASeq_v2_runsheet.csv
+    2026-08-15       37035  GLDS-510_rna_seq_contrasts_GLbulkRNAseq.csv
+    2026-08-15        2939  GLDS-510_rna_seq_SampleTable_GLbulkRNAseq.csv
+=== OSD-301: 37 files; newest date_updated 2025-04-01 03:53 UTC (OSD-301_metadata_PRJNA606141-ISA.zip)
+    category RNA-Seq: 36
+    category Study Metadata Files: 1
+    current-generation (GLbulkRNAseq/GLmicroarray) files: 0; GeneLab processed files: 0
+    non-raw files: same size 0, different 0, not in local copy 1
+    2025-04-01       27108  OSD-301_metadata_PRJNA606141-ISA.zip
+=== OSD-531: 5 files; newest date_updated 2026-10-07 02:22 UTC (OSD-531_metadata_OSD-531-ISA.zip)
+    category Microarray Data Files: 4
+    category Study Metadata Files: 1
+    current-generation (GLbulkRNAseq/GLmicroarray) files: 0; GeneLab processed files: 0
+    non-raw files: same size 0, different 0, not in local copy 1
+    2026-10-07       21464  OSD-531_metadata_OSD-531-ISA.zip
+=== OSD-565: 605 files; newest date_updated 2025-03-21 01:21 UTC (OSD-565_metadata_OSD-565-ISA.zip)
+    category GeneLab Processed RNA-Seq Files: 513
+    category RNA-Seq: 91
+    category Study Metadata Files: 1
+    current-generation (GLbulkRNAseq/GLmicroarray) files: 0; GeneLab processed files: 513
+    non-raw files: same size 101, different 0, not in local copy 189
+    2025-03-21      144210  OSD-565_metadata_OSD-565-ISA.zip
+    2023-04-05       16956  GLDS-558_rna_seq_bulkRNASeq_v1_runsheet.csv
+    2023-04-06       21191  GLDS-558_rna_seq_contrasts.csv
+    2023-04-06        2712  GLDS-558_rna_seq_SampleTable.csv
+=== OSD-217: 414 files; newest date_updated 2024-06-26 04:33 UTC (OSD-217_metadata_OSD-217-ISA.zip)
+    category GeneLab Processed RNA-Seq Files: 251
+    category RNA-Seq: 74
+    category Study Metadata Files: 1
+    category Whole Genome Bisulfite Sequencing: 88
+    current-generation (GLbulkRNAseq/GLmicroarray) files: 0; GeneLab processed files: 251
+    non-raw files: same size 32, different 0, not in local copy 166
+    2024-06-26       87442  OSD-217_metadata_OSD-217-ISA.zip
+    2022-03-01         573  GLDS-217_rna_seq_SampleTable.csv
+    2022-03-01        1139  GLDS-217_rna_seq_contrasts.csv
+=== OSD-416: 97 files; newest date_updated 2024-06-26 02:55 UTC (OSD-416_metadata_GLDS-416-ISA.zip)
+    category Study Metadata Files: 1
+    category Whole Genome Bisulfite Sequencing Data: 96
+    current-generation (GLbulkRNAseq/GLmicroarray) files: 0; GeneLab processed files: 0
+    non-raw files: same size 0, different 0, not in local copy 1
+    2024-06-26      103540  OSD-416_metadata_GLDS-416-ISA.zip
+=== OSD-205: 44 files; newest date_updated 2023-10-27 03:10 UTC (GLDS-205_array_SampleTable.csv)
+    category GeneLab Processed Microarray Data Files: 11
+    category Microarray Data Files: 32
+    category Study Metadata Files: 1
+    current-generation (GLbulkRNAseq/GLmicroarray) files: 0; GeneLab processed files: 11
+    non-raw files: same size 9, different 0, not in local copy 35
+    2023-10-27        1355  GLDS-205_array_contrasts.csv
+    2023-10-27       45645  OSD-205_metadata_GSE95388-ISA.zip
+    2023-10-27        8275  GLDS-205_array_microarray_v0_runsheet.csv
+    2023-10-27        1111  GLDS-205_array_SampleTable.csv
+=== OSD-147: 33 files; newest date_updated 2023-10-04 01:17 UTC (GLDS-147_array_raw_intensities_probe.csv)
+    category GeneLab Processed Microarray Data Files: 11
+    category Microarray Data Files: 21
+    category Study Metadata Files: 1
+    current-generation (GLbulkRNAseq/GLmicroarray) files: 0; GeneLab processed files: 11
+    non-raw files: same size 12, different 0, not in local copy 21
+    2023-10-04        1331  GLDS-147_array_contrasts.csv
+    2023-10-04       44159  OSD-147_metadata_GLDS-147-ISA.zip
+    2023-10-04        5744  GLDS-147_array_microarray_v0_runsheet.csv
+    2023-10-04        1238  GLDS-147_array_SampleTable.csv
+=== OSD-210: 6 files; newest date_updated 2026-12-02 01:37 UTC (OSD-210_metadata_OSD-210-ISA.zip)
+    category Study Metadata Files: 1
+    category Whole Genome Sequencing Data: 5
+    current-generation (GLbulkRNAseq/GLmicroarray) files: 0; GeneLab processed files: 0
+    non-raw files: same size 0, different 0, not in local copy 1
+    2026-12-02       25085  OSD-210_metadata_OSD-210-ISA.zip
+=== OSD-120: 851 files; newest date_updated 2026-02-20 05:53 UTC (OSD-120_metadata_OSD-120-ISA.zip)
+    category GeneLab Processed RNA-Seq Files: 608
+    category Morphometric Photography: 204
+    category RNA-Seq: 36
+    category Study Metadata Files: 1
+    category Supplemental Materials: 2
+    current-generation (GLbulkRNAseq/GLmicroarray) files: 607; GeneLab processed files: 608
+    non-raw files: same size 89, different 0, not in local copy 198
+    2026-02-20      264869  OSD-120_metadata_OSD-120-ISA.zip
+    2026-02-06       25883  GLDS-120_rna_seq_contrasts_GLbulkRNAseq.csv
+    2026-02-06        3567  GLDS-120_rna_seq_SampleTable_GLbulkRNAseq.csv
+    2026-02-06       19886  GLDS-120_rna_seq_bulkRNASeq_v2_runsheet.csv
+=== OSD-193: 579 files; newest date_updated 2026-02-20 05:54 UTC (OSD-193_metadata_APEX03-2_RNA-Seq_Col0-ISA.zip)
+    category GeneLab Processed RNA-Seq Files: 544
+    category RNA-Seq: 34
+    category Study Metadata Files: 1
+    current-generation (GLbulkRNAseq/GLmicroarray) files: 544; GeneLab processed files: 544
+    non-raw files: same size 80, different 0, not in local copy 211
+    2026-02-20      153021  OSD-193_metadata_APEX03-2_RNA-Seq_Col0-ISA.zip
+    2026-02-14       12274  GLDS-193_rna_seq_bulkRNASeq_v2_runsheet.csv
+    2026-02-14        7179  GLDS-193_rna_seq_contrasts_GLbulkRNAseq.csv
+    2026-02-14        1439  GLDS-193_rna_seq_SampleTable_GLbulkRNAseq.csv
+=== OSD-625: 19 files; newest date_updated 2024-06-06 22:14 UTC (GLDS-648_GTargetCCSEM-seq_raw_multiqc_GLMethylSeq_report.zip)
+    category GeneLab Processed Targeted Circular Consensus Sequencing Enzymatic Methyl-seq: 1
+    category Study Metadata Files: 1
+    category Targeted Circular Consensus Sequencing Enzymatic Methyl-seq: 17
+    current-generation (GLbulkRNAseq/GLmicroarray) files: 0; GeneLab processed files: 1
+    non-raw files: same size 1, different 0, not in local copy 2
+    2024-06-06       44893  OSD-625_metadata_OSD-625-ISA.zip
+=== OSD-321: 604 files; newest date_updated 2026-08-25 00:35 UTC (GLDS-321_rna_seq_GSM4486031_GLbulkRNAseq_Aligned.sortedByCoord_sorted.out.bam)
+    category GeneLab Processed RNA-Seq Files: 558
+    category RNA-Seq: 45
+    category Study Metadata Files: 1
+    current-generation (GLbulkRNAseq/GLmicroarray) files: 558; GeneLab processed files: 558
+    non-raw files: same size 60, different 0, not in local copy 236
+    2026-08-25      205552  OSD-321_metadata_OSD-321-ISA.zip
+    2026-08-25       11073  GLDS-321_rna_seq_bulkRNASeq_v2_runsheet.csv
+    2026-08-25       11135  GLDS-321_rna_seq_contrasts_GLbulkRNAseq.csv
+    2026-08-25        1931  GLDS-321_rna_seq_SampleTable_GLbulkRNAseq.csv
+=== OSD-44: 24 files; newest date_updated 2024-08-05 22:58 UTC (GLDS-44_array_processed_md5sum_GLmicroarray.tsv)
+    category GeneLab Processed Microarray Data Files: 11
+    category Microarray Data Files: 12
+    category Study Metadata Files: 1
+    current-generation (GLbulkRNAseq/GLmicroarray) files: 10; GeneLab processed files: 11
+    non-raw files: same size 9, different 0, not in local copy 3
+    2024-08-05       30566  OSD-44_metadata_OSD-44-ISA.zip
+    2024-08-05        5263  GLDS-44_array_microarray_v0_runsheet.csv
+    2024-08-05        1307  GLDS-44_array_contrasts_GLmicroarray.csv
+    2024-08-05         713  GLDS-44_array_SampleTable_GLmicroarray.csv
+=== OSD-436: 22 files; newest date_updated 2023-07-17 23:27 UTC (OSD-436_metadata_GLDS-436-ISA.zip)
+    category Microarray Data Files: 21
+    category Study Metadata Files: 1
+    current-generation (GLbulkRNAseq/GLmicroarray) files: 0; GeneLab processed files: 0
+    non-raw files: same size 0, different 0, not in local copy 22
+    2023-07-17       45594  OSD-436_metadata_GLDS-436-ISA.zip

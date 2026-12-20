@@ -1,0 +1,31 @@
+common probesets 35556 geo (35557, 8)
+            GSM424746    GSM424747    GSM424837
+10501265  3549.032327  3051.367013  3510.133048
+10605475    16.685280    16.009718    14.424136
+10438378   296.726713   366.868951   418.292987
+            Mmus_C57-6CR_BMSC_FLT_1G_not-ind  ...  Mmus_C57-6CR_BMSC_FLT_uG_not-ind
+ProbesetID                                    ...                                  
+10501265                           11.787574  ...                         11.587845
+10605475                            4.038641  ...                          3.950704
+10438378                            8.204280  ...                          8.504981
+
+[3 rows x 3 columns]
+                                  GSM424746  GSM424747  GSM424837  GSM424838  GSM424839  GSM424841  GSM424843  GSM424851
+Mmus_C57-6CR_BMSC_FLT_1G_not-ind      1.000      0.981      0.962      0.973      0.974      0.962      0.959      0.962
+Mmus_C57-6CR_BMSC_FLT_1G_os-ind       0.962      0.945      0.989      0.949      0.943      1.000      0.989      0.984
+Mmus_C57-6CR_BMSC_FLT_uG_not-ind      0.981      1.000      0.939      0.975      0.976      0.945      0.946      0.944
+Mmus_C57-6CR_BMSC_FLT_uG_os-ind       0.974      0.977      0.941      0.983      1.000      0.942      0.952      0.955
+Mmus_C57-6CR_BMSC_GC_not-ind          0.959      0.946      0.988      0.957      0.952      0.989      1.000      0.990
+Mmus_C57-6CR_BMSC_GC_os-ind           0.973      0.975      0.943      1.000      0.983      0.949      0.957      0.960
+Mmus_C57-6CR_BMSC_VIV_not-ind         0.962      0.939      1.000      0.943      0.941      0.989      0.988      0.985
+Mmus_C57-6CR_BMSC_VIV_os-ind          0.962      0.943      0.985      0.960      0.955      0.984      0.990      1.000
+
+best GSM for each NASA column:
+Mmus_C57-6CR_BMSC_FLT_1G_not-ind best= GSM424746 1.0 second GSM424747 0.9809 | sample-table GSM: GSM424746 1 | attached file: GLDS-29_microarray_GSM424746.CEL
+Mmus_C57-6CR_BMSC_FLT_1G_os-ind best= GSM424841 1.0 second GSM424837 0.9893 | sample-table GSM: GSM424838 1 | attached file: GLDS-29_microarray_GSM424841.CEL
+Mmus_C57-6CR_BMSC_FLT_uG_not-ind best= GSM424747 1.0 second GSM424746 0.9809 | sample-table GSM: GSM424747 1 | attached file: GLDS-29_microarray_GSM424747.CEL
+Mmus_C57-6CR_BMSC_FLT_uG_os-ind best= GSM424839 1.0 second GSM424838 0.9827 | sample-table GSM: GSM424839 1 | attached file: GLDS-29_microarray_GSM424839.CEL
+Mmus_C57-6CR_BMSC_GC_not-ind best= GSM424843 1.0 second GSM424851 0.9903 | sample-table GSM: GSM424841 1 | attached file: GLDS-29_microarray_GSM424843.CEL
+Mmus_C57-6CR_BMSC_GC_os-ind best= GSM424838 1.0 second GSM424839 0.9826 | sample-table GSM: GSM424843 1 | attached file: GLDS-29_microarray_GSM424838.CEL
+Mmus_C57-6CR_BMSC_VIV_not-ind best= GSM424837 1.0 second GSM424841 0.9892 | sample-table GSM: GSM424837 1 | attached file: GLDS-29_microarray_GSM424837.CEL
+Mmus_C57-6CR_BMSC_VIV_os-ind best= GSM424851 1.0 second GSM424843 0.9903 | sample-table GSM: GSM424851 1 | attached file: GLDS-29_microarray_GSM424851.CEL

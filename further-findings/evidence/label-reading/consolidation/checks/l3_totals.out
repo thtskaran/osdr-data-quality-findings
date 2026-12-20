@@ -1,0 +1,33 @@
+claims 122 by sheet series Counter({'LA': 45, 'LB': 41, 'LP': 36}) | extra items 8
+
+FINAL verdict by tier, the 122 claims:
+  ('CANNOT DETERMINE', '3') 1
+  ('CANNOT DETERMINE', 'n/a') 8
+  ('CONFIRMED', '1') 11
+  ('CONFIRMED', '2') 17
+  ('CONFIRMED', '3') 12
+  ('CONFIRMED IN PART', '1') 1
+  ('CONFIRMED IN PART', '2') 5
+  ('CONFIRMED IN PART', '3') 9
+  ('KNOWN (re-found, not counted)', 'n/a') 15
+  ('NOT CONFIRMED', 'n/a') 43
+verdict totals: Counter({'NOT CONFIRMED': 43, 'CONFIRMED': 40, 'CONFIRMED IN PART': 15, 'KNOWN (re-found, not counted)': 15, 'CANNOT DETERMINE': 9})
+
+First check verdicts (normalised): Counter({'NOT CONFIRMED': 43, 'CONFIRMED': 42, 'CONFIRMED IN PART': 15, 'KNOWN (re-found, not counted)': 13, 'CANNOT DETERMINE': 9})
+
+Extra items: [('LX01', 'CONFIRMED (single check)', '3'), ('LX02', 'CONFIRMED (single check)', '3'), ('LX03', 'UNVERIFIED (single check, first read of each file only)', '3'), ('LX04', 'NOT AN ERROR OF NASA (archive contradicts itself)', ''), ('LX05', 'UNVERIFIED (not examined further)', ''), ('LX06', 'UNVERIFIED (not resolved)', ''), ('LX07', 'NOT AN ERROR OF NASA (archive remarks, no NASA action)', ''), ('LX08', 'CONFIRMED (single check)', '3')]
+
+CONFIRMED (strict, incl. single-check extras): Counter({'2': 17, '3': 15, '1': 11}) 43
+CONFIRMED IN PART: Counter({'3': 9, '2': 5, '1': 1}) 15
+ tier 1 confirmed: [('LA02', 'OSD-14'), ('LA03', 'OSD-276'), ('LA04', 'OSD-128'), ('LB01', 'OSD-86'), ('LB02', 'OSD-280'), ('LB05', 'OSD-178'), ('LB07', 'OSD-350'), ('LB10', 'OSD-936'), ('LB27', 'OSD-192'), ('LP01', 'OSD-301'), ('LP02', 'OSD-531')]
+ tier 2 confirmed: [('LA01', 'OSD-340'), ('LA05', 'OSD-255'), ('LA07', 'OSD-303'), ('LA08', 'OSD-54'), ('LA35', 'OSD-354'), ('LA45', 'OSD-1005'), ('LA46', 'OSD-183'), ('LB13', 'OSD-794'), ('LB22', 'OSD-455'), ('LB25', 'OSD-302'), ('LB11', 'OSD-279'), ('LB12', 'OSD-916'), ('LB26', 'OSD-295'), ('LP07', 'OSD-120'), ('LP15', 'OSD-625'), ('LP16', 'OSD-210'), ('LP24', 'OSD-476')]
+ tier 3 confirmed: [('LB06', 'OSD-178'), ('LB28', 'OSD-192'), ('LB29', 'OSD-294'), ('LB30', 'OSD-258'), ('LP05', 'OSD-321'), ('LP06', 'OSD-321'), ('LP11', 'OSD-427'), ('LP13', 'OSD-193'), ('LP14', 'OSD-625'), ('LP20', 'OSD-147'), ('LP26', 'OSD-510'), ('LP36', 'OSD-120'), ('LX01', 'OSD-280'), ('LX02', 'OSD-565'), ('LX08', 'OSD-304')]
+ cip: [('LA06', 'OSD-132', '3'), ('LA15', 'OSD-11', '2'), ('LA20', 'OSD-532', '2'), ('LA23', 'OSD-288', '3'), ('LA24', 'OSD-9', '3'), ('LA28', 'OSD-524', '2'), ('LA30', 'OSD-793', '3'), ('LA32', 'OSD-35', '3'), ('LA39', 'OSD-278', '2'), ('LA42', 'OSD-722', '3'), ('LB24', 'OSD-311', '2'), ('LB31', 'OSD-51', '3'), ('LB32', 'OSD-26', '3'), ('LP04', 'OSD-321', '3'), ('LP17', 'OSD-565', '1')]
+
+studies with a new strict-CONFIRMED finding: tier 1 11 ['OSD-14', 'OSD-86', 'OSD-128', 'OSD-178', 'OSD-192', 'OSD-276', 'OSD-280', 'OSD-301', 'OSD-350', 'OSD-531', 'OSD-936']
+ tier 1 or 2 28 | any tier 37
+
+earlier confirmed rows name 63 studies (siblings included)
+new studies also in an earlier confirmed row, any tier: ['OSD-147', 'OSD-455', 'OSD-476', 'OSD-510']
+new tier-1 studies also earlier tier-1: []
+new tier-1 or 2 studies also earlier tier-1 or 2: ['OSD-455', 'OSD-476']

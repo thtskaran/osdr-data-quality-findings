@@ -1,0 +1,49 @@
+(18952, 18)
+common probesets 18952
+NASA processed-table column -> best-correlated GEO sample (r)
+                            best_GSM    r  ...  stage_ok  group_ok
+FLT_3rd-Instar-Larva_Rep1  GSM588948  1.0  ...     False     False
+FLT_3rd-Instar-Larva_Rep2  GSM588947  1.0  ...     False     False
+FLT_3rd-Instar-Larva_Rep3  GSM588946  1.0  ...     False     False
+FLT_3rd-Instar-Larva_Rep4  GSM588945  1.0  ...      True     False
+FLT_3rd-Instar-Larva_Rep5  GSM588944  1.0  ...      True     False
+FLT_3rd-Instar-Larva_Rep6  GSM588943  1.0  ...      True     False
+FLT_Adult_Rep1             GSM588942  1.0  ...     False     False
+FLT_Adult_Rep2             GSM588941  1.0  ...     False     False
+FLT_Adult_Rep3             GSM588940  1.0  ...     False     False
+GC_3rd-Instar-Larva_Rep1   GSM588939  1.0  ...     False     False
+GC_3rd-Instar-Larva_Rep2   GSM588938  1.0  ...     False     False
+GC_3rd-Instar-Larva_Rep3   GSM588937  1.0  ...     False     False
+GC_3rd-Instar-Larva_Rep4   GSM588936  1.0  ...      True     False
+GC_3rd-Instar-Larva_Rep5   GSM588935  1.0  ...      True     False
+GC_3rd-Instar-Larva_Rep6   GSM588934  1.0  ...      True     False
+GC_Adult_Rep1              GSM588933  1.0  ...     False     False
+GC_Adult_Rep2              GSM588932  1.0  ...     False     False
+GC_Adult_Rep3              GSM588931  1.0  ...     False     False
+
+[18 rows x 9 columns]
+columns whose underlying array differs from NASA label: stage 12  stage+group 18
+            yolk  larval  score yolk_call GEO_stage
+GSM588931   4.27   12.20   7.93     larva     larva
+GSM588932   4.43   12.40   7.96     larva     larva
+GSM588933   4.40   11.69   7.29     larva     larva
+GSM588934   4.37   11.56   7.19     larva     larva
+GSM588935   4.17   12.07   7.89     larva     larva
+GSM588936   4.20   12.10   7.91     larva     larva
+GSM588937  12.92    9.19  -3.74     adult     adult
+GSM588938  12.85    9.09  -3.76     adult     adult
+GSM588939  12.71    9.26  -3.45     adult     adult
+GSM588940   4.28   13.28   9.00     larva     larva
+GSM588941   4.41   13.24   8.82     larva     larva
+GSM588942   4.59   13.03   8.44     larva     larva
+GSM588943   4.57   13.42   8.85     larva     larva
+GSM588944   4.44   13.43   8.99     larva     larva
+GSM588945   4.41   13.53   9.11     larva     larva
+GSM588946  12.76    9.45  -3.31     adult     adult
+GSM588947  12.51    9.96  -2.56     adult     adult
+GSM588948  12.74    9.71  -3.03     adult     adult
+blind calls disagree with GEO labels: 0
+GEO matrix 3 clusters {'GSM588931': np.int32(3), 'GSM588932': np.int32(3), 'GSM588933': np.int32(3), 'GSM588934': np.int32(3), 'GSM588935': np.int32(3), 'GSM588936': np.int32(3), 'GSM588937': np.int32(1), 'GSM588938': np.int32(1), 'GSM588939': np.int32(1), 'GSM588940': np.int32(2), 'GSM588941': np.int32(2), 'GSM588942': np.int32(2), 'GSM588943': np.int32(2), 'GSM588944': np.int32(2), 'GSM588945': np.int32(2), 'GSM588946': np.int32(1), 'GSM588947': np.int32(1), 'GSM588948': np.int32(1)}
+GEO matrix 4 clusters {'GSM588931': np.int32(4), 'GSM588932': np.int32(4), 'GSM588933': np.int32(4), 'GSM588934': np.int32(4), 'GSM588935': np.int32(4), 'GSM588936': np.int32(4), 'GSM588937': np.int32(2), 'GSM588938': np.int32(2), 'GSM588939': np.int32(2), 'GSM588940': np.int32(3), 'GSM588941': np.int32(3), 'GSM588942': np.int32(3), 'GSM588943': np.int32(3), 'GSM588944': np.int32(3), 'GSM588945': np.int32(3), 'GSM588946': np.int32(2), 'GSM588947': np.int32(1), 'GSM588948': np.int32(1)}
+NASA table 3 clusters {'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep1': np.int32(1), 'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep2': np.int32(1), 'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep3': np.int32(1), 'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep4': np.int32(2), 'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep5': np.int32(2), 'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep6': np.int32(2), 'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_Adult_Rep1': np.int32(2), 'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_Adult_Rep2': np.int32(2), 'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_Adult_Rep3': np.int32(2), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep1': np.int32(1), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep2': np.int32(1), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep3': np.int32(1), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep4': np.int32(3), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep5': np.int32(3), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep6': np.int32(3), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_Adult_Rep1': np.int32(3), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_Adult_Rep2': np.int32(3), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_Adult_Rep3': np.int32(3)}
+NASA table 4 clusters {'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep1': np.int32(1), 'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep2': np.int32(1), 'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep3': np.int32(2), 'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep4': np.int32(3), 'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep5': np.int32(3), 'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_3rd-Instar-Larva_Rep6': np.int32(3), 'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_Adult_Rep1': np.int32(3), 'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_Adult_Rep2': np.int32(3), 'Dmel_Hml-GAL4-UAS-GFP_wo_FLT_Adult_Rep3': np.int32(3), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep1': np.int32(2), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep2': np.int32(2), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep3': np.int32(2), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep4': np.int32(4), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep5': np.int32(4), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_3rd-Instar-Larva_Rep6': np.int32(4), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_Adult_Rep1': np.int32(4), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_Adult_Rep2': np.int32(4), 'Dmel_Hml-GAL4-UAS-GFP_wo_GC_Adult_Rep3': np.int32(4)}

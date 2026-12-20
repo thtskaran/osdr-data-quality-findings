@@ -1,0 +1,17 @@
+condition,n,flagged
+Basal.Control.0.day.On.Earth.Carcass.10.to.12.week,10,1
+Basal.Control.0.day.On.Earth.Carcass.32.week,9,1
+Basal.Control.0.day.On.Earth.Upon.euthanasia.10.to.12.week,9,1
+Basal.Control.0.day.On.Earth.Upon.euthanasia.32.week,10,2
+Ground.Control.24.day.On.Earth.Carcass.10.to.12.week,10,0
+Ground.Control.24.day.On.Earth.Carcass.32.week,10,0
+Ground.Control.40.day.On.Earth.Upon.euthanasia.10.to.12.week,8,1
+Ground.Control.40.day.On.Earth.Upon.euthanasia.32.week,7,1
+Space.Flight.22.to.23.day.On.ISS.Carcass.10.to.12.week,10,1
+Space.Flight.22.to.23.day.On.ISS.Carcass.32.week,10,2
+Space.Flight.40.day.On.Earth.Upon.euthanasia.10.to.12.week,8,2
+Space.Flight.40.day.On.Earth.Upon.euthanasia.32.week,7,1
+Vivarium.Control.23.day.On.Earth.Carcass.10.to.12.week,9,0
+Vivarium.Control.23.day.On.Earth.Carcass.32.week,8,5
+Vivarium.Control.40.day.On.Earth.Upon.euthanasia.10.to.12.week,8,1
+Vivarium.Control.40.day.On.Earth.Upon.euthanasia.32.week,8,1

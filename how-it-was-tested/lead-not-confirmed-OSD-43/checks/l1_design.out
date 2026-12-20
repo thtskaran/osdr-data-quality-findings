@@ -1,0 +1,12 @@
+paired by rep number raw p<0.05: 353 of 10208 BH<0.05: 0 min BH 0.9866425182428848
+Welch raw p<0.05: 178 of 10208 BH<0.05: 0 min BH 0.9992462196330997
+PC1,PC2 var share [0.581 0.163 0.068]
+1G_CTRL_Rep1 [-10.62   8.93]
+1G_CTRL_Rep2 [-12.54   8.6 ]
+1G_CTRL_Rep3 [-14.9    9.56]
+1G_CTRL_Rep4 [26.61 -5.58]
+uG_Clinorotation_Rep1 [-33.9  -21.53]
+uG_Clinorotation_Rep2 [15.28  3.05]
+uG_Clinorotation_Rep3 [2.67 8.07]
+uG_Clinorotation_Rep4 [ 27.41 -11.11]
+limma raw p deciles [0.117 0.352 0.571 0.776 0.953]

@@ -1,0 +1,20 @@
+====================================================================================================
+LA35  OSD-354  --  subject A584 is in two age groups, '18-39' and '40-60'
+script run: 2026-12-20 02:01:30 UTC
+====================================================================================================
+Subjects: 171; subjects recorded in more than one Age group: {'A584': ['18-39', '40-60']}
+GEO record GSM4716101: A584_post | vastus lateralis; POST; young adult
+Rows whose developmental stage contradicts the age factor: [('C600', '18-39', 'Middle Adult', 'GSM4716215')]
+GEO record GSM2793249 (original deposit of the pre-training sample): In vivo human muscle [A584] | vastus lateralis; middle aged adult
+  subjects recorded in more than one age group: ['A584']   [the report states: ['A584']]  agrees
+  rows in the sample table: 230   [the report states: 230]  agrees
+  rows whose developmental stage contradicts the age factor (subject C600): [('C600', 'Middle Adult')]   [the report states: [('C600', 'Middle Adult')]]  agrees
+GEO record GSM2793622 (original deposit of C600's sample): In vivo human muscle [C600] | vastus lateralis; young adult
+  developmental stage in the original deposit GSM2793249 (A584 pre-training): middle aged adult   [the report states: middle aged adult]  agrees
+  developmental stage in the original deposit GSM2793622 (C600): young adult   [the report states: young adult]  agrees
+
+Test applied: A584 is the only subject in two age groups and GEO's record of the post sample says young adult
+Counts compared with the report: 5 of 5 agree.
+(downloaded 0.30 MB in 11 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

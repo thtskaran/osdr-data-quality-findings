@@ -1,0 +1,6 @@
+two-group, A11 v JSC all 8 (NASA grouping): 5675 genes padj<0.05 (12 samples in model, 54 s)
+two-group, A11 v JSC reps 1-4 only: 1644 genes padj<0.05 (8 samples in model, 57 s)
+two-group, A12 v JSC all 8 (NASA grouping): 2624 genes padj<0.05 (12 samples in model, 66 s)
+two-group, A12 v JSC reps 1-4 only: 1075 genes padj<0.05 (8 samples in model, 65 s)
+two-group, A17 v JSC all 8 (NASA grouping): 4742 genes padj<0.05 (12 samples in model, 78 s)
+two-group, A17 v JSC reps 1-4 only: 868 genes padj<0.05 (8 samples in model, 79 s)

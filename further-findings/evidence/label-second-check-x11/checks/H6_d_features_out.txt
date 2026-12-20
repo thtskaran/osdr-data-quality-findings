@@ -1,0 +1,29 @@
+       SYMBOL  GSM8596801  GSM8596802  GSM8596803  GSM8596804  GSM8596805  GSM8596806  Log2fc_(Space Flight)v(Ground Control)  Adj.p.value_(Space Flight)v(Ground Control)
+3374  Slc35a5  270.414004  226.105315  304.093544  106.144424  152.061035   131.41531                               -1.053726                                      0.02151
+        SYMBOL   GSM8596801   GSM8596802   GSM8596803   GSM8596804   GSM8596805   GSM8596806  Log2fc_(Space Flight)v(Ground Control)  P.value_(Space Flight)v(Ground Control)
+3374   Slc35a5   270.414004   226.105315   304.093544   106.144424   152.061035   131.415310                               -1.053726                                 0.000001
+13384   Gm6139    13.904364    10.462720    30.014755     1.000000     1.000000     1.000000                               -6.527529                                 0.000009
+10201    Cox15   537.436148   528.931224   606.169521   727.224074   960.467243   828.872593                                0.586441                                 0.000042
+16173  Gm13370  2286.914963  2685.290436  2943.186406  1097.185583  1383.016587  2063.292118                               -0.801387                                 0.000090
+14518  Gm10240  2286.914963  2685.290436  2943.186406  1097.185583  1383.016587  2063.292118                               -0.801387                                 0.000090
+16539      NaN    25.102831    26.911207    10.125199     3.078846     3.694993     2.122509                               -3.282048                                 0.000126
+14224    Fbln2   440.174579   664.836582   505.347918   769.119052   812.271321  1010.819181                                0.690435                                 0.000146
+9555    Notch3   140.592228   125.786439   124.025895    63.078803    47.421749    82.512966                               -1.024802                                 0.000272
+Xist [np.float64(49.6), np.float64(113.3), np.float64(43.7), np.float64(149.3), np.float64(76.0), np.float64(112.7)]
+Ddx3y [np.float64(576.8), np.float64(551.3), np.float64(598.1), np.float64(598.5), np.float64(465.0), np.float64(550.8)]
+Eif2s3y [np.float64(1454.2), np.float64(1271.8), np.float64(1221.0), np.float64(1348.7), np.float64(1254.0), np.float64(1387.2)]
+Kdm5d [np.float64(788.7), np.float64(649.7), np.float64(696.6), np.float64(718.2), np.float64(599.3), np.float64(624.7)]
+Uty [np.float64(352.5), np.float64(283.6), np.float64(338.3), np.float64(324.5), np.float64(302.7), np.float64(254.0)]
+Zfy1 [np.float64(119.0), np.float64(130.7), np.float64(124.4), np.float64(98.7), np.float64(101.2), np.float64(177.1)]
+Ddx4 [np.float64(8393.2), np.float64(9142.2), np.float64(8886.8), np.float64(8732.3), np.float64(8632.1), np.float64(8135.8)]
+Zbtb16 [np.float64(8539.6), np.float64(7515.2), np.float64(7931.5), np.float64(8013.0), np.float64(6909.0), np.float64(7123.0)]
+Gfra1 [np.float64(2154.8), np.float64(3020.4), np.float64(3292.3), np.float64(3067.7), np.float64(3247.2), np.float64(2156.0)]
+Pou5f1 [np.float64(3520.2), np.float64(1805.3), np.float64(1700.6), np.float64(1652.9), np.float64(1866.8), np.float64(3923.7)]
+Thy1 [np.float64(151.7), np.float64(248.5), np.float64(167.2), np.float64(171.7), np.float64(305.9), np.float64(219.0)]
+Dazl [np.float64(21696.9), np.float64(16645.5), np.float64(18929.4), np.float64(18988.8), np.float64(17310.1), np.float64(20472.0)]
+Col1a1 [np.float64(2027.2), np.float64(2750.3), np.float64(2450.6), np.float64(2505.5), np.float64(2586.8), np.float64(2546.1)]
+Acta2 [np.float64(40.7), np.float64(118.9), np.float64(139.5), np.float64(171.1), np.float64(131.4), np.float64(98.1)]
+Cdkn1a [np.float64(378.2), np.float64(463.9), np.float64(428.6), np.float64(458.3), np.float64(485.8), np.float64(604.2)]
+Mdm2 [np.float64(3760.6), np.float64(3999.1), np.float64(3953.5), np.float64(4065.2), np.float64(4029.4), np.float64(3905.6)]
+Phlda3 [np.float64(171.6), np.float64(210.0), np.float64(213.3), np.float64(239.6), np.float64(193.8), np.float64(232.5)]
+Gdf15 [np.float64(9.7), np.float64(6.0), np.float64(9.5), np.float64(9.7), np.float64(10.4), np.float64(12.5)]

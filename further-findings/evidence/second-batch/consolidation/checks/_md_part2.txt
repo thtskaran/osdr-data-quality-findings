@@ -1,0 +1,98 @@
+
+## (vi) New leads that nobody has checked to the standard (all UNVERIFIED)
+
+Each was reported by one check only, outside its starting statement. None has a second check. None counts as a finding until it has one.
+
+1. UNVERIFIED (y1). OSD-714, 289, 288 and 532 record the MHU-1 ground controls as C57BL/6NCrl; the paper (Shiba 2017, PMC5589811: "Stock #000664 ... Charles River Japan") and DDBJ BioSample SAMD00467143 give C57BL/6J. Not verified by y1 itself. Resembles the already reported C11 (two substrains for the same mice); not compared.
+2. UNVERIFIED (y1). G9 dissection date is 15-Sep in OSD-270 and 16-Sep in OSD-161 (extra to N17).
+3. UNVERIFIED (y2). OSD-249 (RR-6 fecal) ISS-T GC 2: Launch and Euthanasia both 09-Dec-2017 (baseline dates; all other ISS-T GC rows 12-Dec-2017 and 03-06 Feb 2018) and Dissection 24-May-2018 (22-May in OSD-243, 244, 245, 247, 248). Source: NEW 1. y2 says it checked the live file; there is no second check.
+4. UNVERIFIED (y2). OSD-249 ISS-T GC 7 carcass weight 28 against 22.3 in OSD-243, 244, 245, 247, 248 (`y2/checks/rr6_dissection_weights.out`).
+5. UNVERIFIED (y2). The text of the RR-6 investigations (OSD-243 to 249) says LAR flight and LAR ground were processed on 1/16/18; every table gives LAR flight 17-Jan-2018 and ground 16-Jan-2018. One is wrong. y2 confidence: medium.
+6. UNVERIFIED (y3). The web-service JSON (`/osdr/data/osd/meta/<n>`) omits the organism characteristic for all 87 samples of OSD-97, 131, 158 and 232, although the downloadable sample tables have it (E1 type: web service returns less than the files). Source: `y3/claims/N63.md`.
+7. UNVERIFIED (y3). EDA telemetry: RR-18 has 54,951 time stamps once, 45,037 twice and 813 three times; RR-20 and RR-28 have 3 and 7 duplicates; VEG-01B returns nothing (extends N71, which is confirmed for RR-7). Source: NEW-4.
+8. UNVERIFIED (y3). OSD-899: all 10 flight rows read 'Not Available' for euthanasia date; OSD-667 and OSD-900 give 02/03-Jan-2021 for the same flight animals.
+9. UNVERIFIED (x5). OSD-702: M24, M25 and M40 share carcass weight 20.75 g. Possibly a trace of the N12 label problem; not examined.
+10. UNVERIFIED (our own, from this consolidation). In OSD-515 the unnormalised count table has 30 columns (27 animals; F6, G1, V1 each with two technical-replicate columns), but NASA's SampleTable and normalised table list 25 samples: F2 and F6 and the second replicate columns are absent (`data/OSD-515/`, header lines). Not examined beyond the headers; the report's section on samples left out of processed tables may already cover it.
+
+Items found by checks and already folded into a candidate are not repeated here: y3 NEW-1 and NEW-2 (now N52), NEW-5 (N67), NEW-7 (N53); y1 OSD-162 G6 completion (N18); x5 spreadsheet damage in OSD-240/241 (N26) and OSD-512 contamination (N52). x5 also reports that the 2021 dates of the OSD-253 ground-control reruns are legitimate (not an error).
+
+## (vii) Disagreements settled, and how
+
+Scripts and outputs are in `consolidation/checks/`.
+
+### a. OSD-515 thymus contamination (y3 claim N52 against x5 S6)
+
+What the two said. y3 named G7, V7 and V9 (the claim's list) as carrying muscle or heart signal and added G2; it counted 7 of 25 samples. x5 named F7, F8, F9 as strong, G2, G7, V7 as weaker, and said no sample reached 10% of reads from another tissue by its panels. Reading both sets of scripts shows they do not conflict about animals: x5's first pass flagged muscle in F7, F8, F9, G2, G7, V7 and its own share table gives V9 the highest heart value (4.5 on its scale); y3 tested the claim's three samples plus the known F7-F9 and found G2 by scanning. They differ in wording and in the question asked (y3: gene-level fold change against the study median; x5: estimated share of reads from a tissue). Neither said a sample reached 10%.
+
+Our computation (`consolidation/checks/c1_osd515_shares.py`, output `c1_osd515_shares.out` and `c1_osd515_shares.csv`). Data: `data/OSD-515/GLDS-515_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv` (current-generation unnormalised counts; 30 columns, 27 animals; each column treated on its own). Gene sets as given (all genes found): muscle Acta1, Myh1, Myh2, Myh4, Tnnt3, Ckm, Mylpf; heart Myh6, Tnnt2, Nppa; liver Alb, Apoa1, Ttr; airway Scgb1a1, Sftpc, Krt5; thymus Cd3e, Cd4, Cd8a, Rag1, Ptcra, Themis. Share = counts of the set's genes / counts of all genes in that column. Threshold fixed before looking: a sample is flagged for a foreign set if its share is more than 10 times the median of the other columns AND above 0.1% of reads. Medians of the others: muscle 0.0017%, heart 0.0030%, liver 0.0001%, airway 0.011%, thymus 0.54%.
+
+| column | muscle % | heart % | liver % | airway % | thymus % | thymus v median | flagged for |
+|---|---|---|---|---|---|---|---|
+| FLT_F1 | 0.002 | 0.020 | 0.000 | 0.006 | 0.709 | 1.35 | |
+| FLT_F2 | 0.002 | 0.000 | 0.000 | 0.004 | 0.660 | 1.25 | |
+| FLT_F3 | 0.001 | 0.001 | 0.000 | 0.005 | 0.400 | 0.72 | |
+| FLT_F4 | 0.002 | 0.015 | 0.000 | 0.011 | 0.666 | 1.27 | |
+| FLT_F5 | 0.003 | 0.001 | 0.000 | 0.030 | 0.816 | 1.55 | |
+| FLT_F6_techrep1 | 0.003 | 0.001 | 0.000 | 0.028 | 0.678 | 1.29 | |
+| FLT_F6_techrep2 | 0.003 | 0.001 | 0.000 | 0.023 | 0.668 | 1.27 | |
+| FLT_F7 | 0.098 | 0.022 | 0.000 | 0.169 | 0.059 | 0.11 | airway |
+| FLT_F8 | 0.194 | 0.012 | 0.000 | 0.177 | 0.052 | 0.09 | muscle, airway |
+| FLT_F9 | 0.181 | 0.101 | 0.000 | 0.175 | 0.130 | 0.23 | muscle, heart, airway |
+| GC_G1_techrep1 | 0.001 | 0.002 | 0.000 | 0.005 | 0.801 | 1.52 | |
+| GC_G1_techrep2 | 0.001 | 0.002 | 0.000 | 0.005 | 0.798 | 1.52 | |
+| GC_G2 | 0.228 | 0.021 | 0.000 | 0.047 | 0.557 | 1.06 | muscle |
+| GC_G3 | 0.008 | 0.015 | 0.000 | 0.009 | 0.606 | 1.15 | |
+| GC_G4 | 0.001 | 0.001 | 0.000 | 0.071 | 0.399 | 0.72 | |
+| GC_G5 | 0.001 | 0.002 | 0.000 | 0.009 | 0.788 | 1.50 | |
+| GC_G6 | 0.001 | 0.000 | 0.000 | 0.005 | 0.526 | 0.95 | |
+| GC_G7 | 0.120 | 0.017 | 0.000 | 0.003 | 0.262 | 0.47 | muscle |
+| GC_G8 | 0.001 | 0.017 | 0.000 | 0.008 | 0.724 | 1.38 | |
+| GC_G9 | 0.013 | 0.001 | 0.000 | 0.010 | 0.827 | 1.57 | |
+| VIV_V1_techrep1 | 0.001 | 0.000 | 0.000 | 0.059 | 0.462 | 0.83 | |
+| VIV_V1_techrep2 | 0.001 | 0.000 | 0.000 | 0.059 | 0.442 | 0.79 | |
+| VIV_V2 | 0.002 | 0.027 | 0.000 | 0.011 | 0.296 | 0.53 | |
+| VIV_V3 | 0.002 | 0.004 | 0.000 | 0.010 | 0.288 | 0.52 | |
+| VIV_V4 | 0.001 | 0.000 | 0.000 | 0.013 | 0.594 | 1.13 | |
+| VIV_V5 | 0.002 | 0.005 | 0.000 | 0.011 | 0.681 | 1.29 | |
+| VIV_V6 | 0.001 | 0.000 | 0.000 | 0.012 | 0.334 | 0.60 | |
+| VIV_V7 | 0.170 | 0.021 | 0.000 | 0.069 | 0.236 | 0.42 | muscle |
+| VIV_V8 | 0.001 | 0.011 | 0.000 | 0.007 | 0.392 | 0.70 | |
+| VIV_V9 | 0.012 | 0.079 | 0.000 | 0.122 | 0.166 | 0.30 | airway |
+
+(Liver is below 0.001% in every column and is shown as 0.000.)
+
+Result. Flagged: 7 of 27 animals: F7, F8, F9 (flight), G2 and G7 (ground control), V7 and V9 (vivarium). Not flagged: the other 20 animals. Three of the seven are flight animals; four are not. Details that the rule makes visible: F7 is flagged through airway genes only (its muscle share, 0.098%, is just under the 0.1% floor); V9 is flagged through airway genes only (its heart share, 0.079%, is 26 times the median but under the floor, so by this rule V9 is not flagged for heart); G4 (airway 0.071%) and V1 (0.059%) are under the floor. Thymus-gene share is 0.09 to 0.23 of the median in F7, F8, F9, 0.30 in V9, 0.42 in V7, 0.47 in G7 and 1.06 in G2 (G2 keeps its thymic signal). Whole-column shares of these few genes are at most 0.23% of reads, so no animal comes near 10% of reads from another tissue by these sets, which agrees with x5; the number is the share of seven or three marker genes and not a tissue fraction.
+
+Settled: both first and second checks were right on the animals. The animals to name are F7, F8, F9, G2, G7, V7, V9 (7 of 27). x5's statement that none reached 10% of reads stands. The verdict for N52 is CONFIRMED IN PART (OSD-512 liver confirmed by both: the same seven animals F5, F7, G1, G9, V1, V4, V5; the claim's 'adipose' is not supported by either).
+
+What the report of 18 December already named (A4): flight thymus samples F7, F8 and F9 carry muscle and heart transcripts and have thymus-cell genes at 12%, 10% and 23% of the study median; 3,947 significant genes fall to about 370 without them; a request for a flag on F7-F9 and 'a note on VIV_V9, which is a milder case'. New here: G2, G7 and V7 (ground and vivarium animals) carry the same kind of signal, so the foreign tissue is not confined to flight samples (4 of the 7 are not flight); V9 is measured rather than only noted; all of OSD-512 (liver in 7 of 27 adrenal animals) is not in the 42. A4's statement that the flight effect is carried by F7-F9 is not changed by this.
+
+### b. RRRM-2 ground cohorts (y3 N57 against x5 S5)
+
+What the two said. y3: ISS-T ground v live-return (LAR) ground, OSD-580 heart young 2,382 genes (old 22), OSD-771 kidney young 1,415 (old 258). x5: OSD-580 heart young 6,638, old 3,077. Both use the same ten animals per age stratum (5 ISS-T v 5 LAR; the names carry cohort and age). The difference is the test, not the samples.
+- y3 (`y3/checks/n53_n57_effect.py`, `n57_pooled_vs_matched.py`): Welch t-test on log2(NASA normalised counts + 1), Benjamini-Hochberg FDR below 0.05, genes with median above zero over all 78 columns (22,436 genes), file `GLDS-573_rna_seq_Normalized_Counts.csv`.
+- x5 (`x5/checks/s5_de.py`, `gl.py`): DESeq2 (pydeseq2) on RSEM counts (`GLDS-573_rna_seq_RSEM_Unnormalized_Counts.csv`), padj below 0.05, genes with at least 10 counts in at least 3 of the ten samples (17,315 young; 17,221 old). Both files are the older-generation tables, the only ones OSD-580 has.
+Check run (`c2_rrrm2_heart_reconcile.py`, `.out`; one tissue, no new DESeq2 run): x5's stored DESeq2 results give 6,638 (young) and 3,077 (old) at padj below 0.05; y3's test reproduced exactly gives 2,382 and 22; y3's test on x5's gene filter gives 2,844 and 28. At raw p below 0.001 the Welch test gives 952 and 211 (y3 filter) and 917 and 192 (x5 filter), against 1,355 and 305 in x5's own Welch count; a permutation null (250 relabellings, x5) has median 4-5 and 95th percentile 15-25 genes. So the samples and the cohort difference agree; the large gap between 22 and 3,077 in the old stratum is the lower power of a t-test on 5 v 5 after multiple-testing correction against DESeq2's moderated count model.
+
+The one number to quote: **in OSD-580 heart, 12-week animals, the five ISS-T ground controls differ from the five live-return ground controls in 6,638 genes (DESeq2 on the RSEM counts of GLDS-573, adjusted p below 0.05, 17,315 genes tested; 4,771 at below 0.01).** Support to state with it: a permutation test on the same animals finds 1,355 genes at p below 0.001 against a null median of 5; a more conservative Welch t-test gives 2,382 at FDR 0.05. Do not quote the old-animal number as 22 or 3,077 without the method. Kidney (OSD-771): only the Welch figure exists (1,415 young, 258 old); no DESeq2 run was made, so give no DESeq2 figure for kidney. Brain (OSD-561, 562): 3 v 3, nothing detectable by y3; x5's partial brain run gave 201 genes at 12 weeks and 13 at 29 weeks (OSD-561, unreviewed), so state only that brain is underpowered. Verdict wording for N57: CONFIRMED IN PART: the pooling is real in 4 of 4 studies and the heart cohorts differ; it is an undocumented design choice, not a wrong value.
+
+### c. Weaker verdicts kept
+- x5 S11(1) NOT CONFIRMED against y2 N36 CONFIRMED: kept NOT CONFIRMED. We checked `data/OSD-253/.../s_OSD-253.txt` column `Comment[RFID (last 4 digit)]`: 112 rows, 4E12 occurs twice, no other duplicate (`c4_note_n36.txt`). The field holds four characters only; the chance of one coincident pair among 112 is about 9% (112 x 111 / 2 / 65,536 = 0.095). y2's argument that every other rerun tag is unique is not evidence of an error. No full tag is public.
+- x5 S9(a) CONFIRMED IN PART against y2 N34 CONFIRMED: kept CONFIRMED IN PART. OSD-253 and OSD-254 disagree on the euthanasia date of exactly 5 of 77 shared animals; that OSD-254 (27-Jul) is the wrong one rests on internal pattern and ISS reports, not on primary data. S9(b) (N35) CONFIRMED by both, 28 of 80.
+
+### d. Other differences between the first checks and the second
+
+| item | difference | which is right, and the check |
+|---|---|---|
+| N21 and S12 run sheet | x5 gave CONFIRMED IN PART for the run sheet because its starting statement also said sample names sit against wrong animals | Both found the same fact: 'Source Name' and 'Has Tech Reps' values exchanged in 5 of 5 rows of the OSD-270 run sheet; sample names stay on the right animal (x5) and y1 never said otherwise. The extra wording was not part of N21. Final CONFIRMED. Check: `x5/claims/S12.md`, `y1/claims/N21.md`. |
+| N25 and S11(2) correct value | y2: 0646 (OSD-417 has 0646 and no 0645); x5: 'unresolved' | We counted tag strings in `data/OSD-417/OSD-417_metadata_OSD-417-ISA/s_OSD-417.txt`: 0646 appears 7 times, 0645 not at all. Correct value 0646 is probable (inferred from a third study, not from the laboratory's list). Verdict CONFIRMED either way. |
+| N53 and S4 counts | y3: 8 rows wrong, 7 processed (4 of 26; 3 of 27). x5: 8 samples (561: 5; 562: 3) and processed groups | Same rows. We checked: FO11 is in `s_OSD-561.txt` but not in the GLDS-556 SampleTable (26 samples, 27 lines with header) or normalised counts, so 5 rows in the table and 4 processed. Both are right at their own level. |
+| N28 and S7 | 9 of 57 samples (y2) against 9 of 9 rows (x5) | Same nine ISS-T baseline animals; different denominators. Both right. |
+| N38 and S10 | 3 of 43 samples (y2) against 3 of 10 flight LAR rows (x5) | Same FL3, FL11, FL17. Both right. |
+| N34/N35 and S9 | none | 5 of 80 and 28 of 80 agree. |
+| N04 and S2 | y1: F10 on 2 rows, 6 of 6 labels; x5: (a) 2 of 18 rows, (b) 6 of 6 | Same finding. 'Which F10 is real' is unresolved in both. |
+| N12 and S1, N01 and S3, N16 and S12 (weights), N30 and S8 | none | Rows and values identical. |
+| N52 and S6 for OSD-512 | y3: 7 named plus 4 moderate (11 of 27); x5: 7 animals at 10% or more of reads, others 3-5% | Same seven animals F5, F7, G1, G9, V1, V4, V5; the four 'moderate' (V3, F2, V6, G5) are x5's 3-5% group. Both right; not recomputed here. |
+| N57 and S5 | y3 CONFIRMED IN PART (tier 1); x5 CONFIRMED (design undocumented) | Weaker kept: CONFIRMED IN PART. Both agree it is a design choice with a large effect and not a wrong value. |
+
+Limits of this consolidation: the OSD-512 shares were not recomputed; the kidney cohort difference was not recomputed with DESeq2; no live service was re-queried (we relied on each check's byte comparison of the live files with the 17 December copies); candidates with a single check (56 of 71) rest on that one check's sheet, which we read for consistency with its verdict line and the register but did not re-run.

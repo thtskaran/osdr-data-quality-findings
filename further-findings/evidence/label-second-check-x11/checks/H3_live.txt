@@ -1,0 +1,4 @@
+GSM502122 [(None, None), (None, None), ('cesium-137 gamma radiation', ''), ('1G on Earth', '')]
+GSM502123 [(None, None), (None, None), ('cesium-137 gamma radiation', ''), ('1G on Earth', '')]
+GSM502332 [(None, None), (None, None), ('uG by RWV', ''), ('cesium-137 gamma radiation', '')]
+GSM502348 [(None, None), (None, None), ('uG by RWV', ''), ('cesium-137 gamma radiation', '')]

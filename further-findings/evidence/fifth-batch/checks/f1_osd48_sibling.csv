@@ -1,0 +1,36 @@
+variant,A,B,n_sig,n_sig_muscle,jaccard_vs_all
+all,Ground.Control.Carcass,Ground.Control.Upon.euthanasia,7263,314,1.0
+all,Ground.Control.Carcass,Space.Flight.Upon.euthanasia,6652,165,1.0
+all,Ground.Control.Upon.euthanasia,Space.Flight.Carcass,7237,307,1.0
+all,Ground.Control.Upon.euthanasia,Space.Flight.Upon.euthanasia,45,0,1.0
+all,Space.Flight.Carcass,Space.Flight.Upon.euthanasia,6476,173,1.0
+drop flagged M32 (GC_I),Ground.Control.Carcass,Ground.Control.Upon.euthanasia,4267,26,0.56
+drop flagged M32 (GC_I),Ground.Control.Carcass,Space.Flight.Upon.euthanasia,6619,238,0.942
+drop flagged M32 (GC_I),Ground.Control.Upon.euthanasia,Space.Flight.Carcass,4164,23,0.551
+drop flagged M32 (GC_I),Ground.Control.Upon.euthanasia,Space.Flight.Upon.euthanasia,25,8,0.207
+drop flagged M32 (GC_I),Space.Flight.Carcass,Space.Flight.Upon.euthanasia,6429,230,0.942
+drop sibling M31 (GC_I),Ground.Control.Carcass,Ground.Control.Upon.euthanasia,4703,335,0.6
+drop sibling M31 (GC_I),Ground.Control.Carcass,Space.Flight.Upon.euthanasia,6619,249,0.935
+drop sibling M31 (GC_I),Ground.Control.Upon.euthanasia,Space.Flight.Carcass,4961,330,0.631
+drop sibling M31 (GC_I),Ground.Control.Upon.euthanasia,Space.Flight.Upon.euthanasia,96,46,0.156
+drop sibling M31 (GC_I),Space.Flight.Carcass,Space.Flight.Upon.euthanasia,6429,243,0.937
+drop flagged M21 (FLT_I),Ground.Control.Carcass,Ground.Control.Upon.euthanasia,7664,327,0.931
+drop flagged M21 (FLT_I),Ground.Control.Carcass,Space.Flight.Upon.euthanasia,2498,5,0.345
+drop flagged M21 (FLT_I),Ground.Control.Upon.euthanasia,Space.Flight.Carcass,7658,319,0.934
+drop flagged M21 (FLT_I),Ground.Control.Upon.euthanasia,Space.Flight.Upon.euthanasia,130,35,0.042
+drop flagged M21 (FLT_I),Space.Flight.Carcass,Space.Flight.Upon.euthanasia,2615,4,0.372
+drop sibling M22 (FLT_I),Ground.Control.Carcass,Ground.Control.Upon.euthanasia,7691,331,0.926
+drop sibling M22 (FLT_I),Ground.Control.Carcass,Space.Flight.Upon.euthanasia,6575,205,0.689
+drop sibling M22 (FLT_I),Ground.Control.Upon.euthanasia,Space.Flight.Carcass,7628,324,0.934
+drop sibling M22 (FLT_I),Ground.Control.Upon.euthanasia,Space.Flight.Upon.euthanasia,361,4,0.109
+drop sibling M22 (FLT_I),Space.Flight.Carcass,Space.Flight.Upon.euthanasia,6429,204,0.681
+drop both flagged M32+M21,Ground.Control.Carcass,Ground.Control.Upon.euthanasia,4708,43,0.601
+drop both flagged M32+M21,Ground.Control.Carcass,Space.Flight.Upon.euthanasia,2349,16,0.327
+drop both flagged M32+M21,Ground.Control.Upon.euthanasia,Space.Flight.Carcass,4583,39,0.594
+drop both flagged M32+M21,Ground.Control.Upon.euthanasia,Space.Flight.Upon.euthanasia,22,0,0.047
+drop both flagged M32+M21,Space.Flight.Carcass,Space.Flight.Upon.euthanasia,2498,17,0.355
+drop both siblings M31+M22,Ground.Control.Carcass,Ground.Control.Upon.euthanasia,5301,361,0.623
+drop both siblings M31+M22,Ground.Control.Carcass,Space.Flight.Upon.euthanasia,6666,315,0.666
+drop both siblings M31+M22,Ground.Control.Upon.euthanasia,Space.Flight.Carcass,5491,356,0.652
+drop both siblings M31+M22,Ground.Control.Upon.euthanasia,Space.Flight.Upon.euthanasia,406,110,0.092
+drop both siblings M31+M22,Space.Flight.Carcass,Space.Flight.Upon.euthanasia,6504,311,0.658

@@ -1,0 +1,33 @@
+DGE-table sample columns equal the normalized-count table? max abs diff: 1.0000000000100044
+T1 all 15: genes compared 25599; genes with rel diff > 1e-6: 25599; median rel diff 0.00181
+                  mine         NASA
+AT1G01010   980.048917   981.048900
+AT1G01020   501.800336   502.800300
+AT1G01030    72.731079    73.731080
+AT1G01040  1984.900123  1985.900000
+AT1G01046     0.164398     1.164398
+   on genes with NASA mean > 1 (25124): max rel diff 0.953, median 0.00173
+T1 time-course 3: genes compared 25599; genes with rel diff > 1e-6: 25598; median rel diff 0.185
+                  mine         NASA
+AT1G01010  1043.881970   981.048900
+AT1G01020   509.259107   502.800300
+AT1G01030   118.889137    73.731080
+AT1G01040  1696.669751  1985.900000
+AT1G01046     0.000000     1.164398
+   on genes with NASA mean > 1 (25124): max rel diff 3.99, median 0.18
+T1 repro 12: genes compared 25599; genes with rel diff > 1e-6: 25599; median rel diff 0.0458
+                  mine         NASA
+AT1G01010   964.090653   981.048900
+AT1G01020   499.935643   502.800300
+AT1G01030    61.191564    73.731080
+AT1G01040  2056.957716  1985.900000
+AT1G01046     0.205498     1.164398
+   on genes with NASA mean > 1 (25124): max rel diff 1, median 0.0444
+T2: genes compared 25599; genes with rel diff > 1e-6: 25599; median rel diff 0.00182
+                  mine         NASA
+AT1G01010  1112.166171  1113.166200
+AT1G01020   499.248788   500.248800
+AT1G01030    52.436388    53.436390
+AT1G01040  1690.877454  1691.877000
+AT1G01046     0.452054     1.452054
+   on genes with NASA mean > 1 (23396): max rel diff 0.856, median 0.00146

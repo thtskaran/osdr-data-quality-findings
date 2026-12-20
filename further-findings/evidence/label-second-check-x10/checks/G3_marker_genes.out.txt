@@ -1,0 +1,15 @@
+genes where every time-course root sample (Q1-Q4) exceeds every reproducibility-set root sample (Q1A-D, Q1P): 304 ; the reverse: 307
+
+Top 5 higher in time course (normalized counts):
+  AT1G53480: Q1(time course) 1571, 1525, 1606; Q2-Q4 mean 1902; Q1A-D range 9-53; Q1P 13, 11, 14
+  AT1G58848: Q1(time course) 669, 437, 394; Q2-Q4 mean 372; Q1A-D range 0-95; Q1P 84, 58, 11
+  AT5G28350: Q1(time course) 2545, 2132, 2635; Q2-Q4 mean 2526; Q1A-D range 11-976; Q1P 898, 564, 544
+  AT5G28919: Q1(time course) 2015, 1833, 1509; Q2-Q4 mean 1652; Q1A-D range 0-585; Q1P 481, 339, 220
+  AT2G24755: Q1(time course) 1730, 1147, 1305; Q2-Q4 mean 1388; Q1A-D range 0-428; Q1P 409, 352, 227
+
+Top 5 higher in reproducibility set (normalized counts):
+  AT4G15242: Q1(time course) 0, 0, 0; Q2-Q4 mean 0; Q1A-D range 838-1744; Q1P 933, 1572, 1388
+  AT3G60950: Q1(time course) 0, 0, 0; Q2-Q4 mean 0; Q1A-D range 715-1853; Q1P 1015, 1387, 1515
+  AT5G27010: Q1(time course) 0, 0, 0; Q2-Q4 mean 0; Q1A-D range 372-1157; Q1P 632, 880, 712
+  AT3G28320: Q1(time course) 0, 0, 0; Q2-Q4 mean 0; Q1A-D range 355-1830; Q1P 1525, 1269, 1367
+  AT2G05914: Q1(time course) 0, 0, 0; Q2-Q4 mean 2; Q1A-D range 2171-5398; Q1P 2881, 2667, 3291

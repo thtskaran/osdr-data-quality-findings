@@ -1,0 +1,40 @@
+T1 15 Q1 ['GSM6604838', 'GSM6604839', 'GSM6604840'] KFT ['GSM6604865', 'GSM6604866', 'GSM6604867', 'GSM6604868', 'GSM6604869', 'GSM6604870', 'GSM6604871', 'GSM6604872', 'GSM6604873', 'GSM6604874', 'GSM6604875', 'GSM6604876']
+other root groups {2: ['GSM6604844', 'GSM6604845', 'GSM6604846'], 3: ['GSM6604850', 'GSM6604851', 'GSM6604852'], 4: ['GSM6604856', 'GSM6604857', 'GSM6604858'], 5: ['GSM6604862', 'GSM6604863', 'GSM6604864'], 6: ['GSM6604877', 'GSM6604878', 'GSM6604879']}
+library sizes (M): {'35': np.float64(53.0), '36': np.float64(50.3), '37': np.float64(50.4), '38': np.float64(55.8), '39': np.float64(71.7), '40': np.float64(75.5), '41': np.float64(50.6), '42': np.float64(47.3), '43': np.float64(51.3), '44': np.float64(67.2), '45': np.float64(72.0), '46': np.float64(65.9), '47': np.float64(47.1), '48': np.float64(56.6), '49': np.float64(40.7), '50': np.float64(62.3), '51': np.float64(92.6), '52': np.float64(55.5), '53': np.float64(32.1), '54': np.float64(54.6), '55': np.float64(47.3), '56': np.float64(79.1), '57': np.float64(55.8), '58': np.float64(71.1), '59': np.float64(48.9), '60': np.float64(48.0), '61': np.float64(49.4), '62': np.float64(121.3), '63': np.float64(36.0), '64': np.float64(50.5), '65': np.float64(42.0), '66': np.float64(32.4), '67': np.float64(48.9), '68': np.float64(54.5), '69': np.float64(47.2), '70': np.float64(50.0), '71': np.float64(48.6), '72': np.float64(47.7), '73': np.float64(54.8), '74': np.float64(51.7), '75': np.float64(48.4), '76': np.float64(47.1), '77': np.float64(52.0), '78': np.float64(53.1), '79': np.float64(52.6)}
+
+NASA published genes Adj.p<0.05 (Roots T1 v ...):
+  (Plant Roots & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 2 & Not Applicable): 991
+  (Plant Roots & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 3 & Not Applicable): 1988
+  (Plant Roots & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 4 & Not Applicable): 2823
+  (Plant Roots & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 5 & Clinorotated for 4 minutes): 729
+  (Plant Roots & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 6 & Not Applicable): 105
+
+(1) Split test: every choice of 3 of the 15 Roots T1 samples v the other 12 (455 choices)
+  declared (time-course Q1 v KFT): M1 5983, T2 0.3039
+  rank by T1 1/455; by T2 1/455
+  five highest other choices by T1: 38+39+65: 826; 69+70+72: 776; 70+72+73: 235; 69+70+73: 192; 69+72+73: 124
+  other choices T1 median 0, max 826; T2 max 0.1866
+
+(2) Roots T1 reference choices, M1 genes FDR<0.05; r = log2FC correlation with the pooled-reference result
+  T2: pooled 15 606 (244); time-course Q1 1 (1) r 0.403; any 3 KFT (220): genes 643-5381 (median 2211), r 0.909-0.979
+  T3: pooled 15 2924 (585); time-course Q1 7 (7) r 0.522; any 3 KFT (220): genes 168-6172 (median 1235), r 0.917-0.981
+  T4: pooled 15 2869 (944); time-course Q1 3 (3) r 0.587; any 3 KFT (220): genes 335-3209 (median 1203), r 0.902-0.982
+  T5: pooled 15 690 (155); time-course Q1 5 (5) r 0.425; any 3 KFT (220): genes 105-3529 (median 929), r 0.888-0.978
+  T6: pooled 15 110 (62); time-course Q1 1039 (717) r 0.600; any 3 KFT (220): genes 0-224 (median 14), r 0.604-0.857
+
+    NASA Log2fc compared with my log2FC (pooled reference, Q1-only reference):
+    T2: r(NASA, my pooled) nan; r(NASA, my Q1-only) nan
+    T3: r(NASA, my pooled) nan; r(NASA, my Q1-only) nan
+    T4: r(NASA, my pooled) nan; r(NASA, my Q1-only) nan
+    T5: r(NASA, my pooled) nan; r(NASA, my Q1-only) nan
+    T6: r(NASA, my pooled) nan; r(NASA, my Q1-only) nan
+
+(3) genes (mean count >= 20 over the 30 roots) higher in every sample of one set than in every sample of the other
+  time-course roots (15) v KFT + plate roots (15): 519 genes; 300 random 15/15 splits: max 0, median 0
+  AT1G53480: time-course 1789,2358,2608,2411,2476,2708,2919,4188,2392,2729,1885,2645,5476,1866,2543 | KFT+plate 20,11,54,16,44,17,30,15,56,9,19,9,10,10,15
+  AT4G15242: time-course 0,0,0,0,0,0,0,0,0,0,0,0,6,3,0 | KFT+plate 713,808,921,1250,1334,1741,897,1169,1829,1097,1344,1098,1003,1669,1448
+
+(4) M2 two-group
+  T2: v pooled 15 2136 (835); v Q1 only 512 (167)
+  T6: v pooled 15 286 (131); v Q1 only 2875 (1371)
+  Q1 v KFT 12: {'fdr05': 7398, 'fdr05_lfc1': 2280}

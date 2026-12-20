@@ -1,0 +1,105 @@
+== NASA SampleTable (GLDS-38_rna_seq_SampleTable_GLbulkRNAseq.csv)
+  Ground.Control...Liquid.Nitrogen: n=3: ['Atha_WT-Col-0_sl_LN2_Rep1_n2-1', 'Atha_WT-Col-0_sl_LN2_Rep2_n2-2', 'Atha_WT-Col-0_sl_LN2_Rep3_n2-3']
+  Ground.Control...RNALater: n=6: ['Atha_WT-Col-0_sl_GC_Rep1_G2S1', 'Atha_WT-Col-0_sl_GC_Rep2_G2S2', 'Atha_WT-Col-0_sl_GC_Rep3_G2S3', 'Atha_WT-Col-0_sl_RNAlat_Rep1_rl1', 'Atha_WT-Col-0_sl_RNAlat_Rep2_rl2', 'Atha_WT-Col-0_sl_RNAlat_Rep3_rl3']
+  Space.Flight...RNALater: n=3: ['Atha_WT-Col-0_sl_FLT_Rep1_G1S1', 'Atha_WT-Col-0_sl_FLT_Rep2_G1S2', 'Atha_WT-Col-0_sl_FLT_Rep3_G1S3']
+
+== Group.Mean check (does NASA group mean = mean of the listed samples' normalised columns?)
+  Group.Mean_(Ground Control & Liquid Nitrogen): max |recomputed - NASA| = 6.69e-10 over 27725 genes
+  Group.Mean_(Ground Control & RNALater): max |recomputed - NASA| = 5.59e-09 over 27725 genes
+  Group.Mean_(Space Flight & RNALater): max |recomputed - NASA| = 4.66e-09 over 27725 genes
+  if the group were GC only: max |mean(GC1-3) - NASA Group.Mean_(Ground Control & RNALater)| = 3.98e+05
+
+== NASA reported genes, Adj.p.value < 0.05 (file GLDS-38_rna_seq_differential_expression_GLbulkRNAseq.csv)
+  Adj.p.value_(Ground Control & Liquid Nitrogen)v(Ground Control & RNALater): 3784 (non-missing 26956)
+  Adj.p.value_(Ground Control & Liquid Nitrogen)v(Space Flight & RNALater): 6462 (non-missing 25345)
+  Adj.p.value_(Ground Control & RNALater)v(Space Flight & RNALater): 5639 (non-missing 23198)
+  Adj.p.value_(Ground Control & RNALater)v(Ground Control & Liquid Nitrogen): 3784 (non-missing 26956)
+  Adj.p.value_(Space Flight & RNALater)v(Ground Control & Liquid Nitrogen): 6462 (non-missing 25345)
+  Adj.p.value_(Space Flight & RNALater)v(Ground Control & RNALater): 5639 (non-missing 23198)
+
+== library sizes (sum of RSEM gene counts) and qc read_depth
+  Atha_WT-Col-0_sl_FLT_Rep1_G1S1: counts 60,118,821; read_depth 73,590,963; gene_detected_gt10 21996
+  Atha_WT-Col-0_sl_FLT_Rep2_G1S2: counts 44,210,778; read_depth 58,129,669; gene_detected_gt10 22121
+  Atha_WT-Col-0_sl_FLT_Rep3_G1S3: counts 48,338,869; read_depth 66,266,073; gene_detected_gt10 23056
+  Atha_WT-Col-0_sl_GC_Rep1_G2S1: counts 46,595,014; read_depth 60,831,175; gene_detected_gt10 23514
+  Atha_WT-Col-0_sl_GC_Rep2_G2S2: counts 57,230,965; read_depth 76,095,156; gene_detected_gt10 23942
+  Atha_WT-Col-0_sl_GC_Rep3_G2S3: counts 63,316,044; read_depth 80,778,580; gene_detected_gt10 23028
+  Atha_WT-Col-0_sl_RNAlat_Rep1_rl1: counts 19,042,039; read_depth 24,148,151; gene_detected_gt10 21047
+  Atha_WT-Col-0_sl_RNAlat_Rep2_rl2: counts 27,813,308; read_depth 37,490,752; gene_detected_gt10 21887
+  Atha_WT-Col-0_sl_RNAlat_Rep3_rl3: counts 26,368,534; read_depth 31,627,702; gene_detected_gt10 21746
+  Atha_WT-Col-0_sl_LN2_Rep1_n2-1: counts 19,157,258; read_depth 25,783,819; gene_detected_gt10 20529
+  Atha_WT-Col-0_sl_LN2_Rep2_n2-2: counts 20,990,998; read_depth 24,823,147; gene_detected_gt10 20773
+  Atha_WT-Col-0_sl_LN2_Rep3_n2-3: counts 15,850,763; read_depth 24,540,295; gene_detected_gt10 20308
+
+== equal-split test: CLAIM: NASA group Ground Control & RNALater (GC1-3 + rl1-3); declared split GC vs rl; 23067 genes pass filter (>=10 counts in >=3 of the 6)
+  rank  1  pseudo-F   2.504  <== declared split  ['GC_G2S1', 'GC_G2S2', 'GC_G2S3'] | ['RNAlat_rl1', 'RNAlat_rl2', 'RNAlat_rl3']
+  rank  2  pseudo-F   1.177    ['GC_G2S1', 'GC_G2S3', 'RNAlat_rl2'] | ['GC_G2S2', 'RNAlat_rl1', 'RNAlat_rl3']
+  rank  3  pseudo-F   1.150    ['GC_G2S1', 'GC_G2S3', 'RNAlat_rl1'] | ['GC_G2S2', 'RNAlat_rl2', 'RNAlat_rl3']
+  rank  4  pseudo-F   0.985    ['GC_G2S1', 'GC_G2S3', 'RNAlat_rl3'] | ['GC_G2S2', 'RNAlat_rl1', 'RNAlat_rl2']
+  rank  5  pseudo-F   0.919    ['GC_G2S1', 'GC_G2S2', 'RNAlat_rl2'] | ['GC_G2S3', 'RNAlat_rl1', 'RNAlat_rl3']
+  rank  6  pseudo-F   0.786    ['GC_G2S1', 'GC_G2S2', 'RNAlat_rl1'] | ['GC_G2S3', 'RNAlat_rl2', 'RNAlat_rl3']
+  rank  7  pseudo-F   0.769    ['GC_G2S1', 'RNAlat_rl2', 'RNAlat_rl3'] | ['GC_G2S2', 'GC_G2S3', 'RNAlat_rl1']
+  rank  8  pseudo-F   0.766    ['GC_G2S1', 'RNAlat_rl1', 'RNAlat_rl3'] | ['GC_G2S2', 'GC_G2S3', 'RNAlat_rl2']
+  rank  9  pseudo-F   0.717    ['GC_G2S1', 'RNAlat_rl1', 'RNAlat_rl2'] | ['GC_G2S2', 'GC_G2S3', 'RNAlat_rl3']
+  rank 10  pseudo-F   0.661    ['GC_G2S1', 'GC_G2S2', 'RNAlat_rl3'] | ['GC_G2S3', 'RNAlat_rl1', 'RNAlat_rl2']
+  declared split rank 1 of 10 -> permutation p = 1/10 = 0.10; ratio to next-best split 2.13
+
+== equal-split test: POSITIVE CONTROL 1: FLT1-3 + GC1-3; declared split FLT vs GC; 23538 genes pass filter (>=10 counts in >=3 of the 6)
+  rank  1  pseudo-F   2.216  <== declared split  ['FLT_G1S1', 'FLT_G1S2', 'FLT_G1S3'] | ['GC_G2S1', 'GC_G2S2', 'GC_G2S3']
+  rank  2  pseudo-F   2.076    ['FLT_G1S1', 'GC_G2S1', 'GC_G2S3'] | ['FLT_G1S2', 'FLT_G1S3', 'GC_G2S2']
+  rank  3  pseudo-F   1.176    ['FLT_G1S1', 'FLT_G1S2', 'GC_G2S3'] | ['FLT_G1S3', 'GC_G2S1', 'GC_G2S2']
+  rank  4  pseudo-F   0.970    ['FLT_G1S1', 'FLT_G1S2', 'GC_G2S1'] | ['FLT_G1S3', 'GC_G2S2', 'GC_G2S3']
+  rank  5  pseudo-F   0.785    ['FLT_G1S1', 'FLT_G1S2', 'GC_G2S2'] | ['FLT_G1S3', 'GC_G2S1', 'GC_G2S3']
+  rank  6  pseudo-F   0.751    ['FLT_G1S1', 'FLT_G1S3', 'GC_G2S1'] | ['FLT_G1S2', 'GC_G2S2', 'GC_G2S3']
+  rank  7  pseudo-F   0.698    ['FLT_G1S1', 'FLT_G1S3', 'GC_G2S3'] | ['FLT_G1S2', 'GC_G2S1', 'GC_G2S2']
+  rank  8  pseudo-F   0.680    ['FLT_G1S1', 'GC_G2S1', 'GC_G2S2'] | ['FLT_G1S2', 'FLT_G1S3', 'GC_G2S3']
+  rank  9  pseudo-F   0.663    ['FLT_G1S1', 'GC_G2S2', 'GC_G2S3'] | ['FLT_G1S2', 'FLT_G1S3', 'GC_G2S1']
+  rank 10  pseudo-F   0.552    ['FLT_G1S1', 'FLT_G1S3', 'GC_G2S2'] | ['FLT_G1S2', 'GC_G2S1', 'GC_G2S3']
+  declared split rank 1 of 10 -> permutation p = 1/10 = 0.10; ratio to next-best split 1.07
+
+== equal-split test: POSITIVE CONTROL 2: rl1-3 + n2-1..3; declared split RNAlater vs LN2; 21474 genes pass filter (>=10 counts in >=3 of the 6)
+  rank  1  pseudo-F   2.710  <== declared split  ['RNAlat_rl1', 'RNAlat_rl2', 'RNAlat_rl3'] | ['LN2_n2-1', 'LN2_n2-2', 'LN2_n2-3']
+  rank  2  pseudo-F   1.763    ['RNAlat_rl1', 'RNAlat_rl3', 'LN2_n2-2'] | ['RNAlat_rl2', 'LN2_n2-1', 'LN2_n2-3']
+  rank  3  pseudo-F   1.504    ['RNAlat_rl1', 'RNAlat_rl3', 'LN2_n2-1'] | ['RNAlat_rl2', 'LN2_n2-2', 'LN2_n2-3']
+  rank  4  pseudo-F   0.844    ['RNAlat_rl1', 'LN2_n2-1', 'LN2_n2-2'] | ['RNAlat_rl2', 'RNAlat_rl3', 'LN2_n2-3']
+  rank  5  pseudo-F   0.843    ['RNAlat_rl1', 'RNAlat_rl2', 'LN2_n2-3'] | ['RNAlat_rl3', 'LN2_n2-1', 'LN2_n2-2']
+  rank  6  pseudo-F   0.693    ['RNAlat_rl1', 'RNAlat_rl3', 'LN2_n2-3'] | ['RNAlat_rl2', 'LN2_n2-1', 'LN2_n2-2']
+  rank  7  pseudo-F   0.658    ['RNAlat_rl1', 'LN2_n2-2', 'LN2_n2-3'] | ['RNAlat_rl2', 'RNAlat_rl3', 'LN2_n2-1']
+  rank  8  pseudo-F   0.626    ['RNAlat_rl1', 'RNAlat_rl2', 'LN2_n2-1'] | ['RNAlat_rl3', 'LN2_n2-2', 'LN2_n2-3']
+  rank  9  pseudo-F   0.581    ['RNAlat_rl1', 'LN2_n2-1', 'LN2_n2-3'] | ['RNAlat_rl2', 'RNAlat_rl3', 'LN2_n2-2']
+  rank 10  pseudo-F   0.531    ['RNAlat_rl1', 'RNAlat_rl2', 'LN2_n2-2'] | ['RNAlat_rl3', 'LN2_n2-1', 'LN2_n2-3']
+  declared split rank 1 of 10 -> permutation p = 1/10 = 0.10; ratio to next-best split 1.54
+
+== equal-split test: EXTRA: FLT1-3 + rl1-3; declared split FLT vs rl; 22301 genes pass filter (>=10 counts in >=3 of the 6)
+  rank  1  pseudo-F   3.838  <== declared split  ['FLT_G1S1', 'FLT_G1S2', 'FLT_G1S3'] | ['RNAlat_rl1', 'RNAlat_rl2', 'RNAlat_rl3']
+  rank  2  pseudo-F   0.998    ['FLT_G1S1', 'RNAlat_rl1', 'RNAlat_rl3'] | ['FLT_G1S2', 'FLT_G1S3', 'RNAlat_rl2']
+  rank  3  pseudo-F   0.940    ['FLT_G1S1', 'FLT_G1S2', 'RNAlat_rl1'] | ['FLT_G1S3', 'RNAlat_rl2', 'RNAlat_rl3']
+  rank  4  pseudo-F   0.939    ['FLT_G1S1', 'RNAlat_rl2', 'RNAlat_rl3'] | ['FLT_G1S2', 'FLT_G1S3', 'RNAlat_rl1']
+  rank  5  pseudo-F   0.937    ['FLT_G1S1', 'RNAlat_rl1', 'RNAlat_rl2'] | ['FLT_G1S2', 'FLT_G1S3', 'RNAlat_rl3']
+  rank  6  pseudo-F   0.869    ['FLT_G1S1', 'FLT_G1S2', 'RNAlat_rl3'] | ['FLT_G1S3', 'RNAlat_rl1', 'RNAlat_rl2']
+  rank  7  pseudo-F   0.776    ['FLT_G1S1', 'FLT_G1S3', 'RNAlat_rl1'] | ['FLT_G1S2', 'RNAlat_rl2', 'RNAlat_rl3']
+  rank  8  pseudo-F   0.669    ['FLT_G1S1', 'FLT_G1S3', 'RNAlat_rl3'] | ['FLT_G1S2', 'RNAlat_rl1', 'RNAlat_rl2']
+  rank  9  pseudo-F   0.632    ['FLT_G1S1', 'FLT_G1S2', 'RNAlat_rl2'] | ['FLT_G1S3', 'RNAlat_rl1', 'RNAlat_rl3']
+  rank 10  pseudo-F   0.545    ['FLT_G1S1', 'FLT_G1S3', 'RNAlat_rl2'] | ['FLT_G1S2', 'RNAlat_rl1', 'RNAlat_rl3']
+  declared split rank 1 of 10 -> permutation p = 1/10 = 0.10; ratio to next-best split 3.85
+
+== Pearson correlation of log2 normalised counts (genes >=10 counts in >=3 of 12)
+            FLT_G1S1  FLT_G1S2  FLT_G1S3  GC_G2S1  GC_G2S2  GC_G2S3  RNAlat_rl1  RNAlat_rl2  RNAlat_rl3  LN2_n2-1  LN2_n2-2  LN2_n2-3
+FLT_G1S1       1.000     0.956     0.950    0.931    0.930    0.956       0.943       0.890       0.937     0.943     0.927     0.916
+FLT_G1S2       0.956     1.000     0.989    0.932    0.971    0.963       0.947       0.901       0.944     0.933     0.929     0.917
+FLT_G1S3       0.950     0.989     1.000    0.938    0.977    0.965       0.948       0.902       0.941     0.930     0.924     0.913
+GC_G2S1        0.931     0.932     0.938    1.000    0.951    0.970       0.936       0.900       0.926     0.910     0.905     0.899
+GC_G2S2        0.930     0.971     0.977    0.951    1.000    0.980       0.965       0.928       0.959     0.938     0.944     0.933
+GC_G2S3        0.956     0.963     0.965    0.970    0.980    1.000       0.969       0.930       0.962     0.950     0.952     0.943
+RNAlat_rl1     0.943     0.947     0.948    0.936    0.965    0.969       1.000       0.940       0.981     0.948     0.953     0.940
+RNAlat_rl2     0.890     0.901     0.902    0.900    0.928    0.930       0.940       1.000       0.940     0.934     0.931     0.949
+RNAlat_rl3     0.937     0.944     0.941    0.926    0.959    0.962       0.981       0.940       1.000     0.948     0.953     0.938
+LN2_n2-1       0.943     0.933     0.930    0.910    0.938    0.950       0.948       0.934       0.948     1.000     0.967     0.967
+LN2_n2-2       0.927     0.929     0.924    0.905    0.944    0.952       0.953       0.931       0.953     0.967     1.000     0.972
+LN2_n2-3       0.916     0.917     0.913    0.899    0.933    0.943       0.940       0.949       0.938     0.967     0.972     1.000
+
+mean correlation within/between blocks:
+  FLT: FLT:0.9647  GC:0.9514  rl:0.9282  n2:0.9258
+  GC: FLT:0.9514  GC:0.9667  rl:0.9415  n2:0.9305
+  rl: FLT:0.9282  GC:0.9415  rl:0.9539  n2:0.9438
+  n2: FLT:0.9258  GC:0.9305  rl:0.9438  n2:0.9686

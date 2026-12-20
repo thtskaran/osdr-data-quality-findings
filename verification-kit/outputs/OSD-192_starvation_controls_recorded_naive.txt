@@ -1,0 +1,61 @@
+====================================================================================================
+LB27  OSD-192  --  8 of 12 samples have group labels that conflict with the archive
+script run: 2026-12-20 01:56:30 UTC
+====================================================================================================
+
+--- NASA's sample table
+  sample                   Spaceflight     Food dep.  Water dep.  Housing   Group
+  st k14.2 control space   Ground Control  Yes        Yes         crowded   ST   
+  st k8 control space      Ground Control  Yes        Yes         crowded   ST   
+  statocyst3 control 2015  Naive           No         No          Standard  NV   
+  statocyst4 control 2015  Naive           No         No          Standard  NV   
+  statocyst1 control 2015  Naive           No         No          Standard  NV   
+  statocyst2 control 2015  Naive           No         No          Standard  NV   
+  st experiment 5.2 space  Space Flight    Yes        Yes         crowded   PF   
+  st experiment 5.1 space  Space Flight    Yes        Yes         crowded   PF   
+  st experiment 4.2 space  Space Flight    Yes        Yes         crowded   PF   
+  st experiment 4.1 space  Space Flight    Yes        Yes         crowded   PF   
+  st k3.2 control space    Ground Control  Yes        Yes         crowded   ST   
+  st k7 control space      Ground Control  Yes        Yes         crowded   ST   
+
+--- Archive (ENA) sample aliases and titles
+  run         alias                        title                                experiment title                              
+  SRR5991563  PF group (control in space)  BION M-1 postflight group of snails  Ion Torrent Proton sequencing: st k14.2 contro
+  SRR5991568  ST group                     starvation control group of snails   Ion Torrent Proton sequencing: statocyst2 cont
+  SRR5991571  PF group                     BION M-1 postflight group of snails  Ion Torrent Proton sequencing: st experiment 5
+  SRR5991573  PF group (control in space)  BION M-1 postflight group of snails  Ion Torrent Proton sequencing: st k3.2 control
+  SRR5991564  PF group (control in space)  BION M-1 postflight group of snails  Ion Torrent Proton sequencing: st k8 control s
+  SRR5991565  ST group                     starvation control group of snails   Ion Torrent Proton sequencing: statocyst3 cont
+  SRR5991566  ST group                     starvation control group of snails   Ion Torrent Proton sequencing: statocyst4 cont
+  SRR5991570  PF group                     BION M-1 postflight group of snails  Ion Torrent Proton sequencing: st experiment 4
+  SRR5991572  PF group                     BION M-1 postflight group of snails  Ion Torrent Proton sequencing: st experiment 4
+  SRR5991567  ST group                     starvation control group of snails   Ion Torrent Proton sequencing: statocyst1 cont
+  SRR5991569  PF group                     BION M-1 postflight group of snails  Ion Torrent Proton sequencing: st experiment 5
+  SRR5991574  PF group (control in space)  BION M-1 postflight group of snails  Ion Torrent Proton sequencing: st k7 control s
+
+--- Set of four: the four 'statocyst control 2015' samples (NASA: Naive, group NV)
+  sample                   NASA Spaceflight  NASA group  archive run  archive alias  archive group          
+  statocyst3 control 2015  Naive             NV          SRR5991565   ST group       ST             CONFLICT
+  statocyst4 control 2015  Naive             NV          SRR5991566   ST group       ST             CONFLICT
+  statocyst1 control 2015  Naive             NV          SRR5991567   ST group       ST             CONFLICT
+  statocyst2 control 2015  Naive             NV          SRR5991568   ST group       ST             CONFLICT
+
+--- Set of four: the four 'control space' samples (NASA: group ST)
+  sample                  NASA Spaceflight  NASA group  archive run  archive alias                archive group          
+  st k14.2 control space  Ground Control    ST          SRR5991563   PF group (control in space)  PF             CONFLICT
+  st k8 control space     Ground Control    ST          SRR5991564   PF group (control in space)  PF             CONFLICT
+  st k3.2 control space   Ground Control    ST          SRR5991573   PF group (control in space)  PF             CONFLICT
+  st k7 control space     Ground Control    ST          SRR5991574   PF group (control in space)  PF             CONFLICT
+
+The script does not decide which record is right: the public records cannot settle which set of four is the starvation group.
+  samples in NASA's table: 12   [the report states: 12]  agrees
+  samples recorded Naive with no deprivation: 4   [the report states: 4]  agrees
+    of these, runs the archive gives to the 'ST group': 4   [the report states: 4]  agrees
+  samples recorded group ST whose runs the archive gives to 'PF group (control in space)': 4   [the report states: 4]  agrees
+  samples whose NASA group conflicts with the archive's group: 8   [the report states: 8]  agrees
+
+Test applied: 8 of 12 samples have a NASA group that conflicts with the archive's group: the 4 recorded Naive (archive: ST group) and the 4 recorded ST (archive: PF group, control in space); the script does not decide which record is right
+Counts compared with the report: 5 of 5 agree.
+(downloaded 0.03 MB in 6 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

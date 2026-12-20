@@ -1,0 +1,38 @@
+(80, 49)
+   Source Name                      Sample Name Factor Value[Spaceflight]
+53         GC2  20181018_lia_tissues_beh_POS_22            Ground Control
+64         GC2  20181018_lia_tissues_beh_NEG_22              Space Flight
+Factor Value[Spaceflight]  Ground Control  Space Flight
+Source Name                                            
+F                                       0            40
+GC                                     39             1
+unique source names 20 {'Ground Control': 10, 'Space Flight': 11}
+    Sample Name Comment[RFID]
+4     F4_LH_Pre          2C38
+5    F4_LH_Post          2C39
+110   F4_LF_Pre          2C38
+111  F4_LF_Post          2C39
+583 ['Comment[Radio Frequency Identification (RFID) - Last 4 Digits]']
+  Source Name Comment[Radio Frequency Identification (RFID) - Last 4 Digits]
+3          F4                                                           2C38
+                                  Source Name Sample Name Characteristics[organism part]
+12  Ground control, Col-0, Roots, replicate 1  GSM3330770                           leaf
+13  Ground control, Col-0, Roots, replicate 2  GSM3330771                           leaf
+14  Ground control, Col-0, Roots, replicate 3  GSM3330772                           leaf
+15  Ground control, Col-0, Roots, replicate 4  GSM3330773                           leaf
+Characteristics[organism part]
+leaf           28
+Plant Roots    20
+Source Name
+Flight,    24
+Ground     24
+col_0                           n
+Factor Value[Altered Gravity]    
+13.5G by parabolic flight       5
+1G on Earth                    10
+uG by parabolic flight         11
+[]
+428 9 {'Gravity, Altered': 6, 'Ground control': 3}
+434 9 {'Gravity, Altered': 6, 'Ground control': 3}
+436 21 {'Gravity, Altered': 21}
+450 15 {'Gravity, Altered': 11, 'Level flight': 4}

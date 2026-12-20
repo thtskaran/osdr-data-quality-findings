@@ -1,0 +1,37 @@
+id,study,reader_flag_rows_in_RP_csv,reader_kind,reader_confidence,claim_as_given,priority_group,claim_sheet
+LP01,OSD-301,"OSD-301 row 1 (treatment, pattern)",pattern,sure,"Treatment factor exchanged on all 18 rows: archive dry seeds are NASA CAAT and the reverse; NASA sample names follow the archive",sure contradiction / pattern,claims/LP01.md
+LP02,OSD-531,"OSD-531 (tissue segment channel 2)",pattern,sure,"Channel-2 samples of all four two-colour arrays carry the same flank as channel 1; archive channel 2 is the opposite flank",sure contradiction / pattern,claims/LP02.md
+LP03,OSD-416,"OSD-416 (organism part)",contradiction,sure,"Four ground-control root samples GSM3330770-773 have organism part leaf",sure contradiction,claims/LP03.md
+LP04,OSD-321,"OSD-321 row 1 (sample use status)",excluded_or_foreign_sample,sure,"Four samples the archive marks not used for further data processing are ordinary members of NASA's groups",sure contradiction,claims/LP04.md
+LP05,OSD-321,"OSD-321 row 2 (growth environment)",contradiction,sure,"Four ire1 flight samples have growth environment ISS Environmental Simulator",sure contradiction,claims/LP05.md
+LP06,OSD-321,"OSD-321 row 3 (assay-table accession)",duplicate_accession,sure,"GSM4486043 and GSM4486044 each carry the other's GSM in the assay table",sure contradiction,claims/LP06.md
+LP07,OSD-120,"OSD-120 row 1 (second linked accession)",contradiction,sure,"Flight PhyD dark Rep3 sample also carries ground WS accession GSM2493773 through an assay table",sure contradiction,claims/LP07.md
+LP08,OSD-120,"OSD-120 row 3 (light-grown accessions)",duplicate_accession,sure,"Each light-grown GSM is the accession of 3-5 NASA imaging-day samples",sure contradiction,claims/LP08.md
+LP09,OSD-120,"OSD-120 row 2 (growth time)",contradiction,probable,"Growth Time 13 day on the 36 RNA rows; archive age 11 days",probable,claims/LP09.md
+LP10,OSD-44,"OSD-44 (organism)",excluded_or_foreign_sample,sure,"All 12 linked GSMs are C. elegans samples; are the data files right?",sure contradiction,claims/LP10.md
+LP11,OSD-427,"OSD-427 (assay-table accession)",duplicate_accession,sure,"GSM3331071 filled down the assay table onto 47 other rows",sure contradiction,claims/LP11.md
+LP12,OSD-434,"OSD-434 (assay-table accession)",duplicate_accession,sure,"GSM4848948 filled down the assay table onto 8 other rows",sure contradiction,claims/LP12.md
+LP13,OSD-193,"OSD-193 (growth environment)",contradiction,sure,"Eight ground controls have growth environment ISS-Columbus",sure contradiction,claims/LP13.md
+LP14,OSD-625,"OSD-625 row 1 (growth environment)",contradiction,sure,"Two elp2-5 ground controls have growth environment ISS-Columbus",sure contradiction,claims/LP14.md
+LP15,OSD-625,"OSD-625 row 2 (genotype level)",pattern,probable,"One wild-type ground control has genotype level Col-0 instead of Wild Type",probable,claims/LP15.md
+LP16,OSD-210,"OSD-210 (genotype / plant line origin)",contradiction,sure,"Two beam-irradiated mutants described as M0 generation of ANT (balloon) plants; archive says M1 generation of BNL plants",sure contradiction,claims/LP16.md
+LP17,OSD-565,"OSD-565 row 2 (treatment group, KFT tube)",pattern,guess,"NASA's Treatment 1 root group pools the main Q1 roots with the KFT A-D sets the archive keeps apart",guess,claims/LP17.md
+LP18,OSD-565,"OSD-565 row 1 (archive internal)",archive_self_contradiction,sure,"GSM6604853 archive source name says Q3, title says Q4; NASA follows the title",sure (archive internal),claims/LP18.md
+LP19,OSD-147,"OSD-147 rows 1-3 (tissue source; source description; canister)",contradiction,sure,"Wild-type rows carry copied tissue-source, source-description and canister text",known study,claims/LP19.md
+LP20,OSD-147,"OSD-147 row 4 (growth environment)",contradiction,probable,"All ground controls have Environment ISS",probable (known study),claims/LP20.md
+LP21,OSD-205,"OSD-205 rows 1-3 (sample-table accessions)",contradiction / excluded_or_foreign_sample,sure,"Six HSFA2-KO rows cite ARG1-KO GSMs of another series in the sample table; one deleted",known study,claims/LP21.md
+LP22,OSD-217,"OSD-217 (organ, archive internal)",archive_self_contradiction,sure,"Archive organ characteristics follow flight status; NASA follows the titles",known study,claims/LP22.md
+LP23,OSD-476,"OSD-476 row 1 (sample use status)",excluded_or_foreign_sample,sure,"Four JSC-1A plants marked not included are in NASA's control group",known study,claims/LP23.md
+LP24,OSD-476,"OSD-476 row 2 (age, archive internal)",archive_self_contradiction,sure,"16 plants: archive source says 20 day-old, characteristics 21; NASA follows 21",sure (known study),claims/LP24.md
+LP25,OSD-510,"OSD-510 row 1 (mock time)",missing_in_nasa,sure,"24 mock samples have no collection time",known study,claims/LP25.md
+LP26,OSD-510,"OSD-510 row 2 (irradiation parameters on a mock)",contradiction,probable,"Mock GSM3072338 carries gamma-irradiator parameters",known lead,claims/LP26.md
+LP27,OSD-436,"OSD-436 (gravity condition)",contradiction,guess,"Level-flight samples carry Gravity, Altered",known study,claims/LP27.md
+LP28,OSD-144,"OSD-144 row 2 (replicate identity)",pattern,probable,"NASA Rep1-Rep4 per group are two biological replicates each on two dye-swapped arrays",probable,claims/LP28.md
+LP29,OSD-134,"OSD-134 (replicate number, archive internal)",archive_self_contradiction,sure,"GSM2342086 title Replica 2, description Rep3; NASA follows title",sure (archive internal),claims/LP29.md
+LP30,OSD-136,"OSD-136 (replicate number, archive internal)",archive_self_contradiction,sure,"GSM2342104 title Replica 2, description Rep3; NASA follows title",sure (archive internal),claims/LP30.md
+LP31,OSD-301,"OSD-301 row 2 (replicate number, archive internal)",archive_self_contradiction,sure,"Three Earth dry-seed libraries numbered rep2-4 in library names, rep1-3 in titles; NASA follows titles",sure (archive internal),claims/LP31.md
+LP32,OSD-301,"OSD-301 row 3 (shared BioSample)",duplicate_accession,sure,"Nine runs per treatment share one BioSample",sure (depositor design),claims/LP32.md
+LP33,OSD-46,"OSD-46 (sampling time of controls)",missing_in_nasa,sure,"Eight unirradiated controls have sampling time not specified",missing value,claims/LP33.md
+LP34,OSD-508,"OSD-508 (mock time)",missing_in_nasa,sure,"Four mock samples have a blank time factor",missing value,claims/LP34.md
+LP35,"OSD-8; OSD-45; OSD-144","OSD-8, OSD-45, OSD-144 row 1 (two-colour duplicate accessions)",duplicate_accession,sure,"Same GSM on two NASA samples in two-colour arrays (Run: expected)",expected,claims/LP35.md
+LP36,OSD-120,"not a run flag (found while checking LP07 and LP09)",NEW,,"Date Photo Taken in the image assay table disagrees with the photographs' camera dates in 88 of 89 rows",new item,claims/LP36.md

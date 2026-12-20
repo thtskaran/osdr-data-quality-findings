@@ -1,0 +1,41 @@
+irradiated rows whose factor time disagrees with Source Name: []
+mock rows' time factor values: ['Not Applicable']
+mock rows' radiation factor values: ['non-irradiated']
+
+NASA contrasts: 182 columns; 50 involve a pooled mock group (2 of them mock v mock)
+
+===== genotype wt: mocks 12, irradiated 12
+(1) true time pairing: mean within-pair distance 0.07726; rank 1 of 10395 (p = 0.00010); median over all pairings 0.13432
+(2) irradiated pair: rank of its own-time mock pair among the 6 mock pairs (1 = nearest)
+    IR    20 min: own-time rank 1; nearest mock time 20; distances 20:53.2, 90:76.4, 180:82.9, 360:84.2, 720:80.4, 1440:82.7
+    IR    90 min: own-time rank 1; nearest mock time 90; distances 20:93.4, 90:85.1, 180:94.6, 360:96.5, 720:96.3, 1440:93.6
+    IR   180 min: own-time rank 2; nearest mock time 1440; distances 20:107.2, 90:97.4, 180:97.1, 360:98.8, 720:101.5, 1440:96.9
+    IR   360 min: own-time rank 3; nearest mock time 1440; distances 20:106.9, 90:94.4, 180:91.7, 360:92.2, 720:95.3, 1440:91.2
+    IR   720 min: own-time rank 4; nearest mock time 1440; distances 20:85.1, 90:73.8, 180:69.3, 360:68.4, 720:69.6, 1440:66.6
+    IR  1440 min: own-time rank 1; nearest mock time 1440; distances 20:76.8, 90:64.6, 180:61.4, 360:58.2, 720:61.8, 1440:54.9
+(3) IR at t v mocks, M1 genes FDR<0.05 (|lfc|>=1); r = log2FC correlation with the pooled result
+    t=   20: NASA [3716]  pooled 2277 (1034)  matched 508 (428) r 0.735  other-time pairs 2823-4959 (r 0.919-0.963): 90:2823, 180:4959, 360:3785, 720:3217, 1440:4075
+    t=   90: NASA [6903]  pooled 5448 (1888)  matched 2391 (1429) r 0.934  other-time pairs 4226-5639 (r 0.857-0.971): 20:4226, 180:5639, 360:4848, 720:4632, 1440:4873
+    t=  180: NASA [6206]  pooled 5172 (1776)  matched 3853 (1741) r 0.961  other-time pairs 3409-5187 (r 0.885-0.971): 20:5187, 90:3771, 360:3409, 720:3963, 1440:4116
+    t=  360: NASA [6984]  pooled 5990 (1658)  matched 3253 (1546) r 0.961  other-time pairs 4132-5968 (r 0.885-0.969): 20:5968, 90:4622, 180:5028, 720:4132, 1440:4150
+    t=  720: NASA [3340]  pooled 2456 (728)  matched 772 (602) r 0.935  other-time pairs 742-3327 (r 0.814-0.926): 20:3327, 90:1590, 180:1680, 360:742, 1440:1025
+    t= 1440: NASA [2234]  pooled 1519 (556)  matched 468 (364) r 0.871  other-time pairs 457-3286 (r 0.790-0.924): 20:3286, 90:1352, 180:1265, 360:457, 720:705
+    mock 180 v mock 20: 2268; mock 1440 v mock 20: 1795
+
+===== genotype sog1-1: mocks 12, irradiated 12
+(1) true time pairing: mean within-pair distance 0.08810; rank 3 of 10395 (p = 0.00029); median over all pairings 0.16318
+(2) irradiated pair: rank of its own-time mock pair among the 6 mock pairs (1 = nearest)
+    IR    20 min: own-time rank 1; nearest mock time 20; distances 20:51.9, 90:81.3, 180:78.4, 360:88.8, 720:79.7, 1440:83.1
+    IR    90 min: own-time rank 1; nearest mock time 90; distances 20:73.1, 90:43.3, 180:49.6, 360:56.1, 720:54.2, 1440:55.2
+    IR   180 min: own-time rank 1; nearest mock time 180; distances 20:72.1, 90:47.9, 180:41.0, 360:48.1, 720:47.9, 1440:53.2
+    IR   360 min: own-time rank 3; nearest mock time 1440; distances 20:81.1, 90:48.5, 180:44.3, 360:41.7, 720:38.8, 1440:38.8
+    IR   720 min: own-time rank 1; nearest mock time 720; distances 20:76.3, 90:50.8, 180:44.5, 360:47.1, 720:35.3, 1440:37.1
+    IR  1440 min: own-time rank 1; nearest mock time 1440; distances 20:97.7, 90:82.9, 180:84.8, 360:84.7, 720:79.0, 1440:73.5
+(3) IR at t v mocks, M1 genes FDR<0.05 (|lfc|>=1); r = log2FC correlation with the pooled result
+    t=   20: NASA [5004]  pooled 1719 (839)  matched 275 (271) r 0.570  other-time pairs 3328-5286 (r 0.925-0.967): 90:3328, 180:3796, 360:5286, 720:4766, 1440:4073
+    t=   90: NASA [2317]  pooled 744 (264)  matched 39 (39) r 0.756  other-time pairs 514-3857 (r 0.658-0.915): 20:3857, 180:514, 360:1443, 720:1195, 1440:1284
+    t=  180: NASA [588]  pooled 235 (182)  matched 30 (30) r 0.833  other-time pairs 45-2938 (r 0.645-0.862): 20:2938, 90:45, 360:60, 720:77, 1440:159
+    t=  360: NASA [469]  pooled 62 (41)  matched 7 (7) r 0.747  other-time pairs 2-5538 (r 0.728-0.852): 20:5538, 90:81, 180:2, 720:6, 1440:104
+    t=  720: NASA [597]  pooled 183 (100)  matched 0 (0) r 0.782  other-time pairs 0-4310 (r 0.688-0.866): 20:4310, 90:368, 180:99, 360:86, 1440:0
+    t= 1440: NASA [3942]  pooled 2801 (1043)  matched 963 (798) r 0.918  other-time pairs 1125-4067 (r 0.786-0.961): 20:4067, 90:1177, 180:1477, 360:1685, 720:1125
+    mock 180 v mock 20: 3288; mock 1440 v mock 20: 3944

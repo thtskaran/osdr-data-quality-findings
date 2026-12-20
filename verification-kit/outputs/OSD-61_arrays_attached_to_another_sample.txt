@@ -1,0 +1,19 @@
+====================================================================================================
+A02  OSD-61  --  all six skin arrays are linked to another sample's CEL file
+script run: 2026-12-20 01:56:05 UTC
+====================================================================================================
+Depositors' SDRF: {'Flight Tg1': 'Flight_t1_tail.CEL', 'Flight Tg2': 'Flight_t2_tail.CEL', 'Flight WT3': 'Flight_t3_tail.CEL', 'Ground Tg1': 'Ground_t1_tail.CEL', 'Ground Tg2': 'Ground_t2_tail.CEL', 'Ground WT3': 'Ground_t3_tail.CEL'}
+  sample             NASA source name  file NASA attaches  file depositors give                     
+  PTN-OSF1_FLT_Rep1  Flight Tg2        Ground_t1_tail.CEL  Flight_t2_tail.CEL    flight/ground WRONG
+  PTN-OSF1_FLT_Rep2  Flight Tg1        Ground_t2_tail.CEL  Flight_t1_tail.CEL    flight/ground WRONG
+  WT_FLT_Rep1        Flight WT3        Flight_t2_tail.CEL  Flight_t3_tail.CEL    genotype WRONG     
+  PTN-OSF1_GC_Rep1   Ground Tg1        Flight_t1_tail.CEL  Ground_t1_tail.CEL    flight/ground WRONG
+  PTN-OSF1_GC_Rep2   Ground Tg2        Ground_t3_tail.CEL  Ground_t2_tail.CEL    genotype WRONG     
+  WT_GC_Rep1         Ground WT3        Flight_t3_tail.CEL  Ground_t3_tail.CEL    flight/ground WRONG
+
+Count: 6 of 6 arrays are attached to another sample's file; flight/ground wrong in 4 of them.
+
+Test applied: 6 of 6 attached files differ from the SDRF's file for that source, 4 of them across flight/ground
+(downloaded 0.01 MB in 23 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

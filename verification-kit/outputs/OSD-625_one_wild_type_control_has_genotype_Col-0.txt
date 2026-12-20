@@ -1,0 +1,18 @@
+====================================================================================================
+LP15  OSD-625  --  genotype level 'Col-0' instead of 'Wild Type' on 1 of 16 samples, a wild-type control
+script run: 2026-12-20 02:02:25 UTC
+====================================================================================================
+  Genotype   Spaceflight     samples
+  Col-0      Ground Control  1      
+  Wild Type  Ground Control  3      
+  Wild Type  Space Flight    4      
+  elp2-5     Ground Control  4      
+  elp2-5     Space Flight    4      
+
+Samples with genotype exactly 'Col-0': ['SRS13753913'] | samples in all: 16
+ENA record of that sample: [('GCR4', 'Plant sample from Arabidopsis thaliana')]
+
+Test applied: exactly one sample (SRS13753913) is 'Col-0' and the wild-type ground group has only 3 'Wild Type' members instead of 4
+(downloaded 0.05 MB in 6 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

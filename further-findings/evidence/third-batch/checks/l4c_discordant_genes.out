@@ -1,0 +1,236 @@
+
+===== OSD-245
+sample Mmus_C57-6T_LVR_BSL_ISS-T_Rep9_B8 (group [Basal Control & 1 day & On Earth & Carcass]) vs pair [Basal Control & 1 day & On Earth & Carcass] v [Basal Control & 1 day & On Earth & Upon euthanasia]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    Ttn 664008.0 71.1 1.0 -0.56 8.7
+    Tnni2 29280.6 5.8 1.0 -0.78 7.91
+    Cmya5 49533.3 12.9 1.0 -0.19 8.48
+    Ryr1 36957.7 9.7 1.0 -0.41 7.89
+    Obscn 30115.2 13.4 1.0 -0.46 7.37
+    Mylpf 28625.3 22.9 0.99 0.09 6.78
+    Flnc 6999.6 7.7 0.99 -0.61 5.66
+    Cacna1s 2957.7 4.1 0.99 -1.55 4.67
+sample Mmus_C57-6T_LVR_FLT_ISS-T_Rep1_F5 (group [Space Flight & ~60 day & On ISS & Carcass]) vs pair [Basal Control & 1 day & On Earth & Carcass] v [Space Flight & ~60 day & On ISS & Carcass]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    Tmem182 209.5 2.6 0.45 -7.78 2.33
+    Tcap 1543.1 1.8 0.73 -6.85 2.53
+    Mb 4347.1 3.2 0.65 -7.05 1.89
+    Smpx 224.2 1.0 0.65 -6.09 2.64
+    Myh4 1832.8 3.4 0.26 -4.55 4.01
+    Art1 193.6 1.0 0.59 -6.2 2.13
+    2310002L09Rik 210.5 1.0 0.67 -5.84 2.25
+    Smtnl1 310.9 1.0 0.62 -6.08 1.87
+sample Mmus_C57-6T_LVR_FLT_ISS-T_Rep3_F9 (group [Space Flight & ~60 day & On ISS & Carcass]) vs pair [Basal Control & 1 day & On Earth & Carcass] v [Space Flight & ~60 day & On ISS & Carcass]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    Tmem182 180.8 2.6 0.39 -7.78 2.33
+    Tcap 560.1 1.8 0.26 -6.85 2.53
+    Mb 2311.2 3.2 0.34 -7.05 1.89
+    Smpx 99.9 1.0 0.29 -6.09 2.64
+    Myh4 5300.1 3.4 0.74 -4.55 4.01
+    Art1 125.2 1.0 0.38 -6.2 2.13
+    2310002L09Rik 96.8 1.0 0.31 -5.84 2.25
+    Smtnl1 182.9 1.0 0.36 -6.08 1.87
+
+===== OSD-426
+sample EU190 (group [Space Flight & 1G by centrifugation & with nanoceria]) vs pair [Space Flight & 1G by centrifugation & with nanoceria] v [Space Flight & 1G by centrifugation & without nanoceria]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    Pou2f1 1817.3 6.3 0.99 0.9 5.03
+    Cdan1 986.9 8.6 0.98 -0.96 2.71
+    Setd4 154.8 1.9 0.98 -1.18 2.14
+    Katnb1 495.8 9.3 0.96 -0.04 3.02
+    Dlgap1 147.3 1.4 0.98 -0.92 2.06
+    Dcun1d4 1415.1 13.1 0.98 0.79 3.76
+    Zfp407 2175.7 18.7 0.98 2.47 5.35
+    Stk40 937.2 27.4 0.94 0.86 3.68
+
+===== OSD-247
+sample Mmus_C57-6T_CLN_FLT_LAR_Rep10_F10 (group [Space Flight & ~30 day & On Earth & Upon euthanasia]) vs pair [Basal Control & 1 day & On Earth & Upon euthanasia] v [Space Flight & ~30 day & On Earth & Upon euthanasia]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    Try4 500682.7 26.2 0.99 6.85 -0.55
+    Reg1 128788.9 9.3 0.99 6.25 -0.74
+    Cabp2 819.5 1.0 0.98 6.29 -0.37
+    Try5 165012.6 6.4 0.99 5.83 -0.77
+    Pla2g1b 11650.7 1.0 1.0 6.16 -0.35
+    Amy2a1|Amy2a4 360773.7 15.4 0.99 6.43 -0.04
+    Ctrb1 1150372.3 61.6 1.0 5.82 -0.62
+    Serpini2 13955.0 1.0 0.99 5.77 -0.41
+sample Mmus_C57-6T_CLN_BSL_LAR_Rep7_B8 (group [Basal Control & 1 day & On Earth & Upon euthanasia]) vs pair [Basal Control & 1 day & On Earth & Upon euthanasia] v [Space Flight & ~30 day & On Earth & Upon euthanasia]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    Try4 182978.5 3093.5 0.59 6.85 -0.55
+    Reg1 44600.5 568.6 0.64 6.25 -0.74
+    Cabp2 408.2 5.0 0.7 6.29 -0.37
+    Try5 54299.2 941.4 0.62 5.83 -0.77
+    Pla2g1b 5529.8 64.0 0.67 6.16 -0.35
+    Amy2a1|Amy2a4 216397.0 1365.4 0.68 6.43 -0.04
+    Ctrb1 433093.2 5239.8 0.64 5.82 -0.62
+    Serpini2 6811.9 66.5 0.71 5.77 -0.41
+
+===== OSD-464
+sample RR23_LNG_FLT_F8 (group [Space Flight]) vs pair [Ground Control] v [Space Flight]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    nan 107.6 1.0 0.93 21.93 2.78
+    Myh4 21121.8 1.7 1.0 8.02 -0.2
+    Myh8 125794.1 9.9 1.0 7.3 0.03
+    Tnnc2 23423.9 4.7 1.0 7.5 1.9
+    Acta1 90264.3 30.5 1.0 6.3 1.02
+    Mybpc1 9603.4 3.3 0.99 4.74 0.14
+    nan 12.7 12.2 0.1 -0.32 3.78
+    Myh1 49049.6 10.8 0.99 4.28 0.36
+sample RR23_LNG_GC_G8 (group [Ground Control]) vs pair [Ground Control] v [Space Flight]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    nan 638.9 1.0 0.85 21.93 2.78
+    Myh4 13358.4 1.0 0.82 8.02 -0.2
+    Myh8 99720.8 7.3 0.87 7.3 0.03
+    Tnnc2 70448.5 4.3 0.9 7.5 1.9
+    Acta1 139159.8 29.2 0.85 6.3 1.02
+    Mybpc1 8223.6 1.0 0.87 4.74 0.14
+    nan 9.9 11.1 0.01 -0.32 3.78
+    Myh1 50208.0 9.5 0.89 4.28 0.36
+sample RR23_LNG_VIV_V9 (group [Vivarium Control]) vs pair [Ground Control] v [Vivarium Control]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    Sprr3 674.4 1.0 0.99 27.35 5.14
+    Defb4 323.7 1.0 0.98 26.95 5.61
+    Serpinb3a 633.7 1.0 0.99 26.96 5.73
+    Hrnr 435.9 1.0 0.98 26.64 5.75
+    Mt4 292.2 1.0 0.97 27.12 6.67
+    Dsc1 225.2 1.0 0.97 25.21 5.24
+    Cpa4 93.9 1.0 0.92 24.5 4.68
+    Cnfn 143.7 1.0 0.95 24.08 4.26
+
+===== OSD-512
+sample RR23_ADR_FLT_F5 (group [Space Flight]) vs pair [Ground Control] v [Space Flight]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    S100g 1469.9 3.0 0.98 3.14 -1.5
+    Muc13 6.5 12.1 0.07 -1.18 3.18
+    nan 9.7 1.8 0.01 2.78 -1.42
+    Spink1 3935.6 3.3 0.99 2.15 -1.65
+    Saa1 1635.7 5.1 0.65 -1.56 2.02
+    Tnnt3 9.2 16.0 0.01 -0.06 -3.35
+    Cyp2j11 476.4 1.0 0.98 1.73 -1.47
+    nan 1.0 2.1 0.0 4.02 0.82
+sample RR23_ADR_GC_G1_techrep1 (group [Ground Control]) vs pair [Ground Control] v [Space Flight]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    S100g 355.6 2.3 0.68 3.14 -1.5
+    Muc13 3.0 4.1 0.0 -1.18 3.18
+    nan 36.3 8.1 0.15 2.78 -1.42
+    Spink1 1156.9 5.4 0.92 2.15 -1.65
+    Saa1 300.6 21.9 0.03 -1.56 2.02
+    Tnnt3 19.8 9.8 0.18 -0.06 -3.35
+    Cyp2j11 153.9 1.0 0.91 1.73 -1.47
+    nan 2.0 6.0 0.0 4.02 0.82
+
+===== OSD-540
+sample GSM6456097 (group [unilateral lower limb suspension (ULLS)]) vs pair [active recovery (AR)] v [unilateral lower limb suspension (ULLS)]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    ABCB5 12.8 11.3 0.07 -1.87 2.96
+    ITGB8 359.4 65.7 0.27 0.32 4.12
+    MARCO 4727.9 19.2 0.93 0.4 -3.38
+    H3C12 145.7 1.0 0.87 3.19 -0.38
+    GAP43 107.9 3.3 0.73 -0.13 3.39
+    LARGE2 12.1 3.4 0.06 -3.28 0.09
+    H2BC17 419.1 3.6 0.9 2.6 -0.69
+    H3C8 425.2 4.5 0.89 2.32 -0.94
+
+===== OSD-511
+sample RRRM1_MG_FLT_LAR_YNG_FL2 (group [10 to 12 week & Space Flight]) vs pair [10 to 12 week & Space Flight] v [10 to 12 week & Vivarium Control]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    nan 112.6 1.0 0.97 33.58 -0.36
+    nan 112.6 1.0 0.97 26.71 -0.36
+    nan 112.6 1.0 0.97 26.71 -0.36
+    Krt25 234.1 1.5 0.98 -0.55 -4.85
+    Krt71 391.5 3.7 0.96 -0.07 -4.25
+    Krt73 76.3 2.0 0.91 -0.26 -4.38
+    Krt85 72.1 1.0 0.95 -0.45 -4.3
+    Krt27 125.7 1.0 0.94 -0.89 -4.67
+sample RRRM1_MG_VIV_LAR_YNG_VL9 (group [10 to 12 week & Vivarium Control]) vs pair [10 to 12 week & Space Flight] v [10 to 12 week & Vivarium Control]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    nan 1.0 1.0 0.0 33.58 -0.36
+    nan 1.0 1.0 0.0 26.71 -0.36
+    nan 1.0 1.0 0.0 26.71 -0.36
+    Krt25 10763.3 4.2 0.95 -0.55 -4.85
+    Krt71 11869.4 5.8 0.95 -0.07 -4.25
+    Krt73 2799.4 1.0 0.95 -0.26 -4.38
+    Krt85 2392.0 1.0 0.94 -0.45 -4.3
+    Krt27 5245.4 1.0 0.93 -0.89 -4.67
+sample RRRM1_MG_GC_LAR_OLD_GL16 (group [32 week & Ground Control]) vs pair [10 to 12 week & Ground Control] v [32 week & Ground Control]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    Rps12l1 1.0 1.0 0.01 22.02 0.66
+    Cxcl1 3383.1 19.4 0.97 0.31 -4.29
+    Sh2d5 2016.6 14.7 0.96 -0.37 -4.6
+    Adamts4 13285.2 98.4 0.95 -0.03 -4.14
+    Ptx3 2172.5 24.7 0.94 0.68 -3.0
+    Celsr3 710.7 11.2 0.93 0.4 -2.99
+    Ptgs2 2206.2 28.9 0.91 0.29 -2.96
+    Aloxe3 1215.4 16.4 0.91 0.16 -3.06
+sample RRRM1_MG_FLT_LAR_OLD_FL3 (group [32 week & Space Flight]) vs pair [10 to 12 week & Vivarium Control] v [32 week & Space Flight]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    nan 274.1 1.0 0.99 -34.87 -0.85
+    Krt25 431.8 3.0 0.97 -0.36 3.98
+    Krt71 629.9 6.2 0.97 -0.61 3.58
+    Krt73 120.4 1.3 0.93 -0.39 3.79
+    Krt27 309.5 1.0 0.99 -0.38 3.47
+    Dsg4 62.6 1.7 0.9 -1.12 2.6
+    Pinlyp 134.2 1.0 0.97 -2.49 0.9
+    Krt28 77.3 3.7 0.84 0.58 3.84
+
+===== OSD-397
+sample M21 (group [Space Flight]) vs pair [Ground Control] v [Space Flight]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    Krt14 3375.1 8.3 0.59 0.62 -4.42
+    Wnt7a 1.0 1.3 0.01 5.16 0.68
+    Krt1 43.3 51.5 0.0 0.5 -3.92
+    H3c14 1.0 1.0 0.01 -4.39 -0.3
+    Anxa8 1139.3 13.0 0.54 0.67 -3.17
+    Lypd3 440.1 5.2 0.51 0.67 -3.12
+    Pof1b 638.2 6.7 0.48 0.28 -3.38
+    Spink5 1567.1 4.1 0.37 -1.29 -4.91
+sample M36 (group [Ground Control]) vs pair [Ground Control] v [Space Flight]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    Krt14 124.4 6.0 0.61 0.62 -4.42
+    Wnt7a 4.7 4.8 0.03 5.16 0.68
+    Krt1 56.6 73.0 0.11 0.5 -3.92
+    H3c14 1.0 1.0 0.01 -4.39 -0.3
+    Anxa8 68.4 7.8 0.39 0.67 -3.17
+    Lypd3 30.1 3.0 0.43 0.67 -3.12
+    Pof1b 27.5 4.9 0.29 0.28 -3.38
+    Spink5 92.6 1.0 0.9 -1.29 -4.91
+sample M22 (group [Space Flight]) vs pair [Ground Control] v [Space Flight]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    Krt14 2330.2 8.3 0.4 0.62 -4.42
+    Wnt7a 115.0 1.0 0.91 5.16 0.68
+    Krt1 9974.3 47.1 0.96 0.5 -3.92
+    H3c14 123.0 1.0 0.7 -4.39 -0.3
+    Anxa8 851.9 13.0 0.41 0.67 -3.17
+    Lypd3 370.8 5.2 0.43 0.67 -3.12
+    Pof1b 621.3 6.7 0.46 0.28 -3.38
+    Spink5 2673.0 4.1 0.63 -1.29 -4.91
+
+===== OSD-255
+sample GSM3932696 (group [Ground Control]) vs pair [Ground Control] v [Space Flight]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    Slurp1 91.0 1.9 0.79 2.7 -2.2
+    Atp2a1 889.4 6.8 0.95 -1.17 2.98
+    Myh4 1083.3 4.5 0.97 -1.46 2.2
+    Aldh3a1 889.0 9.2 0.69 2.29 -1.23
+    Gja8 2.0 6.0 0.0 0.89 3.88
+    Acta1 439.2 5.9 0.9 -0.55 2.43
+    Krt5 1297.6 6.9 0.91 1.17 -1.55
+    Mip 1.0 16.5 0.0 0.8 3.42
+sample GSM3932702 (group [Space Flight]) vs pair [Ground Control] v [Space Flight]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    Slurp1 547.4 1.0 0.99 2.7 -2.2
+    Atp2a1 23.2 6.4 0.21 -1.17 2.98
+    Myh4 78.4 2.8 0.33 -1.46 2.2
+    Aldh3a1 2966.4 11.7 0.97 2.29 -1.23
+    Gja8 12.3 12.2 0.12 0.89 3.88
+    Acta1 13.0 9.8 0.15 -0.55 2.43
+    Krt5 4125.6 5.5 0.99 1.17 -1.55
+    Mip 38.6 26.7 0.14 0.8 3.42
+sample GSM3932694 (group [Ground Control]) vs pair [Ground Control] v [Space Flight]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    Slurp1 6.8 1.9 0.06 2.7 -2.2
+    Atp2a1 7.6 6.8 0.01 -1.17 2.98
+    Myh4 3.8 6.1 0.0 -1.46 2.2
+    Aldh3a1 346.3 9.2 0.27 2.29 -1.23
+    Gja8 1471.6 2.2 0.89 0.89 3.88
+    Acta1 2.9 8.6 0.01 -0.55 2.43
+    Krt5 68.2 6.9 0.05 1.17 -1.55
+    Mip 2604.4 15.0 0.85 0.8 3.42
+
+===== OSD-525
+sample RR23_Cb_FLT_F6 (group [Space Flight]) vs pair [Space Flight] v [Vivarium Control]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    Kap 746.7 1.0 0.99 -25.37 -0.6
+    Cyp2j5 121.3 1.0 0.94 -6.54 -0.3
+    Umod 129.8 1.0 0.93 -5.27 0.12
+    Acsm2 129.7 1.0 0.94 -4.67 -0.51
+    Cyp2a5 2.0 2.6 0.01 2.18 0.06
+    Gm26244 4.0 302.5 0.0 0.35 -1.69
+    S100a5 6.8 4.2 0.04 1.48 -0.34
+    AI197445 4.5 14.0 0.02 1.02 -0.63
+sample RR23_Cb_VIV_V1 (group [Vivarium Control]) vs pair [Space Flight] v [Vivarium Control]; top discordant genes (symbol, sample value, median of other samples in its group, share of group sum, NASA log2FC, recomputed log2 ratio):
+    Kap 831.6 1.8 0.81 -25.37 -0.6
+    Cyp2j5 109.4 1.0 0.76 -6.54 -0.3
+    Umod 80.8 1.0 0.71 -5.27 0.12
+    Acsm2 124.2 1.0 0.7 -4.67 -0.51
+    Cyp2a5 9.8 7.5 0.05 2.18 0.06
+    Gm26244 1134.4 170.3 0.12 0.35 -1.69
+    S100a5 2.9 8.9 0.02 1.48 -0.34
+    AI197445 8.6 12.5 0.03 1.02 -0.63

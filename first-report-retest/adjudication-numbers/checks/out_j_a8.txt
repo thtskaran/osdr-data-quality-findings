@@ -1,0 +1,13 @@
+FP1 feat-vs-DESeq +0.256 | feat-vs-pipel +0.792 | salm-vs-DESeq +0.228 | salm-vs-pipel +0.871
+FP2 feat-vs-DESeq +0.200 | feat-vs-pipel +0.738 | salm-vs-DESeq +0.186 | salm-vs-pipel +0.838
+FP3 feat-vs-DESeq +0.198 | feat-vs-pipel +0.727 | salm-vs-DESeq +0.175 | salm-vs-pipel +0.834
+LP1 feat-vs-DESeq +0.884 | feat-vs-pipel +0.806 | salm-vs-DESeq +0.774 | salm-vs-pipel +0.929
+LP2 feat-vs-DESeq +0.918 | feat-vs-pipel +0.902 | salm-vs-DESeq +0.851 | salm-vs-pipel +0.965
+LP4 feat-vs-DESeq +0.188 | feat-vs-pipel +0.801 | salm-vs-DESeq +0.152 | salm-vs-pipel +0.896
+LP5 feat-vs-DESeq +0.874 | feat-vs-pipel +0.827 | salm-vs-DESeq +0.790 | salm-vs-pipel +0.917
+LP6 feat-vs-DESeq +0.354 | feat-vs-pipel +0.776 | salm-vs-DESeq +0.337 | salm-vs-pipel +0.881
+RP1 feat-vs-DESeq -0.898 | feat-vs-pipel -0.782 | salm-vs-DESeq -0.795 | salm-vs-pipel -0.887
+RP2 feat-vs-DESeq -0.937 | feat-vs-pipel -0.905 | salm-vs-DESeq -0.855 | salm-vs-pipel -0.961
+RP4 feat-vs-DESeq -0.556 | feat-vs-pipel -0.890 | salm-vs-DESeq -0.528 | salm-vs-pipel -0.935
+RP5 feat-vs-DESeq -0.908 | feat-vs-pipel -0.876 | salm-vs-DESeq -0.844 | salm-vs-pipel -0.928
+RP6 feat-vs-DESeq -0.896 | feat-vs-pipel -0.822 | salm-vs-DESeq -0.819 | salm-vs-pipel -0.894

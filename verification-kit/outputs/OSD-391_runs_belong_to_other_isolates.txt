@@ -1,0 +1,32 @@
+====================================================================================================
+A09  OSD-391  --  46 of 63 isolates carry a run that ENA gives to another isolate
+script run: 2026-12-20 02:01:41 UTC
+====================================================================================================
+Isolates with a run in NASA's assay table: 63
+ENA project PRJNA728748 lists 90 runs.
+  isolate (NASA)  run NASA lists  isolate ENA says owns that run  run ENA gives this isolate
+  179-I 9D2 HS    SRR14491921     179-D 10A1 HS                   SRR14491894               
+  179-K 3C3 HS    SRR14491894     179-I 9D2 HS                    SRR14491875               
+  179-D 10A1 HS   SRR14491875     179-K 3C3 HS                    SRR14491921               
+  179-J 6A2 HS    SRR14491905     179-I 3A1 HS                    SRR14491893               
+  179-I 3A1 HS    SRR14491893     179-J 6A2 HS                    SRR14491905               
+  179-K 9B1 HS    SRR14491910     179-I 1C1 HS                    SRR14491882               
+  179-I 1C1 HS    SRR14491882     179-K 9B1 HS                    SRR14491910               
+  179-K 2D1 HS    SRR14491924     179-D 9B5 HS                    SRR14491884               
+  179-F 7A1 HS    SRR14491922     179-E 5D1 HS                    SRR14491912               
+  179-F 6C1 HS    SRR14491923     179-E 7A1 HS                    SRR14491913               
+  179-E 5D1 HS    SRR14491913     179-F 6C1 HS                    SRR14491922               
+  179-K 7B4 HS    SRR14491912     179-F 7A1 HS                    SRR14491885               
+  ... (34 more rows)
+
+Count: 46 of 63 isolates have a run that ENA gives to another isolate.
+  isolates with a run in NASA's assay table: 63   [the report states: 63]  agrees
+  isolates whose listed run belongs to another isolate: 46   [the report states: 46]  agrees
+  isolates whose listed run belongs to that isolate: 17   [the report states: 17]  agrees
+  ENA project: PRJNA728748   [the report states: PRJNA728748]  agrees
+
+Test applied: 46 of 63 listed runs have an ENA sample alias different from the isolate they are listed for
+Counts compared with the report: 4 of 4 agree.
+(downloaded 0.19 MB in 13 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

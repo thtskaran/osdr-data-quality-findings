@@ -1,0 +1,30 @@
+====================================================================================================
+LA02  OSD-14  --  gravity labels of five of eight arrays contradict NASA's own protocol text and OSD-15
+script run: 2026-12-20 01:55:40 UTC
+====================================================================================================
+
+--- NASA OSD-14 label, NASA OSD-15 label (same array) and the depositors' GEO record
+  array      GEO title                                NASA OSD-14                       NASA OSD-15                 GEO says                                   
+  GSM424829  RWV horizontal - biological replicate 1  uG by RWV                         (not in OSD-15)             1G by RWV                         DISAGREES
+  GSM424830  RWV horizontal - biological replicate 2  uG by RWV                         (not in OSD-15)             1G by RWV                         DISAGREES
+  GSM424831  RWV horizontal - biological replicate 3  uG by RWV                         (not in OSD-15)             1G by RWV                         DISAGREES
+  GSM424832  RWV vertical - biological replicate 1    1G by RWV                         uG by rotating wall vessel  uG by RWV                         DISAGREES
+  GSM424833  RWV vertical - biological replicate 2    1G by RWV                         uG by rotating wall vessel  uG by RWV                         DISAGREES
+  GSM424834  RPM - biological replicate 1             uG by random positioning machine  (not in OSD-15)             uG by random positioning machine  ok       
+  GSM424835  RPM - biological replicate 2             uG by random positioning machine  (not in OSD-15)             uG by random positioning machine  ok       
+  GSM424836  RPM - biological replicate 3             uG by random positioning machine  (not in OSD-15)             uG by random positioning machine  ok       
+
+Arrays whose NASA OSD-14 label contradicts the depositors' record: 5 of 8
+Arrays labelled differently in NASA's OSD-14 and OSD-15: 2
+
+Protocol sentence in NASA's investigation file i_E-GEOD-16970_investigation.txt: Identical bioreactors were mounted in triplicate on (i) a RWV device in vertical position (LSMMG) (Cellon), (ii) a RWV device in horizontal position (NG) and (iii) the center of the inner Random Positioning Machine (RPM) frame (RG) (Fokker Space), and placed in a large humidified (70%-80% relative h
+  arrays whose OSD-14 label differs from the depositors' GEO record: 5   [the report states: 5]  agrees
+  arrays of OSD-14: 8   [the report states: 8]  agrees
+  arrays labelled differently in OSD-14 and OSD-15: 2   [the report states: 2]  agrees
+  protocol sentence (vertical = LSMMG, horizontal = NG) found in NASA's investigation file: True   [the report states: True]  agrees
+
+Test applied: 5 of 8 OSD-14 labels differ from GEO's record and from NASA's protocol text, and 2 arrays are labelled differently in OSD-14 and OSD-15; the script does not decide which label matches the hardware
+Counts compared with the report: 4 of 4 agree.
+(downloaded 0.17 MB in 16 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

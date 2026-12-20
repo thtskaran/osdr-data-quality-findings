@@ -1,0 +1,8 @@
+Vivarium old carcass: flagged 5 of 8; all others 15 of 133; Fisher p = 0.0015
+members: [('VI11', False, 0.001), ('VI12', False, 0.0), ('VI13', True, 0.212), ('VI14', True, 1.353), ('VI16', True, 1.056), ('VI17', True, 0.11), ('VI18', False, 0.0), ('VI19', True, 0.247)]
+Bonferroni (16 cells): p x 16 = 0.024
+muscle >0.1%: n=20; old 13, young 7; carcass(ISS-T) 10, live-return(LAR) 10; groups {'Vivarium Control': 7, 'Space Flight': 6, 'Basal Control': 5, 'Ground Control': 2}
+muscle >0.5%: n=9; old 6, young 3; carcass(ISS-T) 5, live-return(LAR) 4; groups {'Vivarium Control': 3, 'Basal Control': 2, 'Space Flight': 2, 'Ground Control': 2}
+muscle >1.0%: n=6; old 4, young 2; carcass(ISS-T) 4, live-return(LAR) 2; groups {'Vivarium Control': 3, 'Space Flight': 2, 'Ground Control': 1}
+flagged animal numbers: [1, 2, 2, 3, 5, 8, 8, 10, 13, 14, 14, 16, 16, 16, 16, 17, 17, 18, 19, 20]
+Quartiles of flagged vs rest, library prep date counts shown in b1 output (no association)

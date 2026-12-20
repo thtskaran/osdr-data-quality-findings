@@ -1,0 +1,25 @@
+====================================================================================================
+N01  OSD-532  --  flown microgravity mouse MHU1_MG6 is labelled '1G on Earth' in Altered Gravity
+script run: 2026-12-20 02:02:03 UTC
+====================================================================================================
+
+--- Combinations of the two NASA factors across the 17 rows
+  Spaceflight     Altered Gravity       rows
+  Ground Control  1G on Earth           5   
+  Space Flight    1G by centrifugation  6   
+  Space Flight    1G on Earth           1   
+  Space Flight    uG                    5   
+
+--- The six MG animals: NASA's label against GEO's treatment text
+  animal    GSM         NASA Altered Gravity  GEO says  GEO title           
+  MHU1_MG1  GSM6594649  uG                    uG        MG_1       ok       
+  MHU1_MG2  GSM6594650  uG                    uG        MG_2       ok       
+  MHU1_MG3  GSM6594651  uG                    uG        MG_3       ok       
+  MHU1_MG4  GSM6594652  uG                    uG        MG_4       ok       
+  MHU1_MG5  GSM6594653  uG                    uG        MG_5       ok       
+  MHU1_MG6  GSM6594654  1G on Earth           uG        MG_6       DISAGREES
+
+Test applied: only MHU1_MG6 of the six MG animals disagrees with GEO (NASA '1G on Earth', GEO microgravity)
+(downloaded 0.08 MB in 11 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

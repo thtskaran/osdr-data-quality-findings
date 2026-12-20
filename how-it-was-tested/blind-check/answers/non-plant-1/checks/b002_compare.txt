@@ -1,0 +1,72 @@
+GSM526606 IMR90 0.5 h alpha rep1 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 0.5 | desc: 0.5 
+GSM526607 IMR90 0.5 h alpha rep2 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 0.5 | desc: 0.5 
+GSM526608 IMR90 0.5 h alpha rep3 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 0.5 | desc: 0.5 
+GSM526609 IMR90 0.5 h alpha rep4 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 0.5 | desc: 0.5 
+GSM526610 IMR90 0.5 h bystander rep1 | NASA: He-4 ion radiation / bystander (inner dish) / 0.5 | desc: 0.5 
+GSM526611 IMR90 0.5 h bystander rep2 | NASA: He-4 ion radiation / bystander (inner dish) / 0.5 | desc: 0.5 
+GSM526612 IMR90 0.5 h bystander rep3 | NASA: He-4 ion radiation / bystander (inner dish) / 0.5 | desc: 0.5 
+GSM526613 IMR90 0.5 h bystander rep4 | NASA: He-4 ion radiation / bystander (inner dish) / 0.5 | desc: 0.5 
+GSM526614 IMR90 0.5 h control rep1 | NASA: sham-irradiated / Not Applicable / 0.5 | desc: 0.5 
+GSM526615 IMR90 0.5 h control rep2 | NASA: sham-irradiated / Not Applicable / 0.5 | desc: 0.5 
+GSM526616 IMR90 0.5 h control rep3 | NASA: sham-irradiated / Not Applicable / 0.5 | desc: 0.5 
+GSM526617 IMR90 0.5 h control rep4 | NASA: sham-irradiated / Not Applicable / 0.5 | desc: 0.5 
+GSM526618 IMR90 1 h alpha rep1 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 1 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526619 IMR90 1 h alpha rep2 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 1 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526620 IMR90 1 h alpha rep3 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 1 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526621 IMR90 1 h alpha rep4 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 1 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526622 IMR90 1 h bystander rep1 | NASA: He-4 ion radiation / bystander (inner dish) / 1 | desc: 1 
+GSM526623 IMR90 1 h bystander rep2 | NASA: He-4 ion radiation / bystander (inner dish) / 1 | desc: 1 
+GSM526624 IMR90 1 h bystander rep3 | NASA: He-4 ion radiation / bystander (inner dish) / 1 | desc: 1 
+GSM526625 IMR90 1 h bystander rep4 | NASA: He-4 ion radiation / bystander (inner dish) / 1 | desc: 1 
+GSM526626 IMR90 1 h control rep1 | NASA: sham-irradiated / Not Applicable / 1 | desc: 1 
+GSM526627 IMR90 1 h control rep2 | NASA: sham-irradiated / Not Applicable / 1 | desc: 1 
+GSM526628 IMR90 1 h control rep3 | NASA: sham-irradiated / Not Applicable / 1 | desc: 1 
+GSM526629 IMR90 1 h control rep4 | NASA: sham-irradiated / Not Applicable / 1 | desc: 1 
+GSM526630 IMR90 2 h alpha rep1 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 2 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526631 IMR90 2 h alpha rep2 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 2 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526632 IMR90 2 h alpha rep3 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 2 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526633 IMR90 2 h alpha rep4 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 2 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526634 IMR90 2 h bystander rep1 | NASA: He-4 ion radiation / bystander (inner dish) / 2 | desc: 2 
+GSM526635 IMR90 2 h bystander rep2 | NASA: He-4 ion radiation / bystander (inner dish) / 2 | desc: 2 
+GSM526636 IMR90 2 h bystander rep3 | NASA: He-4 ion radiation / bystander (inner dish) / 2 | desc: 2 
+GSM526637 IMR90 2 h bystander rep4 | NASA: He-4 ion radiation / bystander (inner dish) / 2 | desc: 2 
+GSM526638 IMR90 2 h control rep1 | NASA: sham-irradiated / Not Applicable / 2 | desc: 2 
+GSM526639 IMR90 2 h control rep2 | NASA: sham-irradiated / Not Applicable / 2 | desc: 2 
+GSM526640 IMR90 2 h control rep3 | NASA: sham-irradiated / Not Applicable / 2 | desc: 2 
+GSM526641 IMR90 2 h control rep4 | NASA: sham-irradiated / Not Applicable / 2 | desc: 2 
+GSM526642 IMR90 4 h alpha rep1 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 4 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526643 IMR90 4 h alpha rep2 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 4 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526644 IMR90 4 h alpha rep3 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 4 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526645 IMR90 4 h alpha rep4 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 4 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526646 IMR90 4 h bystander rep1 | NASA: He-4 ion radiation / bystander (inner dish) / 4 | desc: 4 
+GSM526647 IMR90 4 h bystander rep2 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 4 | desc: 0.5  CLASS_MISMATCH DESC_TIME_MISMATCH
+GSM526648 IMR90 4 h bystander rep3 | NASA: He-4 ion radiation / bystander (inner dish) / 4 | desc: 4 
+GSM526649 IMR90 4 h bystander rep4 | NASA: He-4 ion radiation / bystander (inner dish) / 4 | desc: 4 
+GSM526650 IMR90 4 h control rep1 | NASA: sham-irradiated / Not Applicable / 4 | desc: 4 
+GSM526651 IMR90 4 h control rep2 | NASA: sham-irradiated / Not Applicable / 4 | desc: 4 
+GSM526652 IMR90 4 h control rep3 | NASA: sham-irradiated / Not Applicable / 4 | desc: 4 
+GSM526653 IMR90 4 h control rep4 | NASA: sham-irradiated / Not Applicable / 4 | desc: 4 
+GSM526654 IMR90 6 h alpha rep1 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 6 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526655 IMR90 6 h alpha rep2 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 6 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526656 IMR90 6 h alpha rep3 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 6 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526657 IMR90 6 h alpha rep4 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 6 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526658 IMR90 6 h bystander rep1 | NASA: He-4 ion radiation / bystander (inner dish) / 6 | desc: 6 
+GSM526659 IMR90 6 h bystander rep2 | NASA: He-4 ion radiation / bystander (inner dish) / 6 | desc: 6 
+GSM526660 IMR90 6 h bystander rep3 | NASA: He-4 ion radiation / bystander (inner dish) / 6 | desc: 6 
+GSM526661 IMR90 6 h bystander rep4 | NASA: He-4 ion radiation / bystander (inner dish) / 6 | desc: 6 
+GSM526662 IMR90 6 h control rep1 | NASA: sham-irradiated / Not Applicable / 6 | desc: 6 
+GSM526663 IMR90 6 h control rep2 | NASA: sham-irradiated / Not Applicable / 6 | desc: 6 
+GSM526664 IMR90 6 h control rep3 | NASA: sham-irradiated / Not Applicable / 6 | desc: 6 
+GSM526665 IMR90 6 h control rep4 | NASA: sham-irradiated / Not Applicable / 6 | desc: 6 
+GSM526666 IMR90 24 h alpha rep1 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 24 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526667 IMR90 24 h alpha rep2 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 24 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526668 IMR90 24 h alpha rep3 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 24 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526669 IMR90 24 h alpha rep4 | NASA: He-4 ion radiation / directly irradiated (outer dish) / 24 | desc: 0.5  DESC_TIME_MISMATCH
+GSM526670 IMR90 24 h bystander rep1 | NASA: He-4 ion radiation / bystander (inner dish) / 24 | desc: 24 
+GSM526671 IMR90 24 h bystander rep2 | NASA: He-4 ion radiation / bystander (inner dish) / 24 | desc: 24 
+GSM526672 IMR90 24 h bystander rep3 | NASA: He-4 ion radiation / bystander (inner dish) / 24 | desc: 24 
+GSM526673 IMR90 24 h bystander rep4 | NASA: He-4 ion radiation / bystander (inner dish) / 24 | desc: 24 
+GSM526674 IMR90 24 h control rep1 | NASA: sham-irradiated / Not Applicable / 24 | desc: 24 
+GSM526675 IMR90 24 h control rep2 | NASA: sham-irradiated / Not Applicable / 24 | desc: 24 
+GSM526676 IMR90 24 h control rep3 | NASA: sham-irradiated / Not Applicable / 24 | desc: 24 
+GSM526677 IMR90 24 h control rep4 | NASA: sham-irradiated / Not Applicable / 24 | desc: 24 

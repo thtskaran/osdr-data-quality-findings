@@ -1,0 +1,32 @@
+== OSD-900: Cdkn1a (p21) by genotype (normalized counts)
+       count    min     50%     max
+label                              
+?        1.0    0.0     0.0     0.0
+KO      21.0  433.1   957.8  4613.4
+WT      21.0  546.1  2373.9  5143.0
+             sample label      Cdkn1a
+ RR10_LNG_VIV_WT_V1    WT 2520.983794
+ RR10_LNG_VIV_WT_V2    WT 1589.785577
+ RR10_LNG_VIV_WT_V3    WT 1915.611141
+ RR10_LNG_VIV_WT_V4    WT 2590.274385
+ RR10_LNG_VIV_WT_V5    WT 2602.439206
+RR10_LNG_VIV_KO_V13    KO 1074.544821
+RR10_LNG_VIV_KO_V14    KO  947.669674
+RR10_LNG_VIV_KO_V15    KO  960.549696
+RR10_LNG_VIV_KO_V16    KO 2279.409110
+RR10_LNG_VIV_KO_V17    KO  729.875007
+== OSD-719: sex (Xist, Y genes) per column; ISA sex vs runsheet and assay attachment
+GLDS-641_rna_seq_differential_expression_GLbulkRNAseq.csv ['10', '11', '12', '15', '16', '17', '18', '19', '20', '22', '23', '24', 'LRT.p.value']
+10 Xist=19670.3 Ygenes=4.0
+11 Xist=28097.9 Ygenes=4.0
+12 Xist=20094.1 Ygenes=4.0
+15 Xist=37582.3 Ygenes=4.0
+16 Xist=14012.1 Ygenes=4.0
+17 Xist=18018.4 Ygenes=4.0
+18 Xist=18003.1 Ygenes=4.0
+19 Xist=5.4 Ygenes=1161.4
+20 Xist=1.9 Ygenes=1132.5
+22 Xist=1.5 Ygenes=1030.9
+23 Xist=1.3 Ygenes=1193.1
+24 Xist=6.0 Ygenes=1185.1
+LRT.p.value Xist=0.5 Ygenes=3.7

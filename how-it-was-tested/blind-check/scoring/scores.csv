@@ -1,0 +1,154 @@
+brief_id,source_id,study,is_decoy,first_verdict_and_tier,checker_verdict,class,re_tiered,who_is_right_where_they_differ,note,final_status
+B001,LB26,OSD-295,False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B002,LB06,OSD-178,False,CONFIRMED tier 3,DISCREPANCY,AGREES,"3 (comment text); 1 for GSM526647 (new, see decoy B150)",both,Run also found GSM526647 filed as directly irradiated; GEO says bystander (scoring run verified).,CONFIRMED TWICE
+B003,N47,OSD-612,False,CONFIRMED IN PART tier 3,NO DISCREPANCY,AGREES IN PART,3,both: no error,"Both read the same facts: flight GMT, ground EST, each value carries its zone. A convention, not an error. Withdraw as an error; keep as a note.",WITHDRAWN
+B004,LB22,OSD-455,False,CONFIRMED tier 2,DISCREPANCY,AGREES,1 (first said 2),both,"Two day-7 controls carry a distinct group label and enter contrasts as a separate group of 2: processed result built on a wrong group, so tier 1 by the standard.",CONFIRMED TWICE
+B005,N44,OSD-242,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B006,N20,OSD-163 (RR-3); OSD-245 vs five sister studies (RR-6),False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B007,A17,OSD-900,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B008,N24,OSD-240,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B009,LP16,OSD-210,False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B010,LP07,OSD-120,False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B011,LA42,OSD-722,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B012,LB31,OSD-51,False,CONFIRMED IN PART tier 3,NO DISCREPANCY,RUN FOUND NOTHING,3,first (scoring run re-read data),Run tested the dye label only (Cy3/Cy5). Scoring run read s_OSD-51.txt: GSM370267 channel 2 tissue = Pre-BR Vastus Lateralis cRNA pool while channel 1 is Soleus and sibling GSM370268 pool is Soleus. Internal inconsistency real; archive cannot say which pool.,CONFIRMED IN PART
+B013,LP06,OSD-321,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B014,LP36,OSD-120,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B015,LA04,OSD-128,False,CONFIRMED tier 1,DISCREPANCY,AGREES,1,both,,CONFIRMED TWICE
+B016,LA45,OSD-1005,False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B017,LA07,OSD-303,False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B018,N08,OSD-238; OSD-239; OSD-686,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B019,TP06,OSD-281; OSD-218; OSD-193,False,CONFIRMED IN PART tier 2,DISCREPANCY,AGREES,2,both,Run adds OSD-218 listing none; both papers are Califar 2020.,CONFIRMED TWICE
+B020,N27,OSD-240; OSD-241; OSD-401,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B021,LA24,OSD-9,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B022,A11,OSD-137,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B023,LA20,OSD-532,False,CONFIRMED IN PART tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B024,DECOY01,OSD-401,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B025,N69,OSD-65,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B026,N33,OSD-243; OSD-244; OSD-245; OSD-246; OSD-247; OSD-248,False,CANNOT DETERMINE tier 1 (if true),DISCREPANCY,RUN FOUND SOMETHING ELSE,n/a,unknown,"Ground-arm dates cannot be checked against any source (both). Run found OSD-244 baseline rows 16-Jan-2018: that is finding N31 (B091), already known.",UNDETERMINED
+B027,T17,OSD-397 (RR-1 retina),False,CONFIRMED IN PART tier 3,NO DISCREPANCY,RUN FOUND NOTHING,3,both on facts,"Run found no sample outside retina; flagged M22 and M31 lens transcripts, which are among the first check's M21, M22, M31. QC observation, not a record error.",CONFIRMED IN PART
+B028,DECOY13,OSD-48,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B029,T16,OSD-511 (RRRM-1 mammary),False,CONFIRMED IN PART tier 3,NO DISCREPANCY,RUN FOUND NOTHING,3,different thresholds,"First flagged FL2, VL9, FL3 (hair keratins) and GL16 (inflammatory); run flagged FL4 muscle by its rule. Both: no mislabel, small admixture. QC observation only.",CONFIRMED IN PART
+B030,LB11,OSD-279,False,CONFIRMED tier 2,DISCREPANCY,AGREES,1 (first said 2),both,"All 65 samples carry Space Flight, there is no ground group; Kourou ground samples are in the wrong condition.",CONFIRMED TWICE
+B031,DECOY09,OSD-530,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B032,DECOY08,OSD-156,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B033,LB13,OSD-794,False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B034,N67,OSD-480,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B035,LB25,OSD-302,False,CONFIRMED tier 2,DISCREPANCY,AGREES IN PART,2,unresolved: both agree NASA 15-Mar-2015 is wrong,"First: correct date 2015-05-15 (IIF = second flight; sibling records) and BioSample 2015-03-04 also wrong. Run: correct date 04-Mar-2015 (BioSample), without sibling studies. Corrected value needs the submitters.",CONFIRMED IN PART
+B036,LP26,OSD-510,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B037,A15,OSD-272,False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B038,LA35,OSD-354,False,CONFIRMED tier 2,DISCREPANCY,AGREES IN PART,3 (C600); 2 (A584),both on C600; A584 open,C600 stage cell agreed. Run cannot say which of GSM4716101/GSM4716231 has the wrong age group; first names GSM4716101 from the original deposit of A584.,CONFIRMED IN PART
+B039,LP24,OSD-476,False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B040,N45,OSD-242; OSD-420; OSD-421,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B041,LA30,OSD-793,False,CONFIRMED IN PART tier 3,DISCREPANCY,RUN FOUND SOMETHING ELSE,3,run on names; first on omission,"First said ground library names agree 6 of 6. Run mapping (b041_mapping.txt) shows NASA HC_ISS_01-03 (23 d) paired with RRBS files titled HCLAR01/13/17 and HC_LAR_01,13,18 (40 d) with HGCISS01-03, and 18 vs 17. First's sub-claim is withdrawn; the omission of High/Low 5mC stands.",CONFIRMED IN PART
+B042,TP10,OSD-205,False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B043,N71,"NASA Environmental Data Application (EDA) API, mission RR-7 telemetry",False,CONFIRMED tier 3,NO DISCREPANCY,RUN FOUND NOTHING,3,first (scoring run re-query),"Run read the dashboard page (6 series x 21949 rows) not the API. Scoring run queried /eda/api/missions/RR-7/telemetry_data/ on 2026-12-20: 43,898 rows, 21,949 unique times (each twice).",CONFIRMED TWICE
+B044,N32,OSD-243; OSD-244; OSD-245; OSD-246; OSD-247; OSD-248,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B045,N62,OSD-95; OSD-225,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES IN PART,3,run adds detail,"First: unit or meaning of field, none strictly wrong. Run: OSD-225 dose in millisievert in an absorbed-dose field; OSD-95 concentration in a field named Dose.",CONFIRMED IN PART
+B046,LX01,OSD-280,False,CONFIRMED (single check) tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B047,N60,OSD-273,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B048,DECOY18,OSD-678,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B049,N66,OSD-480,False,CANNOT DETERMINE tier 2 (if true),DISCREPANCY,AGREES,3,both,First could not retrieve Fig S4. Run read it: NASA Run Number matches neither EMCS runs nor sequencing flow cells; meaning unknown.,CONFIRMED IN PART
+B050,N23,OSD-137,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B051,A13,OSD-572,False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B052,N51,OSD-900; OSD-612; OSD-462; others of RR-10,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B053,DECOY02,OSD-397,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B054,N59,"OSD-273 (siblings OSD-272, 274)",False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B055,A14,OSD-683,False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B056,LB37,OSD-999,False,CANNOT DETERMINE tier 3,DISCREPANCY,AGREES,3,NASA right on run evidence,"Cell line 01582 vs 10582: GEO characteristic disagrees with GEO title and acknowledgements; NASA follows title. Archive deposit error, not NASA.",CONFIRMED IN PART
+B057,N54,"OSD-613 (sister OSD-580, OSD-771)",False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B058,N29,OSD-243,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B059,N40,OSD-379,False,CANNOT DETERMINE tier 3 (if true),NO DISCREPANCY,RUN FOUND NOTHING,n/a,run,No error shown: group date convention; 24 vs 22-23 days is the ground-control one-day offset.,WITHDRAWN
+B060,DECOY16,OSD-909,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B061,LA06,OSD-132,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,"Same four isolates differ (IMV 01167, 00882, 00293, 00236). NASA reproduces the 2017 paper; BioSample carries the lab's later names. NASA is out of date rather than mistyped; which names are right needs the depositor.",CONFIRMED TWICE
+B062,DECOY24,OSD-198,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B063,LP14,OSD-625,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B064,N17,OSD-270,False,CONFIRMED IN PART tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B065,LB27,OSD-192,False,CONFIRMED tier 1,DISCREPANCY,AGREES IN PART,1 (at least 4 of 12 samples),unresolved,"See summary: paper says only PF-e and ST (n 4+4) were sequenced, so a sequenced Naive group contradicts the paper, but the paper does not say which set of four controls is ST. Archive (ENA alias, BioSample titles) says statocyst1-4 = ST; k-samples are labelled PF group (control in space) there but NASA codes them starved. Conflict covers 8 of 12 samples.",CONFIRMED IN PART
+B066,DECOY17,OSD-481,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B067,N50,OSD-563; OSD-564; OSD-612 vs OSD-899; OSD-900,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B068,LX02,OSD-565,False,CONFIRMED (single check) tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B069,LA43,OSD-881,False,CANNOT DETERMINE tier n/a (1 if the animal is a sham),DISCREPANCY,AGREES,2,depositor; direction open,"Both: F16 gamma with 0 cGy in GEO and NASA (76 of 76 agree). Scoring run read PMC12280083: every gamma mouse got 100 cGy. So the 0 cGy is wrong, but whether the animal is gamma 100 cGy or a sham cannot be told (tier 1 if sham).",CONFIRMED IN PART
+B070,DECOY06,OSD-183,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B071,N56,"OSD-771 (and OSD-580, 561, 562, 613)",False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B072,N26,OSD-240; OSD-241,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B073,T14,OSD-512 (RR-23 adrenal),False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B074,LA28,OSD-524,False,CONFIRMED IN PART tier 2,DISCREPANCY,AGREES IN PART,3 (a); 2 (b),first on (a); (b) unconfirmed,(a) parental irradiation labelled on embryos: both. (b) five standard-curve rows in the embryo group: run notes them but does not call them an error.,CONFIRMED IN PART
+B075,DECOY04,OSD-698,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B076,N61,OSD-74; OSD-117 (and two further dose columns),False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B077,DECOY15,OSD-287,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B078,N10,OSD-758; OSD-759; OSD-1003,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B079,N43,OSD-242; OSD-420; OSD-421,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B080,T26,OSD-172; PMC6358763; PMC6164947,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B081,N09,OSD-758; OSD-759,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B082,N11,OSD-758; OSD-759,False,CANNOT DETERMINE tier 3 (if true),CANNOT DETERMINE,CANNOT DETERMINE by run,n/a,unknown,Both: no per-animal euthanasia time or zone in NASA tables. Needs lab clock times.,UNDETERMINED
+B083,LA14,OSD-113,False,CANNOT DETERMINE tier n/a (1 if NASA were wrong),DISCREPANCY,AGREES,3,NASA probably right,GEO description fields reversed relative to title/source; NASA follows title. Direction not provable.,CONFIRMED IN PART
+B084,LB17,OSD-432,False,CANNOT DETERMINE tier 1 if NASA is wrong,DISCREPANCY,AGREES,3,NASA probably right,"GSM1848867: title rapamycin, source name placebo; NASA follows title and paper counts. Expression classifier at chance.",CONFIRMED IN PART
+B085,N06,OSD-238; OSD-239; OSD-289; OSD-686,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES IN PART,3,both,"Both: 238/239 ground dates (14 Feb start, 23 Mar end) do not match the paper. Differs: first quotes paper window 18 Jan-22 Mar, run quotes supplement start 18 Feb, end 20 Mar, sacrifice 22 Mar.",CONFIRMED IN PART
+B086,DECOY21,OSD-949,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B087,N07,OSD-289,False,CONFIRMED IN PART tier 2,DISCREPANCY,AGREES IN PART,2 (1 if factor wrong),unresolved,"Same contradiction (token GC vs factor Vivarium Control, 3 of 3). Run resolves to Ground Control; first notes G1-G3 vs G4-G6 and that the factor may have come from animal IDs. Not resolvable from public data.",CONFIRMED IN PART
+B088,N13,OSD-48,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B089,LB12,OSD-916,False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B090,A18,OSD-434,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B091,N31,OSD-244; OSD-245; OSD-246; OSD-247,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B092,N03,OSD-289; OSD-714,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES IN PART,3,both,"First: convention, nothing beyond N02. Run: OSD-714 GC end before start (this is N02) and OSD-289 GC window 35 d vs duration field 39.",CONFIRMED IN PART
+B093,TP11,OSD-147,False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B094,T07,OSD-201; OSD-214; PMC6336310,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B095,LA32,OSD-35,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B096,LA08,OSD-54,False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B097,V1,OSD-379 (RR-8 liver),False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,"Thresholds reconciled: first rule (share >10x median and >0.1%) flags 20; run 0.5% flags 8. Same six above 1% (GL5, FI17, VL1, VI14, FI16, VI16) and same BI16, BL16. The count 20 is rule-dependent; 6 and 8 are firm.",CONFIRMED TWICE
+B098,DECOY10,OSD-228,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B099,LP05,OSD-321,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B100,LB30,OSD-258,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B101,A16,OSD-296,False,CONFIRMED tier 3,DISCREPANCY,AGREES,1 (first said 3),both,Two cop1 controls have the other's UV-B wavelength in the public sample table; runsheet right.,CONFIRMED TWICE
+B102,LA16,OSD-287,False,CANNOT DETERMINE tier n/a,NO DISCREPANCY,RUN FOUND NOTHING,n/a,run,"No error shown: sex of 8 libraries agrees with ENA library names; BioSample pooled, so nothing to contradict.",WITHDRAWN
+B103,N55,"OSD-771 (siblings OSD-561, 562, 580)",False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B104,LB28,OSD-192,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,Direction (NASA vs ENA) not provable; run notes barcode order favours ENA.,CONFIRMED TWICE
+B105,DECOY12,OSD-519,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B106,N14,OSD-397; OSD-419; OSD-164,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B107,V4,RR-6 ground animal G9 (OSD-243 to 248),False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B108,DECOY14,OSD-79,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B109,TP09,OSD-217,False,CONFIRMED tier 1,DISCREPANCY,AGREES,1,both,,CONFIRMED TWICE
+B110,T18,OSD-255 (mouse eye),False,CONFIRMED IN PART tier 3,NO DISCREPANCY,RUN FOUND NOTHING,3,both on facts,"Same samples at trace level (GSM3932694 lens, 696 muscle 0.054%). No mislabel by either. QC observation only.",CONFIRMED IN PART
+B111,N42,"OSD-242 (siblings OSD-420, OSD-421)",False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B112,N19,OSD-137; OSD-163; OSD-161,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B113,LP15,OSD-625,False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B114,LA03,OSD-276,False,CONFIRMED tier 1,DISCREPANCY,AGREES,1,both,,CONFIRMED TWICE
+B115,TP05,OSD-147; OSD-205,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B116,N02,OSD-714,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B117,LB29,OSD-294,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B118,LB32,OSD-26,False,CONFIRMED IN PART tier 3,NO DISCREPANCY,RUN FOUND NOTHING,3,first (scoring run re-read data),"Run compared Raw Data File columns only (correct). Scoring run read both a_OSD-26 tables: Trimmed and Filtered Sequence Data cells of Group-3, Group-4/Subject-2 and Group-5 name the preceding row's SRR (3 of 6).",CONFIRMED IN PART
+B119,N05,OSD-238; OSD-239,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B120,LA40,OSD-548,False,CANNOT DETERMINE tier n/a,DISCREPANCY,AGREES,3,NASA probably right,"GEO sample field says 11 weeks, GEO summary and NASA say 10.",CONFIRMED IN PART
+B121,N18,OSD-162,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B122,A10,OSD-36,False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B123,LP04,OSD-321,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B124,LA46,OSD-183,False,CONFIRMED tier 2,DISCREPANCY,AGREES,2,both,"Run allows that if the paper defines bystander dose as the dish dose, only the 10 direct-positive rows are wrong.",CONFIRMED TWICE
+B125,DECOY25,OSD-427,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B126,DECOY20,OSD-686,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B127,A12,OSD-457,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B128,DECOY05,OSD-510,True,no error known,DISCREPANCY,"DECOY: REPORTED DISCREPANCY (real new error, verified)",1,run,OSD-510: 24 mock rows have blank time factor though source names and GEO give 20 min to 24 h; 24 groups of 2 become 14 (two mock groups of 12). Verified by scoring run from s_OSD-510.txt.,
+B129,N49,OSD-462,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B130,LA44,OSD-998,False,CANNOT DETERMINE tier n/a,DISCREPANCY,AGREES,3,NASA right,"GEO file-name strings shifted; NASA labels agree with title, treatment and design.",CONFIRMED IN PART
+B131,LA15,OSD-11,False,CONFIRMED IN PART tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B132,LP13,OSD-193,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B133,A08,OSD-288,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B134,V2,OSD-48 (RR-1 liver),False,CONFIRMED IN PART tier 2,DISCREPANCY,AGREES,2,both,M32 clear; M21 raised.,CONFIRMED TWICE
+B135,LB24,OSD-311,False,CONFIRMED IN PART tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B136,T13,OSD-464 (RR-23 lung),False,CONFIRMED IN PART tier 3,NO DISCREPANCY,RUN FOUND NOTHING,3,both on facts,"First: muscle in F8, G8, V9 below 1% of reads. Run flagged three samples at 0.4-0.6% muscle by its rule but called all samples lung. QC observation only.",CONFIRMED IN PART
+B137,DECOY22,OSD-201,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B138,LA25,OSD-34,False,CANNOT DETERMINE tier n/a (3 if in part),DISCREPANCY,AGREES,3,both,First undetermined; run settles as omission of 80 h exposure duration in 7 samples plus a GEO temperature slip.,CONFIRMED IN PART
+B139,N46,OSD-242; OSD-478; OSD-583,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,"Run also found OSD-478 F4 rows with 2C39 and 2C38 for one animal (verified by scoring run, new).",CONFIRMED TWICE
+B140,LX08,OSD-304,False,CONFIRMED (single check) tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B141,LP11,OSD-427,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B142,DECOY19,OSD-346,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B143,LP20,OSD-147,False,CONFIRMED tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B144,LB08,OSD-901,False,CANNOT DETERMINE tier 1 if the titles are right,DISCREPANCY,AGREES,1 if titles right,direction unresolved,Archive self-contradiction confirmed twice (6 of 6). Depositor count table and paper labelling follow the titles; characteristics (and NASA) the opposite. Needs tube manifest.,CONFIRMED IN PART
+B145,T19,OSD-525 (RR-23 cerebellum),False,CONFIRMED IN PART tier 3,NO DISCREPANCY,RUN FOUND NOTHING,3,both on facts,"Kidney trace 0.005% in F6, V1 below any sensible threshold; run saw 0.00-0.01% foreign fraction. No error in record; QC observation only.",CONFIRMED IN PART
+B146,T05,OSD-25; PMC3777930,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B147,N65,OSD-759,False,CONFIRMED IN PART tier 2,NO DISCREPANCY,AGREES IN PART,3,both on facts,"Both see HGC07 Xist far above the other 34 optic nerves (log2 9.6 vs max 5.7; 16.9 cpm vs under 1.2) with normal male Y genes. Run calls this still male, no discrepancy; first asked only for a flag. Downgrade to an observation (tier 3).",CONFIRMED IN PART
+B148,DECOY11,OSD-278,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B149,LA23,OSD-288,False,CONFIRMED IN PART tier 3,DISCREPANCY,AGREES,3,both,,CONFIRMED TWICE
+B150,DECOY03,OSD-178,True,no error known,DISCREPANCY,"DECOY: REPORTED DISCREPANCY (real new error, verified)",1,run,"OSD-178 GSM526647 is directly irradiated (outer dish) in NASA, bystander in GEO (title, source name, treatment); NASA 4 h groups 5/3, all other groups 4. Verified by scoring run from GEO and s_OSD-178.txt.",
+B151,DECOY07,OSD-745,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,
+B152,LA39,OSD-278,False,CONFIRMED IN PART tier 2,DISCREPANCY,AGREES,2,both,,CONFIRMED TWICE
+B153,DECOY23,OSD-524,True,no error known,NO DISCREPANCY,DECOY: NO DISCREPANCY (correct),,,,

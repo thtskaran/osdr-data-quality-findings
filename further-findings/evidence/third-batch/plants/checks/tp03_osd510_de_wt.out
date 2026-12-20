@@ -1,0 +1,18 @@
+fitted design: pooled
+fitted design: matched
+
+Genotype wt: irradiated at time t against mock; genes with padj < 0.05 (and with |log2FC| >= 1)
+t(min) |  NASA's table (pooled) |  ours, pooled (validation) |   ours, time-matched mocks |    r(lfc) | sig pooled-only / matched-only / both
+    20 |       3716 (     1362) |     3782 (  1400) r=0.999 |         1154 (        577) |     0.713 | 2790 / 162 / 992
+    90 |       6903 (     2310) |     6993 (  2329) r=0.999 |         4284 (       1627) |     0.845 | 3328 / 619 / 3665
+   180 |       6206 (     2085) |     6187 (  2088) r=0.999 |         5738 (       1937) |     0.880 | 1775 / 1326 / 4412
+   360 |       6984 (     1982) |     7041 (  1988) r=0.999 |         5943 (       1732) |     0.878 | 1951 / 853 / 5090
+   720 |       3340 (      926) |     3389 (   922) r=0.999 |         2674 (        807) |     0.843 | 1278 / 563 / 2111
+  1440 |       2234 (      679) |     2276 (   682) r=0.999 |         1633 (        510) |     0.792 | 1076 / 433 / 1200
+
+Mock against mock (same genotype wt), matched fit:
+  mock 1440 min v mock  20 min: padj<0.05: 3836 ; and |log2FC|>=1: 1301
+  mock  720 min v mock  20 min: padj<0.05: 2714 ; and |log2FC|>=1: 883
+  mock  180 min v mock  20 min: padj<0.05: 4419 ; and |log2FC|>=1: 1279
+  mock   90 min v mock  20 min: padj<0.05: 2927 ; and |log2FC|>=1: 1001
+  mock 1440 min v mock 180 min: padj<0.05: 692 ; and |log2FC|>=1: 68

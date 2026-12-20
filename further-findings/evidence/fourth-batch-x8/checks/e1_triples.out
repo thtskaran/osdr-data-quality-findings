@@ -1,0 +1,19 @@
+mean within-triple r (top 2000 variable probesets) for all 20 triples of the 6 arrays, best first:
+ 0.968 ('Flight_t2', 'Flight_t1', 'Flight_t3')
+ 0.905 ('Ground_t1', 'Flight_t1', 'Flight_t3')
+ 0.888 ('Ground_t1', 'Flight_t2', 'Flight_t1')
+ 0.879 ('Ground_t1', 'Flight_t2', 'Flight_t3')
+ 0.854 ('Ground_t2', 'Flight_t2', 'Flight_t3')
+ ...
+ 0.706 ('Ground_t1', 'Ground_t3', 'Flight_t3')
+ 0.697 ('Ground_t1', 'Flight_t2', 'Ground_t3')
+triple of arrays named Flight_*: 0.968   rank 1 of 20
+NASA's 'Space Flight' group arrays ['Ground_t1', 'Ground_t2', 'Flight_t2'] 0.788 ; NASA's 'Ground Control' group ['Flight_t1', 'Ground_t3', 'Flight_t3'] 0.775
+
+Ddx3y (Y-linked, all six mice male) mean log2 over 3 probesets, by array file:
+ Ground_t2    8.41
+Ground_t3    8.44
+Ground_t1    8.47
+Flight_t3    8.80
+Flight_t1    8.89
+Flight_t2    9.02

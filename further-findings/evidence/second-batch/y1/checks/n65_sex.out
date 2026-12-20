@@ -1,0 +1,24 @@
+===== 759 ON 35 samples; genes found ['Kdm5d', 'Uty', 'Ddx3y', 'Eif2s3y', 'Xist']
+                    Xist_log2  Ymean_log2 group
+MHU-8_ON_HGC_HGC07       9.56       11.61   HGC
+MHU-8_ON_FLT_FLT02       5.74       11.72   FLT
+MHU-8_ON_HGC_HGC10       5.71       11.45   HGC
+MHU-8_ON_FLT_FLT10       5.53       11.85   FLT
+MHU-8_ON_FLT_FLT17       5.47       11.98   FLT
+MHU-8_ON_FLT_FLT15       5.46       11.91   FLT
+median Xist 4.22 MAD 0.68 | median Ymean 11.73
+                    Xist_log2  Ymean_log2 group
+MHU-8_ON_HGC_HGC07       9.56       11.61   HGC
+others: Xist range 3.01 5.74  Ymean range 10.83 12.09
+===== 758 RTN 35 samples; genes found ['Kdm5d', 'Uty', 'Ddx3y', 'Eif2s3y', 'Xist']
+                     Xist_log2  Ymean_log2 group
+MHU-8_RTN_HGC_HGC09       5.27       11.95   HGC
+MHU-8_RTN_FLT_FLT11       5.19       11.89   FLT
+MHU-8_RTN_FLT_FLT13       5.15       11.89   FLT
+MHU-8_RTN_FLT_FLT10       4.87       11.89   FLT
+MHU-8_RTN_FLT_FLT21       4.64       11.50   FLT
+MHU-8_RTN_FLT_FLT05       4.59       11.77   FLT
+median Xist 3.68 MAD 0.57 | median Ymean 11.75
+                     Xist_log2  Ymean_log2 group
+MHU-8_RTN_HGC_HGC07       3.94       11.95   HGC
+others: Xist range 2.06 5.27  Ymean range 11.1 12.17

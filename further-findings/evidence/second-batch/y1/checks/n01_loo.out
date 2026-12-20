@@ -1,0 +1,45 @@
+['Feature ID', 'Experiment - Range (original values)', 'Experiment - IQR (original values)', 'Experiment - Difference (original values)', 'Experiment - Fold Change (original values)', 'Experiment - Range (normalized values)', 'Experiment - IQR (normalized values)', 'Experiment - Difference (normalized values)', 'Experiment - Fold Change (normalized values)', 'Experiment - Range (transformed values)', 'Experiment - IQR (transformed values)', 'Experiment - Difference (transformed values)', 'Experiment - Fold Change (Transformed values)', 'EDGE test: AG vs MG, tagwise dispersions - P-value', 'EDGE test: AG vs MG, tagwise dispersions - Fold change', 'EDGE test: AG vs MG, tagwise dispersions - Weighted difference', 'EDGE test: AG vs MG, tagwise dispersions - FDR p-value correction', 'EDGE test: AG vs GC, tagwise dispersions - P-value', 'EDGE test: AG vs GC, tagwise dispersions - Fold change', 'EDGE test: AG vs GC, tagwise dispersions - Weighted difference', 'EDGE test: AG vs GC, tagwise dispersions - FDR p-value correction', 'EDGE test: MG vs GC, tagwise dispersions - P-value', 'EDGE test: MG vs GC, tagwise dispersions - Fold change', 'EDGE test: MG vs GC, tagwise dispersions - Weighted difference', 'EDGE test: MG vs GC, tagwise dispersions - FDR p-value correction', 'AG - TGB_022_1 (GE) - Expression values', 'AG - TGB_022_1 (GE) - Normalized expression values', 'AG - TGB_022_1 (GE) - Transformed values', 'AG - TGB_022_2 (GE) - Expression values', 'AG - TGB_022_2 (GE) - Normalized expression values', 'AG - TGB_022_2 (GE) - Transformed values', 'AG - TGB_022_3 (GE) - Expression values', 'AG - TGB_022_3 (GE) - Normalized expression values', 'AG - TGB_022_3 (GE) - Transformed values', 'AG - TGB_022_4 (GE) - Expression values', 'AG - TGB_022_4 (GE) - Normalized expression values', 'AG - TGB_022_4 (GE) - Transformed values', 'AG - TGB_022_5 (GE) - Expression values', 'AG - TGB_022_5 (GE) - Normalized expression values', 'AG - TGB_022_5 (GE) - Transformed values', 'AG - TGB_022_6 (GE) - Expression values', 'AG - TGB_022_6 (GE) - Normalized expression values', 'AG - TGB_022_6 (GE) - Transformed values', 'AG - Normalized means', 'AG - Transformed means', 'AG - Means', 'MG - TGB_022_7 (GE) - Expression values', 'MG - TGB_022_7 (GE) - Normalized expression values', 'MG - TGB_022_7 (GE) - Transformed values', 'MG - TGB_022_8 (GE) - Expression values', 'MG - TGB_022_8 (GE) - Normalized expression values', 'MG - TGB_022_8 (GE) - Transformed values', 'MG - TGB_022_9 (GE) - Expression values', 'MG - TGB_022_9 (GE) - Normalized expression values', 'MG - TGB_022_9 (GE) - Transformed values', 'MG - TGB_022_10 (GE) - Expression values', 'MG - TGB_022_10 (GE) - Normalized expression values', 'MG - TGB_022_10 (GE) - Transformed values', 'MG - TGB_022_11 (GE) - Expression values', 'MG - TGB_022_11 (GE) - Normalized expression values', 'MG - TGB_022_11 (GE) - Transformed values', 'MG - TGB_022_12 (GE) - Expression values', 'MG - TGB_022_12 (GE) - Normalized expression values', 'MG - TGB_022_12 (GE) - Transformed values', 'MG - Normalized means', 'MG - Transformed means', 'MG - Means', 'GC - TGB_022_13 (GE) - Expression values', 'GC - TGB_022_13 (GE) - Normalized expression values', 'GC - TGB_022_13 (GE) - Transformed values', 'GC - TGB_022_14 (GE) - Expression values', 'GC - TGB_022_14 (GE) - Normalized expression values', 'GC - TGB_022_14 (GE) - Transformed values', 'GC - TGB_022_15 (GE) - Expression values', 'GC - TGB_022_15 (GE) - Normalized expression values', 'GC - TGB_022_15 (GE) - Transformed values', 'GC - TGB_022_16 (GE) - Expression values', 'GC - TGB_022_16 (GE) - Normalized expression values', 'GC - TGB_022_16 (GE) - Transformed values', 'GC - TGB_022_18 (GE) - Expression values', 'GC - TGB_022_18 (GE) - Normalized expression values', 'GC - TGB_022_18 (GE) - Transformed values', 'GC - Normalized means', 'GC - Transformed means', 'GC - Means']
+candidate columns ['AG - TGB_022_1 (GE) - Normalized expression values', 'AG - TGB_022_2 (GE) - Normalized expression values', 'AG - TGB_022_3 (GE) - Normalized expression values', 'AG - TGB_022_4 (GE) - Normalized expression values', 'AG - TGB_022_5 (GE) - Normalized expression values', 'AG - TGB_022_6 (GE) - Normalized expression values', 'MG - TGB_022_7 (GE) - Normalized expression values', 'MG - TGB_022_8 (GE) - Normalized expression values', 'MG - TGB_022_9 (GE) - Normalized expression values', 'MG - TGB_022_10 (GE) - Normalized expression values', 'MG - TGB_022_11 (GE) - Normalized expression values', 'MG - TGB_022_12 (GE) - Normalized expression values', 'GC - TGB_022_13 (GE) - Normalized expression values', 'GC - TGB_022_14 (GE) - Normalized expression values', 'GC - TGB_022_15 (GE) - Normalized expression values', 'GC - TGB_022_16 (GE) - Normalized expression values', 'GC - TGB_022_18 (GE) - Normalized expression values']
+using {'AG1': 'AG - TGB_022_1 (GE) - Normalized expression values', 'AG2': 'AG - TGB_022_2 (GE) - Normalized expression values', 'AG3': 'AG - TGB_022_3 (GE) - Normalized expression values', 'AG4': 'AG - TGB_022_4 (GE) - Normalized expression values', 'AG5': 'AG - TGB_022_5 (GE) - Normalized expression values', 'AG6': 'AG - TGB_022_6 (GE) - Normalized expression values', 'MG1': 'MG - TGB_022_7 (GE) - Normalized expression values', 'MG2': 'MG - TGB_022_8 (GE) - Normalized expression values', 'MG3': 'MG - TGB_022_9 (GE) - Normalized expression values', 'MG4': 'MG - TGB_022_10 (GE) - Normalized expression values', 'MG5': 'MG - TGB_022_11 (GE) - Normalized expression values', 'MG6': 'MG - TGB_022_12 (GE) - Normalized expression values', 'GC1': 'GC - TGB_022_13 (GE) - Normalized expression values', 'GC2': 'GC - TGB_022_14 (GE) - Normalized expression values', 'GC3': 'GC - TGB_022_15 (GE) - Normalized expression values', 'GC4': 'GC - TGB_022_16 (GE) - Normalized expression values', 'GC6': 'GC - TGB_022_18 (GE) - Normalized expression values'}
+(2849, 17) genes expressed in >=12 samples
+
+== pairwise leave-one-out, GEO labels (MG_1..6 = Microgravity). r to class A vs class B
+MG vs AG LOO accuracy 10 / 12
+    ('AG2', np.float64(0.95), np.float64(0.916), 'MG')
+    ('AG6', np.float64(0.934), np.float64(0.879), 'MG')
+    ('MG6', np.float64(0.892), np.float64(0.86), 'MG')
+MG vs GC LOO accuracy 7 / 11
+    ('GC2', np.float64(0.825), np.float64(0.822), 'MG')
+    ('GC3', np.float64(0.827), np.float64(0.81), 'MG')
+    ('GC4', np.float64(0.823), np.float64(0.766), 'MG')
+    ('MG2', np.float64(0.84), np.float64(0.853), 'GC')
+    ('MG6', np.float64(0.811), np.float64(0.785), 'MG')
+AG vs GC LOO accuracy 7 / 11
+    ('AG2', np.float64(0.845), np.float64(0.932), 'GC')
+    ('AG3', np.float64(0.872), np.float64(0.877), 'GC')
+    ('GC1', np.float64(0.857), np.float64(0.846), 'AG')
+    ('GC4', np.float64(0.873), np.float64(0.815), 'AG')
+
+== MG6 left out, trained on the remaining samples
+MG vs AG : MG6 r to MG centroid 0.892  r to AG centroid 0.86
+MG vs GC : MG6 r to MG centroid 0.811  r to GC centroid 0.785
+
+== PCA (all genes, centred) coordinates
+       PC1    PC2    PC3
+AG1  -0.41 -10.79  14.06
+AG2  15.44  -7.02  -9.40
+AG3   8.81  -8.36  -3.85
+AG4   3.03 -18.69   0.57
+AG5 -45.40 -24.48  -5.08
+AG6 -26.97  19.67  17.15
+GC1   9.37  -7.67  15.72
+GC2  14.69   9.43  -0.27
+GC3   3.21  -5.10  -2.46
+GC4 -15.53  10.24 -19.37
+GC6  16.19  -3.20  -7.62
+MG1   5.50  -0.96  10.70
+MG2  11.21  -1.21  -3.91
+MG3   5.32  -2.32  -1.63
+MG4  -2.42  17.37  14.51
+MG5   8.65  12.47  -3.83
+MG6 -10.70  20.63 -15.30

@@ -1,0 +1,32 @@
+Live check of NASA's ISA metadata zips, looked 2026-12-19 00:38:50 UTC, client research-client/1.0
+Method: file list https://osdr.nasa.gov/osdr/data/osd/files/<n> -> ISA zip date_updated; zip downloaded via https://osdr.nasa.gov/geode-py/ws/studies/OSD-<n>/download?source=datamanager&file=<zip>; every s_/a_/i_ file compared byte-for-byte (cmp) with data/OSD-<n>/.../ (our copy of 2026-12-17)
+OSD-561  ISA zip date_updated=2026-02-18  files compared=4  differing=0
+OSD-562  ISA zip date_updated=2026-02-18  files compared=4  differing=0
+OSD-580  ISA zip date_updated=2024-12-05  files compared=3  differing=0
+OSD-771  ISA zip date_updated=2026-02-18  files compared=3  differing=0
+OSD-613  ISA zip date_updated=2026-02-18  files compared=5  differing=0
+OSD-612  ISA zip date_updated=2026-02-18  files compared=5  differing=0
+OSD-563  ISA zip date_updated=2026-02-18  files compared=4  differing=0
+OSD-564  ISA zip date_updated=2026-02-18  files compared=4  differing=0
+OSD-462  ISA zip date_updated=2026-02-19  files compared=12  differing=0
+OSD-515  ISA zip date_updated=2026-02-18  files compared=3  differing=0
+OSD-512  ISA zip date_updated=2026-02-19  files compared=3  differing=0
+OSD-223  ISA zip date_updated=2024-08-31  files compared=3  differing=0
+OSD-480  ISA zip date_updated=2026-12-03  files compared=3  differing=0
+OSD-65  ISA zip date_updated=2026-09-15  files compared=4  differing=0
+OSD-74  ISA zip date_updated=2024-08-08  files compared=3  differing=0
+OSD-117  ISA zip date_updated=2024-08-07  files compared=3  differing=0
+OSD-95  ISA zip date_updated=2026-05-28  files compared=3  differing=0
+OSD-225  ISA zip date_updated=2025-03-25  files compared=3  differing=0
+OSD-374  ISA zip date_updated=2026-06-18  files compared=4  differing=0
+OSD-273  ISA zip date_updated=2026-07-23  files compared=3  differing=0
+OSD-235  ISA zip date_updated=2026-07-23  files compared=3  differing=0
+OSD-236  ISA zip date_updated=2021-09-30  files compared=3  differing=0
+OSD-97  ISA zip date_updated=n/a  files compared=3  differing=0
+OSD-131  ISA zip date_updated=n/a  files compared=3  differing=0
+OSD-158  ISA zip date_updated=n/a  files compared=3  differing=0
+OSD-232  ISA zip date_updated=n/a  files compared=3  differing=0
+OSD-161  ISA zip date_updated=2026-02-19  files compared=5  differing=0
+OSD-899  ISA zip date_updated=2026-04-23  files compared=3  differing=0
+OSD-900  ISA zip date_updated=2026-04-25  files compared=3  differing=0
+OSD-667  ISA zip date_updated=2026-02-20  files compared=3  differing=0

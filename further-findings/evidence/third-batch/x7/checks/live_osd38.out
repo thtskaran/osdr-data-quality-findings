@@ -1,0 +1,49 @@
+study OSD-38 version 10 submission 27-Aug-15 release 1-Nov-15
+Atha_WT-Col-0_sl_FLT_Rep1_G1S1 | {'Spaceflight': 'Space Flight', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_FLT_Rep1_G1S1_membrane | {'Spaceflight': 'Space Flight', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_FLT_Rep1_G1S1_soluble | {'Spaceflight': 'Space Flight', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_FLT_Rep2_G1S2 | {'Spaceflight': 'Space Flight', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_FLT_Rep2_G1S2_membrane | {'Spaceflight': 'Space Flight', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_FLT_Rep2_G1S2_soluble | {'Spaceflight': 'Space Flight', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_FLT_Rep3_G1S3 | {'Spaceflight': 'Space Flight', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_FLT_Rep3_G1S3_membrane | {'Spaceflight': 'Space Flight', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_FLT_Rep3_G1S3_soluble | {'Spaceflight': 'Space Flight', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_GC_Rep1_G2S1 | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_GC_Rep1_G2S1_membrane | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_GC_Rep1_G2S1_soluble | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_GC_Rep2_G2S2 | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_GC_Rep2_G2S2_membrane | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_GC_Rep2_G2S2_soluble | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_GC_Rep3_G2S3 | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_GC_Rep3_G2S3_membrane | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_GC_Rep3_G2S3_soluble | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_LN2_Rep1_n2-1 | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'Liquid Nitrogen'}
+Atha_WT-Col-0_sl_LN2_Rep1_n2-1_membrane | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'Liquid Nitrogen'}
+Atha_WT-Col-0_sl_LN2_Rep1_n2-1_soluble | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'Liquid Nitrogen'}
+Atha_WT-Col-0_sl_LN2_Rep2_n2-2 | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'Liquid Nitrogen'}
+Atha_WT-Col-0_sl_LN2_Rep2_n2-2_membrane | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'Liquid Nitrogen'}
+Atha_WT-Col-0_sl_LN2_Rep2_n2-2_soluble | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'Liquid Nitrogen'}
+Atha_WT-Col-0_sl_LN2_Rep3_n2-3 | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'Liquid Nitrogen'}
+Atha_WT-Col-0_sl_LN2_Rep3_n2-3_membrane | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'Liquid Nitrogen'}
+Atha_WT-Col-0_sl_LN2_Rep3_n2-3_soluble | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'Liquid Nitrogen'}
+Atha_WT-Col-0_sl_RNAlat_Rep1_rl1 | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_RNAlat_Rep1_rl1_membrane | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_RNAlat_Rep1_rl1_soluble | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_RNAlat_Rep2_rl2 | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_RNAlat_Rep2_rl2_membrane | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_RNAlat_Rep2_rl2_soluble | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_RNAlat_Rep3_rl3 | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_RNAlat_Rep3_rl3_membrane | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+Atha_WT-Col-0_sl_RNAlat_Rep3_rl3_soluble | {'Spaceflight': 'Ground Control', 'Sample Preservation Method': 'RNALater'}
+----- files (date_updated, UTC)
+OSD-38_metadata_OSD-38-ISA.zip | updated 2026-10-06 06:09 | bytes 124563
+GLDS-38_rna_seq_bulkRNASeq_v2_runsheet.csv | updated 2026-10-06 06:09 | bytes 5310
+GLDS-38_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv | updated 2026-10-06 06:09 | bytes 1723373
+GLDS-38_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv | updated 2026-10-06 06:09 | bytes 1849909
+GLDS-38_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv | updated 2026-10-06 06:09 | bytes 1851213
+GLDS-38_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv | updated 2026-10-06 06:09 | bytes 28251867
+GLDS-38_rna_seq_differential_expression_GLbulkRNAseq.csv | updated 2026-10-06 06:09 | bytes 28263243
+GLDS-38_rna_seq_contrasts_GLbulkRNAseq.csv | updated 2026-10-06 06:09 | bytes 735
+GLDS-38_rna_seq_SampleTable_GLbulkRNAseq.csv | updated 2026-10-06 06:09 | bytes 765
+GLDS-38_soluble_BRIC20_soluble_ISA.zip | updated  | bytes 4164
+GLDS-38_membrane_BRIC20_membrane_ISA.zip | updated  | bytes 4198

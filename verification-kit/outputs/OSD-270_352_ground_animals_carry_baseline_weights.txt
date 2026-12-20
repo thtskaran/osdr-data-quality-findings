@@ -1,0 +1,19 @@
+====================================================================================================
+N16  OSD-270 / OSD-352  --  three ground animals carry baseline animals' carcass weights
+script run: 2026-12-20 01:59:28 UTC
+====================================================================================================
+  study    animal  weight in this study  OSD-161 same animal  OSD-161 baseline B                           
+  OSD-270  G7      20.1                  22.1                 20.1                equals baseline B7, not G
+  OSD-270  G8      18.8                  20                   18.8                equals baseline B8, not G
+  OSD-270  G9      19.5                  23.2                 19.5                equals baseline B9, not G
+  OSD-352  G7      20.1                  22.1                 20.1                equals baseline B7, not G
+  OSD-352  G8      18.8                  20                   18.8                equals baseline B8, not G
+  OSD-352  G9      19.5                  23.2                 19.5                equals baseline B9, not G
+  rows of the three ground animals in OSD-270: 22   [the report states: 22]  agrees
+  rows of the three ground animals in OSD-352: 9   [the report states: 9]  agrees
+
+Test applied: all 3 ground animals in both studies (6 of 6 animal records) carry the baseline animal's weight instead of their own
+Counts compared with the report: 2 of 2 agree.
+(downloaded 1.45 MB in 34 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

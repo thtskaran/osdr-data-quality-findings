@@ -1,0 +1,33 @@
+====================================================================================================
+T11  OSD-426  --  OSD-426 library EU190: 0.89% uniquely mapped reads, in a processed group of three
+script run: 2026-12-20 02:00:54 UTC
+====================================================================================================
+NASA QC table: GLDS-426_rna_seq_qc_metrics_GLbulkRNAseq.csv | columns: ['sample', 'read_depth', 'uniquely_mapped_percent', 'unmapped_tooshort_percent', 'num_uniquely_aligned', 'pct_uniquely_aligned']
+
+--- Uniquely mapped and 'too short' percent per library (NASA QC table), lowest three
+  library  uniquely mapped %  unmapped too short %
+  EU190    0.89               98.69               
+  EU187    37.14              52.98               
+  EU231    37.38              52.47               
+Range of uniquely mapped % in the other 17 libraries: 37.1 to 65.0
+Reading column totals of GLDS-426_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv (3.7 MB)
+
+--- RSEM count column totals (million), lowest three
+  column  total counts (millions)
+  EU190   0.025                  
+  EU183   3.430                  
+  EU231   3.952                  
+  libraries in the quality table: 18   [the report states: 18]  agrees
+  EU190 uniquely mapped %: 0.89   [the report states: 0.89]  agrees
+  EU190 unmapped too short %: 98.69   [the report states: 98.69]  agrees
+  lowest uniquely mapped % of the other libraries: 37.14   [the report states: 37.14]  agrees
+  highest uniquely mapped % of the other libraries: 65.03   [the report states: 65.03]  agrees
+  EU190 column total of the RSEM count table (rounded): 24763   [the report states: 24763]  agrees
+  lowest column total of the other libraries (rounded): 3429955   [the report states: 3429955]  agrees
+  highest column total (rounded): 14587446   [the report states: 14587446]  agrees
+
+Test applied: EU190 is the lowest library in uniquely-mapped percent (<2% against >30% for all others) and in count total (<0.1 million against >3 million)
+Counts compared with the report: 8 of 8 agree.
+(downloaded 4.24 MB in 23 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

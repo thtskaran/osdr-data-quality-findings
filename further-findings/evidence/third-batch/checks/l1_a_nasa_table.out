@@ -1,0 +1,52 @@
+['Log2fc_(third instar larva stage & Ground Control)v(third instar larva stage & Space Flight)', 'Log2fc_(third instar larva stage & Space Flight)v(third instar larva stage & Ground Control)']
+cols present True True
+count    18952.000000
+mean        -0.004244
+std          0.288838
+min         -2.932944
+25%         -0.142434
+50%          0.024905
+75%          0.139462
+max          2.310658
+Name: Log2fc_(third instar larva stage & Space Flight)v(third instar larva stage & Ground Control), dtype: float64
+      paper_gene      probeset   nasa_symbol  paper_FC_flt_over_gc  paper_log2FC  nasa_log2fc_FLTvGC  nasa_log2fc_GCvFLT  nasa_adjp
+0             He    1640654_at           NaN                  0.29        -1.786               1.245              -1.245      0.818
+1        l(3)mbn  1633919_s_at       l(3)mbn                  0.53        -0.916               0.905              -0.905      0.570
+2            Pxn    1640097_at           Pxn                  0.72        -0.474               0.120              -0.120      0.991
+3           Pvf2    1630642_at          Pvf2                  0.69        -0.535               0.513              -0.513      0.838
+4             lz    1633299_at            lz                  0.74        -0.434               0.122              -0.122      0.935
+5          Sr-CI    1631821_at         Sr-CI                  0.63        -0.667              -0.028               0.028      1.000
+6         Sr-CIV    1624817_at        Sr-CIV                  0.56        -0.837               0.660              -0.660      0.935
+7          Dscam  1637619_s_at        Dscam1                  0.79        -0.340               0.067              -0.067      1.000
+8   Lectin-galC1    1633378_at  Lectin-galC1                  0.60        -0.737              -0.158               0.158      0.994
+9           TepI    1637734_at          Tep1                  0.25        -2.000               1.431              -1.431      0.447
+10         TepII  1630067_a_at          Tep2                  0.76        -0.396               0.165              -0.165      0.988
+11         GNBP3    1635470_at         GNBP3                  0.67        -0.578               0.577              -0.577      0.372
+12      PGRP-SB1    1636490_at      PGRP-SB1                  0.31        -1.690               1.591              -1.591      0.752
+13       PGRP-SA    1628884_at       PGRP-SA                  0.62        -0.690               0.577              -0.577      0.447
+14       PGRP-LA  1625486_a_at       PGRP-LA                  0.74        -0.434               0.314              -0.314      0.844
+15       PGRP-LF    1633145_at       PGRP-LF                  0.68        -0.556               0.452              -0.452      0.936
+16      PGRP-SC2    1629118_at      PGRP-SC2                  1.41         0.496              -0.419               0.419      0.979
+17           imd    1637332_at           imd                  0.80        -0.322               0.238              -0.238      0.912
+18           spz  1641068_a_at           spz                  0.72        -0.474              -0.168               0.168      0.952
+19           SPE    1634848_at           SPE                  1.49         0.575              -0.235               0.235      0.991
+20     spheroide    1624578_at          sphe                  1.90         0.926              -0.689               0.689      0.604
+21          Ect4    1632067_at          Sarm                  1.44         0.526              -1.354               1.354      0.124
+22         CalpA    1628628_at         CalpA                  1.49         0.575              -0.482               0.482      0.546
+23            dl    1623415_at            dl                  0.60        -0.737               0.368              -0.368      0.956
+24           Mtk    1627613_at           Mtk                  0.16        -2.644               1.834              -1.834      0.447
+25          AttD    1631475_at          AttD                  0.42        -1.252               0.639              -0.639      0.794
+26          AttC    1641419_at          AttC                  0.24        -2.059               2.029              -2.029      0.561
+27           Drs    1635189_at           Drs                  0.57        -0.811               0.940              -0.940      0.525
+28          AttA    1625124_at          AttA                  0.14        -2.837               1.571              -1.571      0.905
+29           Dro    1631697_at           Dro                  0.70        -0.515               0.214              -0.214      0.928
+30          Thor    1635900_at          Thor                  0.78        -0.358               0.332              -0.332      0.951
+31          TotA    1635549_at          TotA                  0.12        -3.059               1.853              -1.853      0.412
+32          TotC    1639323_at          TotC                  0.36        -1.474               0.802              -0.802      0.935
+33          LysX    1632720_at          LysX                  0.14        -2.837               1.885              -1.885      0.700
+34          LysP    1636767_at          LysP                  0.52        -0.943               1.036              -1.036      0.228
+35            Bc    1635494_at          PPO1                  0.29        -1.786               0.956              -0.956      0.906
+n probesets matched 36 genes 36
+pearson paper log2 vs nasa FLTvGC PearsonRResult(statistic=np.float64(-0.9204629713935052), pvalue=np.float64(1.9698426777887187e-15)) spearman SignificanceResult(statistic=np.float64(-0.9146389249283231), pvalue=np.float64(6.256412744696167e-15))
+sign agree 0.08333333333333333 n 36
+nasa adjp min 0.12364833892741

@@ -1,0 +1,31 @@
+pooled (24 samples; WT mocks pooled n=12): WT_IR_20min vs WT_mock: 4337
+pooled (24 samples; WT mocks pooled n=12): WT_IR_1h30min vs WT_mock: 7178
+pooled (24 samples; WT mocks pooled n=12): WT_IR_3h vs WT_mock: 6402
+pooled (24 samples; WT mocks pooled n=12): WT_IR_6h vs WT_mock: 7163
+pooled (24 samples; WT mocks pooled n=12): WT_IR_12h vs WT_mock: 3582
+pooled (24 samples; WT mocks pooled n=12): WT_IR_24h vs WT_mock: 2408
+elapsed 135 s
+matched model (24 WT samples; mocks by time n=2): IR_20min vs mock_20min: 1083  [time-matched]
+matched model (24 WT samples; mocks by time n=2): IR_1h30min vs mock_1h30min: 3946  [time-matched]
+matched model (24 WT samples; mocks by time n=2): IR_3h vs mock_3h: 5403  [time-matched]
+matched model (24 WT samples; mocks by time n=2): IR_6h vs mock_6h: 5512  [time-matched]
+matched model (24 WT samples; mocks by time n=2): IR_12h vs mock_12h: 2434  [time-matched]
+matched model (24 WT samples; mocks by time n=2): IR_24h vs mock_24h: 1500  [time-matched]
+matched model (24 WT samples; mocks by time n=2): IR_20min vs mock_1h30min: 4140  [non-matched (power control)]
+matched model (24 WT samples; mocks by time n=2): IR_20min vs mock_3h: 5964  [non-matched (power control)]
+matched model (24 WT samples; mocks by time n=2): IR_20min vs mock_6h: 5391  [non-matched (power control)]
+matched model (24 WT samples; mocks by time n=2): IR_20min vs mock_12h: 4520  [non-matched (power control)]
+matched model (24 WT samples; mocks by time n=2): IR_20min vs mock_24h: 5056  [non-matched (power control)]
+matched model (24 WT samples; mocks by time n=2): IR_24h vs mock_20min: 5104  [non-matched (power control)]
+matched model (24 WT samples; mocks by time n=2): IR_24h vs mock_1h30min: 3098  [non-matched (power control)]
+matched model (24 WT samples; mocks by time n=2): IR_24h vs mock_3h: 3100  [non-matched (power control)]
+matched model (24 WT samples; mocks by time n=2): IR_24h vs mock_6h: 1385  [non-matched (power control)]
+matched model (24 WT samples; mocks by time n=2): IR_24h vs mock_12h: 2139  [non-matched (power control)]
+elapsed 166 s
+pooled48 (48 samples; WT mocks pooled n=12): WT_IR_20min vs WT_mock: 3782
+pooled48 (48 samples; WT mocks pooled n=12): WT_IR_1h30min vs WT_mock: 6993
+pooled48 (48 samples; WT mocks pooled n=12): WT_IR_3h vs WT_mock: 6187
+pooled48 (48 samples; WT mocks pooled n=12): WT_IR_6h vs WT_mock: 7041
+pooled48 (48 samples; WT mocks pooled n=12): WT_IR_12h vs WT_mock: 3389
+pooled48 (48 samples; WT mocks pooled n=12): WT_IR_24h vs WT_mock: 2276
+elapsed 147 s

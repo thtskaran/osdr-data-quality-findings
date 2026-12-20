@@ -1,0 +1,7 @@
+OSD-30 (3 static vs 3 RWV; flag concerns Rep2, Rep3 of the static group) samples 6 genes used 3000
+  Mmus_2T3cells_1G_RWV_CTRL_3days_Rep1             NASA: (1G on Earth)  closest: (1G on Earth)  {'(uG by RWV)': np.float64(-0.487), '(1G on Earth)': np.float64(0.002)}
+  Mmus_2T3cells_1G_RWV_CTRL_3days_Rep2             NASA: (1G on Earth)  closest: (1G on Earth)  {'(uG by RWV)': np.float64(-0.645), '(1G on Earth)': np.float64(-0.004)}
+  Mmus_2T3cells_1G_RWV_CTRL_3days_Rep3             NASA: (1G on Earth)  closest: (1G on Earth)  {'(uG by RWV)': np.float64(-0.726), '(1G on Earth)': np.float64(0.343)}
+  Mmus_2T3cells_uG_RWV_3days_Rep1                  NASA: (uG by RWV)    closest: (uG by RWV)    {'(uG by RWV)': np.float64(-0.005), '(1G on Earth)': np.float64(-0.871)}
+  Mmus_2T3cells_uG_RWV_3days_Rep2                  NASA: (uG by RWV)    closest: (uG by RWV)    {'(uG by RWV)': np.float64(-0.069), '(1G on Earth)': np.float64(-0.368)}
+  Mmus_2T3cells_uG_RWV_3days_Rep3                  NASA: (uG by RWV)    closest: (1G on Earth)  {'(uG by RWV)': np.float64(-0.248), '(1G on Earth)': np.float64(-0.184)}

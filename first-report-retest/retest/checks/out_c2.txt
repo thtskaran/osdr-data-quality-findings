@@ -1,0 +1,198 @@
+OSD 463 cols ['Comment[Euthanasia Date]'] ['Comment[BSP Dissection Date]'] ['Factor Value[Spaceflight]']
+   Comment[Euthanasia Date]
+Comment[Euthanasia Date]   14-Jan-2021  17-Jan-2021  20-Jan-2021
+Factor Value[Spaceflight]                                       
+Ground Control                       0           10            0
+Space Flight                        12            0            0
+Vivarium Control                     0            0            9
+   Comment[BSP Dissection Date]
+Comment[BSP Dissection Date]  14-Jan-2021  17-Jan-2021  20-Jan-2021
+Factor Value[Spaceflight]                                          
+Ground Control                          0           10            0
+Space Flight                           12            0            0
+Vivarium Control                        0            0            9
+OSD 576 cols ['Parameter Value[Euthanasia Date]'] [] ['Factor Value[Spaceflight]']
+   Parameter Value[Euthanasia Date]
+Parameter Value[Euthanasia Date]  14-Jan-2021  20-Jan-2021
+Factor Value[Spaceflight]                                 
+Ground Control                              9            0
+Space Flight                                9            0
+Vivarium Control                            0            9
+OSD 525 cols ['Comment[Euthanasia Date]'] ['Comment[BSP Dissection Date]'] ['Factor Value[Spaceflight]']
+   Comment[Euthanasia Date]
+Comment[Euthanasia Date]   14-Jan-2021  17-Jan-2021
+Factor Value[Spaceflight]                          
+Ground Control                       0           10
+Space Flight                        10            0
+Vivarium Control                     0            9
+   Comment[BSP Dissection Date]
+Comment[BSP Dissection Date]  14-Jan-2021  17-Jan-2021
+Factor Value[Spaceflight]                             
+Ground Control                          0           10
+Space Flight                           10            0
+Vivarium Control                        0            9
+OSD 665 cols ['Comment[Euthanasia Date]'] [] ['Factor Value[Spaceflight]']
+   Comment[Euthanasia Date]
+Comment[Euthanasia Date]   14-Jan-2021  17-Jan-2021  20-Jan-2021
+Factor Value[Spaceflight]                                       
+Ground Control                       1            9            0
+Space Flight                        10            0            0
+Vivarium Control                     0            2            8
+   Source Name Factor Value[Spaceflight] Comment[Euthanasia Date]
+0     RR-23_F1              Space Flight              14-Jan-2021
+1     RR-23_F1              Space Flight              14-Jan-2021
+2     RR-23_F2              Space Flight              14-Jan-2021
+3     RR-23_F3              Space Flight              14-Jan-2021
+4     RR-23_F4              Space Flight              14-Jan-2021
+5     RR-23_F5              Space Flight              14-Jan-2021
+6     RR-23_F6              Space Flight              14-Jan-2021
+7     RR-23_F7              Space Flight              14-Jan-2021
+8     RR-23_F8              Space Flight              14-Jan-2021
+9     RR-23_F9              Space Flight              14-Jan-2021
+10   RR-23_GC1            Ground Control              14-Jan-2021
+11   RR-23_GC1            Ground Control              17-Jan-2021
+12   RR-23_GC2            Ground Control              17-Jan-2021
+13   RR-23_GC3            Ground Control              17-Jan-2021
+14   RR-23_GC4            Ground Control              17-Jan-2021
+15   RR-23_GC5            Ground Control              17-Jan-2021
+16   RR-23_GC6            Ground Control              17-Jan-2021
+17   RR-23_GC7            Ground Control              17-Jan-2021
+18   RR-23_GC8            Ground Control              17-Jan-2021
+19   RR-23_GC9            Ground Control              17-Jan-2021
+20    RR-23_V1          Vivarium Control              17-Jan-2021
+21    RR-23_V1          Vivarium Control              17-Jan-2021
+22    RR-23_V2          Vivarium Control              20-Jan-2021
+23    RR-23_V3          Vivarium Control              20-Jan-2021
+24    RR-23_V4          Vivarium Control              20-Jan-2021
+25    RR-23_V5          Vivarium Control              20-Jan-2021
+26    RR-23_V6          Vivarium Control              20-Jan-2021
+27    RR-23_V7          Vivarium Control              20-Jan-2021
+28    RR-23_V8          Vivarium Control              20-Jan-2021
+29    RR-23_V9          Vivarium Control              20-Jan-2021
+[' Flight mice were then returned to Earth alive (January 13th, 2021).', ' Flight, HGC and VGC animals were euthanized and dissected on Jan 14th, 17th or 20th of 2021, respectively.', '\nStudy Submission Date\t12-Dec-2022\nStudy Public Release Date\t20-Jan-2023\nStudy File Name\ts_OSD-576.']
+OSD 667 39
+Parameter Value[Age at Euthanasia]  15-16
+Factor Value[Spaceflight]                
+Basal Control                          10
+Ground Control                         10
+Space Flight                            9
+Vivarium Control                       10
+Characteristics[Age at Launch]  14-15
+Factor Value[Spaceflight]            
+Basal Control                      10
+Ground Control                     10
+Space Flight                        9
+Vivarium Control                   10
+OSD 563 10
+Parameter Value[Age at Euthanasia]  18 - 19
+Factor Value[Spaceflight]                  
+Ground Control                            5
+Space Flight                              5
+Characteristics[Age at Launch]  14 - 15
+Factor Value[Spaceflight]              
+Ground Control                        5
+Space Flight                          5
+OSD 564 10
+Parameter Value[Age at Euthanasia]  18 - 19
+Factor Value[Spaceflight]                  
+Ground Control                            5
+Space Flight                              5
+Characteristics[Age at Launch]  14 - 15
+Factor Value[Spaceflight]              
+Ground Control                        5
+Space Flight                          5
+OSD 612 10
+Characteristics[Age at Euthanasia]  18 -19
+Factor Value[Spaceflight]                 
+Ground Control                           5
+Space Flight                             5
+Characteristics[Age at Launch]  14 - 15
+Factor Value[Spaceflight]              
+Ground Control                        5
+Space Flight                          5
+OSD 899 64
+Parameter Value[Age at Euthanasia]  15-16  18-19  19-20
+Factor Value[Spaceflight]                              
+Basal Control                          20      0      0
+Ground Control                          0      0     10
+Space Flight                            0     10      0
+Vivarium Control                        0      0     24
+Characteristics[Age at Launch]  14-15
+Factor Value[Spaceflight]            
+Basal Control                      20
+Ground Control                     10
+Space Flight                       10
+Vivarium Control                   24
+OSD 900 42
+Parameter Value[Age at Euthanasia]  15-16  18-19  19-20
+Factor Value[Spaceflight]                              
+Basal Control                          12      0      0
+Ground Control                          0      0     10
+Space Flight                            0     10      0
+Vivarium Control                        0      0     10
+Characteristics[Age at Launch]  14-15
+Factor Value[Spaceflight]            
+Basal Control                      12
+Ground Control                     10
+Space Flight                       10
+Vivarium Control                   10
+OSD 162 ['Comment[ALSDA Biospecimen Subject ID]'] ['Factor Value[Spaceflight]']
+Comment[ALSDA Biospecimen Subject ID]  549  550  551  Not applicable
+Factor Value[Spaceflight]                                           
+Basal Control                            0    0    7               0
+Ground Control                           6    1    0               0
+Not Applicable                           0    0    0               1
+Space Flight                             0    6    0               0
+OSD 137 ['Comment[ALSDA Biospecimen Subject ID]'] ['Factor Value[Spaceflight]']
+Comment[ALSDA Biospecimen Subject ID]  549  550  551  Not applicable
+Factor Value[Spaceflight]                                           
+Basal Control                            0    0    6               0
+Ground Control                           0    6    0               0
+Not applicable                           0    0    0               1
+Space Flight                             6    0    0               0
+OSD 161 ['Comment[ALSDA Biospecimen Subject ID]'] ['Factor Value[Spaceflight]']
+Comment[ALSDA Biospecimen Subject ID]  549  550  551  Not applicable
+Factor Value[Spaceflight]                                           
+Basal Control                            0    0   10               0
+Ground Control                           0   10    0               0
+Not Applicable                           0    0    0               3
+Space Flight                            10    0    0               0
+OSD 163 ['Comment[ALSDA Biospecimen Subject ID]'] ['Factor Value[Spaceflight]']
+Comment[ALSDA Biospecimen Subject ID]  549  550  551  Not applicable
+Factor Value[Spaceflight]                                           
+Basal Control                            0    0    6               0
+Ground Control                           0    6    0               0
+Not Applicable                           0    0    0               1
+Space Flight                             6    0    0               0
+OSD 270 ['Comment[ALSDA Biospecimen Subject ID]'] ['Factor Value[Spaceflight]']
+Comment[ALSDA Biospecimen Subject ID]  549  550
+Factor Value[Spaceflight]                      
+Ground Control                           0   22
+Space Flight                            24    0
+OSD 352 ['Comment[ALSDA Biospecimen Subject ID]'] ['Factor Value[Spaceflight]']
+Comment[ALSDA Biospecimen Subject ID]  549  550
+Factor Value[Spaceflight]                      
+Ground Control                           0    9
+Space Flight                             9    0
+                                Source Name Factor Value[Spaceflight] Comment[ALSDA Biospecimen Subject ID]
+0                                RR3_BSL_B1             Basal Control                                   551
+1                                RR3_BSL_B2             Basal Control                                   551
+2                                RR3_BSL_B3             Basal Control                                   551
+3                                RR3_BSL_B4             Basal Control                                   551
+4                                RR3_BSL_B5             Basal Control                                   551
+5                                RR3_BSL_B6             Basal Control                                   551
+6                                RR3_BSL_B7             Basal Control                                   551
+7                                RR3_FLT_F1              Space Flight                                   550
+8                                RR3_FLT_F2              Space Flight                                   550
+9                                RR3_FLT_F3              Space Flight                                   550
+10                               RR3_FLT_F4              Space Flight                                   550
+11                               RR3_FLT_F5              Space Flight                                   550
+12                               RR3_FLT_F6              Space Flight                                   550
+13                                RR3_GC_G1            Ground Control                                   550
+14                                RR3_GC_G2            Ground Control                                   549
+15                                RR3_GC_G3            Ground Control                                   549
+16                                RR3_GC_G4            Ground Control                                   549
+17                                RR3_GC_G5            Ground Control                                   549
+18                                RR3_GC_G6            Ground Control                                   549
+19                                RR3_GC_G7            Ground Control                                   549
+20  Pool of all the BSL, GC and FLT samples            Not Applicable                        Not applicable

@@ -1,0 +1,14 @@
+samples (57278, 26) genes
+                                                          nasa                        corrected                          cohort  wrong_location
+RRRM2_Cb_FLT_ISS-T_OLD_FO12  29 week & Space Flight & On Earth  29 week & Space Flight & On ISS  29 week & Space Flight & ISS-T            True
+RRRM2_Cb_FLT_ISS-T_OLD_FO13  29 week & Space Flight & On Earth  29 week & Space Flight & On ISS  29 week & Space Flight & ISS-T            True
+RRRM2_Cb_FLT_ISS-T_OLD_FO15  29 week & Space Flight & On Earth  29 week & Space Flight & On ISS  29 week & Space Flight & ISS-T            True
+RRRM2_Cb_FLT_ISS-T_OLD_FO18  29 week & Space Flight & On Earth  29 week & Space Flight & On ISS  29 week & Space Flight & ISS-T            True
+('NASA groups, reproduce: 12 week FLT On ISS vs GC Earth', '12 week & Ground Control & On Earth', '12 week & Space Flight & On ISS', (6, 5), 1775, 1585, np.float64(0.932))
+('NASA groups, reproduce: 12 week FLT On Earth vs GC Earth', '12 week & Ground Control & On Earth', '12 week & Space Flight & On Earth', (6, 2), 0, 6, np.float64(0.918))
+('CORRECTED location, pooled GC: 12 week FLT ISS-T(On ISS) vs GC', '12 week & Ground Control & On Earth', '12 week & Space Flight & On ISS', (6, 5), 1775, None, None)
+('CORRECTED location, pooled GC: 12 week FLT LAR(On Earth) vs GC', '12 week & Ground Control & On Earth', '12 week & Space Flight & On Earth', (6, 2), 0, None, None)
+('COHORT-MATCHED: 12 week FLT ISS-T vs GC ISS-T', '12 week & Ground Control & ISS-T', '12 week & Space Flight & ISS-T', (3, 5), 2225, None, None)
+('COHORT-MATCHED: 12 week FLT LAR vs GC LAR', '12 week & Ground Control & LAR', '12 week & Space Flight & LAR', (3, 2), 18, None, None)
+('GC ISS-T vs GC LAR: 12 week', '12 week & Ground Control & ISS-T', '12 week & Ground Control & LAR', (3, 3), 201, None, None)
+('NASA groups, reproduce: 29 week FLT On Earth vs GC Earth', '29 week & Ground Control & On Earth', '29 week & Space Flight & On Earth', (6, 7), 24, 2, np.float64(0.927))

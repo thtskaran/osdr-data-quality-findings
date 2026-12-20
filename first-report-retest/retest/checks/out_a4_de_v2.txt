@@ -1,0 +1,2 @@
+pref 10 alpha 0.1 515 all samples 25 genes 29972 padj<0.05: 4204
+pref 10 alpha 0.1 515 minus3 samples 22 genes 29431 padj<0.05: 422

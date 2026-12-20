@@ -1,0 +1,5 @@
+pair,assignment,ground_column,mean_log2,n_neg,n_genes
+not-induced,NASA,Mmus_C57-6CR_BMSC_GC_not-ind,-0.16990337223609867,28,28
+not-induced,corrected,Mmus_C57-6CR_BMSC_FLT_1G_os-ind,-0.1677838041776429,28,28
+induced,NASA,Mmus_C57-6CR_BMSC_GC_os-ind,0.006976344425107861,14,28
+induced,corrected,Mmus_C57-6CR_BMSC_GC_not-ind,-0.2305476730231794,28,28

@@ -1,0 +1,36 @@
+32
+           proj run_accession sample_accession sample_alias sample_title            scientific_name library_strategy  read_count first_public  in_NASA   NASA_name
+3   PRJNA667181   SRR12819678     SAMN16361149     F3_4F2_F         MT-1          Aspergillus niger              WGS    10672608   2020-10-15     True    F3-4F1-F
+7   PRJNA667181   SRR12819679     SAMN16361148     F3_4F1_F         MT-1          Aspergillus niger              WGS    12833956   2020-10-15     True    F3-4F2-F
+4   PRJNA667181   SRR12819680     SAMN16361139     IF2SG-B2         MT-1    Penicillium chrysogenum              WGS    17563721   2020-10-15     True   IIF6SW-F2
+8   PRJNA667181   SRR12819681     SAMN16361138     IF1SG-B2         MT-1    Penicillium chrysogenum              WGS    13440003   2020-10-15     True    F3-3F1-F
+0   PRJNA667181   SRR12819682     SAMN16361147     F3_3F1_F         MT-1     Penicillium camemberti              WGS    11571882   2020-10-15     True    F3-2F3-F
+1   PRJNA667181   SRR12819683     SAMN16361146     F3_1F3_F         MT-1          Aspergillus niger              WGS    11167719   2020-10-15     True    F3-1F3-F
+2   PRJNA667181   SRR12819684     SAMN16361145     F3_2F5_F         MT-1    Penicillium chrysogenum              WGS    11897417   2020-10-15     True    F3-2F4-F
+9   PRJNA667181   SRR12819685     SAMN16361144     F3_2F4_F         MT-1    Penicillium chrysogenum              WGS    17522552   2020-10-15     True    F3-2F5-F
+6   PRJNA667181   SRR12819686     SAMN16361143     F3_2F3_F         MT-1    Penicillium chrysogenum              WGS    13232826   2020-10-15     True    IF1SG-B2
+10  PRJNA667181   SRR12819687     SAMN16361142   IIF2*SW-F2         MT-1    Penicillium chrysogenum              WGS    11454300   2020-10-15     True    IF2SG-B2
+11  PRJNA667181   SRR12819688     SAMN16361141    IIF6SW-F2         MT-1         Aspergillus unguis              WGS    13310785   2020-10-15     True    IF4SG-B1
+5   PRJNA667181   SRR12819689     SAMN16361140     IF4SG-B1         MT-1    Penicillium chrysogenum              WGS    14476884   2020-10-15     True  IIF2*SW-F2
+9   PRJNA659567   SRR12825349     SAMN15915645     IF7SW-F3         MT-1  Penicillium dipodomyicola              WGS     9049659   2020-10-20     True    IF2SW-F1
+3   PRJNA659567   SRR12825350     SAMN15915644     IF7SW-F1         MT-1    Penicillium chrysogenum              WGS    12810767   2020-10-20     True   IIF8SW-F2
+0   PRJNA659567   SRR12825351     SAMN15915643     IF4SW-F1         MT-1    Penicillium chrysogenum              WGS     9438904   2020-10-20     True   IIF8SW-F3
+1   PRJNA659567   SRR12825352     SAMN15915642     IF3SW-F3         MT-1    Penicillium chrysogenum              WGS     7915062   2020-10-20     True    IF1SW-F3
+10  PRJNA659567   SRR12825353     SAMN15915641     IF3SW-F1         MT-1   Penicillium griseoroseum              WGS    12150339   2020-10-20     True    IF2SW-F4
+18  PRJNA659567   SRR12825354     SAMN15915640     IF2SW-F5         MT-1    Penicillium chrysogenum              WGS    14504978   2020-10-20     True    IF2SW-F5
+15  PRJNA659567   SRR12825355     SAMN15915639     IF2SW-F4         MT-1    Penicillium chrysogenum              WGS     8449688   2020-10-20     True    IF3SW-F3
+11  PRJNA659567   SRR12825356     SAMN15915638     IF2SW-F1         MT-1     Penicillium camemberti              WGS    11897701   2020-10-20     True    IF4SW-F1
+12  PRJNA659567   SRR12825357     SAMN15915657    IIF8SW-F4         MT-1    Penicillium chrysogenum              WGS    13093226   2020-10-20     True    IF7SW-F1
+4   PRJNA659567   SRR12825358     SAMN15915656    IIF8SW-F3         MT-1     Penicillium camemberti              WGS    11274508   2020-10-20     True   IIF3SW-F2
+19  PRJNA659567   SRR12825359     SAMN15915655    IIF8SW-F2         MT-1     Penicillium camemberti              WGS    11336114   2020-10-20     True   IIF8SW-F4
+5   PRJNA659567   SRR12825360     SAMN15915654    IIF7SW-F4         MT-1  Penicillium dipodomyicola              WGS    12854455   2020-10-20     True    IF7SW-F3
+2   PRJNA659567   SRR12825361     SAMN15915653    IIF7SW-F2         MT-1  Penicillium dipodomyicola              WGS    13777173   2020-10-20     True   IIF7SW-F2
+6   PRJNA659567   SRR12825362     SAMN15915651    IIF4SW-F4         MT-1   Penicillium griseoroseum              WGS    14471571   2020-10-20     True   IIF7SW-F4
+13  PRJNA659567   SRR12825363     SAMN15915650    IIF4SW-F3         MT-1    Penicillium chrysogenum              WGS     1209750   2020-10-20    False         NaN
+14  PRJNA659567   SRR12825364     SAMN15915649    IIF3SW-F2         MT-1    Penicillium chrysogenum              WGS     9995096   2020-10-20     True    IF3SW-F1
+7   PRJNA659567   SRR12825365     SAMN15915648    IIF1SW-F3         MT-1      Penicillium polonicum              WGS    12731738   2020-10-20     True    IF7SW-F5
+16  PRJNA659567   SRR12825366     SAMN15915647     IF7SW-F5         MT-1   Penicillium griseoroseum              WGS     8747503   2020-10-20     True   IIF4SW-F4
+8   PRJNA659567   SRR12825367     SAMN15915637     IF1SW-F4         MT-1      Aspergillus fumigatus              WGS     8789667   2020-10-20    False         NaN
+17  PRJNA659567   SRR12825368     SAMN15915636     IF1SW-F3         MT-1    Penicillium chrysogenum              WGS    10718485   2020-10-20     True   IIF1SW-F3
+NASA runs not in ENA: set
+unique NASA runs 30 ENA runs 32 extra ['SRR12825363', 'SRR12825367']

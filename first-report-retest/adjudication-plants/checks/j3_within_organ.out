@@ -1,0 +1,32 @@
+
+== true leaf: 6 libraries, 17881 genes with CPM > 1 in >= 3
+   GEO title trios: ['root_FLT_Rep1', 'root_FLT_Rep2', 'root_FLT_Rep3'] v ['leaf_FLT_Rep1', 'leaf_FLT_Rep2', 'leaf_FLT_Rep3']
+                                        split  title_trio  n_p001  n_q05_lfc1
+root_FLT_Rep1 + root_FLT_Rep2 + root_FLT_Rep3        True     125           1
+root_FLT_Rep1 + leaf_FLT_Rep2 + leaf_FLT_Rep3       False      41           0
+root_FLT_Rep1 + root_FLT_Rep2 + leaf_FLT_Rep1       False      19           0
+root_FLT_Rep1 + root_FLT_Rep3 + leaf_FLT_Rep1       False      12           0
+root_FLT_Rep1 + root_FLT_Rep3 + leaf_FLT_Rep2       False       7           0
+root_FLT_Rep1 + root_FLT_Rep2 + leaf_FLT_Rep2       False       7           0
+root_FLT_Rep1 + root_FLT_Rep2 + leaf_FLT_Rep3       False       5           0
+root_FLT_Rep1 + root_FLT_Rep3 + leaf_FLT_Rep3       False       5           0
+root_FLT_Rep1 + leaf_FLT_Rep1 + leaf_FLT_Rep2       False       4           0
+root_FLT_Rep1 + leaf_FLT_Rep1 + leaf_FLT_Rep3       False       2           0
+   average-linkage 2 clusters: {'root_FLT_Rep1': np.int32(1), 'root_FLT_Rep2': np.int32(1), 'root_FLT_Rep3': np.int32(1), 'leaf_FLT_Rep1': np.int32(2), 'leaf_FLT_Rep2': np.int32(2), 'leaf_FLT_Rep3': np.int32(2)}
+   log2 CPM Pearson within title trios 0.9767-0.9919 (mean 0.9848); across 0.9544-0.9774 (mean 0.9680)
+
+== true root: 6 libraries, 19224 genes with CPM > 1 in >= 3
+   GEO title trios: ['root_GC_Rep1', 'root_GC_Rep2', 'root_GC_Rep3'] v ['leaf_GC_Rep1', 'leaf_GC_Rep2', 'leaf_GC_Rep3']
+                                     split  title_trio  n_p001  n_q05_lfc1
+root_GC_Rep1 + root_GC_Rep2 + root_GC_Rep3        True      63           0
+root_GC_Rep1 + root_GC_Rep3 + leaf_GC_Rep3       False      34           0
+root_GC_Rep1 + root_GC_Rep3 + leaf_GC_Rep2       False      20           0
+root_GC_Rep1 + root_GC_Rep2 + leaf_GC_Rep1       False      17           0
+root_GC_Rep1 + root_GC_Rep2 + leaf_GC_Rep3       False      15           0
+root_GC_Rep1 + leaf_GC_Rep2 + leaf_GC_Rep3       False      11           0
+root_GC_Rep1 + leaf_GC_Rep1 + leaf_GC_Rep3       False      10           0
+root_GC_Rep1 + leaf_GC_Rep1 + leaf_GC_Rep2       False       7           0
+root_GC_Rep1 + root_GC_Rep3 + leaf_GC_Rep1       False       5           0
+root_GC_Rep1 + root_GC_Rep2 + leaf_GC_Rep2       False       3           0
+   average-linkage 2 clusters: {'root_GC_Rep1': np.int32(2), 'root_GC_Rep2': np.int32(2), 'root_GC_Rep3': np.int32(2), 'leaf_GC_Rep1': np.int32(1), 'leaf_GC_Rep2': np.int32(1), 'leaf_GC_Rep3': np.int32(2)}
+   log2 CPM Pearson within title trios 0.9882-0.9954 (mean 0.9910); across 0.9840-0.9921 (mean 0.9878)

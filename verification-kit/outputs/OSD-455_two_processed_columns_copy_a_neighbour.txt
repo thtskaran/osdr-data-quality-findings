@@ -1,0 +1,25 @@
+====================================================================================================
+A04  OSD-455  --  two samples carry a neighbour's array file; their processed columns are exact copies
+script run: 2026-12-20 02:02:02 UTC
+====================================================================================================
+Run sheet rows: 248; file names used twice: 2
+  sample      file named in run sheet                       
+  GSM3537692  GLDS-455_microarray_GSM3537692_S_252665510220_
+  GSM3537693  GLDS-455_microarray_GSM3537692_S_252665510220_
+  GSM3537707  GLDS-455_microarray_GSM3537707_S_252665510284_
+  GSM3537708  GLDS-455_microarray_GSM3537707_S_252665510284_
+Rows whose sample accession is absent from their own file name: ['GSM3537693', 'GSM3537708']
+
+Streaming GLDS-455_array_normalized_expression_GLmicroarray.csv (204 MB), keeping 4 columns; time budget 150 s...
+Processed table: 44397 rows read in the time allowed (150 s) -- the table was read to its end.
+  rows of the processed table, read to the end: 44397   [the report states: 44397]  agrees
+Rows where column GSM3537693 equals GSM3537692: 44397 of 44397
+Rows where column GSM3537708 equals GSM3537707: 44397 of 44397
+  file names used twice among the 248 run-sheet rows: 2   [the report states: 2]  agrees
+  run-sheet rows: 248   [the report states: 248]  agrees
+
+Test applied: the run sheet names the neighbour's file for exactly GSM3537693 and GSM3537708 (two file names used twice), and in the rows of the processed table that were read both columns equal their neighbour's in every row
+Counts compared with the report: 3 of 3 agree.
+(downloaded 0.51 MB in 42 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

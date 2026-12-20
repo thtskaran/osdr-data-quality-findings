@@ -1,0 +1,16 @@
+rows 44397 sample columns 248
+exact-identical column groups: [['GSM3537692', 'GSM3537693'], ['GSM3537707', 'GSM3537708']]
+top pairs by Pearson r:
+GSM3537692 GSM3537693 r=1.000000 max|diff|=0 identical values frac=1.0000
+GSM3537707 GSM3537708 r=1.000000 max|diff|=0 identical values frac=1.0000
+GSM3537825 GSM3537822 r=0.996612 max|diff|=6.2761 identical values frac=0.0011
+GSM3537748 GSM3537749 r=0.995975 max|diff|=6.43323 identical values frac=0.0004
+GSM3537728 GSM3537721 r=0.995805 max|diff|=6.33271 identical values frac=0.0004
+GSM3537721 GSM3537722 r=0.995754 max|diff|=12.7378 identical values frac=0.0007
+GSM3537781 GSM3537780 r=0.995495 max|diff|=7.55961 identical values frac=0.0007
+GSM3537625 GSM3537629 r=0.995203 max|diff|=6.46166 identical values frac=0.0009
+GSM3537719 GSM3537717 r=0.995175 max|diff|=8.42323 identical values frac=0.0006
+GSM3537698 GSM3537701 r=0.994914 max|diff|=10.4726 identical values frac=0.0007
+median nearest-neighbour r 0.9876; 2nd largest 1.0000
+r>0.9999: GSM3537692 GSM3537693 0.0
+r>0.9999: GSM3537707 GSM3537708 0.0

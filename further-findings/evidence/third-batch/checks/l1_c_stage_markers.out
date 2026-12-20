@@ -1,0 +1,22 @@
+larval probesets [('1626830_at', 'Lcp1'), ('1635689_at', 'Lcp2'), ('1634353_at', 'Lcp3'), ('1630238_at', 'Lcp4'), ('1631803_at', 'Lsp1alpha'), ('1628699_at', 'Lsp1beta'), ('1626429_at', 'Lsp1gamma'), ('1641634_at', 'Lsp2')]
+adult probesets [('1629545_at', 'Yp1'), ('1631419_at', 'Yp3'), ('1623655_at', 'Yp2')]
+        larval_minus_adult_score GEO_stage NASA_runsheet_stage_for_this_CEL marker_call  agrees_with_GEO  agrees_with_NASA
+588931                      1.06     larva                            adult       larva             True             False
+588932                      1.14     larva                            adult       larva             True             False
+588933                      0.94     larva                            adult       larva             True             False
+588934                      0.77     larva                            larva       larva             True              True
+588935                      0.71     larva                            larva       larva             True              True
+588936                      0.82     larva                            larva       larva             True              True
+588937                     -2.77     adult                            larva       adult             True             False
+588938                     -2.89     adult                            larva       adult             True             False
+588939                     -2.70     adult                            larva       adult             True             False
+588940                      1.65     larva                            adult       larva             True             False
+588941                      1.59     larva                            adult       larva             True             False
+588942                      1.44     larva                            adult       larva             True             False
+588943                      1.77     larva                            larva       larva             True              True
+588944                      1.68     larva                            larva       larva             True              True
+588945                      1.92     larva                            larva       larva             True              True
+588946                     -2.57     adult                            larva       adult             True             False
+588947                     -2.06     adult                            larva       adult             True             False
+588948                     -2.48     adult                            larva       adult             True             False
+markers agree with GEO stage: 18 of 18; with NASA runsheet stage: 6 of 18

@@ -1,0 +1,205 @@
+<p><!--
+QBlastInfoBegin
+	Status=READY
+QBlastInfoEnd
+--><p>
+<PRE>
+
+BLASTN 2.18.0+
+Reference: Zheng Zhang, Scott Schwartz, Lukas Wagner, and
+Webb Miller (2000), "A greedy algorithm for aligning DNA
+sequences", J Comput Biol 2000; 7(1-2):203-14.
+
+
+Reference for database indexing: Aleksandr Morgulis, George
+Coulouris, Yan Raytselis, Thomas L. Madden, Richa Agarwala,
+Alejandro A. Schaffer (2008), "Database Indexing for
+Production MegaBLAST Searches", Bioinformatics 24:1757-1764.
+
+
+RID: JCM3TTE5014
+
+
+Database: Core nucleotide BLAST database
+           133,840,724 sequences; 1,113,745,853,336 total letters
+Query= c0
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+XR_016608660.1 PREDICTED: Microtus ochrogaster 28S ribosomal R...  169     9e-38  98%       
+Query= c1
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+XR_015046445.1 PREDICTED: Mus caroli 28S ribosomal RNA (LOC146...  185     9e-43  100%      
+Query= c2
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+XR_015300116.1 PREDICTED: Lissotriton vulgaris 28S ribosomal R...  185     9e-43  100%      
+Query= c3
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+XM_005349242.4 PREDICTED: Microtus ochrogaster CREB binding ly...  185     9e-43  100%      
+Query= c4
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+XR_016608660.1 PREDICTED: Microtus ochrogaster 28S ribosomal R...  185     9e-43  100%      
+Query= c5
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+JN962209.1 Mus musculus targeted KO-first, conditional ready, ...  139     7e-29  100%      
+Query= c6
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+OQ915115.1 Mus musculus clone BAC JH_40 45S ribosomal RNA and ...  185     9e-43  100%      
+Query= c7
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+XR_011301367.1 PREDICTED: Ambystoma mexicanum 28S ribosomal RN...  185     9e-43  100%      
+Query= c8
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+XM_006534063.5 PREDICTED: Mus musculus nuclear FMR1 interactin...  126     5e-25  100%      
+Query= c9
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+XR_015756248.1 PREDICTED: Chiloscyllium plagiosum 28S ribosoma...  156     7e-34  97%       
+Query= c10
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+XR_016608660.1 PREDICTED: Microtus ochrogaster 28S ribosomal R...  185     9e-43  100%      
+Query= c11
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+MZ221049.1 Mus musculus strain C57BL/6 carboxypeptidase E mRNA...  100     3e-17  97%       
+Query= c12
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+XR_011501058.1 PREDICTED: Equus asinus 28S ribosomal RNA (LOC1...  143     5e-30  100%      
+Query= c13
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+XM_036154628.1 PREDICTED: Mus musculus interleukin enhancer bi...  174     2e-39  98%       
+Query= c14
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+AL929215.18 Mouse DNA sequence from clone RP23-8L8 on chromoso...  180     4e-41  99%       
+Query= c15
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+NM_001347731.2 Mus musculus dual-specificity tyrosine phosphor...  161     1e-35  96%       
+Query= c16
+
+Length=100
+
+
+                                                                   Score     E     Max
+Sequences producing significant alignments:                       (Bits)  Value  Ident
+
+AK165598.1 Mus musculus nullipotent stem cell CRL-2070 NE cDNA...  185     9e-43  100%      
+  Database: Core nucleotide BLAST database
+    Posted date:  Dec 12, 2026  1:21 AM
+  Number of letters in database: 1,113,745,853,336
+  Number of sequences in database:  133,840,724
+
+Lambda      K        H
+    1.33    0.621     1.12 
+Gapped
+Lambda      K        H
+    1.28    0.460    0.850 
+Matrix: blastn matrix:1 -2
+Gap Penalties: Existence: 0, Extension: 0
+Number of Sequences: 133840724
+Number of Hits to DB: 0
+Number of extensions: 0
+Number of successful extensions: 0
+Number of sequences better than 10: 9208
+Number of HSP's better than 10 without gapping: 0
+Number of HSP's gapped: 39315
+Number of HSP's successfully gapped: 39315
+Length of database: 1113745853336
+A: 0
+X1: 13 (25.0 bits)
+X2: 32 (59.1 bits)
+X3: 54 (99.7 bits)
+S1: 13 (25.1 bits)
+
+

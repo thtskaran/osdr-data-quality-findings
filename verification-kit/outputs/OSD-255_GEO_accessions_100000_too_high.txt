@@ -1,0 +1,28 @@
+====================================================================================================
+LA05  OSD-255  --  all 16 GEO sample accessions are 100,000 too high and point to another study
+script run: 2026-12-20 01:58:10 UTC
+====================================================================================================
+  source  NASA accession  GEO title of NASA's accession           accession - 100000  GEO title of that         title ends with animal number
+  GC9     GSM3932693      BTAG_aRBd8_MS168_103 (Single / 656BTAG  GSM3832693          Retina_Ground Control_9   fits                         
+  GC11    GSM3932694      BTAG_aRBd8_MS168_104 (Single / 656BTAG  GSM3832694          Retina_Ground Control_11  fits                         
+  GC15    GSM3932695      BTAG_GKd8_MS168_093 (SingleC / 656BTAG  GSM3832695          Retina_Ground Control_15  fits                         
+  GC16    GSM3932696      BTAG_GKd8_MS168_094 (SingleC / 656BTAG  GSM3832696          Retina_Ground Control_16  fits                         
+  GC17    GSM3932697      BTAG_GKd8_MS168_095 (SingleC / 656BTAG  GSM3832697          Retina_Ground Control_17  fits                         
+  GC18    GSM3932698      BTAG_GKd8_MS168_096 (SingleC / 656BTAG  GSM3832698          Retina_Ground Control_18  fits                         
+  GC19    GSM3932699      BTAG_GKd8_MS168_097 (SingleC / 656BTAG  GSM3832699          Retina_Ground Control_19  fits                         
+  GC20    GSM3932700      BTAG_GKd8_MS168_098 (SingleC / 656BTAG  GSM3832700          Retina_Ground Control_20  fits                         
+  F9      GSM3932701      BTAGd0_MS168_053 (SingleCell / 656BTAG  GSM3832701          Retina_Flight_9           fits                         
+  F11     GSM3932702      BTAGd0_MS168_054 (SingleCell / 656BTAG  GSM3832702          Retina_Flight_11          fits                         
+  F15     GSM3932703      BTAGd0_MS168_055 (SingleCell / 656BTAG  GSM3832703          Retina_Flight_15          fits                         
+  F16     GSM3932704      BTAGd0_MS168_056 (SingleCell / 656BTAG  GSM3832704          Retina_Flight_16          fits                         
+  F17     GSM3932705      BTAGd0_MS168_057 (SingleCell / 656BTAG  GSM3832705          Retina_Flight_17          fits                         
+  F18     GSM3932706      BTAGd0_MS168_058 (SingleCell / 656BTAG  GSM3832706          Retina_Flight_18          fits                         
+  F19     GSM3932707      BTAGd0_MS168_059 (SingleCell / 656BTAG  GSM3832707          Retina_Flight_19          fits                         
+  F20     GSM3932708      BTAGd0_MS168_060 (SingleCell / 656BTAG  GSM3832708          Retina_Flight_20          fits                         
+
+NASA's accession record carries the animal number in its title: 0 of 16; the accession 100,000 lower: 16 of 16
+
+Test applied: for 16 of 16 samples the record 100,000 lower fits the animal number in its title and NASA's own accession does not
+(downloaded 0.35 MB in 45 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

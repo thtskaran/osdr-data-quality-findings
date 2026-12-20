@@ -1,0 +1,124 @@
+== NASA SampleTable
+  Apollo.11.regolith: n=4: ['GSM5691012', 'GSM5691016', 'GSM5691020', 'GSM5691024']
+  Apollo.12.regolith: n=4: ['GSM5691013', 'GSM5691017', 'GSM5691021', 'GSM5691025']
+  Apollo.17.regolith: n=4: ['GSM5691014', 'GSM5691018', 'GSM5691022', 'GSM5691026']
+  JSC.1A.lunar.simulant: n=8: ['GSM5691011', 'GSM5691015', 'GSM5691019', 'GSM5691023', 'GSM5691027', 'GSM5691028', 'GSM5691029', 'GSM5691030']
+
+== Group.Mean check
+  Group.Mean_(Apollo 11 regolith): n=4, max |recomputed - NASA| = 1.4e-09
+  Group.Mean_(Apollo 12 regolith): n=4, max |recomputed - NASA| = 5.24e-09
+  Group.Mean_(Apollo 17 regolith): n=4, max |recomputed - NASA| = 5.82e-10
+  Group.Mean_(JSC-1A lunar simulant): n=8, max |recomputed - NASA| = 3.96e-09
+  if JSC group were reps 1-4 only: max diff = 1.5e+05
+
+== NASA reported genes, Adj.p.value < 0.05
+  Adj.p.value_(Apollo 11 regolith)v(JSC-1A lunar simulant): 6923 (non-missing 22651)
+  Adj.p.value_(Apollo 12 regolith)v(JSC-1A lunar simulant): 2141 (non-missing 20894)
+  Adj.p.value_(Apollo 17 regolith)v(JSC-1A lunar simulant): 3631 (non-missing 21752)
+
+== GEO GSE188852 sample codes (Sample_description lines)
+  GSM5691011 | Col-0, Leaves, JSC-1A, replicate 1 | age: 20 day-old plants, 16/8 hr light/ dark cycle | P1J4JSC1 || Ferl_Paul_Lunar-DiffExp-by-Apollo-Site_20211030  Ferl_Paul_Lunar-DiffExp-by-Morphology_20211030
+  GSM5691012 | Col-0, Leaves, Apollo 11 regolith, replicate 1 | age: 21 day-old plants, 16/8 hr light/ dark cycle | P1L12075 || Ferl_Paul_Lunar-DiffExp-by-Apollo-Site_20211030
+  GSM5691013 | Col-0, Leaves, Apollo 12 regolith, replicate 1 | age: 21 day-old plants, 16/8 hr light/ dark cycle | P1L2105 || Ferl_Paul_Lunar-DiffExp-by-Apollo-Site_20211030
+  GSM5691014 | Col-0, Leaves, Apollo 17 regolith, replicate 1 | age: 21 day-old plants, 16/8 hr light/ dark cycle | P1L3159 || Ferl_Paul_Lunar-DiffExp-by-Apollo-Site_20211030  Ferl_Paul_Lunar-DiffExp-by-Morphology_20211030
+  GSM5691015 | Col-0, Leaves, JSC-1A, replicate 2 | age: 20 day-old plants, 16/8 hr light/ dark cycle | P2J4JSC1 || Ferl_Paul_Lunar-DiffExp-by-Apollo-Site_20211030  Ferl_Paul_Lunar-DiffExp-by-Morphology_20211030
+  GSM5691016 | Col-0, Leaves, Apollo 11 regolith, replicate 2 | age: 21 day-old plants, 16/8 hr light/ dark cycle | P2L12076 || Ferl_Paul_Lunar-DiffExp-by-Apollo-Site_20211030  Ferl_Paul_Lunar-DiffExp-by-Morphology_20211030
+  GSM5691017 | Col-0, Leaves, Apollo 12 regolith, replicate 2 | age: 21 day-old plants, 16/8 hr light/ dark cycle | P2L299 || Ferl_Paul_Lunar-DiffExp-by-Apollo-Site_20211030  Ferl_Paul_Lunar-DiffExp-by-Morphology_20211030
+  GSM5691018 | Col-0, Leaves, Apollo 17 regolith, replicate 2 | age: 21 day-old plants, 16/8 hr light/ dark cycle | P2L3160 || Ferl_Paul_Lunar-DiffExp-by-Apollo-Site_20211030  Ferl_Paul_Lunar-DiffExp-by-Morphology_20211030
+  GSM5691019 | Col-0, Leaves, JSC-1A, replicate 3 | age: 20 day-old plants, 16/8 hr light/ dark cycle | P3J4JSC1 || Ferl_Paul_Lunar-DiffExp-by-Apollo-Site_20211030
+  GSM5691020 | Col-0, Leaves, Apollo 11 regolith, replicate 3 | age: 21 day-old plants, 16/8 hr light/ dark cycle | P3L12077 || Ferl_Paul_Lunar-DiffExp-by-Apollo-Site_20211030  Ferl_Paul_Lunar-DiffExp-by-Morphology_20211030
+  GSM5691021 | Col-0, Leaves, Apollo 12 regolith, replicate 3 | age: 21 day-old plants, 16/8 hr light/ dark cycle | P3L2106 || Ferl_Paul_Lunar-DiffExp-by-Apollo-Site_20211030  Ferl_Paul_Lunar-DiffExp-by-Morphology_20211030
+  GSM5691022 | Col-0, Leaves, Apollo 17 regolith, replicate 3 | age: 21 day-old plants, 16/8 hr light/ dark cycle | P3L3161 || Ferl_Paul_Lunar-DiffExp-by-Apollo-Site_20211030  Ferl_Paul_Lunar-DiffExp-by-Morphology_20211030
+  GSM5691023 | Col-0, Leaves, JSC-1A, replicate 4 | age: 20 day-old plants, 16/8 hr light/ dark cycle | P4J4JSC1 || Ferl_Paul_Lunar-DiffExp-by-Apollo-Site_20211030  Ferl_Paul_Lunar-DiffExp-by-Morphology_20211030
+  GSM5691024 | Col-0, Leaves, Apollo 11 regolith, replicate 4 | age: 21 day-old plants, 16/8 hr light/ dark cycle | P4L12078 || Ferl_Paul_Lunar-DiffExp-by-Apollo-Site_20211030
+  GSM5691025 | Col-0, Leaves, Apollo 12 regolith, replicate 4 | age: 21 day-old plants, 16/8 hr light/ dark cycle | P4L2109 || Ferl_Paul_Lunar-DiffExp-by-Apollo-Site_20211030  Ferl_Paul_Lunar-DiffExp-by-Morphology_20211030
+  GSM5691026 | Col-0, Leaves, Apollo 17 regolith, replicate 4 | age: 21 day-old plants, 16/8 hr light/ dark cycle | P4L3162 || Ferl_Paul_Lunar-DiffExp-by-Apollo-Site_20211030  Ferl_Paul_Lunar-DiffExp-by-Morphology_20211030
+  GSM5691027 | Col-0, Leaves, JSC-1A, replicate 5 | age: 21 day-old plants, 16/8 hr light/ dark cycle | P5J4JSC2 || Not included in the processed data spreadsheets (only used Replicates 1-4 for analyses)
+  GSM5691028 | Col-0, Leaves, JSC-1A, replicate 6 | age: 21 day-old plants, 16/8 hr light/ dark cycle | P6J4JSC2 || Not included in the processed data spreadsheets (only used Replicates 1-4 for analyses)
+  GSM5691029 | Col-0, Leaves, JSC-1A, replicate 7 | age: 21 day-old plants, 16/8 hr light/ dark cycle | P7J4JSC2 || Not included in the processed data spreadsheets (only used Replicates 1-4 for analyses)
+  GSM5691030 | Col-0, Leaves, JSC-1A, replicate 8 | age: 21 day-old plants, 16/8 hr light/ dark cycle | P8J4JSC2 || Not included in the processed data spreadsheets (only used Replicates 1-4 for analyses)
+
+== authors' spreadsheet: which JSC samples reproduce their logFC?
+  groups in spreadsheet: {'L1': ['P1L12075=GSM5691012', 'P2L12076=GSM5691016', 'P3L12077=GSM5691020', 'P4L12078=GSM5691024'], 'L2': ['P1L2105=GSM5691013', 'P2L299=GSM5691017', 'P3L2106=GSM5691021', 'P4L2109=GSM5691025'], 'L3': ['P1L3159=GSM5691014', 'P2L3160=GSM5691018', 'P3L3161=GSM5691022', 'P4L3162=GSM5691026'], 'JSC1': ['P1J4JSC1=GSM5691011', 'P2J4JSC1=GSM5691015', 'P3J4JSC1=GSM5691019', 'P4J4JSC1=GSM5691023'], 'JSC2': ['P5J4JSC2=GSM5691027', 'P6J4JSC2=GSM5691028', 'P7J4JSC2=GSM5691029', 'P8J4JSC2=GSM5691030']}
+  L1vsJSC1_logFC vs recomputed with JSC reps 1-4: Pearson r = 0.8796, median |diff| = 0.288 (n genes 666)
+  L1vsJSC1_logFC vs recomputed with JSC reps 5-8: Pearson r = 0.6441, median |diff| = 1.849 (n genes 666)
+  L1vsJSC1_logFC vs recomputed with all 8 JSC: Pearson r = 0.8107, median |diff| = 0.712 (n genes 666)
+    L1 without P1L12075 (GSM5691012): r = 0.8562, median |diff| = 0.446
+    L1 without P2L12076 (GSM5691016): r = 0.8552, median |diff| = 0.358
+    L1 without P3L12077 (GSM5691020): r = 0.8133, median |diff| = 0.520
+    L1 without P4L12078 (GSM5691024): r = 0.9967, median |diff| = 0.041
+  L2vsJSC1_logFC vs recomputed with JSC reps 1-4: Pearson r = 0.9951, median |diff| = 0.042 (n genes 666)
+  L2vsJSC1_logFC vs recomputed with JSC reps 5-8: Pearson r = 0.6494, median |diff| = 1.474 (n genes 666)
+  L2vsJSC1_logFC vs recomputed with all 8 JSC: Pearson r = 0.9123, median |diff| = 0.563 (n genes 666)
+  L3vsJSC1_logFC vs recomputed with JSC reps 1-4: Pearson r = 0.9917, median |diff| = 0.016 (n genes 665)
+  L3vsJSC1_logFC vs recomputed with JSC reps 5-8: Pearson r = 0.5496, median |diff| = 1.507 (n genes 665)
+  L3vsJSC1_logFC vs recomputed with all 8 JSC: Pearson r = 0.8439, median |diff| = 0.601 (n genes 665)
+
+== per-sample library size and QC
+  GSM5691011 JSC.1A.lunar.simulant: counts 46,815,442; read_depth 57,875,323; rRNA 0.94; genes>10 20142
+  GSM5691012 Apollo.11.regolith: counts 38,196,730; read_depth 60,390,490; rRNA 3.37; genes>10 19362
+  GSM5691013 Apollo.12.regolith: counts 42,417,474; read_depth 59,240,059; rRNA 0.73; genes>10 19532
+  GSM5691014 Apollo.17.regolith: counts 46,679,260; read_depth 58,121,348; rRNA 0.52; genes>10 19876
+  GSM5691015 JSC.1A.lunar.simulant: counts 51,361,244; read_depth 63,680,329; rRNA 1.02; genes>10 19739
+  GSM5691016 Apollo.11.regolith: counts 50,438,842; read_depth 64,843,946; rRNA 0.43; genes>10 19794
+  GSM5691017 Apollo.12.regolith: counts 51,108,996; read_depth 64,199,739; rRNA 0.67; genes>10 19823
+  GSM5691018 Apollo.17.regolith: counts 55,986,503; read_depth 65,474,277; rRNA 0.49; genes>10 20002
+  GSM5691019 JSC.1A.lunar.simulant: counts 47,295,062; read_depth 58,565,253; rRNA 0.96; genes>10 19805
+  GSM5691020 Apollo.11.regolith: counts 46,666,289; read_depth 61,391,648; rRNA 0.41; genes>10 19981
+  GSM5691021 Apollo.12.regolith: counts 44,790,856; read_depth 61,540,319; rRNA 0.84; genes>10 19708
+  GSM5691022 Apollo.17.regolith: counts 46,855,944; read_depth 60,894,728; rRNA 7.25; genes>10 19626
+  GSM5691023 JSC.1A.lunar.simulant: counts 49,680,316; read_depth 62,923,028; rRNA 0.73; genes>10 19913
+  GSM5691024 Apollo.11.regolith: counts 39,955,529; read_depth 58,616,046; rRNA 0.53; genes>10 19537
+  GSM5691025 Apollo.12.regolith: counts 44,934,375; read_depth 58,104,920; rRNA 0.65; genes>10 19966
+  GSM5691026 Apollo.17.regolith: counts 45,700,861; read_depth 58,646,794; rRNA 1.04; genes>10 20279
+  GSM5691027 JSC.1A.lunar.simulant: counts 51,801,100; read_depth 61,152,058; rRNA 0.74; genes>10 19287
+  GSM5691028 JSC.1A.lunar.simulant: counts 49,839,954; read_depth 60,847,825; rRNA 1.27; genes>10 19486
+  GSM5691029 JSC.1A.lunar.simulant: counts 42,977,761; read_depth 57,665,368; rRNA 0.67; genes>10 19016
+  GSM5691030 JSC.1A.lunar.simulant: counts 47,570,516; read_depth 59,551,550; rRNA 0.72; genes>10 19201
+
+== equal-split test: CLAIM: NASA JSC-1A group (8); declared reps 1-4 vs reps 5-8; 19855 genes (>=10 counts in >=4 of 8); 35 splits
+  rank  1 pseudo-F 19.588 <== declared ['GSM5691011', 'GSM5691015', 'GSM5691019', 'GSM5691023'] | ['GSM5691027', 'GSM5691028', 'GSM5691029', 'GSM5691030']
+  rank  2 pseudo-F  2.396  ['GSM5691011', 'GSM5691015', 'GSM5691023', 'GSM5691028'] | ['GSM5691019', 'GSM5691027', 'GSM5691029', 'GSM5691030']
+  rank  3 pseudo-F  2.373  ['GSM5691011', 'GSM5691019', 'GSM5691023', 'GSM5691028'] | ['GSM5691015', 'GSM5691027', 'GSM5691029', 'GSM5691030']
+  rank  4 pseudo-F  2.181  ['GSM5691011', 'GSM5691027', 'GSM5691029', 'GSM5691030'] | ['GSM5691015', 'GSM5691019', 'GSM5691023', 'GSM5691028']
+  rank  5 pseudo-F  2.020  ['GSM5691011', 'GSM5691015', 'GSM5691019', 'GSM5691028'] | ['GSM5691023', 'GSM5691027', 'GSM5691029', 'GSM5691030']
+  rank  6 pseudo-F  1.826  ['GSM5691011', 'GSM5691015', 'GSM5691023', 'GSM5691027'] | ['GSM5691019', 'GSM5691028', 'GSM5691029', 'GSM5691030']
+  ... lowest pseudo-F 0.200; median 0.310
+  declared split rank 1 of 35 -> permutation p = 1/35 = 0.029; ratio to next-best 8.18
+
+== equal-split test: POSITIVE CONTROL: A12 (4) + JSC reps 1-4; declared A12 vs JSC; 20009 genes (>=10 counts in >=4 of 8); 35 splits
+  rank  1 pseudo-F  2.181 <== declared ['GSM5691013', 'GSM5691017', 'GSM5691021', 'GSM5691025'] | ['GSM5691011', 'GSM5691015', 'GSM5691019', 'GSM5691023']
+  rank  2 pseudo-F  1.402  ['GSM5691013', 'GSM5691011', 'GSM5691015', 'GSM5691019'] | ['GSM5691017', 'GSM5691021', 'GSM5691025', 'GSM5691023']
+  rank  3 pseudo-F  1.375  ['GSM5691013', 'GSM5691015', 'GSM5691019', 'GSM5691023'] | ['GSM5691017', 'GSM5691021', 'GSM5691025', 'GSM5691011']
+  rank  4 pseudo-F  1.325  ['GSM5691013', 'GSM5691017', 'GSM5691021', 'GSM5691015'] | ['GSM5691025', 'GSM5691011', 'GSM5691019', 'GSM5691023']
+  rank  5 pseudo-F  1.286  ['GSM5691013', 'GSM5691021', 'GSM5691025', 'GSM5691011'] | ['GSM5691017', 'GSM5691015', 'GSM5691019', 'GSM5691023']
+  rank  6 pseudo-F  1.260  ['GSM5691013', 'GSM5691011', 'GSM5691019', 'GSM5691023'] | ['GSM5691017', 'GSM5691021', 'GSM5691025', 'GSM5691015']
+  ... lowest pseudo-F 0.557; median 0.952
+  declared split rank 1 of 35 -> permutation p = 1/35 = 0.029; ratio to next-best 1.56
+
+== equal-split test: POSITIVE CONTROL (weak): A17 (4) + JSC reps 1-4; declared A17 vs JSC; 20077 genes (>=10 counts in >=4 of 8); 35 splits
+  rank  1 pseudo-F  2.053 <== declared ['GSM5691014', 'GSM5691018', 'GSM5691022', 'GSM5691026'] | ['GSM5691011', 'GSM5691015', 'GSM5691019', 'GSM5691023']
+  rank  2 pseudo-F  1.759  ['GSM5691014', 'GSM5691022', 'GSM5691026', 'GSM5691023'] | ['GSM5691018', 'GSM5691011', 'GSM5691015', 'GSM5691019']
+  rank  3 pseudo-F  1.733  ['GSM5691014', 'GSM5691022', 'GSM5691026', 'GSM5691015'] | ['GSM5691018', 'GSM5691011', 'GSM5691019', 'GSM5691023']
+  rank  4 pseudo-F  1.691  ['GSM5691014', 'GSM5691022', 'GSM5691026', 'GSM5691011'] | ['GSM5691018', 'GSM5691015', 'GSM5691019', 'GSM5691023']
+  rank  5 pseudo-F  1.383  ['GSM5691014', 'GSM5691022', 'GSM5691026', 'GSM5691019'] | ['GSM5691018', 'GSM5691011', 'GSM5691015', 'GSM5691023']
+  rank  6 pseudo-F  1.290  ['GSM5691014', 'GSM5691018', 'GSM5691026', 'GSM5691023'] | ['GSM5691022', 'GSM5691011', 'GSM5691015', 'GSM5691019']
+  ... lowest pseudo-F 0.639; median 0.935
+  declared split rank 1 of 35 -> permutation p = 1/35 = 0.029; ratio to next-best 1.17
+
+== equal-split test: EXTRA: A12 (4) + JSC reps 5-8; declared A12 vs JSC reps 5-8; 19797 genes (>=10 counts in >=4 of 8); 35 splits
+  rank  1 pseudo-F 11.876 <== declared ['GSM5691013', 'GSM5691017', 'GSM5691021', 'GSM5691025'] | ['GSM5691027', 'GSM5691028', 'GSM5691029', 'GSM5691030']
+  rank  2 pseudo-F  2.123  ['GSM5691013', 'GSM5691027', 'GSM5691029', 'GSM5691030'] | ['GSM5691017', 'GSM5691021', 'GSM5691025', 'GSM5691028']
+  rank  3 pseudo-F  2.110  ['GSM5691013', 'GSM5691021', 'GSM5691025', 'GSM5691028'] | ['GSM5691017', 'GSM5691027', 'GSM5691029', 'GSM5691030']
+  rank  4 pseudo-F  1.991  ['GSM5691013', 'GSM5691017', 'GSM5691025', 'GSM5691028'] | ['GSM5691021', 'GSM5691027', 'GSM5691029', 'GSM5691030']
+  rank  5 pseudo-F  1.860  ['GSM5691013', 'GSM5691028', 'GSM5691029', 'GSM5691030'] | ['GSM5691017', 'GSM5691021', 'GSM5691025', 'GSM5691027']
+  rank  6 pseudo-F  1.792  ['GSM5691013', 'GSM5691021', 'GSM5691025', 'GSM5691027'] | ['GSM5691017', 'GSM5691028', 'GSM5691029', 'GSM5691030']
+  ... lowest pseudo-F 0.278; median 0.436
+  declared split rank 1 of 35 -> permutation p = 1/35 = 0.029; ratio to next-best 5.59
+
+== mean Pearson correlation of log2 normalised counts between blocks (all 20 samples)
+  JSC1-4   JSC1-4:0.9766  JSC5-8:0.9075  A11:0.9073  A12:0.9480  A17:0.9543
+  JSC5-8   JSC1-4:0.9075  JSC5-8:0.9771  A11:0.8306  A12:0.8809  A17:0.8716
+  A11      JSC1-4:0.9073  JSC5-8:0.8306  A11:0.8817  A12:0.9048  A17:0.9145
+  A12      JSC1-4:0.9480  JSC5-8:0.8809  A11:0.9048  A12:0.9400  A17:0.9414
+  A17      JSC1-4:0.9543  JSC5-8:0.8716  A11:0.9145  A12:0.9414  A17:0.9481

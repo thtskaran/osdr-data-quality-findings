@@ -1,0 +1,13 @@
+====================================================================================================
+A13  OSD-572  --  metatranscriptome row of C001_Swab_R+45_OAC repeats the raw files of C004_Swab_R+45_OAC
+script run: 2026-12-20 02:04:06 UTC
+====================================================================================================
+Assay rows: 317
+Raw-file cells shared by more than one sample: {'GLDS-564_metatranscriptomics_metaT_I4_C004_R+45_OAC_R1_HRrem...': ['C001_Swab_R+45_OAC', 'C004_Swab_R+45_OAC']}
+  assay rows: 317   [the report states: 317]  agrees
+
+Test applied: exactly one raw-file cell is shared, by C001_Swab_R+45_OAC and C004_Swab_R+45_OAC
+Counts compared with the report: 1 of 1 agree.
+(downloaded 4.09 MB in 26 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

@@ -1,0 +1,25 @@
+EDA API check, 2026-12-19 00:2x-00:5x UTC, client research-client/1.0
+GET https://visualization.osdr.nasa.gov/eda/api/missions/<m>/telemetry_data/  -> JSON array of rows with keys
+  time, temperature_iss, temperature_ground, humidity_iss, humidity_ground, co2_iss, co2_ground, milestones   (no radiation, no units)
+RR-7 rows=43898 unique_times=21949
+RR-10 rows=86206 unique_times=43103
+RR-18 rows=147464 unique_times=100801
+RR-20 rows=67976 unique_times=67973
+RR-28 rows=61488 unique_times=61481
+RR-1 rows=12087 unique_times=12087
+RR-9 rows=10079 unique_times=10079
+RR-23 rows=52599 unique_times=52599
+RR-25 rows=93763 unique_times=93763
+RR-3 rows=14385 unique_times=14385
+RR-5 rows=19160 unique_times=19160
+RR-6 rows=17572 unique_times=17572
+RR-12 rows=11785 unique_times=11785
+RR-19 rows=10193 unique_times=10193
+VEG-01A rows=8545 unique_times=8545
+VEG-01B rows=0 unique_times=0
+RR-4 rows=0 unique_times=0
+RR-8 rows=0 unique_times=0
+RR-17 rows=0 unique_times=0
+RR-22 rows=0 unique_times=0
+radiation endpoint: https://visualization.osdr.nasa.gov/eda/api/missions/RR-7/radiation_data/ -> keys time,gcr,saa,total,milestones; e.g. 
+{"time":"2018-06-29T00:00:00Z","gcr":0.16713,"saa":0.11157,"total":0.2787,"milestones":null}

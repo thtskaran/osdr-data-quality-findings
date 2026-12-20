@@ -1,0 +1,6 @@
+22690 ['Mmus_C57-6J_GST-M19_CTRL_Rep1', 'Mmus_C57-6J_GST-M1_CTRL_Rep2', 'Mmus_C57-6J_GST-M21_CTRL_Rep3']
+n per group 4 4 5 5
+Pearson r of (FLT-GC) vs (HLU-CTRL): 0.042  Spearman: -0.022
+top 300 HLU genes: Pearson 0.419
+Fbxo32 FLT-GC=0.45 HLU-CTRL=-0.55
+Cdkn1a FLT-GC=1.31 HLU-CTRL=0.05

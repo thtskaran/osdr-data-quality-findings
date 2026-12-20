@@ -1,0 +1,17 @@
+====================================================================================================
+N25  OSD-240 / OSD-241  --  one animal tag is '645' in OSD-240 and '646' in OSD-241 for the same mouse
+script run: 2026-12-20 01:56:42 UTC
+====================================================================================================
+Animals in both studies: 19
+  animals in both studies: 19   [the report states: 19]  agrees
+  animals in both studies with the same tag: 18   [the report states: 18]  agrees
+  animal   tag in OSD-240  tag in OSD-241
+  GC1-LAR  645             646           
+
+OSD-417 tags include 0646: True; include 0645: False
+
+Test applied: GC1-LAR is the only animal with different plain-number tags (645 / 646) and OSD-417 supports 0646
+Counts compared with the report: 2 of 2 agree.
+(downloaded 1.83 MB in 29 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

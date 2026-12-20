@@ -1,0 +1,44 @@
+    Sample Name Factor Value[Sex] Factor Value[Ionizing Radiation]   run_r1      asy   same
+0            10            Female            mixed radiation field   D32_S9   D32_S9   True
+1            11            Female            mixed radiation field  D36_S10  D36_S10   True
+2            12            Female            mixed radiation field   D48_S6   D48_S6   True
+3            15              Male            mixed radiation field   D42_S2   D42_S2   True
+4            16              Male            mixed radiation field  D29_S11   D56_S3  False
+5            17              Male            mixed radiation field   D33_S7   D60_S4  False
+6            18            Female                  sham-irradiated   D45_S8  D29_S11  False
+7            19            Female                  sham-irradiated   D65_S5   D33_S7  False
+8            20            Female                  sham-irradiated   D73_S1   D45_S8  False
+9            22              Male                  sham-irradiated   D56_S3  D57_S12  False
+10           23              Male                  sham-irradiated   D60_S4   D65_S5  False
+11           24              Male                  sham-irradiated  D57_S12   D73_S1  False
+differ 8 of 12
+{'D73_S1': 1027585940, 'D65_S5': 1124748379, 'D60_S4': 1271868830, 'D57_S12': 1322928503, 'D56_S3': 1718354616, 'D48_S6': 1149908316, 'D45_S8': 1074360593, 'D42_S2': 1264223109, 'D36_S10': 1122189210, 'D33_S7': 1813552158, 'D32_S9': 1099342530, 'D29_S11': 1192469230}
+reads by sample (NASA trimming reports) {'24': 29769577, '23': 28863643, '22': 37513029, '20': 23178413, '19': 25737865, '18': 24807915, '17': 40409724, '16': 26335397, '12': 25288154, '15': 32458366, '11': 26528617, '10': 26055298}
+   sample   run_r1      asy     reads  bpr_run  bpr_asy
+0      10   D32_S9   D32_S9  26055298     42.2     42.2
+1      11  D36_S10  D36_S10  26528617     42.3     42.3
+2      12   D48_S6   D48_S6  25288154     45.5     45.5
+3      15   D42_S2   D42_S2  32458366     38.9     38.9
+4      16  D29_S11   D56_S3  26335397     45.3     65.2
+5      17   D33_S7   D60_S4  40409724     44.9     31.5
+6      18   D45_S8  D29_S11  24807915     43.3     48.1
+7      19   D65_S5   D33_S7  25737865     43.7     70.5
+8      20   D73_S1   D45_S8  23178413     44.3     46.4
+9      22   D56_S3  D57_S12  37513029     45.8     35.3
+10     23   D60_S4   D65_S5  28863643     44.1     39.0
+11     24  D57_S12   D73_S1  29769577     44.4     34.5
+bpr_run min 38.9 max 45.8 spread (max-min)/mean 0.157 cv 0.043
+bpr_asy min 31.5 max 70.5 spread (max-min)/mean 0.868 cv 0.264
+    Xist_cpm  Ygenes_cpm group Factor Value[Sex]
+10     671.9         0.0   NaN            Female
+11    1108.0         0.0   NaN            Female
+12    2475.8         0.0   NaN            Female
+15    1764.9         0.0   NaN              Male
+16    1540.2         0.0   NaN              Male
+17     110.2         0.0   NaN              Male
+18    1447.8         0.0   NaN            Female
+19       0.2        82.9   NaN            Female
+20       0.2        62.6   NaN            Female
+22       0.0        21.9   NaN              Male
+23       0.1        56.6   NaN              Male
+24       0.1        55.8   NaN              Male

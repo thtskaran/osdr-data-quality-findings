@@ -1,0 +1,89 @@
+Live service checks, OSDR (osdr.nasa.gov). File lists fetched from 2026-12-19T15:50:05Z; ISA zips downloaded from 2026-12-19T15:54:12Z (OSD-210 retried a minute later).
+
+ISA zip date_updated (from live file list):
+  OSD-301 2025-04-01 "OSD-301_metadata_PRJNA606141-ISA.zip"
+  OSD-416 2024-06-26 "OSD-416_metadata_GLDS-416-ISA.zip"
+  OSD-531 2026-10-07 "OSD-531_metadata_OSD-531-ISA.zip"
+  OSD-625 2024-06-06 "OSD-625_metadata_OSD-625-ISA.zip"
+  OSD-210 2026-12-02 "OSD-210_metadata_OSD-210-ISA.zip"
+  OSD-321 2026-08-25 "OSD-321_metadata_OSD-321-ISA.zip"
+  OSD-193 2026-02-20 "OSD-193_metadata_APEX03-2_RNA-Seq_Col0-ISA.zip"
+  OSD-120 2026-02-20 "OSD-120_metadata_OSD-120-ISA.zip"
+  OSD-427 2024-06-08 "OSD-427_metadata_GLDS-427-ISA.zip"
+  OSD-434 2023-07-17 "OSD-434_metadata_GLDS-434-ISA.zip"
+  OSD-565 2025-03-21 "OSD-565_metadata_OSD-565-ISA.zip"
+  OSD-144 2025-03-25 "OSD-144_metadata_OSD-144-ISA.zip"
+
+Live ISA files compared byte for byte with the local copy of 17 December (data/OSD-<n>/...-ISA/):
+  OSD-301 same: a_OSD-301_transcription-profiling_rna-sequencing-(rna-seq)_Illumina.txt
+  OSD-301 same: i_Investigation.txt
+  OSD-301 same: s_OSD-301.txt
+  OSD-416 same: a_OSD-416_dna-methylation-profiling_bisulfite-sequencing_Illumina.txt
+  OSD-416 same: i_Investigation.txt
+  OSD-416 same: s_OSD-416.txt
+  OSD-531 same: a_OSD-531_transcription-profiling_dna-microarray_Agilent.txt
+  OSD-531 same: i_Investigation.txt
+  OSD-531 same: s_OSD-531.txt
+  OSD-625 same: a_OSD-625_targeted-dna-methylation-profiling_ccs-long-read-dna-enzymatic-methyl-sequencing_pacific biosciences.txt
+  OSD-625 same: i_Investigation.txt
+  OSD-625 same: s_OSD-625.txt
+  OSD-210 same: a_OSD-210_genome-sequencing_nucleotide-sequencing_Pacific Biosciences.txt
+  OSD-210 same: i_Investigation.txt
+  OSD-210 same: s_OSD-210.txt
+  OSD-321 same: a_OSD-321_transcription-profiling_rna-sequencing-(rna-seq).txt
+  OSD-321 same: i_Investigation.txt
+  OSD-321 same: s_OSD-321.txt
+  OSD-193 same: a_OSD-193_transcription-profiling_rna-sequencing-(rna-seq)_Illumina.txt
+  OSD-193 same: i_Investigation.txt
+  OSD-193 same: s_OSD-193.txt
+  OSD-120 same: a_OSD-120_image-analysis_photography_cara.txt
+  OSD-120 same: a_OSD-120_transcription-profiling_rna-sequencing-(rna-seq)_illumina.txt
+  OSD-120 same: i_Investigation.txt
+  OSD-120 same: s_OSD-120.txt
+  OSD-427 same: a_OSD-427_transcription-profiling_rna-sequencing-(rna-seq)_Illumina.txt
+  OSD-427 same: i_Investigation.txt
+  OSD-427 same: s_OSD-427.txt
+  OSD-434 same: a_OSD-434_transcription-profiling_dna-microarray_affymetrix.txt
+  OSD-434 same: i_Investigation.txt
+  OSD-434 same: s_OSD-434.txt
+  OSD-144 same: a_OSD-144_transcription-profiling_dna-microarray_Nimblegen.txt
+  OSD-144 same: i_Investigation.txt
+  OSD-144 same: s_OSD-144.txt
+  OSD-565 same: a_OSD-565_transcription-profiling_rna-sequencing-(rna-seq)_illumina.txt
+  OSD-565 same: i_Investigation.txt
+  OSD-565 same: s_OSD-565.txt
+
+File categories on the live service (count per category):
+  OSD-301:  36 "RNA-Seq"; 1 "Study Metadata Files";
+  OSD-416:  1 "Study Metadata Files"; 96 "Whole Genome Bisulfite Sequencing Data";
+  OSD-531:  4 "Microarray Data Files"; 1 "Study Metadata Files";
+  OSD-625:  1 "GeneLab Processed Targeted Circular Consensus Sequencing Enzymatic Methyl-seq"; 1 "Study Metadata Files"; 17 "Targeted Circular Consensus Sequencing Enzymatic Methyl-seq";
+  OSD-210:  1 "Study Metadata Files"; 5 "Whole Genome Sequencing Data";
+  OSD-144:  3 "Microarray Data Files"; 1 "Study Metadata Files";
+  OSD-134:  33 "Microarray Data Files"; 1 "Study Metadata Files";
+  OSD-8:  21 "Microarray Data Files"; 1 "Study Metadata Files";
+  OSD-45:  2 "Microarray Data Files"; 1 "Study Metadata Files";
+  OSD-120:  608 "GeneLab Processed RNA-Seq Files"; 204 "Morphometric Photography"; 36 "RNA-Seq"; 1 "Study Metadata Files"; 2 "Supplemental Materials";
+  OSD-427:  547 "GeneLab Processed RNA-Seq Files"; 97 "RNA-Seq"; 1 "Study Metadata Files";
+  OSD-434:  11 "GeneLab Processed Microarray Data Files"; 9 "Microarray Data Files"; 1 "Study Metadata Files";
+  OSD-565:  513 "GeneLab Processed RNA-Seq Files"; 91 "RNA-Seq"; 1 "Study Metadata Files";
+  OSD-321:  558 "GeneLab Processed RNA-Seq Files"; 45 "RNA-Seq"; 1 "Study Metadata Files";
+  OSD-193:  544 "GeneLab Processed RNA-Seq Files"; 34 "RNA-Seq"; 1 "Study Metadata Files";
+  OSD-508:  462 "GeneLab Processed RNA-Seq Files"; 38 "RNA-Seq"; 1 "Study Metadata Files";
+  OSD-46:  11 "GeneLab Processed Microarray Data Files"; 44 "Microarray Data Files"; 1 "Study Metadata Files";
+
+Processed files used: size on the live service against the local copy (bytes)
+  OSD-321 GLDS-321_rna_seq_SampleTable_GLbulkRNAseq.csv live 1931 local 1931 same
+  OSD-321 GLDS-321_rna_seq_Normalized_Counts_GLbulkRNAseq.csv live 17568465 local 17568465 same
+  OSD-565 GLDS-558_rna_seq_SampleTable.csv live 2712 local 2712 same
+  OSD-565 GLDS-558_rna_seq_Normalized_Counts.csv live 17348974 local 17348974 same
+  OSD-565 GLDS-558_rna_seq_differential_expression.csv live 223611822 local 223611822 same
+  OSD-427 GLDS-427_rna_seq_RSEM_Unnormalized_Counts.csv live 5895821 local 5895821 same
+  OSD-44 GLDS-44_array_normalized_expression_probeset_GLmicroarray.csv live 11466298 local 11466298 same
+  OSD-120 GLDS-120_rna_seq_SampleTable_GLbulkRNAseq.csv live 3567 local 3567 same
+  OSD-193 GLDS-193_rna_seq_SampleTable_GLbulkRNAseq.csv live 1439 local 1439 same
+
+Current-generation file names (GLbulkRNAseq / GLmicroarray) in the live lists of studies whose processed files lack the suffix:
+  OSD-565: 0 occurrences (so the GLDS-<n> files without suffix are the only processed generation on the service)
+  OSD-427: 0 occurrences (so the GLDS-<n> files without suffix are the only processed generation on the service)
+  OSD-434: 0 occurrences (so the GLDS-<n> files without suffix are the only processed generation on the service)

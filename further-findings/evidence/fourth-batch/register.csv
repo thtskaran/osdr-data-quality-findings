@@ -1,0 +1,32 @@
+id,study,statement,check_that_found_it,known
+A01,OSD-3,"Re-found by check A (18 of 18 rows, accessions sum to 1,177,879) and by check E, and by the archive comparison (GEO agrees with the sample table for 18 of 18)",,Known: third batch T01
+A02,OSD-61,"All 6 skin arrays are attached to another sample's array: flight/ground exchanged for 4 of 6, transgenic/wild-type exchanged for 2 of 6",,New
+A03,OSD-29,Three bone-marrow stromal cell arrays rotated among three sample names; GEO agrees with the sample table for all three,,New
+A04,OSD-455,Two samples' processed columns are exact copies of a neighbour's (GSM3537693 = GSM3537692; GSM3537708 = GSM3537707),,New
+A05,OSD-720,"8 of 60 samples carry the sequencing run of another animal; for 2 of them (GSM8394937, GSM8394971) the other animal is from a different treatment group",,New (OSD-720 appears in the report only for identical checksums)
+A06,OSD-825,10 samples (5 pairs) carry each other's sequencing run; the pair F10/F11 differs in diet,,New
+A07,OSD-871,13 of 23 organoid samples carry another sample's run; in 6 the other sample is the opposite microglia condition,,New
+A08,OSD-288,Extract names (BioSample accessions) run in reverse order for all 9 spleen samples; archive agrees with the sample table,,New
+A09,OSD-391,"For 46 of 63 isolates the sequencing run attached to the sample belongs, per ENA, to a different isolate",,New
+A10,OSD-36,"Two control arrays (MCC 1G no-cold, Rep1_C1 and Rep2_F1) attached to each other's files",,New
+A11,OSD-137,"RNA-seq extract names of three ground samples rotated (G5, G6, G7 carry G7, G5, G6); file names are right",,New
+A12,OSD-457,Three mandibular-bone rows name the raw files of the brown-adipose samples (GSM4614025/26/27),,New (other OSD-457 issue is C11 of the report)
+A13,OSD-572,Sample C001_Swab_R+45_OAC is attached to the reads of C004_Swab_R+45_OAC (and C004 has the same files),,New
+A14,OSD-683,Sample NG2 (normal gravity control) is attached to the raw file of LSMMG-2 (simulated microgravity),,New
+A15,OSD-272,Order-of-preservation factor rotated by one position in 15 samples; run sheet and SampleTable follow the sample names,,New
+A16,OSD-296,UV-B light regime exchanged (305/345 nm) between two cop1 samples in the ISA relative to the run sheet and sample names,,New
+A17,OSD-900,"Run sheet row RR10_LNG_VIV_WT_V2 points to files named KO_V2, which do not exist in NASA's file list; processed files carry WT_V2",,New
+A18,OSD-434,Labeled Extract Name 'GSM4848948 LE' in 8 rows of other samples,,New (C10 of the report is a different issue)
+R01,OSD-719,Re-found by check C (8 file rows differ run sheet vs assay). Not counted as new. Note: independent sex genes (checks/labelfree2.out) fit the assay tab,,Report A10
+R02,OSD-418,Re-found by check C (PWB40_571577 row uses the PWB100_571576 files). No current-generation processed table exists to test.,,Report A7
+R03,OSD-970,Re-found by check A (key based): Extract Name column shifted for 8 rows.,,Report C13
+R04,OSD-245,Re-found by checks C and D (Duration 0 versus 1 day in the baseline rows).,,Third batch T10
+R05,OSD-289,Not found by accession checks (accessions agree in both ISA tables). Found by archive comparison: EBI BioSamples titles say SAMD00185347-49 = MHU2 mic,,Report
+R06,OSD-532,"Re-found by reading GEO GSE213808 beside the sample table (GSM6594654 is 'MG_6 Microgravity' in GEO, '1G on Earth' in NASA's table). Not flagged by th",,Report
+R07,OSD-205,"Check A (foreign accession): sample table holds GSM2152582-87, assay files GSM2509682-87; the study duplicates OSD-147.",,Report D3
+R08,OSD-793,"Sample Names are SRX of the targeted RNA-seq run; the RRBS assay lists the SRX of the animal's RRBS library (offset 78, regular). Different libraries ",,
+R09,OSD-361,Placeholder DRR000000000 in the sample table for one row.,,
+R10,OSD-356,SRX ascending against SRR descending looks like OSD-3; ENA confirms the mapping for 88 of 88.,,
+R11,"OSD-8, OSD-76, OSD-329",Two-colour arrays: one file shared by two samples (two channels).,,
+R12,"OSD-37, OSD-223, OSD-253, OSD-331, OSD-87, OSD-246, OSD-270",Naming conventions: replicate numbers restarting per ecotype (37); '0 G' against 'uG' (223); 'NA' against 'Not Applicable' (253); wording of factor va,,
+R13,OSD-157,File names carry two accessions because NASA appended the platform sample.,,

@@ -1,0 +1,32 @@
+Female...sham.irradiated...Normal.Diet...530.day               4
+Female...cesium.137.gamma.radiation...Normal.Diet...530.day    4
+Male...mixed.radiation...Normal.Diet...530.day                 3
+condition
+Female...mixed.radiation...Normal.Diet...530.day               5
+Female...sham.irradiated...Western.Diet...530.day              5
+Female...mixed.radiation...Normal.Diet...640.day               5
+Female...sham.irradiated...Normal.Diet...640.day               5
+Female...sham.irradiated...Western.Diet...640.day              5
+Female...cesium.137.gamma.radiation...Normal.Diet...640.day    5
+Female...sham.irradiated...Normal.Diet...530.day               4
+Female...cesium.137.gamma.radiation...Normal.Diet...530.day    4
+['GSM9055386', 'GSM9055387', 'GSM9055388', 'GSM9055389', 'GSM9055395', 'GSM9055396', 'GSM9055397', 'GSM9055398'] ['Female...sham.irradi', 'Female...sham.irradi', 'Female...sham.irradi', 'Female...sham.irradi', 'Female...cesium.137.', 'Female...cesium.137.', 'Female...cesium.137.', 'Female...cesium.137.']
+pairwise Pearson of centred top-variance genes
+            GSM9055386  GSM9055387  GSM9055388  GSM9055389  GSM9055395  GSM9055396  GSM9055397  GSM9055398
+GSM9055386        1.00        0.13       -0.15       -0.06        0.03       -0.25       -0.27       -0.14
+GSM9055387        0.13        1.00       -0.12       -0.08        0.03       -0.28       -0.28       -0.15
+GSM9055388       -0.15       -0.12        1.00       -0.14       -0.05       -0.39       -0.37        0.22
+GSM9055389       -0.06       -0.08       -0.14        1.00       -0.37       -0.12       -0.14       -0.15
+GSM9055395        0.03        0.03       -0.05       -0.37        1.00       -0.30       -0.30        0.01
+GSM9055396       -0.25       -0.28       -0.39       -0.12       -0.30        1.00        0.53       -0.38
+GSM9055397       -0.27       -0.28       -0.37       -0.14       -0.30        0.53        1.00       -0.39
+GSM9055398       -0.14       -0.15        0.22       -0.15        0.01       -0.38       -0.39        1.00
+sham ['GSM9055386', 'GSM9055387', 'GSM9055388', 'GSM9055389'] gamma(excl F16) ['GSM9055396', 'GSM9055397', 'GSM9055398']
+GSM9055386 ..sham.irradiated. dist to sham centroid 0.366  to gamma centroid 0.436
+GSM9055387 ..sham.irradiated. dist to sham centroid 0.377  to gamma centroid 0.454
+GSM9055388 ..sham.irradiated. dist to sham centroid 0.473  to gamma centroid 0.504
+GSM9055389 ..sham.irradiated. dist to sham centroid 0.471  to gamma centroid 0.503
+GSM9055395 ..cesium.137.gamma dist to sham centroid 0.462  to gamma centroid 0.521
+GSM9055396 ..cesium.137.gamma dist to sham centroid 0.504  to gamma centroid 0.420
+GSM9055397 ..cesium.137.gamma dist to sham centroid 0.530  to gamma centroid 0.446
+GSM9055398 ..cesium.137.gamma dist to sham centroid 0.423  to gamma centroid 0.626

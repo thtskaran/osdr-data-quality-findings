@@ -1,0 +1,3 @@
+F_vs_G all 2177 exclV1 4331 net 2154 gained 2155 lost 1
+F_vs_V all 5195 exclV1 7256 net 2061 gained 2504 lost 443
+G_vs_V all 2877 exclV1 4412 net 1535 gained 1911 lost 376

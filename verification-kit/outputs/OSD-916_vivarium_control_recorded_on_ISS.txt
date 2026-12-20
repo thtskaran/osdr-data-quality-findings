@@ -1,0 +1,14 @@
+====================================================================================================
+LB12  OSD-916  --  vivarium control GSM8897234 is recorded as euthanised on the ISS
+script run: 2026-12-20 02:05:36 UTC
+====================================================================================================
+Rows: 25. Vivarium-control rows recorded 'On ISS':
+  source     sample      Spaceflight       Euthanasia Location
+  VC_ISS_18  GSM8897234  Vivarium Control  On ISS             
+Other 'On ISS' rows: 4, of which not Space Flight: 0
+GEO record of GSM8897234: Brain, VGC, TERM, Mouse 18 | Brain; female; BALB/cAnNTac; 18; 8 months; VGC-TERM
+
+Test applied: exactly one of 25 rows (GSM8897234) is a vivarium control recorded On ISS; all other On-ISS rows are Space Flight
+(downloaded 0.07 MB in 6 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

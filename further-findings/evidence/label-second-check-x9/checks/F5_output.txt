@@ -1,0 +1,51 @@
+samples 72 NASA vs GEO treatment/time mismatches 1
+  MISMATCH ('GSM526647', 'irradiated', '4', 'bystander', '4.0 hr', 'IMR90 4 h bystander rep2')
+GEO group sizes by time/treat [(('bystander', '0.5 hr'), 4), (('bystander', '1.0 hr'), 4), (('bystander', '2.0 hr'), 4), (('bystander', '24.0 hr'), 4), (('bystander', '4.0 hr'), 4), (('bystander', '6.0 hr'), 4), (('control', '0.5 hr'), 4), (('control', '1.0 hr'), 4), (('control', '2.0 hr'), 4), (('control', '24.0 hr'), 4), (('control', '4.0 hr'), 4), (('control', '6.0 hr'), 4), (('irradiated', '0.5 hr'), 4), (('irradiated', '1.0 hr'), 4), (('irradiated', '2.0 hr'), 4), (('irradiated', '24.0 hr'), 4), (('irradiated', '4.0 hr'), 4), (('irradiated', '6.0 hr'), 4)]
+NASA group sizes [(('bystander', '0.5'), 4), (('bystander', '1'), 4), (('bystander', '2'), 4), (('bystander', '24'), 4), (('bystander', '4'), 3), (('bystander', '6'), 4), (('control', '0.5'), 4), (('control', '1'), 4), (('control', '2'), 4), (('control', '24'), 4), (('control', '4'), 4), (('control', '6'), 4), (('irradiated', '0.5'), 4), (('irradiated', '1'), 4), (('irradiated', '2'), 4), (('irradiated', '24'), 4), (('irradiated', '4'), 5), (('irradiated', '6'), 4)]
+probes 45015
+gene symbols (17259, 72) range -0.82109847377845 18.6242758521565
+p53 genes present ['CDKN1A', 'MDM2', 'FDXR', 'GADD45A', 'BAX', 'PHLDA3', 'TNFRSF10B', 'SESN1', 'ZMAT3', 'DDB2', 'BTG2', 'POLH', 'RRM2B', 'TP53I3', 'PCNA']
+          mean                     ...       max                   
+nasa bystander control irradiated  ... bystander control irradiated
+time                               ...                             
+0.5      0.190     0.0      0.216  ...     0.560   0.321      0.576
+1        0.034     0.0      0.101  ...     0.390   0.321      0.516
+2       -0.003     0.0      0.539  ...     0.431   0.345      0.982
+4        0.044     0.0      0.726  ...     0.404   0.374      1.061
+6        0.086    -0.0      0.770  ...     0.435   0.307      1.038
+24       0.040     0.0      0.407  ...     0.201   0.284      0.607
+
+[6 rows x 9 columns]
+          gsm time        nasa         geo  p53score
+40  GSM526651    4     control     control -0.437113
+39  GSM526650    4     control     control -0.264602
+38  GSM526649    4   bystander   bystander -0.237971
+47  GSM526647    4  irradiated   bystander -0.047905
+36  GSM526646    4   bystander   bystander -0.035049
+42  GSM526653    4     control     control  0.327569
+41  GSM526652    4     control     control  0.374147
+37  GSM526648    4   bystander   bystander  0.404390
+46  GSM526645    4  irradiated  irradiated  0.787595
+43  GSM526642    4  irradiated  irradiated  0.879246
+44  GSM526643    4  irradiated  irradiated  0.948906
+45  GSM526644    4  irradiated  irradiated  1.060689
+LOO p53-score classifier (direct vs not) errors 17 of 72
+[('0.5', 'GSM526613', 'bystander', 0.56, 'irradiated'), ('0.5', 'GSM526616', 'control', 0.16, 'irradiated'), ('0.5', 'GSM526617', 'control', 0.32, 'irradiated'), ('0.5', 'GSM526606', 'irradiated', 0.08, 'other'), ('0.5', 'GSM526607', 'irradiated', 0.04, 'other'), ('1', 'GSM526624', 'bystander', 0.39, 'irradiated'), ('1', 'GSM526628', 'control', 0.32, 'irradiated'), ('1', 'GSM526629', 'control', 0.12, 'irradiated'), ('1', 'GSM526618', 'irradiated', -0.05, 'other'), ('1', 'GSM526619', 'irradiated', -0.04, 'other'), ('1', 'GSM526621', 'irradiated', -0.02, 'other'), ('2', 'GSM526636', 'bystander', 0.43, 'irradiated'), ('2', 'GSM526640', 'control', 0.34, 'irradiated'), ('24', 'GSM526671', 'bystander', 0.2, 'irradiated'), ('24', 'GSM526676', 'control', 0.28, 'irradiated'), ('6', 'GSM526660', 'bystander', 0.43, 'irradiated'), ('6', 'GSM526657', 'irradiated', 0.34, 'other')]
+GSM526647 score -0.047905245728592526 direct 4h [0.879, 0.949, 1.061, 0.788] bystander 4h [-0.035, 0.404, -0.238] control 4h [-0.265, -0.437, 0.374, 0.328]
+           GSM526642  GSM526643  GSM526644  GSM526645  GSM526647  GSM526646  GSM526648  GSM526649
+SYMBOL                                                                                           
+CDKN1A          2.27       2.17       2.20       2.24      -0.11       0.11       0.66       0.21
+MDM2            0.76       1.32       0.97       0.76       0.26       0.30       0.46      -0.18
+FDXR            0.98       0.97       1.43       1.00      -0.12      -0.29       0.68      -0.39
+GADD45A         1.59       1.88       1.34       1.99       0.81       0.97       0.71       1.12
+BAX             0.21      -0.56       0.65       0.01      -0.95      -0.04      -0.05      -0.93
+PHLDA3          0.97       0.52       0.28       1.61      -0.46      -0.50      -0.51       0.28
+TNFRSF10B       0.92       0.85       0.97       0.98       0.18       0.32       0.42       0.09
+SESN1           0.88       1.47       1.17       0.33      -0.05      -0.19       0.69      -0.42
+ZMAT3           0.76       0.97       1.07       0.30       0.10      -0.02       0.54      -0.44
+DDB2            0.91       1.01       1.45       0.73       0.01      -0.19       0.64      -0.53
+BTG2            1.16       1.20       1.18       0.66      -0.52      -0.66       0.38      -1.38
+POLH            0.82       1.34       0.97       1.00       0.16      -0.18       0.19      -0.06
+RRM2B           1.08       0.87       1.08       1.10       0.50       0.31       0.84       0.26
+TP53I3         -0.76      -0.69       0.39      -1.11      -0.68      -0.54       0.27      -1.22
+PCNA            0.64       0.92       0.76       0.21       0.15       0.08       0.16       0.02

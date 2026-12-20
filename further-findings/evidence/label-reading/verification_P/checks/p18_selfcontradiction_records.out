@@ -1,0 +1,52 @@
+== OSD-565 GEO GSE214377, records GSM6604847 (Q3 leaves rep1), GSM6604853, GSM6604854 (<downloaded copy, not redistributed>/GSE214377.txt)
+GEO sample GSM6604847
+title = Quiescent 3, Leaves, Replicate 1
+source_name_ch1 = Leaves, Q3
+characteristics_ch1 = treatment: 24 hour light cycle, 8 hour dark storage, Placed in KFT for 4 hours and 18 minutes
+description = Q3L1
+description = Q1_3L_Q6L_RNAseq_results.xlsx    Q123L_Q6L_RNAseq_results.xlsx    Q3L_Q6L_ratio_RNAseq_results.xlsx
+GEO sample GSM6604853
+title = Quiescent 4, Leaves, Replicate 1
+source_name_ch1 = Leaves, Q3
+characteristics_ch1 = treatment: 24 hour light cycle, 8 hour dark storage, Placed in KFT for 4 hours and 28 minutes
+description = Q4L1
+description = Q1L_Q4L_RNAseq_results.xlsx
+GEO sample GSM6604854
+title = Quiescent 4, Leaves, Replicate 2
+source_name_ch1 = Leaves, Q4
+characteristics_ch1 = treatment: 24 hour light cycle, 8 hour dark storage, Placed in KFT for 4 hours and 28 minutes
+description = Q4L2
+description = Q1L_Q4L_RNAseq_results.xlsx
+
+== NASA s_OSD-565.txt rows (Source Name | Sample Name | Treatment | Comment[Other Sample Source Name])
+Quiescent 3, Leaves, Replicate 1 | GSM6604847 | Treatment 3 | Leaves, Q3
+Quiescent 4, Leaves, Replicate 1 | GSM6604853 | Treatment 4 | Leaves, Q3
+Quiescent 4, Leaves, Replicate 2 | GSM6604854 | Treatment 4 | Leaves, Q4
+
+== OSD-134 rows Group-08 (Source Name | Sample Name) and NASA raw file names (live list)
+Group-08.Subject-1 | GSM2342085
+Group-08.Subject-2 | GSM2342086
+Group-08.Subject-3 | GSM2342087
+GLDS-134_microarray_GSM2342085_5412_50_Ashoot_Ferl_ATH1.CEL.gz
+GLDS-134_microarray_GSM2342086_5441_Ferl_50_B_shoots_ATHI.CEL.gz
+GLDS-134_microarray_GSM2342087_5451_50_Shoot_c_Ferl_ATH1.CEL.gz
+
+== OSD-136 sample table rows and raw/derived file names
+Root grown at control pressure, ambient pressure at an altitude of 1100 feet (Ontario, Canada) Replica 1 [experiment 2] | Atha_Ws-0_root_97kPa_CTRL_Rep1
+Root grown at control pressure, ambient pressure at an altitude of 1100 feet (Ontario, Canada) Replica 2 [experiment 2] | Atha_Ws-0_root_97kPa_CTRL_Rep2
+Root grown at control pressure, ambient pressure at an altitude of 1100 feet (Ontario, Canada) Replica 3 [experiment 2] | Atha_Ws-0_root_97kPa_CTRL_Rep3
+Root grown at 50 kPa pressure Replica 1 [experiment 2] | Atha_Ws-0_root_50kPa_notsuppO2_Rep1
+Root grown at 50 kPa pressure Replica 2 [experiment 2] | Atha_Ws-0_root_50kPa_notsuppO2_Rep2
+Root grown at 50 kPa pressure Replica 3 [experiment 2] | Atha_Ws-0_root_50kPa_notsuppO2_Rep3
+Root grown at 50 kPa pressure supplemented with oxygen to a partial pressure of 21 kPa Replica 1 [experiment 2] | Atha_Ws-0_root_50kPa_suppO2_Rep1
+Root grown at 50 kPa pressure supplemented with oxygen to a partial pressure of 21 kPa Replica 2 [experiment 2] | Atha_Ws-0_root_50kPa_suppO2_Rep2
+Root grown at 50 kPa pressure supplemented with oxygen to a partial pressure of 21 kPa Replica 3 [experiment 2] | Atha_Ws-0_root_50kPa_suppO2_Rep3
+GLDS-136_microarray_GSM2342100_12671_Ferl_5d-101-A_ATH1-121501_.CEL.gz
+GLDS-136_microarray_GSM2342101_12672_Ferl_5d-101-B_ATH1-121501_.CEL.gz
+GLDS-136_microarray_GSM2342102_12673_Ferl_5d-101-C_ATH1-121501_.CEL.gz
+GLDS-136_microarray_GSM2342103_12674_Ferl_5d-50-A_ATH1-121501_.CEL.gz
+GLDS-136_microarray_GSM2342104_12675_Ferl_5d-50-B_ATH1-121501_.CEL.gz
+GLDS-136_microarray_GSM2342105_12676_Ferl_5d-50-C_ATH1-121501_.CEL.gz
+GLDS-136_microarray_GSM2342106_12680_Ferl_5d-OX1-A_ATH1-121501_.CEL.gz
+GLDS-136_microarray_GSM2342107_12681_Ferl_5d-OX1-B_ATH1-121501_.CEL.gz
+GLDS-136_microarray_GSM2342108_12682_Ferl_5d-OX1-C_ATH1-121501_.CEL.gz

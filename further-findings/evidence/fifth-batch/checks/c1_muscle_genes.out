@@ -1,0 +1,29 @@
+muscle genes: 435
+                          symbol  liver_cpm  muscle_cpm  is_muscle
+ENSMUSG00000051747           Ttn       27.2    146676.9       True
+ENSMUSG00000057003          Myh4        3.6     42974.9       True
+ENSMUSG00000030730        Atp2a1        2.6     23527.6       True
+ENSMUSG00000026950           Neb       26.7     20895.7       True
+ENSMUSG00000031972         Acta1        7.1     19633.1       True
+ENSMUSG00000030399           Ckm        3.8      9593.5       True
+ENSMUSG00000056328          Myh1        4.4      8782.6       True
+ENSMUSG00000030695         Aldoa       38.5      7741.7       True
+ENSMUSG00000030592          Ryr1        1.3      7679.9       True
+ENSMUSG00000061723         Tnnt3        3.0      6766.6       True
+ENSMUSG00000032366          Tpm1       16.3      6418.1       True
+ENSMUSG00000047419         Cmya5        1.5      5930.5       True
+ENSMUSG00000053093          Myh7        0.3      5841.4       True
+ENSMUSG00000061462         Obscn        1.0      5540.6       True
+ENSMUSG00000033196          Myh2        2.3      5530.5       True
+ENSMUSG00000027022  Xirp2|Gm1322        1.9      5242.3       True
+ENSMUSG00000006457         Actn3        0.4      4635.1       True
+ENSMUSG00000028464          Tpm2        3.3      4566.1       True
+ENSMUSG00000032648          Pygm        1.9      4516.3       True
+ENSMUSG00000038170       Pde4dip       84.6      4442.5       True
+ENSMUSG00000061816          Myl1        0.9      3236.1       True
+ENSMUSG00000030672         Mylpf        2.2      3164.4       True
+ENSMUSG00000038670        Mybpc2        0.7      3159.6       True
+ENSMUSG00000017300         Tnnc2        2.3      3007.1       True
+ENSMUSG00000005716         Pvalb        0.4      2969.0       True
+14-marker overlap: 14 of 14
+muscle-set share of total muscle CPM captured by list:

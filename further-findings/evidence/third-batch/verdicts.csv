@@ -1,0 +1,28 @@
+id,study,verdict,tier,who_appears_wrong,one_line,confidence,sheet
+T01,OSD-3,CONFIRMED,1,"NASA assay table (Sample Name order reversed against extract and CEL), carried into the runsheet and every processed table","All 18 arrays attached to another array's sample name: flight/ground exchanged for 18 of 18, stage wrong for 12 of 18; paper and GEO right",high,claims/T01.md
+T02,OSD-188 / PMC6358763,NOT CONFIRMED,,nobody,Link right: OSD-188 is the paper's Jurkat sounding-rocket set inside its accession GSE94256,high,claims/T02.md
+T03,OSD-188 / PMC6164947,NOT CONFIRMED,,nobody,Link right (same reason as T02),high,claims/T03.md
+T04,OSD-318 / PMC7002223,NOT CONFIRMED,,nobody,"Both of the paper's datasets (GSE126769 = OSD-266, GSE128930 = OSD-318) are linked",high,claims/T04.md
+T05,OSD-25 / PMC3777930,CONFIRMED IN PART,3,"NASA publication curation (same-mission association, not a data link)",Paper's thymus and spleen RT-PCR data are in no OSDR study; OSD-25 holds liver arrays,high,claims/T05.md
+T06,OSD-352 / PMC11166911,NOT CONFIRMED,,nobody,Paper itself names OSD-352 for its spatial and multiomic data; RR-10 smFISH is not claimed to be there,high,claims/T06.md
+T07,OSD-201 / PMC6336310,NOT CONFIRMED (OSD-201); CONFIRMED IN PART (OSD-214),3,nobody for OSD-201; NASA curation for OSD-214 (sibling bone-marrow study),"Paper names GLDS-201; link to OSD-214 (bone marrow of same mice, not analysed) is loose",high,claims/T07.md
+T08,OSD-689 / PMC11166937,NOT CONFIRMED,,nobody,"Paper's deposit GSE218937 = OSD-689; reused sets are cited, not linked",high,claims/T08.md
+T09,OSD-47 / OSD-137 / PMC6915713,NOT CONFIRMED,,"the paper's authors (slip), not NASA",Two real datasets (RR-1 CASIS and RR-3); paper's Results and RNA-seq methods say GLDS-47 where RR-3 is GLDS-137,high,claims/T09.md
+T10,OSD-245,CONFIRMED,2,laboratory/dissection (muscle admixture); NASA processing includes it unflagged,B8 (baseline carcass) 2.7% muscle reads drives 5 weak comparisons; F5 and F9 0.24-0.26%,high (contamination); medium (origin),claims/T10.md
+T11,OSD-426,CONFIRMED,1,sequencing provider or depositor (non-mouse library under sample EU190); NASA processing includes it,"EU190 reads carry human Alu and satellite III, no mouse B1; 0.89% mapped; in the processed group of 3",high that it is not mouse; medium on origin,claims/T11.md
+T12,OSD-247,CONFIRMED,2,laboratory/dissection (pancreatic transcripts); NASA processing unflagged,"F10 14.4%, B8 7.7%, B9 3.4% pancreas reads; 6 of 54 columns flagged",high; medium on source,claims/T12.md
+T13,OSD-464,CONFIRMED IN PART,3,laboratory/dissection,"G8, F8, V9 carry skeletal-muscle transcripts (0.5-0.7% of reads) and V9 epithelial ones",high; effect moderate,claims/T13.md
+T14,OSD-512,CONFIRMED IN PART (instance of N52),3,laboratory/dissection,No single outlier; F5 and G1 (already named in N52) carry gut-type genes at 0.004-0.006% of reads,medium,claims/T14.md
+T15,OSD-540,NOT CONFIRMED,,nobody (biological outlier),GSM6456097 is a macrophage/immune-rich biopsy of the right tissue and sex,medium,claims/T15.md
+T16,OSD-511,CONFIRMED IN PART,3,laboratory/dissection plus a biological outlier,"Hair-follicle keratins in VL9 (0.10% of reads), FL2, FL3; GL16 inflammatory outlier",medium,claims/T16.md
+T17,OSD-397,CONFIRMED IN PART,3,dissection variation,"No single outlier; lens or ocular-surface genes in M21, M22, M31",medium,claims/T17.md
+T18,OSD-255,CONFIRMED IN PART,3,dissection variation,"Lens, cornea and muscle genes in three of 16 eyes; no single outlier",medium,claims/T18.md
+T19,OSD-525,CONFIRMED IN PART,3,unknown (kidney genes at 0.005% of reads in two cerebellum samples),F6 and V1 drive the discordance; trace kidney signal,medium; cause unknown,claims/T19.md
+T20,OSD-759,NOT CONFIRMED,,nobody (older-generation table was read),Current-generation table: minimum r 0.918 over 20 contrasts,high,claims/T20.md
+T21,OSD-565,NOT TESTED (plant),,,Plant lead passed over; its weak pair also comes from an older-generation table,,claims/T21.md
+T22,OSD-720,NOT CONFIRMED,,nobody,"Groups, sexes and columns consistent in runsheet, SampleTable and ISA (one female with no Xist and no Y noted)",high,claims/T22.md
+T23,OSD-62,NOT CONFIRMED,,nobody,17 arrays consistent; FLO1 flight has 2 arrays in ISA and table alike,high,claims/T23.md
+T24,OSD-323,NOT CONFIRMED (caveat),3,nobody (documented technical replicates),"Flight-infected group is one culture (2 technical replicates merged): group sizes 2,2,2,1",high,claims/T24.md
+T25,OSD-397,NOT CONFIRMED,,nobody,16 samples consistent with the RNA-seq assay; M39 is RRBS only,high,claims/T25.md
+T26,"OSD-172 / PMC6358763, PMC6164947",CONFIRMED,3,NASA publication curation (omission),"OSD-172 (GSE94253, inside the papers' GSE94256) does not list the two papers",high,claims/T26.md
+T27,"OSD-245, 511, 720, 759",CONFIRMED,3,NASA checksum list,"4 of 1,011 listed files have a different md5 from the file served (live-checked)",high,claims/T27.md

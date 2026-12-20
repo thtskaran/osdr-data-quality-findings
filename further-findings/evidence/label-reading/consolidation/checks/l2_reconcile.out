@@ -1,0 +1,146 @@
+=== OSD-14: gravity factor as NASA has it, sample table and groups
+Paer_PA01_cells_RWV-H_Rep1 | ['uG by RWV']
+Paer_PA01_cells_RWV-H_Rep2 | ['uG by RWV']
+Paer_PA01_cells_RWV-H_Rep3 | ['uG by RWV']
+Paer_PA01_cells_RWV-V_Rep1 | ['1G by RWV']
+Paer_PA01_cells_RWV-V_Rep2 | ['1G by RWV']
+Paer_PA01_cells_RPoM_Rep1 | ['uG by random positioning machine']
+Paer_PA01_cells_RPoM_Rep2 | ['uG by random positioning machine']
+Paer_PA01_cells_RPoM_Rep3 | ['uG by random positioning machine']
+"sample","group"
+"Paer_PA01_cells_RWV-H_Rep1","(uG by RWV)"
+"Paer_PA01_cells_RWV-H_Rep2","(uG by RWV)"
+"Paer_PA01_cells_RWV-H_Rep3","(uG by RWV)"
+"Paer_PA01_cells_RWV-V_Rep1","(1G by RWV)"
+"Paer_PA01_cells_RWV-V_Rep2","(1G by RWV)"
+"Paer_PA01_cells_RPoM_Rep1","(uG by random positioning machine)"
+"Paer_PA01_cells_RPoM_Rep2","(uG by random positioning machine)"
+"Paer_PA01_cells_RPoM_Rep3","(uG by random positioning machine)"
+
+--- OSD-15 sample table rows naming RWV-V / GSM42483x
+Paer_PA01_cells_RWV-V_Rep1 | ['Not Applicable', 'uG by rotating wall vessel']
+Paer_PA01_cells_RWV-V_Rep2 | ['Not Applicable', 'uG by rotating wall vessel']
+
+=== OSD-178: GSM526647 and the 4 h groups in NASA SampleTable
+(He-4 ion radiation & bystander (inner dish) & 4 hour) 3 ['GSM526646', 'GSM526648', 'GSM526649']
+(He-4 ion radiation & bystander (inner dish) & 24 hour) 4 ['GSM526670', 'GSM526671', 'GSM526672', 'GSM526673']
+(He-4 ion radiation & directly irradiated (outer dish) & 4 hour) 5 ['GSM526642', 'GSM526643', 'GSM526644', 'GSM526645', 'GSM526647']
+(He-4 ion radiation & directly irradiated (outer dish) & 24 hour) 4 ['GSM526666', 'GSM526667', 'GSM526668', 'GSM526669']
+['GSM526647', 'He-4 ion radiation', 'directly irradiated (outer dish)', '4']
+
+=== OSD-280: R-14 rows and free-text timepoints
+Time factor column: Factor Value[Time] | timepoint columns: ['Parameter Value[Sample Collection Timepoint]']
+R-14: SRR8985928 | during flight | ['14 days before return']
+R-14: SRR8985925 | pre-flight | ['14 days before return']
+R-14: SRR8985945 | pre-flight | ['14 days before return']
+R-14: SRR8985898 | pre-flight | ['14 days before return']
+Time factor counts: {'pre-flight': 28, 'during flight': 22, 'post-flight': 39, 'not applicable': 2} n= 91
+free text 180: SRR8985931 L-180 | pre-flight | ['180 days before launch']
+free text 180: SRR8985890 R+180 | post-flight | ['180 days after return']
+free text 180: SRR8985891 L-180 | pre-flight | ['180 days before launch']
+free text 180: SRR8985950 L-180 | pre-flight | ['180 days before launch']
+free text 180: SRR8985959 L-180 | pre-flight | ['180 days before launch']
+free text 180: SRR8985920 R+180 | post-flight | ['180 days after return']
+free text 180: SRR8985943 R+180 | post-flight | ['180 days after return']
+free text 180: SRR8985901 R+180 | post-flight | ['180 days after return']
+free text 180: SRR8985900 L-180 | pre-flight | ['180 days before launch']
+free text 180: SRR8985913 R+180 | post-flight | ['180 days after return']
+free text 180: SRR8985910 R+18 | post-flight | ['180 days after return']
+free text 180: SRR8985976 R+18 | post-flight | ['180 days after return']
+assay raw/run columns: ['Raw Data File']
+row for ['SRR8985925'] SRR8985925 R-14 pre-flight
+row for ['SRR8985945'] SRR8985945 R-14 pre-flight
+row for ['SRR8985898'] SRR8985898 R-14 pre-flight
+row for ['SRR8985910'] SRR8985910 R+18 post-flight
+row for ['SRR8985976'] SRR8985976 R+18 post-flight
+
+=== OSD-350: check table (lb_350_correction_table.csv) and local NASA copy
+rows 30 Counter({'CHANGE': 27, 'unchanged': 3}) species mismatch rows 15
+table SRR equals local NASA assay SRR for 30 of 30
+F3-1F3-F | Aspergillus niger | NASA SRR SRR12819683 -> should be SRR12819683 | SAMN SAMN16361146 -> SAMN16361146 | unchanged | 
+F3-4F1-F | Aspergillus niger | NASA SRR SRR12819678 -> should be SRR12819679 | SAMN SAMN16361149 -> SAMN16361148 | CHANGE | 
+F3-4F2-F | Aspergillus niger | NASA SRR SRR12819679 -> should be SRR12819678 | SAMN SAMN16361148 -> SAMN16361149 | CHANGE | 
+IIF6SW-F2 | Aspergillus unguis | NASA SRR SRR12819680 -> should be SRR12819688 | SAMN SAMN16361139 -> SAMN16361141 | CHANGE | Aspergillus unguis
+F3-3F1-F | Penicillium camemberti | NASA SRR SRR12819681 -> should be SRR12819682 | SAMN SAMN16361138 -> SAMN16361147 | CHANGE | Penicillium camemberti
+F3-2F3-F | Penicillium chrysogenum | NASA SRR SRR12819682 -> should be SRR12819686 | SAMN SAMN16361147 -> SAMN16361143 | CHANGE | Penicillium chrysogenum
+F3-2F4-F | Penicillium chrysogenum | NASA SRR SRR12819684 -> should be SRR12819685 | SAMN SAMN16361145 -> SAMN16361144 | CHANGE | 
+F3-2F5-F | Penicillium chrysogenum | NASA SRR SRR12819685 -> should be SRR12819684 | SAMN SAMN16361144 -> SAMN16361145 | CHANGE | 
+IF1SG-B2 | Penicillium chrysogenum | NASA SRR SRR12819686 -> should be SRR12819681 | SAMN SAMN16361143 -> SAMN16361138 | CHANGE | 
+IF2SG-B2 | Penicillium chrysogenum | NASA SRR SRR12819687 -> should be SRR12819680 | SAMN SAMN16361142 -> SAMN16361139 | CHANGE | 
+IF4SG-B1 | Penicillium chrysogenum | NASA SRR SRR12819688 -> should be SRR12819689 | SAMN SAMN16361141 -> SAMN16361140 | CHANGE | Penicillium chrysogenum
+IIF2*SW-F2 | Penicillium chrysogenum | NASA SRR SRR12819689 -> should be SRR12819687 | SAMN SAMN16361140 -> SAMN16361142 | CHANGE | 
+IF2SW-F1 | Penicillium camemberti | NASA SRR SRR12825349 -> should be SRR12825356 | SAMN SAMN15915645 -> SAMN15915638 | CHANGE | Penicillium camemberti
+IIF8SW-F2 | Penicillium camemberti | NASA SRR SRR12825350 -> should be SRR12825359 | SAMN SAMN15915644 -> SAMN15915655 | CHANGE | Penicillium camemberti
+IIF8SW-F3 | Penicillium camemberti | NASA SRR SRR12825351 -> should be SRR12825358 | SAMN SAMN15915643 -> SAMN15915656 | CHANGE | Penicillium camemberti
+IF1SW-F3 | Penicillium chrysogenum | NASA SRR SRR12825352 -> should be SRR12825368 | SAMN SAMN15915642 -> SAMN15915636 | CHANGE | 
+IF2SW-F4 | Penicillium chrysogenum | NASA SRR SRR12825353 -> should be SRR12825355 | SAMN SAMN15915641 -> SAMN15915639 | CHANGE | Penicillium chrysogenum
+IF2SW-F5 | Penicillium chrysogenum | NASA SRR SRR12825354 -> should be SRR12825354 | SAMN SAMN15915640 -> SAMN15915640 | unchanged | 
+IF3SW-F3 | Penicillium chrysogenum | NASA SRR SRR12825355 -> should be SRR12825352 | SAMN SAMN15915639 -> SAMN15915642 | CHANGE | 
+IF4SW-F1 | Penicillium chrysogenum | NASA SRR SRR12825356 -> should be SRR12825351 | SAMN SAMN15915638 -> SAMN15915643 | CHANGE | Penicillium chrysogenum
+IF7SW-F1 | Penicillium chrysogenum | NASA SRR SRR12825357 -> should be SRR12825350 | SAMN SAMN15915657 -> SAMN15915644 | CHANGE | 
+IIF3SW-F2 | Penicillium chrysogenum | NASA SRR SRR12825358 -> should be SRR12825364 | SAMN SAMN15915656 -> SAMN15915649 | CHANGE | Penicillium chrysogenum
+IIF8SW-F4 | Penicillium chrysogenum | NASA SRR SRR12825359 -> should be SRR12825357 | SAMN SAMN15915655 -> SAMN15915657 | CHANGE | Penicillium chrysogenum
+IF7SW-F3 | Penicillium dipodomyicola | NASA SRR SRR12825360 -> should be SRR12825349 | SAMN SAMN15915654 -> SAMN15915645 | CHANGE | 
+IIF7SW-F2 | Penicillium dipodomyicola | NASA SRR SRR12825361 -> should be SRR12825361 | SAMN SAMN15915653 -> SAMN15915653 | unchanged | 
+IIF7SW-F4 | Penicillium dipodomyicola | NASA SRR SRR12825362 -> should be SRR12825360 | SAMN SAMN15915651 -> SAMN15915654 | CHANGE | Penicillium dipodomyicola
+IF3SW-F1 | Penicillium griseoroseum | NASA SRR SRR12825364 -> should be SRR12825353 | SAMN SAMN15915649 -> SAMN15915641 | CHANGE | Penicillium griseoroseum
+IF7SW-F5 | Penicillium griseoroseum | NASA SRR SRR12825365 -> should be SRR12825366 | SAMN SAMN15915648 -> SAMN15915647 | CHANGE | Penicillium griseoroseum
+IIF4SW-F4 | Penicillium griseoroseum | NASA SRR SRR12825366 -> should be SRR12825362 | SAMN SAMN15915647 -> SAMN15915651 | CHANGE | 
+IIF1SW-F3 | Penicillium polonicum | NASA SRR SRR12825368 -> should be SRR12825365 | SAMN SAMN15915636 -> SAMN15915648 | CHANGE | Penicillium polonicum
+
+=== OSD-340: F7_rows.csv (second check) against local NASA copy
+rows 52 different animal 41 sex differs 16
+factor columns: ['Factor Value[Genotype]', 'Factor Value[Ionizing Radiation]', 'Factor Value[Absorbed Radiation Dose]'] | sex column: ['Characteristics[Sex]']
+different-sex rows: [('143 - 432 - 0.1 Gy Fe +/-', 'SRR7749748', 'Female', 'Male'), ('170 - 409 - 0.1 Gy Fe +/-', 'SRR7749751', 'Male', 'Female'), ('107 - 367 - 1 Gy Fe +/-', 'SRR7749719', 'Male', 'Female'), ('132 - 447 - 1 Gy Fe +/-', 'SRR7749729', 'Female', 'Male'), ('51 - 836 - 1 Gy G +/-', 'SRR7749713', 'Female', 'Male'), ('80 - 611 - 1 Gy G +/-', 'SRR7749714', 'Female', 'Male'), ('97 - 960 - 1 Gy G +/-', 'SRR7749722', 'Male', 'Female'), ('103 - 785 - 1 Gy G +/-', 'SRR7749724', 'Male', 'Female'), ('110 - 777 - 1 Gy G +/-', 'SRR7749727', 'Female', 'Male'), ('115 - 734 - 1 Gy G +/-', 'SRR7749731', 'Female', 'Male'), ('180 - 758 - 1 Gy G +/-', 'SRR7749749', 'Male', 'Female'), ('181 - 800 - 1 Gy G +/-', 'SRR7749756', 'Male', 'Female'), ('23 - 395 - sham +/+', 'SRR7749710', 'Male', 'Female'), ('174 - 674 - sham +/+', 'SRR7749734', 'Female', 'Male'), ('164 - 360 - sham +/-', 'SRR7749733', 'Female', 'Male'), ('179 - 684 - sham +/-', 'SRR7749745', 'Male', 'Female')]
+wrong rows: [('112 - 502 - 0.1 Gy Fe +/-', 'SRR7749712', '170 - 409 - 0.1 Gy Fe +/-'), ('114 - 378 - 0.1 Gy Fe +/-', 'SRR7749725', '140 - 430 - 0.1 Gy Fe +/-'), ('117 - 428 - 0.1 Gy Fe +/-', 'SRR7749737', '112 - 502 - 0.1 Gy Fe +/-'), ('131 - 501 - 0.1 Gy Fe +/-', 'SRR7749742', '143 - 432 - 0.1 Gy Fe +/-'), ('140 - 430 - 0.1 Gy Fe +/-', 'SRR7749747', '114 - 378 - 0.1 Gy Fe +/-'), ('143 - 432 - 0.1 Gy Fe +/-', 'SRR7749748', '117 - 428 - 0.1 Gy Fe +/-'), ('170 - 409 - 0.1 Gy Fe +/-', 'SRR7749751', '131 - 501 - 0.1 Gy Fe +/-'), ('94 - 455 - 1 Gy Fe +/-', 'SRR7749711', '171 - 445 - 1 Gy Fe +/-'), ('107 - 367 - 1 Gy Fe +/-', 'SRR7749719', '139 - 446 - 1 Gy Fe +/-'), ('108 - 331 - 1 Gy Fe +/-', 'SRR7749728', '107 - 367 - 1 Gy Fe +/-'), ('132 - 447 - 1 Gy Fe +/-', 'SRR7749729', '108 - 331 - 1 Gy Fe +/-'), ('133 - 438 - 1 Gy Fe +/-', 'SRR7749730', '94 - 455 - 1 Gy Fe +/-'), ('134 - 437 - 1 Gy Fe +/-', 'SRR7749740', '165 - 518 - 1 Gy Fe +/-'), ('135 - 351 - 1 Gy Fe +/-', 'SRR7749750', '132 - 447 - 1 Gy Fe +/-'), ('136 - 440 - 1 Gy Fe +/-', 'SRR7749752', '134 - 437 - 1 Gy Fe +/-'), ('139 - 446 - 1 Gy Fe +/-', 'SRR7749753', '133 - 438 - 1 Gy Fe +/-'), ('165 - 518 - 1 Gy Fe +/-', 'SRR7749754', '136 - 440 - 1 Gy Fe +/-'), ('171 - 445 - 1 Gy Fe +/-', 'SRR7749755', '135 - 351 - 1 Gy Fe +/-'), ('175 - 866 - 1 Gy G +/+', 'SRR7749708', '176 - 835 - 1 Gy G +/+'), ('176 - 835 - 1 Gy G +/+', 'SRR7749709', '175 - 866 - 1 Gy G +/+'), ('51 - 836 - 1 Gy G +/-', 'SRR7749713', '181 - 800 - 1 Gy G +/-'), ('80 - 611 - 1 Gy G +/-', 'SRR7749714', '180 - 758 - 1 Gy G +/-'), ('97 - 960 - 1 Gy G +/-', 'SRR7749722', '51 - 836 - 1 Gy G +/-'), ('103 - 785 - 1 Gy G +/-', 'SRR7749724', '137 - 612 - 1 Gy G +/-'), ('110 - 777 - 1 Gy G +/-', 'SRR7749727', '103 - 785 - 1 Gy G +/-'), ('115 - 734 - 1 Gy G +/-', 'SRR7749731', '97 - 960 - 1 Gy G +/-'), ('116 - 733 - 1 Gy G +/-', 'SRR7749736', '110 - 777 - 1 Gy G +/-'), ('137 - 612 - 1 Gy G +/-', 'SRR7749741', '138 - 613 - 1 Gy G +/-'), ('138 - 613 - 1 Gy G +/-', 'SRR7749746', '115 - 734 - 1 Gy G +/-'), ('180 - 758 - 1 Gy G +/-', 'SRR7749749', '116 - 733 - 1 Gy G +/-'), ('181 - 800 - 1 Gy G +/-', 'SRR7749756', '80 - 611 - 1 Gy G +/-'), ('177 - 1340 - 2.5 Gy G +/+', 'SRR7749706', '178 - 1391 - 2.5 Gy G +/+'), ('178 - 1391 - 2.5 Gy G +/+', 'SRR7749707', '177 - 1340 - 2.5 Gy G +/+'), ('23 - 395 - sham +/+', 'SRR7749710', '174 - 674 - sham +/+'), ('167 - 745 - sham +/+', 'SRR7749721', '23 - 395 - sham +/+'), ('174 - 674 - sham +/+', 'SRR7749734', '167 - 745 - sham +/+'), ('21 - 394 - sham +/-', 'SRR7749705', '179 - 684 - sham +/-'), ('100 - 666 - sham +/-', 'SRR7749720', '21 - 394 - sham +/-'), ('101 - 885 - sham +/-', 'SRR7749732', '100 - 666 - sham +/-'), ('164 - 360 - sham +/-', 'SRR7749733', '101 - 885 - sham +/-'), ('179 - 684 - sham +/-', 'SRR7749745', '164 - 360 - sham +/-')]
+
+=== OSD-301: Treatment factor by sample name
+Counter({('noCAAT', 'CAAT'): 9, ('CAAT', 'Dry'): 9})
+organism field: Counter({'Eruca vesicaria': 18})
+
+=== OSD-565: Treatment 1 root group, GSM6604853 comment, DE counts
+Plant.Roots...Treatment.1...Not.Applicable 15 ['GSM6604838', 'GSM6604839', 'GSM6604840', 'GSM6604865', 'GSM6604866', 'GSM6604867', 'GSM6604868', 'GSM6604869', 'GSM6604870', 'GSM6604871', 'GSM6604872', 'GSM6604873', 'GSM6604874', 'GSM6604875', 'GSM6604876']
+Plant.Roots...Treatment.2...Not.Applicable 3 
+Plant.Roots...Treatment.3...Not.Applicable 3 
+Plant.Roots...Treatment.4...Not.Applicable 3 
+Plant.Roots...Treatment.5...Clinorotated.for.4.minutes 3 
+Plant.Roots...Treatment.6...Not.Applicable 3 
+GSM6604853 row: [('Source Name', 'Quiescent 4, Leaves, Replicate 1'), ('Factor Value[Treatment]', 'Treatment 4'), ('Comment[Other Sample Source Name]', 'Leaves, Q3')]
+adj-p columns involving root Treatment 1 (as written): 30
+14797 Adj.p.value_(Plant Leaves & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 1 & Not Applicable)
+13000 Adj.p.value_(Plant Leaves & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 2 & Not Applicable)
+13020 Adj.p.value_(Plant Leaves & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 3 & Not Applicable)
+13271 Adj.p.value_(Plant Leaves & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 4 & Not Applicable)
+12389 Adj.p.value_(Plant Leaves & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 5 & Clinorotated for 4 minutes)
+13004 Adj.p.value_(Plant Leaves & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 6 & Not Applicable)
+15479 Adj.p.value_(Plant Leaves & Treatment 2 & Not Applicable)v(Plant Roots & Treatment 1 & Not Applicable)
+15068 Adj.p.value_(Plant Leaves & Treatment 3 & Not Applicable)v(Plant Roots & Treatment 1 & Not Applicable)
+16000 Adj.p.value_(Plant Leaves & Treatment 4 & Not Applicable)v(Plant Roots & Treatment 1 & Not Applicable)
+15485 Adj.p.value_(Plant Leaves & Treatment 5 & Clinorotated for 4 minutes)v(Plant Roots & Treatment 1 & Not Applicable)
+991 Adj.p.value_(Plant Roots & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 2 & Not Applicable)
+1988 Adj.p.value_(Plant Roots & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 3 & Not Applicable)
+2823 Adj.p.value_(Plant Roots & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 4 & Not Applicable)
+729 Adj.p.value_(Plant Roots & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 5 & Clinorotated for 4 minutes)
+105 Adj.p.value_(Plant Roots & Treatment 1 & Not Applicable)v(Plant Roots & Treatment 6 & Not Applicable)
+14797 Adj.p.value_(Plant Roots & Treatment 1 & Not Applicable)v(Plant Leaves & Treatment 1 & Not Applicable)
+13000 Adj.p.value_(Plant Roots & Treatment 2 & Not Applicable)v(Plant Leaves & Treatment 1 & Not Applicable)
+13020 Adj.p.value_(Plant Roots & Treatment 3 & Not Applicable)v(Plant Leaves & Treatment 1 & Not Applicable)
+13271 Adj.p.value_(Plant Roots & Treatment 4 & Not Applicable)v(Plant Leaves & Treatment 1 & Not Applicable)
+12389 Adj.p.value_(Plant Roots & Treatment 5 & Clinorotated for 4 minutes)v(Plant Leaves & Treatment 1 & Not Applicable)
+13004 Adj.p.value_(Plant Roots & Treatment 6 & Not Applicable)v(Plant Leaves & Treatment 1 & Not Applicable)
+15479 Adj.p.value_(Plant Roots & Treatment 1 & Not Applicable)v(Plant Leaves & Treatment 2 & Not Applicable)
+15068 Adj.p.value_(Plant Roots & Treatment 1 & Not Applicable)v(Plant Leaves & Treatment 3 & Not Applicable)
+16000 Adj.p.value_(Plant Roots & Treatment 1 & Not Applicable)v(Plant Leaves & Treatment 4 & Not Applicable)
+15485 Adj.p.value_(Plant Roots & Treatment 1 & Not Applicable)v(Plant Leaves & Treatment 5 & Clinorotated for 4 minutes)
+991 Adj.p.value_(Plant Roots & Treatment 2 & Not Applicable)v(Plant Roots & Treatment 1 & Not Applicable)
+1988 Adj.p.value_(Plant Roots & Treatment 3 & Not Applicable)v(Plant Roots & Treatment 1 & Not Applicable)
+2823 Adj.p.value_(Plant Roots & Treatment 4 & Not Applicable)v(Plant Roots & Treatment 1 & Not Applicable)
+729 Adj.p.value_(Plant Roots & Treatment 5 & Clinorotated for 4 minutes)v(Plant Roots & Treatment 1 & Not Applicable)
+105 Adj.p.value_(Plant Roots & Treatment 6 & Not Applicable)v(Plant Roots & Treatment 1 & Not Applicable)
+
+=== OSD-255: what GEO says about the accession NASA lists (from label-reading/tables/OSD-255.csv)
+16 rows; columns ['geo_accession', 'geo_title', 'geo_source_name', 'geo_organism', 'geo_characteristics', 'geo_description']
+GSM3932693 GC9 | GSM3932693 (name); SRR9158512 (assay_table) | BTAG_aRBd8_MS168_103 (SingleCell005) | Macaca fascicularis
+GSM3932694 GC11 | GSM3932694 (name); SRR9158513 (assay_table) | BTAG_aRBd8_MS168_104 (SingleCell006) | Macaca fascicularis
+GSM3932695 GC15 | GSM3932695 (name); SRR9158514 (assay_table) | BTAG_GKd8_MS168_093 (SingleCell007) | Macaca fascicularis
+GSM3932708 F20 | GSM3932708 (name); SRR9158527 (assay_table) | BTAGd0_MS168_060 (SingleCell020) | Macaca fascicularis

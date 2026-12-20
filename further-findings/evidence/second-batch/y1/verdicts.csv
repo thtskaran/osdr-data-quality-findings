@@ -1,0 +1,26 @@
+id,verdict,scope,who_is_wrong,new_or_instance_of,tier_after_check,one_line
+N01,CONFIRMED,1 of 6 MG samples (1 of 17 in study),NASA metadata,new,1,MHU1_MG6 Altered Gravity '1G on Earth' should be uG (GEO GSM6594654 = Microgravity)
+N02,CONFIRMED,3 of 21 rows (MHU1_GC1-3),NASA metadata,new,3,Experiment End 11-Mar-2016 precedes start; paper gives 3 Nov 2016 (likely day/month swap)
+N03,CONFIRMED IN PART,3 of 3 MHU-1 GC rows,NASA metadata (inconsistent convention); paper arithmetic,new,3,Windows differ because OSD-289 GC = 35-day habitat phase while flight rows = launch-splashdown; no single wrong value except N02
+N04,CONFIRMED,F10 duplicate 2 rows; swap of uG/1G labels 6 of 6 MHU-2 flight thymus samples,NASA metadata,new,1,F10 used twice; DDBJ titles and expression show SAMD00185347-349 are microgravity not 1G (labels swapped)
+N05,CONFIRMED,1 of 23 shared animals,NASA metadata (which table unknown),new,3,MHU2_F7 carcass weight 22.4 (238) vs 24 (239)
+N06,CONFIRMED IN PART,ground windows in 4 studies; flight dates not an error,NASA metadata (ground end dates),new,3,Flight 17 vs 18 Sep are splashdown vs euthanasia (fine); ground end 23/22/20 Mar and start dates disagree with paper (18 Jan-22 Mar)
+N07,CONFIRMED IN PART,3 of 3 MHU-2 ground thymus rows,unknown (token/deposit vs factor),new,2,Sample names/deposit say GC but factor says Vivarium Control; which is right needs the lab
+N08,CONFIRMED IN PART,2 studies (OSD-238/239 text),NASA description text,new,3,'16-18 week old' wrong (9 wk at launch per paper); 5 wk at purchase and 9 wk are right
+N09,CONFIRMED,1 of 12 HGC animals,NASA metadata of OSD-759 (probable),new,3,HGC01 euthanasia 16-Apr in 759 vs 19-Apr in 758 and all other HGC
+N10,CONFIRMED,6 of 6 animals (3 studies),NASA metadata,instance of F3,3,0.66G in 758/759 (and NASA contrast labels) vs 0.67G in 1003 and paper
+N11,CANNOT DETERMINE,23 flight animals,none shown,new,3,Dates fit text only under UTC; splashdown 16:58 EDT per news; lab dissection times needed
+N12,CONFIRMED,8 of 38 samples (4 of 7 animals),NASA metadata,new,1,M24 x5 and M25_1 should be Space Flight; M34_1 and M40_1 Ground Control per depositor's vial list and master data sheet
+N13,CONFIRMED,3 defects in 3 of 6 pool rows,NASA metadata,new,3,TMT pool rows carry other cohort's strain/source/age; one Source Name used for two pools
+N14,CONFIRMED IN PART,text of OSD-397 (dates in 419/164 right),Investigator text copied by NASA,new,3,'simultaneously euthanized' conflicts with 4-day ground delay in OSD-419/164
+N15,NOT CONFIRMED,15 of 15 rows,nobody,new (not an error),3,Initiation/Completion are study-level span (16-Oct = delayed ground end); documentation gap only
+N16,CONFIRMED,3 animals in each of 2 studies,NASA metadata,new,2,Ground G7-G9 carcass weights in 270/352 equal baseline B7-B9; siblings give 22.1/20/23.2
+N17,CONFIRMED IN PART,3 bulk heart rows of 270,unknown (NASA or submission sheet),new,2,Bulk rows 13-Sep vs 15/15/16-Sep elsewhere in OSD-270 and siblings; true date unprovable
+N18,CONFIRMED,7 of 7 ground rows duration; 2 of 7 completion (G6 G7),NASA metadata,new (distinct from C4),3,OSD-162 durations 3-4 days too long vs own dates and siblings; G6/G7 completion 21 vs 22 May
+N19,CONFIRMED,1 row (F6),NASA metadata of OSD-137,new,3,F6 completion 18-May vs 19-May (own duration 41 gives 19-May)
+N20,CONFIRMED IN PART,RR-3 basal 6 rows in 163; RR-6 20 rows in 245,NASA curation (no common convention),new,3,Basal Duration 1 vs 0 differs between sister studies; neither value wrong
+N21,CONFIRMED,5 of 5 rows,NASA processing,new,2,OSD-270 run sheet: Source Name and Has Tech Reps values exchanged
+N22,NOT CONFIRMED,22 ground rows,nobody,new (not an error),3,Habitat names hardware type; text states ground used identical hardware
+N23,CONFIRMED IN PART,text only (table right),Investigator text copied by NASA,new,3,'dissected at time of launch' vs euthanised 9-Apr and dissected September
+N65,CONFIRMED IN PART,1 of 35 optic-nerve samples,laboratory/sequencing contamination (not metadata),category of B6 (new sample),2,HGC07 optic nerve Xist 9.56 vs <=5.74 elsewhere with normal Y genes; retina of same animal normal
+N70,NOT CONFIRMED,1 slide,nobody,new (not an error),3,M21-M22 slide has extra non-liver fragment; M25-27 slide too; no evidence of wrong animal

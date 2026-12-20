@@ -1,0 +1,24 @@
+====================================================================================================
+A14  OSD-683  --  normal-gravity control NG2 is attached to the raw file of microgravity sample LSMMG-2
+script run: 2026-12-20 02:04:32 UTC
+====================================================================================================
+  sample   raw spectral data file         
+  LSMMG-1  GLDS-614_proteomics_LSMMG-1.raw
+  LSMMG-2  GLDS-614_proteomics_LSMMG-2.raw
+  LSMMG-3  GLDS-614_proteomics_LSMMG-3.raw
+  LSMMG-4  GLDS-614_proteomics_LSMMG-4.raw
+  Inv-NG1  GLDS-614_proteomics_Inv-NG1.raw
+  Inv-NG2  GLDS-614_proteomics_Inv-NG2.raw
+  Inv-NG3  GLDS-614_proteomics_Inv-NG3.raw
+  Inv-NG4  GLDS-614_proteomics_Inv-NG4.raw
+  NG1      GLDS-614_proteomics_NG-1.raw   
+  NG2      GLDS-614_proteomics_LSMMG-2.raw
+  NG3      GLDS-614_proteomics_NG-3.raw   
+  NG4      GLDS-614_proteomics_NG-4.raw   
+
+Raw files used by more than one sample: {'GLDS-614_proteomics_LSMMG-2.raw': ['LSMMG-2', 'NG2']}
+
+Test applied: exactly one raw file is shared by two samples, a normal-gravity (NG) control and an LSMMG sample
+(downloaded 0.03 MB in 4 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

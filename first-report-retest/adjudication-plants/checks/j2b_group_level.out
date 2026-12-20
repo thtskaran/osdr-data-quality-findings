@@ -1,0 +1,54 @@
+Group level, per setting (named group = root_FLT for X02/04/06, leaf_GC for X07/09/11; rival = the other group of the same true organ):
+genes       nasa        scale   method  all_best_in_named_group  named_min  named_max  rival_max  smallest_gap
+  649        CPM centred log2  pearson                     True      0.988      0.989      0.928         0.061
+  649        CPM centred log2 spearman                     True      0.989      0.995      0.932         0.062
+  649        CPM       linear  pearson                     True      0.937      0.982      0.953         0.009
+  649        CPM       linear spearman                     True      0.910      0.925      0.870         0.040
+  649        CPM         log2  pearson                     True      0.919      0.925      0.893         0.031
+  649        CPM         log2 spearman                     True      0.910      0.925      0.870         0.040
+  649 normalised centred log2  pearson                     True      0.951      0.964      0.911         0.048
+  649 normalised centred log2 spearman                     True      0.976      0.987      0.932         0.055
+  649 normalised       linear  pearson                     True      0.940      0.982      0.953         0.011
+  649 normalised       linear spearman                     True      0.909      0.927      0.869         0.040
+  649 normalised         log2  pearson                     True      0.891      0.902      0.874         0.017
+  649 normalised         log2 spearman                     True      0.909      0.927      0.869         0.040
+  651        CPM centred log2  pearson                     True      0.984      0.986      0.924         0.061
+  651        CPM centred log2 spearman                     True      0.988      0.993      0.929         0.063
+  651        CPM       linear  pearson                     True      0.937      0.982      0.953         0.009
+  651        CPM       linear spearman                     True      0.906      0.914      0.871         0.040
+  651        CPM         log2  pearson                     True      0.912      0.926      0.893         0.031
+  651        CPM         log2 spearman                     True      0.906      0.914      0.871         0.040
+  651 normalised centred log2  pearson                     True      0.948      0.960      0.906         0.048
+  651 normalised centred log2 spearman                     True      0.973      0.983      0.928         0.055
+  651 normalised       linear  pearson                     True      0.940      0.982      0.953         0.011
+  651 normalised       linear spearman                     True      0.907      0.917      0.870         0.039
+  651 normalised         log2  pearson                     True      0.874      0.899      0.872         0.017
+  651 normalised         log2 spearman                     True      0.907      0.917      0.870         0.039
+
+Rows where the best NASA column is not in the named group:
+Empty DataFrame
+Columns: [genes, nasa, scale, method, authors, best, best_in_named_group, named_max, rival_max, gap_named_minus_rival]
+Index: []
+
+Linear Pearson, 651 genes, CPM: full matrix (which replicate pairing fails one to one)
+                 X01    X02    X03    X04    X05    X06    X07    X08    X09    X10    X11    X12
+root_GC_Rep1   0.939  0.032  0.931  0.020  0.938  0.023  0.905  0.066  0.912  0.030  0.927  0.054
+root_GC_Rep2   0.944  0.026  0.945  0.018  0.947  0.019  0.920  0.067  0.927  0.031  0.937  0.056
+root_GC_Rep3   0.941  0.031  0.937  0.019  0.945  0.023  0.914  0.066  0.923  0.029  0.934  0.053
+root_FLT_Rep1  0.055  0.956  0.045  0.938  0.055  0.946  0.055  0.708  0.072  0.879  0.052  0.813
+root_FLT_Rep2  0.041  0.981  0.037  0.981  0.039  0.982  0.051  0.744  0.067  0.927  0.044  0.860
+root_FLT_Rep3  0.044  0.976  0.037  0.970  0.044  0.975  0.051  0.735  0.068  0.914  0.045  0.846
+leaf_GC_Rep1   0.944  0.034  0.946  0.028  0.950  0.029  0.937  0.084  0.942  0.047  0.946  0.075
+leaf_GC_Rep2   0.940  0.044  0.942  0.037  0.948  0.039  0.930  0.090  0.943  0.055  0.942  0.082
+leaf_GC_Rep3   0.945  0.031  0.942  0.023  0.948  0.025  0.924  0.075  0.932  0.039  0.944  0.066
+leaf_FLT_Rep1  0.158  0.894  0.156  0.894  0.157  0.895  0.184  0.811  0.198  0.911  0.172  0.880
+leaf_FLT_Rep2  0.063  0.947  0.062  0.953  0.061  0.952  0.086  0.777  0.102  0.943  0.075  0.892
+leaf_FLT_Rep3  0.111  0.912  0.113  0.920  0.110  0.917  0.142  0.781  0.155  0.928  0.129  0.896
+
+Genes with the largest share of the linear-scale variance (authors' X02 column):
+GeneID
+AT1G29910    9418.0
+AT2G05070    2202.0
+AT3G08940    2058.0
+AT5G42530    1757.0
+AT1G03130    1395.0  | share of sum of squares from top 5 genes: 0.97

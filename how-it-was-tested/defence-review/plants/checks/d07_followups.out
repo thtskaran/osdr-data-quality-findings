@@ -1,0 +1,40 @@
+(a) OSD-217 marker raw counts
+                       RBCS1A  LHCB2.1     CA1   LHCB3  PRP3  COBL9  PHT1;1  LRX1
+Atha_Ws_root_GC_Rep1     3894      490      54    1052  4505   1272    5677  2651
+Atha_Ws_root_GC_Rep2     4094      357      99    1003  3518   1174    5206  2250
+Atha_Ws_root_GC_Rep3     5935      370     119    1143  5781   1299    6162  3583
+Atha_Ws_root_FLT_Rep1  603499    67782  158798  112848     9     13      16     1
+Atha_Ws_root_FLT_Rep2  503518    73274   91532  126111     6     12       7     4
+Atha_Ws_root_FLT_Rep3  529910    72853  101073  119100    13      4      29     2
+Atha_Ws_leaf_GC_Rep1     5862      828     144    1770  4405    850    4420  2181
+Atha_Ws_leaf_GC_Rep2     9240     1347     101    2491  3341    863    5169  1814
+Atha_Ws_leaf_GC_Rep3     5454      639      98    1555  7299   1322    5980  3729
+Atha_Ws_leaf_FLT_Rep1  443550    14914   99497   35855    12      7      11     4
+Atha_Ws_leaf_FLT_Rep2  550075    57243  132189  110291    12      3      31     8
+Atha_Ws_leaf_FLT_Rep3  471673    39644  113284   90973    18      9      15     8
+non-leaf libraries: ['Atha_Ws_root_GC_Rep1', 'Atha_Ws_root_GC_Rep2', 'Atha_Ws_root_GC_Rep3', 'Atha_Ws_leaf_GC_Rep1', 'Atha_Ws_leaf_GC_Rep2', 'Atha_Ws_leaf_GC_Rep3'] disputed: ['Atha_Ws_leaf_GC_Rep1', 'Atha_Ws_leaf_GC_Rep2', 'Atha_Ws_leaf_GC_Rep3']
+  * root_GC_Rep1+root_GC_Rep2+root_GC_Rep3             M1      0  T2 0.0283
+    root_GC_Rep1+root_GC_Rep2+leaf_GC_Rep1             M1      0  T2 0.0031
+    root_GC_Rep1+root_GC_Rep2+leaf_GC_Rep2             M1      0  T2 -0.0002
+    root_GC_Rep1+root_GC_Rep2+leaf_GC_Rep3             M1      0  T2 0.0045
+    root_GC_Rep1+root_GC_Rep3+leaf_GC_Rep1             M1      0  T2 -0.0063
+    root_GC_Rep1+root_GC_Rep3+leaf_GC_Rep2             M1      0  T2 -0.0076
+    root_GC_Rep1+root_GC_Rep3+leaf_GC_Rep3             M1      0  T2 0.0040
+    root_GC_Rep1+leaf_GC_Rep1+leaf_GC_Rep2             M1      0  T2 -0.0054
+    root_GC_Rep1+leaf_GC_Rep1+leaf_GC_Rep3             M1      0  T2 -0.0082
+    root_GC_Rep1+leaf_GC_Rep2+leaf_GC_Rep3             M1      0  T2 -0.0123
+  declared rank T1 1/10, T2 1/10; next T1 0
+  M2 title-trio split (roots): {'fdr05': 459, 'fdr05_lfc1': 65}
+
+(b) OSD-565: r(NASA Log2fc, my M1 log2FC)
+  T2: pooled 0.831; Q1-only 0.294
+  T3: pooled 0.832; Q1-only 0.512
+  T4: pooled 0.837; Q1-only 0.460
+  T5: pooled 0.886; Q1-only 0.440
+  T6: pooled 0.775; Q1-only 0.574
+
+(c) OSD-321: distance of each sample to the rest of its group of five (rank 1 = most distant)
+  Ground.Control...Wild.Type: unused GSM4486072 rank 4 of 5; distances 071:0.2150, 074:0.1832, 073:0.1749, 072:0.1510, 070:0.1471
+  Ground.Control...bzip28.2.bzip60.1: unused GSM4486055 rank 2 of 5; distances 054:0.1661, 055:0.1517, 053:0.1482, 052:0.1424, 056:0.1326
+  Space.Flight...Wild.Type: unused GSM4486069 rank 3 of 5; distances 065:0.1278, 066:0.1245, 069:0.1209, 067:0.1094, 068:0.1009
+  Space.Flight...bzip28.2.bzip60.1: unused GSM4486051 rank 4 of 5; distances 049:0.0886, 048:0.0886, 050:0.0769, 051:0.0747, 047:0.0671

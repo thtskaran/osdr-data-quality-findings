@@ -1,0 +1,29 @@
+====================================================================================================
+LB05  OSD-178  --  bystander array GSM526647 is recorded as directly irradiated, giving groups of 5 and 3
+script run: 2026-12-20 01:56:21 UTC
+====================================================================================================
+Rows compared (NASA sample table against GEO record): 72
+
+--- Rows where NASA's group disagrees with GEO's title/source
+  sample     NASA distance                     time  GEO title                 GEO says 
+  GSM526647  directly irradiated (outer dish)  4 h   IMR90 4 h bystander rep2  bystander
+
+Count: 1 of 72 rows disagree.
+NASA's 4 h arrays per group: direct 5, bystander 3 (GEO: 4 and 4).
+
+--- The 4 h bystander rows of NASA's table: the three fields that carry the group
+  sample     Radiation Distance                radiation source      sample description                            
+  GSM526646  bystander (inner dish)            bystander effect      Gene expression after 4 hr in bystander lung f
+  GSM526648  bystander (inner dish)            bystander effect      Gene expression after 4 hr in bystander lung f
+  GSM526649  bystander (inner dish)            bystander effect      Gene expression after 4 hr in bystander lung f
+  GSM526647  directly irradiated (outer dish)  particle accelerator  Gene expression after 0.5 hr in 0.5 Gy alpha-p
+  rows compared (NASA against GEO): 72   [the report states: 72]  agrees
+  rows where NASA's group disagrees with GEO: 1   [the report states: 1]  agrees
+  NASA's 4 h arrays recorded directly irradiated: 5   [the report states: 5]  agrees
+  NASA's 4 h arrays recorded bystander: 3   [the report states: 3]  agrees
+
+Test applied: exactly one of 72 rows (GSM526647) differs, NASA 'direct', GEO 'bystander'
+Counts compared with the report: 4 of 4 agree.
+(downloaded 0.37 MB in 9 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

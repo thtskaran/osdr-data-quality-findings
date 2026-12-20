@@ -1,0 +1,33 @@
+['osd_num', 'sample', 'organism', 'tissue', 'sequencing_instrument', 'library_selection']
+['OSD-936', 'OSD-936', 'OSD-936', 'OSD-936', 'OSD-936', 'OSD-936', 'OSD-936', 'OSD-936']
+rrna_contamination [0.88, 81.72, 0.88, 1.42, 0.48, 0.57, 0.55, 0.61]
+raw_total_sequences_f [40847080.0, 363096488.0, 64542698.0, 56351956.0, 67951512.0, 65578384.0, 69845386.0, 61920886.0]
+raw_percent_duplicates_f [72.784, 78.504, 76.147, 73.252, 80.381, 79.216, 80.903, 79.108]
+raw_percent_gc_f [47.0, 62.0, 47.0, 48.0, 49.0, 49.0, 48.0, 49.0]
+raw_total_sequences_r [nan, nan, nan, nan, nan, nan, nan, nan]
+raw_percent_duplicates_r [nan, nan, nan, nan, nan, nan, nan, nan]
+raw_percent_gc_r [nan, nan, nan, nan, nan, nan, nan, nan]
+trimmed_total_sequences_f [40843130.0, 362986471.0, 64535442.0, 56346467.0, 67949152.0, 65575350.0, 69842638.0, 61918924.0]
+trimmed_percent_duplicates_f [72.565, 78.585, 75.95, 73.003, 80.181, 79.028, 80.686, 78.942]
+trimmed_percent_gc_f [47.0, 64.0, 48.0, 48.0, 49.0, 49.0, 49.0, 49.0]
+trimmed_total_sequences_r [nan, nan, nan, nan, nan, nan, nan, nan]
+trimmed_percent_duplicates_r [nan, nan, nan, nan, nan, nan, nan, nan]
+trimmed_percent_gc_r [nan, nan, nan, nan, nan, nan, nan, nan]
+uniquely_mapped_percent [53.26, 12.28, 54.92, 58.98, 47.21, 47.27, 47.55, 48.38]
+total_reads [nan, nan, nan, nan, nan, nan, nan, nan]
+num_uniquely_aligned [17253956, 15914535, 28250103, 26695529, 25333939, 23969264, 26372776, 23482815]
+pct_uniquely_aligned [46.829, 10.083, 48.475, 53.072, 39.926, 39.788, 40.688, 41.078]
+                                                                                                                                                                                                                                      0                                                                             1
+Unnamed: 0                                                                                                                                                                                                                            1                                                                             2
+(Not Applicable & 1G on Earth & 24 hour & Laminin coated)v(Not Applicable & 1G on Earth & 24 hour & Non-coated)                                                                 Not.Applicable...1G.on.Earth...24.hour...Laminin.coated                           Not.Applicable...1G.on.Earth...24.hour...Non.coated
+(Not Applicable & 1G on Earth & 24 hour & Laminin coated)v(Not Applicable & uG by random positioning machine & 1 hour & Non-coated)                                             Not.Applicable...1G.on.Earth...24.hour...Laminin.coated       Not.Applicable...uG.by.random.positioning.machine...1.hour...Non.coated
+(Not Applicable & 1G on Earth & 24 hour & Laminin coated)v(Not Applicable & uG by random positioning machine & 24 hour & Laminin coated)                                        Not.Applicable...1G.on.Earth...24.hour...Laminin.coated  Not.Applicable...uG.by.rand
+            Sample Name     Factor Value[Altered Gravity] Factor Value[Altered Gravity Duration] Factor Value[Coating]                                                                                                                                  read1_path
+0                  1g_1                       1G on Earth                                24 hour            Non-coated         https://osdr.nasa.gov/geode-py/ws/studies/OSD-936/download?source=datamanager&file=GLDS-764_rna-seq_SIYK101C_S4_R1_001_raw.fastq.gz
+1                  1g_2                       1G on Earth                                24 hour            Non-coated         https://osdr.nasa.gov/geode-py/ws/studies/OSD-936/download?source=datamanager&file=GLDS-764_rna-seq_SIYK101D_S5_R1_001_raw.fastq.gz
+2           s-microg_1h  uG by random positioning machine                                 1 hour            Non-coated         https://osdr.nasa.gov/geode-py/ws/studies/OSD-936/download?source=datamanager&file=GLDS-764_rna-seq_SIYK101E_S6_R1_001_raw.fastq.gz
+3          s-microg_24h  uG by random positioning machine                                24 hour            Non-coated         https://osdr.nasa.gov/geode-py/ws/studies/OSD-936/download?source=datamanager&file=GLDS-764_rna-seq_SIYK101F_S7_R1_001_raw.fastq.gz
+4   s-microg_1h_laminin  uG by random positioning machine                                 1 hour            Non-coated   https://osdr.nasa.gov/geode-py/ws/studies/OSD-936/download?source=datamanager&file=GLDS-764_rna-seq_SIYK103C_S99_L002_R1_001_raw.fastq.gz
+5  s-microg_24h_laminin  uG by random positioning machine                                24 hour        Laminin coated  https://osdr.nasa.gov/geode-py/ws/studies/OSD-936/download?source=datamanager&file=GLDS-764_rna-seq_SIYK103E_S101_L002_R1_001_raw.fastq.gz
+6          1g_laminin_1                       1G on Earth                                24 hour        Laminin coated   https://osdr.nasa.gov/geode-py/ws/studies/OSD-936/download?source=datamanager&file=GLDS-764_rna-seq_SIYK103A_S97_L002_R1_001_raw.fastq.gz
+7          1g_laminin_2                       1G on Earth                                24 hour        Laminin coated   https://osdr.nasa.gov/geode-py/ws/studies/OSD-936/download?source=datamanager&file=GLDS-764_rna-seq_SIYK103B_S98_L002_R1_001_raw.fastq.gz

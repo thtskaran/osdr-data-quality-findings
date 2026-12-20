@@ -1,0 +1,57 @@
+authors' columns: ['X01_GC1.ROOT', 'X02_GC1.LEAF', 'X03_GC2.ROOT', 'X04_GC2.LEAF', 'X05_GC3.ROOT', 'X06_GC3.LEAF', 'X07_FT1.ROOT', 'X08_FT1.LEAF', 'X09_FT2.ROOT', 'X10_FT2.LEAF', 'X11_FT3.ROOT', 'X12_FT3.LEAF']
+rows per workbook: {'ROOT': 65, 'LEAF': 608} distinct GeneIDs: 656
+genes shared with unnormalised table: 651 | with normalised table: 649
+in unnormalised but not normalised: ['AT2G07732', 'AT3G60420']
+    AT2G07732 unnormalised row: [0.0, 1.02, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 2.0] | authors' CPM: [1.1, 81.8, 1.9, 42.3, 2.1, 61.8, 2.2, 27.4, 2.0, 29.8, 1.2, 28.3]
+    AT3G60420 unnormalised row: [0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 1.0] | authors' CPM: [0.4, 14.6, 0.0, 16.4, 0.3, 13.5, 0.3, 29.3, 0.3, 33.0, 0.5, 55.4]
+authors' GeneIDs in neither table: ['AT3G26165', 'AT5G09672', 'AT5G14840', 'AT5G35777', 'AT5G49448']
+
+Named pairs under each setting (r ranges; best both ways; smallest margin to second best; best value against a NASA column of the other true organ):
+                   genes                  nasa        scale   method   X02_04_06   X07_09_11  all_best_both_ways  margin_min  other_organ_max
+651 (unnormalised index) CPM from unnormalised         log2  pearson 0.912-0.918 0.921-0.926                True       0.010            0.235
+651 (unnormalised index) CPM from unnormalised         log2 spearman 0.906-0.914 0.911-0.912                True       0.010            0.209
+651 (unnormalised index) CPM from unnormalised       linear  pearson 0.956-0.981 0.937-0.944               False       0.001            0.198
+651 (unnormalised index) CPM from unnormalised       linear spearman 0.906-0.914 0.911-0.912                True       0.010            0.209
+651 (unnormalised index) CPM from unnormalised centred log2  pearson 0.985-0.986 0.984-0.986                True       0.031           -0.712
+651 (unnormalised index) CPM from unnormalised centred log2 spearman 0.988-0.990 0.992-0.993                True       0.039           -0.667
+651 (unnormalised index)            normalised         log2  pearson 0.874-0.881 0.889-0.899                True       0.005            0.202
+651 (unnormalised index)            normalised         log2 spearman 0.907-0.917 0.910-0.913                True       0.008            0.209
+651 (unnormalised index)            normalised       linear  pearson 0.957-0.981 0.940-0.944               False       0.000            0.198
+651 (unnormalised index)            normalised       linear spearman 0.907-0.917 0.910-0.913                True       0.008            0.209
+651 (unnormalised index)            normalised centred log2  pearson 0.948-0.960 0.952-0.954                True       0.028           -0.713
+651 (unnormalised index)            normalised centred log2 spearman 0.973-0.983 0.980-0.983                True       0.036           -0.670
+  649 (normalised index) CPM from unnormalised         log2  pearson 0.919-0.925 0.921-0.925                True       0.010            0.229
+  649 (normalised index) CPM from unnormalised         log2 spearman 0.916-0.925 0.910-0.912                True       0.010            0.203
+  649 (normalised index) CPM from unnormalised       linear  pearson 0.956-0.981 0.937-0.944               False       0.001            0.198
+  649 (normalised index) CPM from unnormalised       linear spearman 0.916-0.925 0.910-0.912                True       0.010            0.203
+  649 (normalised index) CPM from unnormalised centred log2  pearson 0.988-0.989 0.988-0.989                True       0.031           -0.717
+  649 (normalised index) CPM from unnormalised centred log2 spearman 0.989-0.991 0.994-0.995                True       0.039           -0.671
+  649 (normalised index)            normalised         log2  pearson 0.892-0.901 0.891-0.902                True       0.005            0.191
+  649 (normalised index)            normalised         log2 spearman 0.917-0.927 0.909-0.912                True       0.008            0.203
+  649 (normalised index)            normalised       linear  pearson 0.957-0.981 0.940-0.944               False       0.000            0.198
+  649 (normalised index)            normalised       linear spearman 0.917-0.927 0.909-0.912                True       0.008            0.203
+  649 (normalised index)            normalised centred log2  pearson 0.951-0.964 0.956-0.959                True       0.028           -0.719
+  649 (normalised index)            normalised centred log2 spearman 0.976-0.985 0.984-0.987                True       0.036           -0.676
+
+Per workbook, CPM from unnormalised, log2 Pearson (uncentred) and centred log2 Pearson:
+  ROOT (63 genes) log2          X02/04/06 0.969-0.972  X07/09/11 0.884-0.905
+  ROOT (63 genes) centred log2  X02/04/06 0.994-0.995  X07/09/11 0.992-0.994
+  ROOT (63 genes) linear        X02/04/06 0.982-0.988  X07/09/11 0.920-0.933
+  LEAF (604 genes) log2          X02/04/06 0.894-0.902  X07/09/11 0.920-0.925
+  LEAF (604 genes) centred log2  X02/04/06 0.983-0.984  X07/09/11 0.982-0.984
+  LEAF (604 genes) linear        X02/04/06 0.540-0.611  X07/09/11 0.938-0.944
+
+Full matrix of the original setting (651 genes, CPM, centred log2, Pearson), for the record:
+                 X01    X02    X03    X04    X05    X06    X07    X08    X09    X10    X11    X12
+root_GC_Rep1   0.983 -0.783  0.956 -0.857  0.971 -0.822  0.912 -0.880  0.874 -0.897  0.903 -0.819
+root_GC_Rep2   0.959 -0.805  0.986 -0.849  0.953 -0.847  0.908 -0.860  0.871 -0.876  0.892 -0.792
+root_GC_Rep3   0.966 -0.784  0.946 -0.872  0.987 -0.821  0.924 -0.883  0.891 -0.906  0.920 -0.825
+root_FLT_Rep1 -0.773  0.986 -0.793  0.909 -0.779  0.932 -0.831  0.582 -0.848  0.542 -0.830  0.408
+root_FLT_Rep2 -0.846  0.907 -0.837  0.985 -0.867  0.920 -0.878  0.677 -0.885  0.668 -0.889  0.525
+root_FLT_Rep3 -0.819  0.934 -0.841  0.925 -0.820  0.985 -0.855  0.635 -0.862  0.602 -0.852  0.463
+leaf_GC_Rep1   0.921 -0.850  0.913 -0.898  0.936 -0.870  0.986 -0.864  0.952 -0.850  0.948 -0.763
+leaf_GC_Rep2   0.887 -0.866  0.882 -0.906  0.907 -0.877  0.955 -0.827  0.984 -0.811  0.946 -0.717
+leaf_GC_Rep3   0.912 -0.846  0.900 -0.906  0.932 -0.866  0.948 -0.846  0.942 -0.847  0.984 -0.750
+leaf_FLT_Rep1 -0.895  0.600 -0.869  0.696 -0.896  0.649 -0.867  0.985 -0.827  0.913 -0.849  0.868
+leaf_FLT_Rep2 -0.892  0.549 -0.871  0.675 -0.906  0.603 -0.841  0.897 -0.795  0.988 -0.835  0.937
+leaf_FLT_Rep3 -0.824  0.427 -0.795  0.541 -0.831  0.475 -0.767  0.860 -0.712  0.943 -0.750  0.986

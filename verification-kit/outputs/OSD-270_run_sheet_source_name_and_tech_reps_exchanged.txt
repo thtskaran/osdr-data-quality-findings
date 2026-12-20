@@ -1,0 +1,18 @@
+====================================================================================================
+N21  OSD-270  --  'Source Name' and 'Has Tech Reps' values are exchanged in all 5 run-sheet rows
+script run: 2026-12-20 02:00:02 UTC
+====================================================================================================
+NASA file: GLDS-270_rna_seq_bulkRNASeq_v2_runsheet.csv | rows: 5
+  Source Name column  Has Tech Reps column           
+  False               RR3_FLT_F1            EXCHANGED
+  False               RR3_FLT_F2            EXCHANGED
+  False               RR3_FLT_F9            EXCHANGED
+  False               RR3_GC_G7             EXCHANGED
+  False               RR3_GC_G8             EXCHANGED
+
+Count: 5 of 5 rows.
+
+Test applied: all 5 run-sheet rows have True/False in 'Source Name' and an animal name in 'Has Tech Reps'
+(downloaded 0.19 MB in 7 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

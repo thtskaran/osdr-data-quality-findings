@@ -1,0 +1,11 @@
+rows 60 srs_match 52 srx_match 60 depth==ENA own 52 depth==ENA of NASA srs 60 multi-run GSMs 0
+NASA r1 srs == r2 srs all: True
+           GSM                                      group geo_title     nasa_srs ena_srs_of_gsm gsm_that_owns_nasa_srs  nasa_read_depth  ena_reads_own  ena_reads_of_nasa_srs
+8   GSM8394930               Male|sham-irradiated|440 day        M9  SRS21984501    SRS21984502             GSM8394931       19742987.0       21278290               19742987
+9   GSM8394931               Male|sham-irradiated|440 day       M10  SRS21984502    SRS21984501             GSM8394930       21278290.0       19742987               21278290
+10  GSM8394937    Male|cesium-137 gamma radiation|440 day       M16  SRS21984508    SRS21984507             GSM8394936       23315764.0       23273501               23315764
+39  GSM8394971             Female|sham-irradiated|440 day       F10  SRS21984542    SRS21984543             GSM8394972       23833896.0       23405477               23833896
+52  GSM8394989             Female|sham-irradiated|550 day       F28  SRS21984560    SRS21984561             GSM8394990       24812444.0       22799282               24812444
+53  GSM8394990             Female|sham-irradiated|550 day       F29  SRS21984561    SRS21984560             GSM8394989       22799282.0       24812444               22799282
+56  GSM8394998  Female|cesium-137 gamma radiation|550 day       F37  SRS21984569    SRS21984570             GSM8394999       23846528.0       20149937               23846528
+57  GSM8394999  Female|cesium-137 gamma radiation|550 day       F38  SRS21984570    SRS21984569             GSM8394998       20149937.0       23846528               20149937

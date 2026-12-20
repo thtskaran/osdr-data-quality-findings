@@ -1,0 +1,38 @@
+====================================================================================================
+TP01  OSD-38  --  ground-control group of six includes three samples of a separate RNAlater preservation test
+script run: 2026-12-20 01:55:52 UTC
+====================================================================================================
+
+--- NASA's processed groups (SampleTable) and their members
+  group                             n  members                        
+  Space.Flight...RNALater           3  G1S1, G1S2, G1S3               
+  Ground.Control...RNALater         6  G2S1, G2S2, G2S3, rl1, rl2, rl3
+  Ground.Control...Liquid.Nitrogen  3  n2-1, n2-2, n2-3               
+
+--- Hardware NASA records for the preservation-test samples (flight hardware is BRIC-PDFU)
+  sample                                     hardware 
+  Atha_WT-Col-0_sl_RNAlat_Rep1_rl1           BRIC-PDFU
+  Atha_WT-Col-0_sl_RNAlat_Rep2_rl2           BRIC-PDFU
+  Atha_WT-Col-0_sl_RNAlat_Rep3_rl3           BRIC-PDFU
+  Atha_WT-Col-0_sl_LN2_Rep1_n2-1             BRIC-PDFU
+  Atha_WT-Col-0_sl_LN2_Rep2_n2-2             BRIC-PDFU
+  Atha_WT-Col-0_sl_LN2_Rep3_n2-3             BRIC-PDFU
+  Atha_WT-Col-0_sl_RNAlat_Rep1_rl1_membrane  BRIC-PDFU
+  Atha_WT-Col-0_sl_RNAlat_Rep2_rl2_membrane  BRIC-PDFU
+  Atha_WT-Col-0_sl_RNAlat_Rep3_rl3_membrane  BRIC-PDFU
+  Atha_WT-Col-0_sl_LN2_Rep1_n2-1_membrane    BRIC-PDFU
+  Atha_WT-Col-0_sl_LN2_Rep2_n2-2_membrane    BRIC-PDFU
+  Atha_WT-Col-0_sl_LN2_Rep3_n2-3_membrane    BRIC-PDFU
+  Atha_WT-Col-0_sl_RNAlat_Rep1_rl1_soluble   BRIC-PDFU
+  Atha_WT-Col-0_sl_RNAlat_Rep2_rl2_soluble   BRIC-PDFU
+  Atha_WT-Col-0_sl_RNAlat_Rep3_rl3_soluble   BRIC-PDFU
+  Atha_WT-Col-0_sl_LN2_Rep1_n2-1_soluble     BRIC-PDFU
+  Atha_WT-Col-0_sl_LN2_Rep2_n2-2_soluble     BRIC-PDFU
+  Atha_WT-Col-0_sl_LN2_Rep3_n2-3_soluble     BRIC-PDFU
+
+Ground Control & RNALater group: 6 samples, of which 3 are named RNAlat (the preservation test).
+
+Test applied: the ground group has 6 samples, 3 of them RNAlat, while every other group has 3
+(downloaded 0.41 MB in 14 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

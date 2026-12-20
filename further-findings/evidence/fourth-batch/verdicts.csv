@@ -1,0 +1,32 @@
+id,study,verdict,tier,who_appears_wrong,one_line,confidence,sheet
+A01,OSD-3,CONFIRMED (positive control),1,NASA assay table,"Re-found by check A (18 of 18 rows, accessions sum to 1,177,879) and by check E, and by the archive comparison (GEO agrees with the sample table for 18 of 18)",high,claims/A01.md
+A02,OSD-61,CONFIRMED (internal evidence; no archive record found),1,"NASA assay table, carried into the run sheet and processed tables","All 6 skin arrays are attached to another sample's array: flight/ground exchanged for 4 of 6, transgenic/wild-type exchanged for 2 of 6",medium-high,claims/A02.md
+A03,OSD-29,CONFIRMED,1,"NASA assay table, carried into run sheet and processed tables",Three bone-marrow stromal cell arrays rotated among three sample names; GEO agrees with the sample table for all three,high,claims/A03.md
+A04,OSD-455,CONFIRMED,2,NASA assay table (file name) carried into processing,Two samples' processed columns are exact copies of a neighbour's (GSM3537693 = GSM3537692; GSM3537708 = GSM3537707),high,claims/A04.md
+A05,OSD-720,CONFIRMED (independent check),1,NASA run sheet and assay table (raw-file assignment),"8 of 60 samples carry the sequencing run of another animal; for 2 of them (GSM8394937, GSM8394971) the other animal is from a different treatment group",high,claims/A05.md
+A06,OSD-825,CONFIRMED,2,NASA run sheet and assay table,10 samples (5 pairs) carry each other's sequencing run; the pair F10/F11 differs in diet,high,claims/A06.md
+A07,OSD-871,CONFIRMED (read-count signature; GEO titles agree),1,NASA run sheet and assay table,13 of 23 organoid samples carry another sample's run; in 6 the other sample is the opposite microglia condition,medium-high,claims/A07.md
+A08,OSD-288,CONFIRMED,3,NASA assay table (Extract Name column),Extract names (BioSample accessions) run in reverse order for all 9 spleen samples; archive agrees with the sample table,high,claims/A08.md
+A09,OSD-391,CONFIRMED (archive),2,NASA assay table (run to sample assignment),"For 46 of 63 isolates the sequencing run attached to the sample belongs, per ENA, to a different isolate",medium-high,claims/A09.md
+A10,OSD-36,CONFIRMED,3,NASA assay table,"Two control arrays (MCC 1G no-cold, Rep1_C1 and Rep2_F1) attached to each other's files",medium,claims/A10.md
+A11,OSD-137,CONFIRMED,3,NASA assay table (Extract Name),"RNA-seq extract names of three ground samples rotated (G5, G6, G7 carry G7, G5, G6); file names are right",high,claims/A11.md
+A12,OSD-457,CONFIRMED,3,NASA assay table (Raw Data File names),Three mandibular-bone rows name the raw files of the brown-adipose samples (GSM4614025/26/27),high,claims/A12.md
+A13,OSD-572,CONFIRMED,2,NASA assay table (metatranscriptome assay),Sample C001_Swab_R+45_OAC is attached to the reads of C004_Swab_R+45_OAC (and C004 has the same files),high,claims/A13.md
+A14,OSD-683,CONFIRMED,2,NASA assay table,Sample NG2 (normal gravity control) is attached to the raw file of LSMMG-2 (simulated microgravity),high,claims/A14.md
+A15,OSD-272,CONFIRMED,2,NASA sample table (Factor Value[Order of Preservation]),Order-of-preservation factor rotated by one position in 15 samples; run sheet and SampleTable follow the sample names,high,claims/A15.md
+A16,OSD-296,CONFIRMED,3,NASA sample table,UV-B light regime exchanged (305/345 nm) between two cop1 samples in the ISA relative to the run sheet and sample names,medium,claims/A16.md
+A17,OSD-900,CONFIRMED,3,NASA run sheet (read1/read2 path),"Run sheet row RR10_LNG_VIV_WT_V2 points to files named KO_V2, which do not exist in NASA's file list; processed files carry WT_V2",medium,claims/A17.md
+A18,OSD-434,CONFIRMED,3,NASA assay table,Labeled Extract Name 'GSM4848948 LE' in 8 rows of other samples,high,claims/A18.md
+R01,OSD-719,KNOWN,,,Re-found by check C (8 file rows differ run sheet vs assay). Not counted as new. Note: independent sex genes (checks/labelfree2.out) fit the assay tab,,claims/R01.md
+R02,OSD-418,KNOWN,,,Re-found by check C (PWB40_571577 row uses the PWB100_571576 files). No current-generation processed table exists to test.,,claims/R02.md
+R03,OSD-970,KNOWN,,,Re-found by check A (key based): Extract Name column shifted for 8 rows.,,claims/R03.md
+R04,OSD-245,KNOWN,,,Re-found by checks C and D (Duration 0 versus 1 day in the baseline rows).,,claims/R04.md
+R05,OSD-289,KNOWN,,,Not found by accession checks (accessions agree in both ISA tables). Found by archive comparison: EBI BioSamples titles say SAMD00185347-49 = MHU2 mic,,claims/R05.md
+R06,OSD-532,KNOWN,,,"Re-found by reading GEO GSE213808 beside the sample table (GSM6594654 is 'MG_6 Microgravity' in GEO, '1G on Earth' in NASA's table). Not flagged by th",,claims/R06.md
+R07,OSD-205,KNOWN,,,"Check A (foreign accession): sample table holds GSM2152582-87, assay files GSM2509682-87; the study duplicates OSD-147.",,claims/R07.md
+R08,OSD-793,FALSE ALARM,,,"Sample Names are SRX of the targeted RNA-seq run; the RRBS assay lists the SRX of the animal's RRBS library (offset 78, regular). Different libraries ",,claims/R08.md
+R09,OSD-361,FALSE ALARM,,,Placeholder DRR000000000 in the sample table for one row.,,claims/R09.md
+R10,OSD-356,FALSE ALARM,,,SRX ascending against SRR descending looks like OSD-3; ENA confirms the mapping for 88 of 88.,,claims/R10.md
+R11,"OSD-8, OSD-76, OSD-329",FALSE ALARM,,,Two-colour arrays: one file shared by two samples (two channels).,,claims/R11.md
+R12,"OSD-37, OSD-223, OSD-253, OSD-331, OSD-87, OSD-246, OSD-270",FALSE ALARM / cosmetic,,,Naming conventions: replicate numbers restarting per ecotype (37); '0 G' against 'uG' (223); 'NA' against 'Not Applicable' (253); wording of factor va,,claims/R12.md
+R13,OSD-157,FALSE ALARM,,,File names carry two accessions because NASA appended the platform sample.,,claims/R13.md

@@ -1,0 +1,4 @@
+PROTOCOL.md contains no tier table, so these working definitions are used for the tier column:
+tier 1 = a fault that changes which data belong to which sample/group/study or reverses a factor (changes scientific use of the data);
+tier 2 = a wrong factual value (date, age, sex, count, identifier) in a field a user would read or compute from, shown from primary sources;
+tier 3 = text-only or format inconsistency with no effect on computation, or fault that lies in the original deposit/paper and is only carried over.

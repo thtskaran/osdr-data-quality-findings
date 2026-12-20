@@ -1,0 +1,56 @@
+B2 top Acta1 {'RR8_LVR_GC_LAR_YNG_GL5': 444722.0, 'RR8_LVR_FLT_ISS-T_OLD_FI17': 150877.0, 'RR8_LVR_VIV_LAR_YNG_VL1': 149495.0, 'RR8_LVR_FLT_ISS-T_OLD_FI16': 132048.0, 'RR8_LVR_VIV_ISS-T_OLD_VI14': 118714.0, 'RR8_LVR_VIV_ISS-T_OLD_VI16': 81028.0, 'RR8_LVR_BSL_ISS-T_YNG_BI16': 70166.0, 'RR8_LVR_FLT_LAR_YNG_FL2': 41954.0, 'RR8_LVR_FLT_ISS-T_YNG_FI10': 35522.0}
+ median 8.0 n>10000 17
+B3 236 top Alb {'Mmus_C57-6J_Quad_Euth_I_RNAlat_Rep2_M2': 607919.0, 'Mmus_C57-6J_Quad_Ket-Xyl_C_DI_ext1_Rep1_M27': 272505.0, 'Mmus_C57-6J_Quad_Euth_C_LN2_ext1_Rep1_M15': 208963.0, 'Mmus_C57-6J_Quad_Euth_C_DI_ext2_Rep2_M8': 169587.0}
+B4 medians others 262.0 1443.0 cols 30
+B5 759 GLDS-665_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv 35 Acta1 median raw 237850.79 cpm median 3989.1 Mbp median 103797.0
+B5 759 GLDS-665_rna-seq_RSEM_Unnormalized_Counts.csv 35 Acta1 median raw 220861.8 cpm median 4078.0 Mbp median 93190.0
+B5 758 GLDS-664_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv 35 Acta1 median raw 83.0 cpm median 1.3 Mbp median 1993.0
+B6 240 ['Mmus_BAL-TAL_DSKN_FLT_Rep8_F8']
+   ENSMUSG00000069045 [502.0] others range 0.0 2.0
+   ENSMUSG00000056673 [307.0] others range 1.0 9.0
+B6 566 ycols 3 ['1', '2', '3', '4', '5', '6', '7', '8', '9', '13', '14', '21']
+          1      2       3      4      5       6       7      8      9     13     14     21
+Xist  202.8  929.3  1107.8    0.1  836.2  1048.7  1100.1  420.8    0.4    0.6    0.4    0.4
+Y     164.0    0.0     0.0  233.9    0.2     0.0     0.0   90.5  205.9  205.1  242.1  200.8
+C14 hours {2: 4, 3: 6, 5: 8, 6: 29, 7: 3, 8: 1, 10: 2, 11: 3, 18: 59, 19: 58, 22: 2, 23: 2}
+ hour 2-3 rows 10 {'Light': 10} dates ['26-Oct-2014', '27-Oct-2014', '28-Oct-2014', '29-Oct-2014'] time range 2:21:39 3:19:05
+ light vs hour Parameter Value[Recording Light Cycle]  Dark  Light
+0                                                  
+2                                          0      4
+3                                          0      6
+5                                          0      8
+6                                          0     29
+7                                          0      3
+8                                          0      1
+10                                         0      2
+11                                         0      3
+18                                        59      0
+19                                        58      0
+22                                         2      0
+23                                         2      0
+C8 a_OSD-44_transcription-profiling_dna-microarray_affymetrix.txt (12, 17) ['Extract Name', 'Labeled Extract Name', 'Hybridization Assay Name', 'Scan Name'] ['GSM360125', 'GSM360126', 'GSM360127']
+F5 478 3-digit tags rows 4 distinct animals 1 ['455']
+F5 513 3-digit tags rows 3 distinct animals 2 ['162', '777']
+F5 515 3-digit tags rows 3 distinct animals 2 ['162', '777']
+F5 463 3-digit tags rows 2 distinct animals 2 ['162', '777']
+F5 464 3-digit tags rows 2 distinct animals 2 ['162', '777']
+F5 512 3-digit tags rows 2 distinct animals 2 ['162', '777']
+F5 525 3-digit tags rows 2 distinct animals 2 ['162', '777']
+576 tags with leading zero rows 4
+E1 spaced headings [(20, ['Comment [Sample_description]', 'Comment [Sample_source_name]', 'Comment [Sample_title]']), (36, ['Characteristics [BioSourceType]']), (46, ['Characteristics [age]', 'Comment [Sample_title]', 'Comment [Sample_description]']), (55, ['Characteristics [cell type]', 'Comment [Sample_source_name]', 'Comment [Sample_title]']), (56, ['Comment [Sample_source_name]', 'Characteristics [cell type]', 'Comment [Sample_title]']), (107, ['Comment [Sample_description]', 'Comment [Sample_source_name]', 'Comment [Sample_title]']), (124, ['Characteristics [cell type]', 'Characteristics [passage]']), (127, ['Comment [ENA_SAMPLE]', 'Comment [Sample_source_name]', 'Comment [Sample_title]']), (140, ['Comment [Sample_source_name]', 'Characteristics [individual identifier]', 'Comment [Sample_title]']), (157, ['Characteristics [Material Type]']), (159, ['Comment [Sample_source_name]', 'Comment [Sample_title]', 'Characteristics [organism part]']), (190, ['Comment [Sample_description]', 'Comment [Sample_source_name]', 'Comment [Sample_title]'])]
+F1 714 <StringArray>
+[         'Mouse.Habitat.Unit.1..MHU.1....Ground.Control...1G.on.Earth',
+ 'Mouse.Habitat.Unit.1..MHU.1....Space.Flight...1G.with.centrifugation',
+                     'Mouse.Habitat.Unit.1..MHU.1....Space.Flight...uG',
+          'Mouse.Habitat.Unit.4..MHU.4....Ground.Control...1G.on.Earth']
+Length: 4, dtype: str
+F1 136 <StringArray>
+['(97,000 pascal)', '(50,000 pascal)',
+ '(50,000 pascal + O2 to 21,000 pascal)']
+Length: 3, dtype: str
+F1 304 <StringArray>
+[  '(Wild Type & Cesium-137 Gamma Radiation & 6 gray)',
+ '(Wild Type & Cesium-137 Gamma Radiation & 8.8 gray)',
+    '(Parp1-/- & Cesium-137 Gamma Radiation & 6 gray)',
+              '(Wild Type & sham-irradiated & 0 gray)']
+Length: 4, dtype: str

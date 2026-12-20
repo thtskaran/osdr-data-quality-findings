@@ -1,0 +1,10 @@
+GSM5691012: mean r with other A11 0.8650; with JSC reps 1-4 0.9407; with A12+A17 0.9322
+GSM5691016: mean r with other A11 0.9174; with JSC reps 1-4 0.9440; with A12+A17 0.9392
+GSM5691020: mean r with other A11 0.9084; with JSC reps 1-4 0.9192; with A12+A17 0.9281
+GSM5691024: mean r with other A11 0.8363; with JSC reps 1-4 0.8252; with A12+A17 0.8391
+            read_depth  rrna_contamination  rin  gene_detected_gt10  uniquely_mapped_percent  multimapped_percent  num_uniquely_aligned
+sample                                                                                                                                 
+GSM5691012    60390490                3.37  NaN               19362                    71.35                 8.06              38725360
+GSM5691016    64843946                0.43  NaN               19794                    85.05                 4.50              51771986
+GSM5691020    61391648                0.41  NaN               19981                    83.61                 3.88              48057069
+GSM5691024    58616046                0.53  NaN               19537                    74.81                 4.00              41242204

@@ -1,0 +1,14 @@
+====================================================================================================
+N38  OSD-511  --  dissection date of three flight animals is 18-Jan-2019, against 16-Jan-2019 elsewhere
+script run: 2026-12-20 02:01:43 UTC
+====================================================================================================
+OSD-511 FL_LAR rows: 10; dates: ['16-Jan-2019', '18-Jan-2019']
+  source name  date in OSD-511  date in OSD-379
+  FL_LAR_03    18-Jan-2019      16-Jan-2019    
+  FL_LAR_11    18-Jan-2019      16-Jan-2019    
+  FL_LAR_17    18-Jan-2019      16-Jan-2019    
+
+Test applied: exactly FL_LAR_03, 11 and 17 differ (18-Jan against 16-Jan-2019 in OSD-379)
+(downloaded 2.35 MB in 20 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

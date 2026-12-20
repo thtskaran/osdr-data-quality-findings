@@ -1,0 +1,80 @@
+== NASA SampleTable groups
+  Cobalt.60.gamma.radiation...20.minute...Wild.Type: n=2
+  Cobalt.60.gamma.radiation...90.minute...Wild.Type: n=2
+  Cobalt.60.gamma.radiation...180.minute...Wild.Type: n=2
+  Cobalt.60.gamma.radiation...360.minute...Wild.Type: n=2
+  Cobalt.60.gamma.radiation...720.minute...Wild.Type: n=2
+  Cobalt.60.gamma.radiation...1440.minute...Wild.Type: n=2
+  non.irradiated...Not.Applicable...Wild.Type: n=12
+  Cobalt.60.gamma.radiation...20.minute...sog1.1: n=2
+  Cobalt.60.gamma.radiation...90.minute...sog1.1: n=2
+  Cobalt.60.gamma.radiation...180.minute...sog1.1: n=2
+  Cobalt.60.gamma.radiation...360.minute...sog1.1: n=2
+  Cobalt.60.gamma.radiation...720.minute...sog1.1: n=2
+  Cobalt.60.gamma.radiation...1440.minute...sog1.1: n=2
+  non.irradiated...Not.Applicable...sog1.1: n=12
+
+== mock samples: NASA study-table factor values vs GEO (s_OSD-510.txt, columns "Factor Value[Ionizing Radiation]", "Factor Value[Time of Sample Collection After Treatment]" + Unit)
+  GSM3072314 | NASA source name gIR_vs_mock_DREMmodel_wt_rep1_20min_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 20min
+  GSM3072315 | NASA source name gIR_vs_mock_DREMmodel_wt_rep2_20min_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 20min
+  GSM3072316 | NASA source name gIR_vs_mock_DREMmodel_wt_rep1_1h30min_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 1h30min
+  GSM3072317 | NASA source name gIR_vs_mock_DREMmodel_wt_rep2_1h30min_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 1h30min
+  GSM3072318 | NASA source name gIR_vs_mock_DREMmodel_wt_rep1_3h_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 3h
+  GSM3072319 | NASA source name gIR_vs_mock_DREMmodel_wt_rep2_3h_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 3h
+  GSM3072320 | NASA source name gIR_vs_mock_DREMmodel_wt_rep1_6h_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 6h
+  GSM3072321 | NASA source name gIR_vs_mock_DREMmodel_wt_rep2_6h_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 6h
+  GSM3072322 | NASA source name gIR_vs_mock_DREMmodel_wt_rep1_12h_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 12h
+  GSM3072323 | NASA source name gIR_vs_mock_DREMmodel_wt_rep2_12h_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 12h
+  GSM3072324 | NASA source name gIR_vs_mock_DREMmodel_wt_rep1_24h_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 24h
+  GSM3072325 | NASA source name gIR_vs_mock_DREMmodel_wt_rep2_24h_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 24h
+  GSM3072338 | NASA source name gIR_vs_mock_DREMmodel_sog1-1_rep1_20min_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 20min
+  GSM3072339 | NASA source name gIR_vs_mock_DREMmodel_sog1-1_rep2_20min_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 20min
+  GSM3072340 | NASA source name gIR_vs_mock_DREMmodel_sog1-1_rep1_1h30min_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 1h30min
+  GSM3072341 | NASA source name gIR_vs_mock_DREMmodel_sog1-1_rep2_1h30min_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 1h30min
+  GSM3072342 | NASA source name gIR_vs_mock_DREMmodel_sog1-1_rep1_3h_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 3h
+  GSM3072343 | NASA source name gIR_vs_mock_DREMmodel_sog1-1_rep2_3h_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 3h
+  GSM3072344 | NASA source name gIR_vs_mock_DREMmodel_sog1-1_rep1_6h_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 6h
+  GSM3072345 | NASA source name gIR_vs_mock_DREMmodel_sog1-1_rep2_6h_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 6h
+  GSM3072346 | NASA source name gIR_vs_mock_DREMmodel_sog1-1_rep1_12h_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 12h
+  GSM3072347 | NASA source name gIR_vs_mock_DREMmodel_sog1-1_rep2_12h_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 12h
+  GSM3072348 | NASA source name gIR_vs_mock_DREMmodel_sog1-1_rep1_24h_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 24h
+  GSM3072349 | NASA source name gIR_vs_mock_DREMmodel_sog1-1_rep2_24h_-y | NASA time value '' unit 'Not Applicable' | GEO: mock, time after ir 24h
+  (irradiated samples with a time value in NASA: 24 of 24)
+
+== Group.Mean check for the mock groups
+  Group.Mean_(non-irradiated & Not Applicable & Wild Type): n=12 (GSM3072314..GSM3072325); max |recomputed - NASA| = 3.64e-10
+  Group.Mean_(non-irradiated & Not Applicable & sog1-1): n=12 (GSM3072338..GSM3072349); max |recomputed - NASA| = 2.62e-10
+
+== NASA reported genes, Adj.p.value < 0.05, irradiated time point vs pooled mocks of the same genotype
+  Adj.p.value_(Cobalt-60 gamma radiation & 1440 minute & Wild Type)v(non-irradiated & Not Applicable & Wild Type): 2234
+  Adj.p.value_(Cobalt-60 gamma radiation & 1440 minute & sog1-1)v(non-irradiated & Not Applicable & sog1-1): 3942
+  Adj.p.value_(Cobalt-60 gamma radiation & 180 minute & Wild Type)v(non-irradiated & Not Applicable & Wild Type): 6206
+  Adj.p.value_(Cobalt-60 gamma radiation & 180 minute & sog1-1)v(non-irradiated & Not Applicable & sog1-1): 588
+  Adj.p.value_(Cobalt-60 gamma radiation & 20 minute & Wild Type)v(non-irradiated & Not Applicable & Wild Type): 3716
+  Adj.p.value_(Cobalt-60 gamma radiation & 20 minute & sog1-1)v(non-irradiated & Not Applicable & sog1-1): 5004
+  Adj.p.value_(Cobalt-60 gamma radiation & 360 minute & Wild Type)v(non-irradiated & Not Applicable & Wild Type): 6984
+  Adj.p.value_(Cobalt-60 gamma radiation & 360 minute & sog1-1)v(non-irradiated & Not Applicable & sog1-1): 469
+  Adj.p.value_(Cobalt-60 gamma radiation & 720 minute & Wild Type)v(non-irradiated & Not Applicable & Wild Type): 3340
+  Adj.p.value_(Cobalt-60 gamma radiation & 720 minute & sog1-1)v(non-irradiated & Not Applicable & sog1-1): 597
+  Adj.p.value_(Cobalt-60 gamma radiation & 90 minute & Wild Type)v(non-irradiated & Not Applicable & Wild Type): 6903
+  Adj.p.value_(Cobalt-60 gamma radiation & 90 minute & sog1-1)v(non-irradiated & Not Applicable & sog1-1): 2317
+
+== CLAIM-RELATED: Wild Type mocks (12), does collection time structure them?: 20414 genes; pseudo-F of true time pairing = 2.228; rank 1 of 10395 pairings -> p = 0.0001; median pairing pseudo-F 0.961, max 2.228
+   pseudo-F of rep1 vs rep2 grouping (2 groups of 6): 0.664
+   mean Pearson r, same-time pairs 0.9796 (n=6), different-time pairs 0.9671 (n=60)
+   mean r between time groups: 20min-20min: 0.9776; 20min-1h30min: 0.9554; 20min-3h: 0.9527; 20min-6h: 0.9500; 20min-12h: 0.9565; 20min-24h: 0.9501; 1h30min-1h30min: 0.9806; 1h30min-3h: 0.9730; 1h30min-6h: 0.9696; 1h30min-12h: 0.9694; 1h30min-24h: 0.9684; 3h-3h: 0.9822; 3h-6h: 0.9783; 3h-12h: 0.9756; 3h-24h: 0.9770; 6h-6h: 0.9780; 6h-12h: 0.9761; 6h-24h: 0.9785; 12h-12h: 0.9763; 12h-24h: 0.9764; 24h-24h: 0.9827
+
+== POSITIVE CONTROL: Wild Type irradiated (12), time after irradiation: 20961 genes; pseudo-F of true time pairing = 5.170; rank 1 of 10395 pairings -> p = 0.0001; median pairing pseudo-F 0.972, max 5.170
+   pseudo-F of rep1 vs rep2 grouping (2 groups of 6): 0.385
+   mean Pearson r, same-time pairs 0.9807 (n=6), different-time pairs 0.9404 (n=60)
+   mean r between time groups: 20min-20min: 0.9827; 20min-1h30min: 0.9358; 20min-3h: 0.9110; 20min-6h: 0.9019; 20min-12h: 0.9235; 20min-24h: 0.9295; 1h30min-1h30min: 0.9808; 1h30min-3h: 0.9562; 1h30min-6h: 0.9365; 1h30min-12h: 0.9326; 1h30min-24h: 0.9325; 3h-3h: 0.9808; 3h-6h: 0.9678; 3h-12h: 0.9520; 3h-24h: 0.9444; 6h-6h: 0.9789; 6h-12h: 0.9644; 6h-24h: 0.9488; 12h-12h: 0.9814; 12h-24h: 0.9689; 24h-24h: 0.9793
+
+== CLAIM-RELATED: sog1-1 mocks (12), does collection time structure them?: 20792 genes; pseudo-F of true time pairing = 2.493; rank 2 of 10395 pairings -> p = 0.0002; median pairing pseudo-F 0.943, max 2.514
+   pseudo-F of rep1 vs rep2 grouping (2 groups of 6): 0.739
+   mean Pearson r, same-time pairs 0.9777 (n=6), different-time pairs 0.9615 (n=60)
+   mean r between time groups: 20min-20min: 0.9749; 20min-1h30min: 0.9377; 20min-3h: 0.9440; 20min-6h: 0.9335; 20min-12h: 0.9413; 20min-24h: 0.9363; 1h30min-1h30min: 0.9718; 1h30min-3h: 0.9705; 1h30min-6h: 0.9699; 1h30min-12h: 0.9675; 1h30min-24h: 0.9643; 3h-3h: 0.9776; 3h-6h: 0.9777; 3h-12h: 0.9765; 3h-24h: 0.9723; 6h-6h: 0.9805; 6h-12h: 0.9778; 6h-24h: 0.9726; 12h-12h: 0.9828; 12h-24h: 0.9802; 24h-24h: 0.9785
+
+== POSITIVE CONTROL: sog1-1 irradiated (12), time after irradiation: 20787 genes; pseudo-F of true time pairing = 3.656; rank 1 of 10395 pairings -> p = 0.0001; median pairing pseudo-F 0.951, max 3.656
+   pseudo-F of rep1 vs rep2 grouping (2 groups of 6): 0.415
+   mean Pearson r, same-time pairs 0.9766 (n=6), different-time pairs 0.9456 (n=60)
+   mean r between time groups: 20min-20min: 0.9789; 20min-1h30min: 0.9324; 20min-3h: 0.9307; 20min-6h: 0.9219; 20min-12h: 0.9333; 20min-24h: 0.9183; 1h30min-1h30min: 0.9762; 1h30min-3h: 0.9664; 1h30min-6h: 0.9620; 1h30min-12h: 0.9560; 1h30min-24h: 0.9328; 3h-3h: 0.9726; 3h-6h: 0.9708; 3h-12h: 0.9630; 3h-24h: 0.9331; 6h-6h: 0.9809; 6h-12h: 0.9745; 6h-24h: 0.9426; 12h-12h: 0.9822; 12h-24h: 0.9466; 24h-24h: 0.9685

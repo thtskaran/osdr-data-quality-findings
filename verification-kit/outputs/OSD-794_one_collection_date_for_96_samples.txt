@@ -1,0 +1,60 @@
+====================================================================================================
+LB13  OSD-794  --  one collection date, 06-Feb-2017, for all 96 samples; the paper gives 11 dates
+script run: 2026-12-20 02:02:39 UTC
+====================================================================================================
+NASA: 96 samples; distinct collection dates: ['06-Feb-2017']
+ENA PRJNA545796: 96 runs; distinct collection dates: 13
+  collection date (ENA)  runs
+  2016-03-15             1   
+  2016-12-14             5   
+  2016-12-16             12  
+  2016-12-28             7   
+  2017-02-06             10  
+  2017-03-15             13  
+  2017-03-16             6   
+  2017-05-16             3   
+  2017-05-30             14  
+  2017-06-08             6   
+  2017-06-12             8   
+  2017-06-14             2   
+  2017-06-26             9   
+
+--- The 86 rows where NASA's date differs from the paper's Table 1: 68 where the paper and the archive agree, 18 where they do not
+Rows where paper and archive disagree (sample, NASA, paper's Table 1, archive):
+  sample  NASA         paper Table 1  archive (ENA)
+  JC-001  06-Feb-2017  2016-12-28     2016-12-16   
+  JC-002  06-Feb-2017  2016-12-14     2016-12-16   
+  JC-005  06-Feb-2017  2017-05-16     2017-03-16   
+  JC-006  06-Feb-2017  2017-05-30     2017-03-16   
+  JC-013  06-Feb-2017  2016-12-28     2016-12-16   
+  JC-018  06-Feb-2017  2016-12-28     2016-12-16   
+  JC-019  06-Feb-2017  2016-12-14     2016-12-16   
+  JC-023  06-Feb-2017  2016-12-28     2016-12-16   
+  JC-024  06-Feb-2017  2016-12-14     2016-12-16   
+  JC-027  06-Feb-2017  2017-05-16     2017-03-16   
+  JC-028  06-Feb-2017  2017-05-30     2017-03-16   
+  JC-034  06-Feb-2017  2016-12-28     2016-12-16   
+  JC-035  06-Feb-2017  2017-03-15     2016-03-15   
+  JC-038  06-Feb-2017  2016-12-28     2016-12-16   
+  JC-039  06-Feb-2017  2016-12-14     2016-12-16   
+  JC-043  06-Feb-2017  2017-06-26     2017-05-16   
+  JC-044  06-Feb-2017  2016-12-28     2016-12-16   
+  JC-045  06-Feb-2017  2016-12-14     2016-12-16   
+Rows where paper and archive agree: JC-004, JC-007, JC-008, JC-009, JC-010, JC-011, JC-012, JC-015, JC-016, JC-017, JC-021, JC-022, JC-026, JC-029, JC-030, JC-031, JC-032, JC-033, JC-036, JC-037, JC-040, JC-041, JC-042, JC-047, JC-048, JC-049, JC-050, JC-052, JC-053, JC-054, JC-055, JC-056, JC-057, JC-058, JC-059, JC-060, JC-061, JC-063, JC-064, JC-065, JC-066, JC-067, JC-069, JC-070, JC-071, JC-072, JC-074, JC-075, JC-076, JC-077, JC-078, JC-079, JC-080, JC-081, JC-082, JC-083, JC-084, JC-085, JC-086, JC-087, JC-088, JC-089, JC-090, JC-091, JC-092, JC-093, JC-095, JC-096
+  samples in NASA's table: 96   [the report states: 96]  agrees
+  distinct collection dates in NASA's table: 1   [the report states: 1]  agrees
+  samples in the paper's Table 1 (as transcribed): 96   [the report states: 96]  agrees
+  distinct sampling dates in the paper's Table 1: 11   [the report states: 11]  agrees
+  distinct collection dates in ENA: 13   [the report states: 13]  agrees
+  rows where NASA's date differs from the paper's: 86   [the report states: 86]  agrees
+    of these, the archive agrees with the paper: 68   [the report states: 68]  agrees
+    of these, the archive disagrees with the paper: 18   [the report states: 18]  agrees
+  samples (of 96) where the archive's date equals the paper's: 78   [the report states: 78]  agrees
+  SET-3 samples where NASA's date equals the paper's: 10   [the report states: 10]  agrees
+  the 18 rows where paper and archive disagree: ['JC-001', 'JC-002', 'JC-005', 'JC-006', 'JC-013', 'JC-018', 'JC-019', 'JC-023', 'JC-024', 'JC-027', 'JC-028', 'JC-034', 'JC-035', 'JC-038', 'JC-039', 'JC-043', 'JC-044', 'JC-045']   [the report states: ['JC-001', 'JC-002', 'JC-005', 'JC-006', 'JC-013', 'JC-018', 'JC-019', 'JC-023', 'JC-024', 'JC-027', 'JC-028', 'JC-034', 'JC-035', 'JC-038', 'JC-039', 'JC-043', 'JC-044', 'JC-045']]  agrees
+
+Test applied: NASA gives one date to all 96 samples while ENA records 13 distinct dates and the paper's Table 1 gives 11; the 86 rows that differ from the paper split 68 and 18 against the archive
+Counts compared with the report: 11 of 11 agree.
+(downloaded 0.22 MB in 8 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

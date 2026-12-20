@@ -1,0 +1,17 @@
+== OSD-61: Ptn (pleiotrophin, the transgene) in NASA's normalized expression, columns named as NASA names them
+GLDS-61_array_normalized_expression_probeset_GLmicroarray.csv
+Ptn probe0 PTN-OSF1_FLT_Rep1=8.03 | PTN-OSF1_FLT_Rep2=8.18 | WT_FLT_Rep1=8.52 | PTN-OSF1_GC_Rep1=8.43 | PTN-OSF1_GC_Rep2=9.04 | WT_GC_Rep1=8.41
+Ptn probe1 PTN-OSF1_FLT_Rep1=4.54 | PTN-OSF1_FLT_Rep2=4.65 | WT_FLT_Rep1=4.54 | PTN-OSF1_GC_Rep1=4.64 | PTN-OSF1_GC_Rep2=5.07 | WT_GC_Rep1=4.52
+Ptn probe2 PTN-OSF1_FLT_Rep1=9.98 | PTN-OSF1_FLT_Rep2=10.27 | WT_FLT_Rep1=10.51 | PTN-OSF1_GC_Rep1=10.61 | PTN-OSF1_GC_Rep2=11.07 | WT_GC_Rep1=10.62
+Krt14 probe0 PTN-OSF1_FLT_Rep1=12.02 | PTN-OSF1_FLT_Rep2=12.00 | WT_FLT_Rep1=11.39 | PTN-OSF1_GC_Rep1=11.76 | PTN-OSF1_GC_Rep2=12.02 | WT_GC_Rep1=11.64
+Krt14 probe1 PTN-OSF1_FLT_Rep1=12.34 | PTN-OSF1_FLT_Rep2=12.34 | WT_FLT_Rep1=11.78 | PTN-OSF1_GC_Rep1=12.18 | PTN-OSF1_GC_Rep2=12.36 | WT_GC_Rep1=12.00
+== OSD-29: osteogenic markers by column
+GLDS-29_array_normalized_expression_probeset_GLmicroarray.csv
+Bglap probe0 FLT_1G_not-ind=8.23 | FLT_1G_os-ind=8.21 | FLT_uG_not-ind=8.47 | FLT_uG_os-ind=8.79 | GC_not-ind=8.41 | GC_os-ind=8.51 | VIV_not-ind=8.21 | VIV_os-ind=8.22
+Ibsp probe0 FLT_1G_not-ind=8.14 | FLT_1G_os-ind=6.10 | FLT_uG_not-ind=8.58 | FLT_uG_os-ind=7.98 | GC_not-ind=6.38 | GC_os-ind=7.64 | VIV_not-ind=6.55 | VIV_os-ind=6.49
+Alpl probe0 FLT_1G_not-ind=7.78 | FLT_1G_os-ind=7.60 | FLT_uG_not-ind=7.92 | FLT_uG_os-ind=7.79 | GC_not-ind=7.51 | GC_os-ind=7.84 | VIV_not-ind=7.31 | VIV_os-ind=7.61
+Sp7 probe0 FLT_1G_not-ind=7.34 | FLT_1G_os-ind=6.99 | FLT_uG_not-ind=7.24 | FLT_uG_os-ind=6.99 | GC_not-ind=6.98 | GC_os-ind=7.19 | VIV_not-ind=6.82 | VIV_os-ind=6.76
+Dmp1 probe0 FLT_1G_not-ind=7.48 | FLT_1G_os-ind=7.27 | FLT_uG_not-ind=7.50 | FLT_uG_os-ind=7.44 | GC_not-ind=7.50 | GC_os-ind=7.37 | VIV_not-ind=7.20 | VIV_os-ind=7.31
+Spp1 probe0 FLT_1G_not-ind=13.32 | FLT_1G_os-ind=13.48 | FLT_uG_not-ind=13.40 | FLT_uG_os-ind=13.43 | GC_not-ind=13.43 | GC_os-ind=13.51 | VIV_not-ind=13.38 | VIV_os-ind=13.40
+Col1a1 probe0 FLT_1G_not-ind=12.61 | FLT_1G_os-ind=12.63 | FLT_uG_not-ind=12.57 | FLT_uG_os-ind=12.82 | GC_not-ind=12.65 | GC_os-ind=12.75 | VIV_not-ind=12.53 | VIV_os-ind=12.63
+Phex probe0 FLT_1G_not-ind=7.16 | FLT_1G_os-ind=6.73 | FLT_uG_not-ind=7.06 | FLT_uG_os-ind=6.98 | GC_not-ind=6.47 | GC_os-ind=6.73 | VIV_not-ind=6.99 | VIV_os-ind=6.72

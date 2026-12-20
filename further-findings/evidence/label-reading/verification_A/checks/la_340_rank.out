@@ -1,0 +1,13 @@
+('Mlh1+/+', 'Fe-56 ion radiation', '0.1 gray') n 4 NASA pairing = rank pairing: 2 of 4 | ENA pairing = rank pairing: 2 | same animals in group by both: True
+('Mlh1+/+', 'Fe-56 ion radiation', '1 gray') n 3 NASA pairing = rank pairing: 3 of 3 | ENA pairing = rank pairing: 3 | same animals in group by both: True
+('Mlh1+/+', 'cesium-137 gamma radiation', '0 gray') n 1 NASA pairing = rank pairing: 1 of 1 | ENA pairing = rank pairing: 1 | same animals in group by both: True
+('Mlh1+/+', 'cesium-137 gamma radiation', '1 gray') n 2 NASA pairing = rank pairing: 2 of 2 | ENA pairing = rank pairing: 0 | same animals in group by both: True
+('Mlh1+/+', 'cesium-137 gamma radiation', '2.5 gray') n 2 NASA pairing = rank pairing: 2 of 2 | ENA pairing = rank pairing: 0 | same animals in group by both: True
+('Mlh1+/+', 'sham-irradiated', '0 gray') n 3 NASA pairing = rank pairing: 3 of 3 | ENA pairing = rank pairing: 0 | same animals in group by both: True
+('Mlh1+/-', 'Fe-56 ion radiation', '0.1 gray') n 7 NASA pairing = rank pairing: 7 of 7 | ENA pairing = rank pairing: 0 | same animals in group by both: True
+('Mlh1+/-', 'Fe-56 ion radiation', '1 gray') n 11 NASA pairing = rank pairing: 11 of 11 | ENA pairing = rank pairing: 0 | same animals in group by both: True
+('Mlh1+/-', 'cesium-137 gamma radiation', '1 gray') n 11 NASA pairing = rank pairing: 11 of 11 | ENA pairing = rank pairing: 0 | same animals in group by both: True
+('Mlh1+/-', 'cesium-137 gamma radiation', '2.5 gray') n 1 NASA pairing = rank pairing: 1 of 1 | ENA pairing = rank pairing: 1 | same animals in group by both: True
+('Mlh1+/-', 'sham-irradiated', '0 gray') n 7 NASA pairing = rank pairing: 5 of 7 | ENA pairing = rank pairing: 1 | same animals in group by both: True
+TOTAL rows 52 NASA = rank pairing 48 ENA = rank pairing 8
+rows where ENA animal differs from NASA animal: 41  of which sex differs: 16

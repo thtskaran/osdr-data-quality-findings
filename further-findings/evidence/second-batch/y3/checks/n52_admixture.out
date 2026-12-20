@@ -1,0 +1,33 @@
+
+######## OSD-515: 25 samples; genes found per set: {'adipose': 10, 'adrenal': 10, 'blood': 5, 'heart': 11, 'liver': 10, 'lung': 5, 'muscle': 14, 'pancreas': 4, 'thymus_T': 10}
+FLAGGED (foreign set, fold>=5 & z>=5):
+Empty DataFrame
+Columns: [sample, set, share, fold, z]
+Index: []
+own-tissue sets flagged HIGH (should be none): 0
+foreign (sample,set) pairs: 175, flagged 0 (0.000%)
+
+######## OSD-512: 27 samples; genes found per set: {'adipose': 10, 'adrenal': 12, 'blood': 5, 'heart': 10, 'liver': 10, 'lung': 4, 'muscle': 14, 'pancreas': 5, 'thymus_T': 9}
+FLAGGED (foreign set, fold>=5 & z>=5):
+Empty DataFrame
+Columns: [sample, set, share, fold, z]
+Index: []
+own-tissue sets flagged HIGH (should be none): 0
+foreign (sample,set) pairs: 216, flagged 0 (0.000%)
+
+--- claimed samples OSD-515: scores by set (share x1000, fold vs median, z)
+  RR23_TMS_GC_G7 muscle:1.89/24.7/2.4  heart:0.692/2.5/0.7  liver:0.00359/1.1/0.3  adipose:4.96/2.7/1.0  blood:2.37/1.9/0.7  lung:0.00267/0.2/-0.8  pancreas:0.0003/0.5/-1.3
+  RR23_TMS_VIV_V7 muscle:2.39/31.3/2.6  heart:0.49/1.8/0.4  liver:0.00698/2.2/1.7  adipose:4.85/2.7/1.0  blood:5.66/4.6/1.6  lung:0.592/34.8/1.5  pancreas:0.000447/0.7/-0.6
+  RR23_TMS_VIV_V9 muscle:0.442/5.8/1.3  heart:1.77/6.3/1.4  liver:0.0043/1.4/0.7  adipose:9.75/5.4/1.7  blood:3.6/3.0/1.1  lung:1.26/73.9/1.9  pancreas:0.000534/0.9/-0.3
+  RR23_TMS_FLT_F7 muscle:1.57/20.6/2.3  heart:0.588/2.1/0.6  liver:0.00196/0.6/-1.0  adipose:3.72/2.0/0.7  blood:7.8/6.4/2.0  lung:1.75/103.2/2.0  pancreas:0.000131/0.2/-2.6
+  RR23_TMS_FLT_F8 muscle:2.74/35.8/2.7  heart:0.378/1.4/0.2  liver:0.00319/1.0/0.0  adipose:5.44/3.0/1.1  blood:12/9.8/2.4  lung:1.76/103.3/2.0  pancreas:0.000303/0.5/-1.3
+  RR23_TMS_FLT_F9 muscle:2.8/36.7/2.7  heart:2.06/7.4/1.5  liver:0.00657/2.1/1.6  adipose:10.1/5.5/1.8  blood:4.74/3.9/1.4  lung:1.74/102.1/2.0  pancreas:0.000187/0.3/-2.1
+
+--- claimed samples OSD-512: scores by set (share x1000, fold vs median, z)
+  RR23_ADR_FLT_F5 muscle:0.0688/1.3/0.5  heart:0.0237/0.6/-3.3  liver:42/362.8/2.1  adipose:4.43/0.4/-5.3  blood:0.337/0.4/-1.6  lung:0.000629/0.5/-2.1  pancreas:5.27e-05/0.2/-1.0
+  RR23_ADR_FLT_F7 muscle:0.0727/1.4/0.6  heart:0.0347/0.8/-1.0  liver:20.5/177.2/1.9  adipose:7.57/0.8/-1.8  blood:0.536/0.7/-0.7  lung:0.000937/0.8/-0.8  pancreas:0.000241/0.8/-0.1
+  RR23_ADR_GC_G1_techrep1 muscle:0.0773/1.4/0.7  heart:0.065/1.6/2.8  liver:19.1/164.9/1.8  adipose:9.14/0.9/-0.6  blood:0.386/0.5/-1.4  lung:0.00119/1.0/-0.0  pancreas:0.000271/0.9/-0.1
+  RR23_ADR_GC_G9 muscle:0.0755/1.4/0.7  heart:0.048/1.2/1.0  liver:13.7/118.4/1.7  adipose:11.4/1.1/0.8  blood:0.722/0.9/-0.1  lung:0.000975/0.8/-0.7  pancreas:4.16e-05/0.1/-1.1
+  RR23_ADR_VIV_V1 muscle:0.0323/0.6/-1.0  heart:0.04/1.0/-0.1  liver:12.4/107.5/1.7  adipose:9.25/0.9/-0.5  blood:1.19/1.5/0.8  lung:0.00143/1.2/0.6  pancreas:0.000291/1.0/0.0
+  RR23_ADR_VIV_V4 muscle:0.0392/0.7/-0.6  heart:0.0468/1.1/0.8  liver:7.89/68.2/1.5  adipose:11.3/1.1/0.8  blood:1.72/2.2/1.6  lung:0.0012/1.0/0.0  pancreas:0.00059/2.0/0.6
+  RR23_ADR_VIV_V5 muscle:0.0332/0.6/-0.9  heart:0.0366/0.9/-0.7  liver:15.5/133.7/1.8  adipose:9.35/0.9/-0.5  blood:0.877/1.1/0.2  lung:0.00169/1.4/1.1  pancreas:9.53e-05/0.3/-0.7

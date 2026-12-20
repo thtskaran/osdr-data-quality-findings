@@ -1,0 +1,12 @@
+run        NASA_sample(i_/a_ file)  archive_sample(ENA/GEO)   archive_GSM  reads(spots)
+SRR1781971 controlHm                controlHm (5hmC, static)  GSM1598200   74,141,919
+SRR1781972 controlHm                controlHm                 GSM1598200   73,367,430
+SRR1781973 controlMe                microgHm  (5hmC, uG)      GSM1598201   46,540,517   <- mismatch
+SRR1781974 controlMe                microgHm                  GSM1598201   28,315,398   <- mismatch
+SRR1781975 microgHm                 controlMe (5mC, static)   GSM1598202   97,603,929   <- mismatch
+SRR1781976 microgHm                 controlMe                 GSM1598202   44,201,087   <- mismatch
+SRR1781977 microgMe                 microgMe                  GSM1598203   48,252,771
+SRR1781978 microgMe                 microgMe                  GSM1598203   46,246,117
+Paper (Chowdhury 2016 PLoS One, PMC4731572) totals: 5mC static 2.8e8, uG 1.8e8; 5hmC static 2.7e8, uG 1.4e8 reads.
+Sum of 2x spots, archive mapping: controlMe 283.6M, microgMe 189.0M, controlHm 295.0M, microgHm 149.7M  (all match paper)
+Sum of 2x spots, NASA mapping:    controlMe 149.7M (paper 280M), microgHm 283.6M (paper 140M)  (do not match)

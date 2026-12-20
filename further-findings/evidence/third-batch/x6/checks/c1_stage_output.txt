@@ -1,0 +1,25 @@
+(18952, 27) 18
+Lsp1alpha 1; Lsp1beta 1; Lsp1gamma 1; Lsp2 1; Lcp1 1; Lcp2 1; Lcp3 1; Lcp4 1; Fbp1 1; Yp1 1; Yp2 1; Yp3 1; 
+['Lcp3', 'Lcp2', 'Lcp4', 'Lcp1', 'Fbp1', 'Lsp1alpha', 'Lsp1gamma', 'Lsp1beta', 'Lsp2'] ['Yp1', 'Yp2', 'Yp3']
+                           larval_mean  ... runsheet_file
+FLT_3rd-Instar-Larva_Rep1         9.71  ...     GSM588948
+FLT_3rd-Instar-Larva_Rep2         9.96  ...     GSM588947
+FLT_3rd-Instar-Larva_Rep3         9.45  ...     GSM588946
+FLT_3rd-Instar-Larva_Rep4        13.53  ...     GSM588945
+FLT_3rd-Instar-Larva_Rep5        13.43  ...     GSM588944
+FLT_3rd-Instar-Larva_Rep6        13.42  ...     GSM588943
+FLT_Adult_Rep1                   13.03  ...     GSM588942
+FLT_Adult_Rep2                   13.24  ...     GSM588941
+FLT_Adult_Rep3                   13.28  ...     GSM588940
+GC_3rd-Instar-Larva_Rep1          9.26  ...     GSM588939
+GC_3rd-Instar-Larva_Rep2          9.09  ...     GSM588938
+GC_3rd-Instar-Larva_Rep3          9.19  ...     GSM588937
+GC_3rd-Instar-Larva_Rep4         12.10  ...     GSM588936
+GC_3rd-Instar-Larva_Rep5         12.07  ...     GSM588935
+GC_3rd-Instar-Larva_Rep6         11.56  ...     GSM588934
+GC_Adult_Rep1                    11.69  ...     GSM588933
+GC_Adult_Rep2                    12.40  ...     GSM588932
+GC_Adult_Rep3                    12.20  ...     GSM588931
+
+[18 rows x 7 columns]
+mismatch stage: 12

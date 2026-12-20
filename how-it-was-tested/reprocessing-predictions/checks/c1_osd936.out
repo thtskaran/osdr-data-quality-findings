@@ -1,0 +1,9 @@
+(25044, 7) ['1g_1', 's-microg_1h', 's-microg_24h', 's-microg_1h_laminin', 's-microg_24h_laminin', '1g_laminin_1', '1g_laminin_2']
+genes mean>=10: 18483
+5a: r(1h_laminin - 1h, laminin effect) = 0.730 ; rho = 0.659
+pairs not using dl samples as both members:  {('1g_1', 's-microg_1h'): np.float64(-0.229), ('s-microg_1h', '1g_1'): np.float64(0.229), ('s-microg_1h', 's-microg_24h'): np.float64(0.196), ('s-microg_1h', 's-microg_24h_laminin'): np.float64(-0.829), ('s-microg_1h', '1g_laminin_1'): np.float64(-0.777), ('s-microg_1h', '1g_laminin_2'): np.float64(-0.787), ('s-microg_24h', 's-microg_1h'): np.float64(-0.196), ('s-microg_24h_laminin', 's-microg_1h'): np.float64(0.829), ('1g_laminin_1', 's-microg_1h'): np.float64(0.777), ('1g_laminin_2', 's-microg_1h'): np.float64(0.787)}
+r(dx,dl) rank among all 42 ordered pairs: 12
+5b: LOO correct on 6 undisputed: 6/6
+permutation over 20 labelings: P(LOO correct >= 6) = 0.100; distribution [2 4 8 2 0 2 2]
+disputed sample: nearest centroid = LAMININ (distance to laminin 4.50, to non-coated 60.58)
+note: non-coated training samples include 1 h; laminin training samples have no 1 h sample

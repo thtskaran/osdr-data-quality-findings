@@ -1,0 +1,20 @@
+Mmus_C57-6J_SPL_FLT_1G_Rep1_ag1    Space.Flight...1G.by.centrifugation
+Mmus_C57-6J_SPL_FLT_1G_Rep2_ag2    Space.Flight...1G.by.centrifugation
+Mmus_C57-6J_SPL_FLT_1G_Rep3_ag3    Space.Flight...1G.by.centrifugation
+Mmus_C57-6CR_SPL_GC_1G_Rep1_gc1           Ground.Control...1G.on.Earth
+Mmus_C57-6CR_SPL_GC_1G_Rep2_gc2           Ground.Control...1G.on.Earth
+Mmus_C57-6CR_SPL_GC_1G_Rep3_gc3           Ground.Control...1G.on.Earth
+Mmus_C57-6J_SPL_FLT_uG_Rep1_mg1                      Space.Flight...uG
+Mmus_C57-6J_SPL_FLT_uG_Rep2_mg2                      Space.Flight...uG
+Mmus_C57-6J_SPL_FLT_uG_Rep3_mg3                      Space.Flight...uG
+Mmus_C57-6J_SPL_FLT_1G_Rep1_ag1    157.0
+Mmus_C57-6J_SPL_FLT_1G_Rep2_ag2    225.0
+Mmus_C57-6J_SPL_FLT_1G_Rep3_ag3    268.0
+Mmus_C57-6CR_SPL_GC_1G_Rep1_gc1    251.0
+Mmus_C57-6CR_SPL_GC_1G_Rep2_gc2    249.0
+Mmus_C57-6CR_SPL_GC_1G_Rep3_gc3    227.0
+Mmus_C57-6J_SPL_FLT_uG_Rep1_mg1    178.0
+Mmus_C57-6J_SPL_FLT_uG_Rep2_mg2    261.0
+Mmus_C57-6J_SPL_FLT_uG_Rep3_mg3    250.0
+Gapdh [490.0, 479.0, 744.0, 662.0, 764.0, 728.0, 605.0, 787.0, 828.0]
+Actb [48480.0, 34286.0, 37153.0, 35268.0, 36549.0, 36652.0, 32771.0, 33152.0, 35964.0]

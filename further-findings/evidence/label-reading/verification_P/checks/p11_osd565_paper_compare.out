@@ -1,0 +1,12 @@
+organ  T1 v Tn   paper  NASA(|lfc|>1 & adj<=0.05)  NASA(|lfc|>1 & p<=0.05)  ratio(adj)/paper
+Leaves T1 v T2     114         867        1804     7.6
+Leaves T1 v T3      36         428        1312    11.9
+Leaves T1 v T4      38         820        1768    21.6
+Roots  T1 v T2     123         508        1254     4.1
+Roots  T1 v T3     183         674        1402     3.7
+Roots  T1 v T4     240        1306        2118     5.4
+
+roots: correlation of NASA Log2fc (T1 v Tn) with Q1R-only and KFT A-D-only mean differences
+T1 v T2: genes 21246; r(NASA, Q1R only) = +0.238; r(NASA, KFT A-D only) = +0.747
+T1 v T3: genes 21246; r(NASA, Q1R only) = +0.327; r(NASA, KFT A-D only) = +0.731
+T1 v T4: genes 21246; r(NASA, Q1R only) = +0.439; r(NASA, KFT A-D only) = +0.772

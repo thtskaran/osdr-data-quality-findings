@@ -1,0 +1,12 @@
+ERCC drop alpha 0.1 Space.Flight v Ground.Control all 2177 noV1 4331 net 2154 gained 2155 lost 1
+ERCC drop alpha 0.1 Space.Flight v Vivarium.Control all 5195 noV1 7256 net 2061 gained 2504 lost 443
+ERCC drop alpha 0.1 Ground.Control v Vivarium.Control all 2877 noV1 4412 net 1535 gained 1911 lost 376
+ERCC drop alpha 0.05 Space.Flight v Ground.Control all 2191 noV1 4342 net 2151 gained 2152 lost 1
+ERCC drop alpha 0.05 Space.Flight v Vivarium.Control all 5206 noV1 7269 net 2063 gained 2503 lost 440
+ERCC drop alpha 0.05 Ground.Control v Vivarium.Control all 2877 noV1 4499 net 1622 gained 1983 lost 361
+ERCC keep alpha 0.1 Space.Flight v Ground.Control all 2217 noV1 4385 net 2168 gained 2169 lost 1
+ERCC keep alpha 0.1 Space.Flight v Vivarium.Control all 5193 noV1 7249 net 2056 gained 2497 lost 441
+ERCC keep alpha 0.1 Ground.Control v Vivarium.Control all 2935 noV1 4477 net 1542 gained 1924 lost 382
+ERCC keep alpha 0.05 Space.Flight v Ground.Control all 2238 noV1 4396 net 2158 gained 2159 lost 1
+ERCC keep alpha 0.05 Space.Flight v Vivarium.Control all 5193 noV1 7260 net 2067 gained 2504 lost 437
+ERCC keep alpha 0.05 Ground.Control v Vivarium.Control all 2935 noV1 4536 net 1601 gained 1967 lost 366

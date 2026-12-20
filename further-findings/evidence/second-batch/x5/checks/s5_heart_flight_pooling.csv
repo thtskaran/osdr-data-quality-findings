@@ -1,0 +1,5 @@
+tissue,age,flight_cohort,n_flight,n_GC_matched,deseq2_padj05_matched,n_GC_pooled,deseq2_padj05_pooled,n_GC_other_cohort_only,deseq2_padj05_other_cohort_only,overlap_matched_pooled,only_matched,only_pooled,nasa_published_padj05_nasa_groups
+heart,YNG,ISS-T,5,5,747,10,1733,5,4622,595,152,1138,
+heart,YNG,LAR,5,5,65,10,55,5,5225,28,37,27,
+heart,OLD,ISS-T,5,5,104,10,998,5,3522,72,32,926,
+heart,OLD,LAR,5,5,52,10,36,5,2951,21,31,15,

@@ -1,0 +1,76 @@
+FLT ['Atha_WT-Col-0_sl_FLT_Rep1_G1S1', 'Atha_WT-Col-0_sl_FLT_Rep2_G1S2', 'Atha_WT-Col-0_sl_FLT_Rep3_G1S3']
+GC ['Atha_WT-Col-0_sl_GC_Rep1_G2S1', 'Atha_WT-Col-0_sl_GC_Rep2_G2S2', 'Atha_WT-Col-0_sl_GC_Rep3_G2S3']
+RL ['Atha_WT-Col-0_sl_RNAlat_Rep1_rl1', 'Atha_WT-Col-0_sl_RNAlat_Rep2_rl2', 'Atha_WT-Col-0_sl_RNAlat_Rep3_rl3']
+LN2 ['Atha_WT-Col-0_sl_LN2_Rep1_n2-1', 'Atha_WT-Col-0_sl_LN2_Rep2_n2-2', 'Atha_WT-Col-0_sl_LN2_Rep3_n2-3']
+library sizes (millions of counted reads): {'_G1S1': np.float64(60.1), '_G1S2': np.float64(44.2), '_G1S3': np.float64(48.3), '_G2S1': np.float64(46.6), '_G2S2': np.float64(57.2), '_G2S3': np.float64(63.3), '1_rl1': np.float64(19.0), '2_rl2': np.float64(27.8), '3_rl3': np.float64(26.4), '_n2-1': np.float64(19.2), '_n2-2': np.float64(21.0), '_n2-3': np.float64(15.9)}
+
+NASA published genes Adj.p<0.05 per contrast:
+  (Ground Control & Liquid Nitrogen)v(Ground Control & RNALater): 3784
+  (Ground Control & Liquid Nitrogen)v(Space Flight & RNALater): 6462
+  (Ground Control & RNALater)v(Space Flight & RNALater): 5639
+  (Ground Control & RNALater)v(Ground Control & Liquid Nitrogen): 3784
+  (Space Flight & RNALater)v(Ground Control & Liquid Nitrogen): 6462
+  (Space Flight & RNALater)v(Ground Control & RNALater): 5639
+
+1. Split test inside NASA's Ground Control & RNALater group (6 samples, 10 splits)
+  * G2S1+G2S2+G2S3 v rl1+rl2+rl3             M1 FDR<0.05    104 (|lfc|>=1   102)  T2 0.0953
+    G2S1+G2S3+rl2 v G2S2+rl1+rl3             M1 FDR<0.05      1 (|lfc|>=1     1)  T2 0.0309
+    G2S1+G2S2+rl1 v G2S3+rl2+rl3             M1 FDR<0.05      0 (|lfc|>=1     0)  T2 -0.0406
+    G2S1+G2S2+rl2 v G2S3+rl1+rl3             M1 FDR<0.05      0 (|lfc|>=1     0)  T2 -0.0062
+    G2S1+G2S2+rl3 v G2S3+rl1+rl2             M1 FDR<0.05      0 (|lfc|>=1     0)  T2 -0.0430
+    G2S1+G2S3+rl1 v G2S2+rl2+rl3             M1 FDR<0.05      0 (|lfc|>=1     0)  T2 0.0124
+    G2S1+G2S3+rl3 v G2S2+rl1+rl2             M1 FDR<0.05      0 (|lfc|>=1     0)  T2 0.0002
+    G2S1+rl1+rl2 v G2S2+G2S3+rl3             M1 FDR<0.05      0 (|lfc|>=1     0)  T2 -0.0219
+    G2S1+rl1+rl3 v G2S2+G2S3+rl2             M1 FDR<0.05      0 (|lfc|>=1     0)  T2 -0.0064
+    G2S1+rl2+rl3 v G2S2+G2S3+rl1             M1 FDR<0.05      0 (|lfc|>=1     0)  T2 -0.0206
+  declared split rank by T1 1/10, by T2 1/10; T1 ratio to next highest 104.0; T2 next highest 0.0309
+
+2. Flight (3) v ground, M1, every choice of 3 of the 6 ground samples, and all 6
+  FLT v all 6 (NASA grouping): 3390 (1223)
+  GC in set 0  rl1+rl2+rl3              4418 ( 2076)  r(lfc v NASA grouping) 0.940  RNAlater test only
+  GC in set 1  G2S1+rl1+rl2              476 (  418)  r(lfc v NASA grouping) 0.975  
+  GC in set 1  G2S1+rl1+rl3             1549 (  846)  r(lfc v NASA grouping) 0.959  
+  GC in set 1  G2S1+rl2+rl3              738 (  614)  r(lfc v NASA grouping) 0.972  
+  GC in set 1  G2S2+rl1+rl2              890 (  605)  r(lfc v NASA grouping) 0.956  
+  GC in set 1  G2S2+rl1+rl3             3391 ( 1278)  r(lfc v NASA grouping) 0.939  
+  GC in set 1  G2S2+rl2+rl3              786 (  572)  r(lfc v NASA grouping) 0.953  
+  GC in set 1  G2S3+rl1+rl2              967 (  655)  r(lfc v NASA grouping) 0.975  
+  GC in set 1  G2S3+rl1+rl3             2504 ( 1034)  r(lfc v NASA grouping) 0.961  
+  GC in set 1  G2S3+rl2+rl3             1031 (  702)  r(lfc v NASA grouping) 0.972  
+  GC in set 2  G2S1+G2S2+rl1             216 (  186)  r(lfc v NASA grouping) 0.959  
+  GC in set 2  G2S1+G2S2+rl2               0 (    0)  r(lfc v NASA grouping) 0.965  
+  GC in set 2  G2S1+G2S2+rl3               0 (    0)  r(lfc v NASA grouping) 0.965  
+  GC in set 2  G2S1+G2S3+rl1            1486 (  799)  r(lfc v NASA grouping) 0.934  
+  GC in set 2  G2S1+G2S3+rl2            1019 (  759)  r(lfc v NASA grouping) 0.947  
+  GC in set 2  G2S1+G2S3+rl3            1322 (  742)  r(lfc v NASA grouping) 0.942  
+  GC in set 2  G2S2+G2S3+rl1            2369 (  893)  r(lfc v NASA grouping) 0.955  
+  GC in set 2  G2S2+G2S3+rl2             399 (  332)  r(lfc v NASA grouping) 0.959  
+  GC in set 2  G2S2+G2S3+rl3            1913 (  793)  r(lfc v NASA grouping) 0.960  
+  GC in set 3  G2S1+G2S2+G2S3           2126 (  977)  r(lfc v NASA grouping) 0.887  paper's controls
+  power-control range (the 19 other choices): 0-4418; lowest r 0.934
+
+3. LN2 (3) v ground RNAlater, M1
+  LN2 v NASA grouping, all 6           1521 (576)
+  LN2 v preservative paper: rl only     795 (546)
+  LN2 v BRIC-20 GC only                2468 (1257)
+
+4. M2 (pydeseq2 two-group) on the key comparisons
+  FLT v all 6                        5072 (1826)
+  FLT v GC (paper)                   3783 (1537)
+  FLT v rl (power control)           6138 (3118)
+  rl v GC (declared split)           2185 (1295)
+  LN2 v rl (preservative paper)      2767 (1341)
+
+5. PCA, all 12 samples: PC1 39.3%, PC2 16.6%
+  Atha_WT-Col-0_sl_FLT_Rep1_G1S1         PC1    -46.0  PC2     44.7
+  Atha_WT-Col-0_sl_FLT_Rep2_G1S2         PC1    -45.9  PC2    -11.8
+  Atha_WT-Col-0_sl_FLT_Rep3_G1S3         PC1    -40.5  PC2    -16.8
+  Atha_WT-Col-0_sl_GC_Rep1_G2S1          PC1    -26.8  PC2      8.3
+  Atha_WT-Col-0_sl_GC_Rep2_G2S2          PC1    -15.6  PC2    -27.6
+  Atha_WT-Col-0_sl_GC_Rep3_G2S3          PC1    -19.2  PC2     -0.2
+  Atha_WT-Col-0_sl_RNAlat_Rep1_rl1       PC1      1.0  PC2    -18.6
+  Atha_WT-Col-0_sl_RNAlat_Rep2_rl2       PC1     75.5  PC2    -31.9
+  Atha_WT-Col-0_sl_RNAlat_Rep3_rl3       PC1     -0.9  PC2    -26.0
+  Atha_WT-Col-0_sl_LN2_Rep1_n2-1         PC1     30.6  PC2     40.3
+  Atha_WT-Col-0_sl_LN2_Rep2_n2-2         PC1     27.6  PC2     18.3
+  Atha_WT-Col-0_sl_LN2_Rep3_n2-3         PC1     60.3  PC2     21.2

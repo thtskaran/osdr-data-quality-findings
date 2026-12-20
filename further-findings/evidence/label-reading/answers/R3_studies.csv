@@ -1,0 +1,69 @@
+study,rows_read,findings,verdict,remark
+OSD-26,6,1,findings,two samples list a second run from the ISS bag
+OSD-29,8,2,findings,assay-table accessions cross-attached on 3 samples
+OSD-30,6,1,findings,"two static controls carry source name ""simulated microgravity"""
+OSD-33,3,0,clean,
+OSD-40,12,1,findings,"two records have a stray ""10 degrees_1"" characteristics text"
+OSD-53,13,0,clean,
+OSD-55,24,0,clean,
+OSD-62,17,0,clean,
+OSD-63,72,0,clean,
+OSD-72,50,2,findings,Brookhaven mice BalbC/ByJ vs C57BL/6; ground controls given mixed space radiation by archive
+OSD-74,45,0,clean,
+OSD-83,12,0,clean,
+OSD-85,8,0,clean,
+OSD-86,4,3,findings,controlMe and microgHm rows are exchanged against the archive
+OSD-89,38,0,clean,
+OSD-93,108,0,clean,
+OSD-107,16,0,clean,
+OSD-111,18,1,findings,archive descriptions of two EDL flight samples name Bion M2 / M3 (typo-like)
+OSD-112,9,0,clean,
+OSD-114,15,1,findings,archive descriptions give bleomycin doses that disagree with titles/source names in 9 of 15 samples
+OSD-125,8,0,clean,
+OSD-126,15,0,clean,
+OSD-135,23,0,clean,
+OSD-146,80,0,clean,
+OSD-149,6,0,clean,
+OSD-151,30,0,clean,
+OSD-152,50,0,clean,
+OSD-155,95,0,clean,
+OSD-178,72,2,findings,"GSM526647 labelled directly irradiated by NASA, bystander by archive; NASA comment time 0.5 hr copied across irradiated samples"
+OSD-190,18,0,clean,
+OSD-224,6,0,clean,
+OSD-192,12,2,findings,two flight samples have swapped experiment names; starvation-control snails marked No food deprivation
+OSD-266,43,0,clean,
+OSD-279,65,1,findings,Kourou clean room samples and negative controls all carry Space Flight
+OSD-280,91,1,findings,"three R-14 samples (subjects 5,6,7) labelled pre-flight though archive says in flight on ISS"
+OSD-294,30,1,findings,sample name K28 vs archive K18
+OSD-295,36,1,findings,strain substrain differs (C57BL/6NCrl vs C57BL/6J) across whole study
+OSD-300,4,0,clean,
+OSD-311,12,2,findings,two collection dates differ between NASA comment and archive
+OSD-342,10,1,findings,flight-recovery samples described by archive as kept in microgravity at a ground facility
+OSD-344,24,0,clean,
+OSD-367,16,1,findings,"archive descriptions (proton, 0/0.1/2.5 Gy, 4 h) contradict archive titles and series title (alpha 0.5 Gy, 16 h)"
+OSD-370,60,0,clean,
+OSD-430,8,0,clean,
+OSD-432,40,1,findings,"GSM1848867: archive source/characteristics say placebo, title and NASA say rapamycin"
+OSD-452,135,0,clean,
+OSD-455,248,2,findings,two day-7 controls labelled Cs-137 0 Gy; two samples list the neighbouring sample's accession as well
+OSD-599,6,0,clean,"archive age 14 weeks is at sampling, NASA 9-11 week is at launch; not treated as a contradiction"
+OSD-684,12,0,clean,
+OSD-698,12,0,clean,
+OSD-714,21,0,clean,"archive gives only group codes (GC/AG/MG/PG) which agree; NASA comment for MHU1_GC has end date before start date (NASA-internal, not reported)"
+OSD-783,20,0,clean,
+OSD-784,20,0,clean,
+OSD-787,8,0,clean,
+OSD-811,6,0,clean,
+OSD-794,96,2,findings,NASA gives one collection date to all samples; archive differs per sample
+OSD-863,19,0,clean,
+OSD-905,66,0,clean,
+OSD-913,57,0,clean,
+OSD-916,25,1,findings,vivarium control sample labelled euthanised On ISS
+OSD-927,7,0,clean,
+OSD-928,8,0,clean,
+OSD-930,8,0,clean,
+OSD-932,8,0,clean,
+OSD-949,30,0,clean,
+OSD-999,48,1,findings,cell line 01582 vs 10582 inside archive record
+OSD-1000,18,0,clean,
+OSD-1015,12,0,clean,

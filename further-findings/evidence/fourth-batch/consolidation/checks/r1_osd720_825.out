@@ -1,0 +1,33 @@
+ENA rows 80 distinct GSM 80 distinct SRS 80
+
+OSD 720 rows 60
+GSM8394930 | M9 | Male|sham-irradiated|440 day | SRS21984501 | SRS21984502 | GSM8394931 | M10 | Male|sham-irradiated|440 day
+GSM8394931 | M10 | Male|sham-irradiated|440 day | SRS21984502 | SRS21984501 | GSM8394930 | M9 | Male|sham-irradiated|440 day
+GSM8394937 | M16 | Male|cesium-137 gamma radiation|440 day | SRS21984508 | SRS21984507 | GSM8394936 | M15 | in OSD-825: Male|530 day|Western Diet
+GSM8394971 | F10 | Female|sham-irradiated|440 day | SRS21984542 | SRS21984543 | GSM8394972 | F11 | in OSD-825: Female|530 day|Western Diet
+GSM8394989 | F28 | Female|sham-irradiated|550 day | SRS21984560 | SRS21984561 | GSM8394990 | F29 | Female|sham-irradiated|550 day
+GSM8394990 | F29 | Female|sham-irradiated|550 day | SRS21984561 | SRS21984560 | GSM8394989 | F28 | Female|sham-irradiated|550 day
+GSM8394998 | F37 | Female|cesium-137 gamma radiation|550 day | SRS21984569 | SRS21984570 | GSM8394999 | F38 | Female|cesium-137 gamma radiation|550 day
+GSM8394999 | F38 | Female|cesium-137 gamma radiation|550 day | SRS21984570 | SRS21984569 | GSM8394998 | F37 | Female|cesium-137 gamma radiation|550 day
+rows wrong 8 of 60
+
+OSD 825 rows 40
+GSM8394930 | M9 | Male|530 day|Normal Diet | SRS21984501 | SRS21984502 | GSM8394931 | M10 | Male|530 day|Normal Diet
+GSM8394931 | M10 | Male|530 day|Normal Diet | SRS21984502 | SRS21984501 | GSM8394930 | M9 | Male|530 day|Normal Diet
+GSM8394936 | M15 | Male|530 day|Western Diet | SRS21984507 | SRS21984508 | GSM8394937 | M16 | in OSD-720: Male|cesium-137 gamma radiation|440 day
+GSM8394971 | F10 | Female|530 day|Normal Diet | SRS21984542 | SRS21984543 | GSM8394972 | F11 | Female|530 day|Western Diet
+GSM8394972 | F11 | Female|530 day|Western Diet | SRS21984543 | SRS21984542 | GSM8394971 | F10 | Female|530 day|Normal Diet
+GSM8394989 | F28 | Female|640 day|Normal Diet | SRS21984560 | SRS21984561 | GSM8394990 | F29 | Female|640 day|Normal Diet
+GSM8394990 | F29 | Female|640 day|Normal Diet | SRS21984561 | SRS21984560 | GSM8394989 | F28 | Female|640 day|Normal Diet
+GSM8394992 | F31 | Female|640 day|Western Diet | SRS21984563 | SRS21984564 | GSM8394993 | F32 | Female|640 day|Western Diet
+GSM8394993 | F32 | Female|640 day|Western Diet | SRS21984564 | SRS21984563 | GSM8394992 | F31 | Female|640 day|Western Diet
+GSM8394995 | F34 | Female|640 day|Western Diet | SRS21984566 | SRS21984567 | GSM8394996 | F35 | Female|640 day|Western Diet
+GSM8394996 | F35 | Female|640 day|Western Diet | SRS21984567 | SRS21984566 | GSM8394995 | F34 | Female|640 day|Western Diet
+rows wrong 11 of 40
+
+GSM wrong in both studies ['GSM8394930', 'GSM8394931', 'GSM8394971', 'GSM8394989', 'GSM8394990']
+GSM in both run sheets 20
+distinct GSM wrong overall 14
+OSD 720 GSM8394937 holds run of GSM8394936 M15 (not in this study)
+OSD 720 GSM8394971 holds run of GSM8394972 F11 (not in this study)
+OSD 825 GSM8394936 holds run of GSM8394937 M16 (not in this study)

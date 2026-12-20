@@ -1,0 +1,10 @@
+adrenal	Star,Cyp11a1,Cyp11b1,Cyp11b2,Cyp21a1,Nr5a1,Mc2r,Mrap,Th,Pnmt,Dbh,Chga,Scarb1,Hsd3b1,Akr1b7,Cyp17a1
+lung	Sftpc,Sftpb,Sftpa1,Sftpd,Scgb1a1,Scgb3a2,Ager,Hopx,Napsa,Lamp3,Foxj1,Lyz1,Cldn18,Aqp5
+skeletal_muscle	Acta1,Ckm,Myh4,Myh1,Myh2,Tnnt3,Tnni2,Mylpf,Myl1,Actn3,Pvalb,Tcap,Atp2a1,Mb
+heart	Myh6,Myh7,Nppa,Nppb,Myl7,Myl4,Tnnt2,Actc1,Myl2,Myl3,Tnni3,Ryr2
+liver	Alb,Apoa1,Apoa2,Apoh,Fga,Fgb,Fgg,Ahsg,Serpina1a,Serpina1b,Mup3,Cyp2e1,Ttr,Tf,Apob,Hp
+pancreas	Prss2,Cela1,Cela2a,Cela3b,Cpa1,Cpa2,Ctrb1,Pnlip,Cel,Try4,Try5,Cpb1,Ins1,Ins2,Gcg
+brain	Snap25,Syt1,Mbp,Plp1,Gfap,Gad1,Slc17a7,Stmn2,Camk2a
+skin_epithelium	Krt5,Krt14,Krt10,Krt1,Lor,Flg,Krt15,Krt17
+kidney	Umod,Slc34a1,Lrp2,Kap,Slc12a1,Nphs1,Nphs2,Aqp2
+intestine	Vil1,Cdx2,Fabp2,Fabp1,Apoa4,Lct,Muc2,Defa24

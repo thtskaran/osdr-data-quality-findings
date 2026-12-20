@@ -1,0 +1,30 @@
+common probe sets 35556
+NASA values scale (median): {'Mmus_C57-6CR_BMSC_FLT_1G_not-ind': 7.6, 'Mmus_C57-6CR_BMSC_FLT_1G_os-ind': 7.5, 'Mmus_C57-6CR_BMSC_FLT_uG_not-ind': 7.6, 'Mmus_C57-6CR_BMSC_FLT_uG_os-ind': 7.6, 'Mmus_C57-6CR_BMSC_GC_not-ind': 7.5, 'Mmus_C57-6CR_BMSC_GC_os-ind': 7.6, 'Mmus_C57-6CR_BMSC_VIV_not-ind': 7.5, 'Mmus_C57-6CR_BMSC_VIV_os-ind': 7.5}  GEO median: {'GSM424746': 191.3, 'GSM424747': 196.4, 'GSM424837': 182.7, 'GSM424838': 192.3, 'GSM424839': 196.1, 'GSM424841': 180.9, 'GSM424843': 183.6, 'GSM424851': 183.6}
+                                  GSM424746  GSM424747  GSM424837  GSM424838  GSM424839  GSM424841  GSM424843  GSM424851
+Mmus_C57-6CR_BMSC_FLT_1G_not-ind      1.000      0.981      0.962      0.973      0.974      0.962      0.959      0.962
+Mmus_C57-6CR_BMSC_FLT_1G_os-ind       0.962      0.945      0.989      0.949      0.943      1.000      0.989      0.984
+Mmus_C57-6CR_BMSC_FLT_uG_not-ind      0.981      1.000      0.939      0.975      0.976      0.945      0.946      0.944
+Mmus_C57-6CR_BMSC_FLT_uG_os-ind       0.974      0.977      0.941      0.983      1.000      0.942      0.952      0.955
+Mmus_C57-6CR_BMSC_GC_not-ind          0.959      0.946      0.988      0.957      0.952      0.989      1.000      0.990
+Mmus_C57-6CR_BMSC_GC_os-ind           0.973      0.975      0.943      1.000      0.983      0.949      0.957      0.960
+Mmus_C57-6CR_BMSC_VIV_not-ind         0.962      0.939      1.000      0.943      0.941      0.989      0.988      0.985
+Mmus_C57-6CR_BMSC_VIV_os-ind          0.962      0.943      0.985      0.960      0.955      0.984      0.990      1.000
+best-matching GSM per NASA column:
+Mmus_C57-6CR_BMSC_FLT_1G_not-ind    GSM424746
+Mmus_C57-6CR_BMSC_FLT_1G_os-ind     GSM424841
+Mmus_C57-6CR_BMSC_FLT_uG_not-ind    GSM424747
+Mmus_C57-6CR_BMSC_FLT_uG_os-ind     GSM424839
+Mmus_C57-6CR_BMSC_GC_not-ind        GSM424843
+Mmus_C57-6CR_BMSC_GC_os-ind         GSM424838
+Mmus_C57-6CR_BMSC_VIV_not-ind       GSM424837
+Mmus_C57-6CR_BMSC_VIV_os-ind        GSM424851
+cell-cycle genes found 28 of 30 probe sets 28
+not-induced  NASA      ground column=GC_not-ind       mean log2(uG-ground) over set = -0.170; negative in 28/28 genes; sign test p=0.0000
+not-induced  corrected ground column=FLT_1G_os-ind    mean log2(uG-ground) over set = -0.168; negative in 28/28 genes; sign test p=0.0000
+induced      NASA      ground column=GC_os-ind        mean log2(uG-ground) over set = +0.007; negative in 14/28 genes; sign test p=1.0000
+induced      corrected ground column=GC_not-ind       mean log2(uG-ground) over set = -0.231; negative in 28/28 genes; sign test p=0.0000
+null (all 56 ordered array pairs) mean-set diff: sd 0.146, min -0.238 max 0.238
+GEO depositor matrix, same set (28 genes):
+not-induced uG-GC mean -0.927 negative 28/28
+induced uG-GC mean -1.257 negative 28/28
+induced uG - flight1g (what NASA labels the pair): mean 0.046 neg 14/28

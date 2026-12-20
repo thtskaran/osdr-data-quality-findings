@@ -1,0 +1,25 @@
+CONTROLS (NASA animal = archive animal):
+   SRR7749744 17 - 318 - 0.1 Fe +/+ sex male A_reads 59 ratio 1.034
+   SRR7749716 5 - 415 - 1 Gy Fe +/+ sex male A_reads 462 ratio 1.108
+   SRR7749717 7 - 449 - 0.1 Fe +/+ sex male A_reads 1373 ratio 1.165
+   SRR7749718 15 - 320 - 0.1 Fe +/+ sex male A_reads 1035 ratio 1.213
+   SRR7749738 182 - 1502 - 2.5 Gy G +/- sex male A_reads 55 ratio 1.236
+   SRR7749739 184 - control sex male A_reads 278 ratio 1.266
+   SRR7749735 169 - 917 - sham +/- sex male A_reads 701 ratio 1.314
+   SRR7749743 152 - 500 - 0.1 Gy Fe +/+ sex female A_reads 1869 ratio 1.61
+control males 4 range 1.108 1.314 | control females 1 [1.61]
+
+CALIBRATION (NASA sex = archive sex, A_reads>=300): males n 9 ratio range 1.108-2.376 | females n 12 range 1.398-2.415
+threshold (midpoint of the gap between the highest calibration male and lowest calibration female): 1.887
+TEST rows (NASA sex differs from archive sex):
+   SRR7749733 NASA 164 - 360 - sham +/- female | archive 101 - 885 - sham +/- male | A_reads 3691 ratio 1.114 -> call male | supports ARCHIVE (animal 101 - 885 - sham +/-, sex male)
+   SRR7749731 NASA 115 - 734 - 1 Gy G +/- female | archive 97 - 960 - 1 Gy G +/- male | A_reads 3370 ratio 1.119 -> call male | supports ARCHIVE (animal 97 - 960 - 1 Gy G +/-, sex male)
+   SRR7749734 NASA 174 - 674 - sham +/+ female | archive 167 - 745 - sham +/+ male | A_reads 3777 ratio 1.179 -> call male | supports ARCHIVE (animal 167 - 745 - sham +/+, sex male)
+   SRR7749722 NASA 97 - 960 - 1 Gy G +/- male | archive 51 - 836 - 1 Gy G +/- female | A_reads 3112 ratio 1.236 -> call male | supports NASA (animal 97 - 960 - 1 Gy G +/-, sex male)
+   SRR7749727 NASA 110 - 777 - 1 Gy G +/- female | archive 103 - 785 - 1 Gy G +/- male | A_reads 836 ratio 1.276 -> call male | supports ARCHIVE (animal 103 - 785 - 1 Gy G +/-, sex male)
+   SRR7749756 NASA 181 - 800 - 1 Gy G +/- male | archive 80 - 611 - 1 Gy G +/- female | A_reads 3225 ratio 1.288 -> call male | supports NASA (animal 181 - 800 - 1 Gy G +/-, sex male)
+   SRR7749713 NASA 51 - 836 - 1 Gy G +/- female | archive 181 - 800 - 1 Gy G +/- male | A_reads 3881 ratio 1.337 -> call male | supports ARCHIVE (animal 181 - 800 - 1 Gy G +/-, sex male)
+   SRR7749710 NASA 23 - 395 - sham +/+ male | archive 174 - 674 - sham +/+ female | A_reads 3589 ratio 1.615 -> call male | supports NASA (animal 23 - 395 - sham +/+, sex male)
+   SRR7749745 NASA 179 - 684 - sham +/- male | archive 164 - 360 - sham +/- female | A_reads 3871 ratio 1.67 -> call male | supports NASA (animal 179 - 684 - sham +/-, sex male)
+   SRR7749714 NASA 80 - 611 - 1 Gy G +/- female | archive 180 - 758 - 1 Gy G +/- male | A_reads 5231 ratio 2.089 -> call female | supports NASA (animal 80 - 611 - 1 Gy G +/-, sex female)
+summary: supports archive 5 supports NASA 5 too few reads 0

@@ -1,0 +1,74 @@
+SampleTable: samples in 'Plant.Roots...Treatment.1...Not.Applicable':
+   15 ['GSM6604838', 'GSM6604839', 'GSM6604840', 'GSM6604865', 'GSM6604866', 'GSM6604867', 'GSM6604868', 'GSM6604869', 'GSM6604870', 'GSM6604871', 'GSM6604872', 'GSM6604873', 'GSM6604874', 'GSM6604875', 'GSM6604876']
+   equals time-course 3 + reproducibility 12: True
+
+DGE genes: 25599; normalized-count genes: 25599; shared: 25599
+
+Membership test, Roots Treatment 1 (max relative difference vs NASA's column).
+NASA's DGE table carries normalized counts + 1 (checks/G3_mean_debug.out.txt), so the mean is compared as mean + 1;
+the standard deviation is unaffected by the offset.
+  all 15               mean: 4.75e-07   sd(n-1): 4.82e-07   sd(n): 0.0339
+  time-course 3        mean: 3.99   sd(n-1): 1.5   sd(n): 1.04
+  reproducibility 12   mean: 0.997   sd(n-1): 1   sd(n): 1
+Control, Roots Treatment 2 (3 samples):
+  mean: 4.85e-07  sd(n-1): 4.89e-07  sd(n): 0.184
+
+Genes with mean >= 10 normalized counts over the 15 samples: 21279
+
+Pairwise tube comparisons:
+          tube1 tube2        kind  D_genes_|lfc|>=1_p<=0.01  C_centroid_dist
+Q1(time course)   Q1A between-set                       413       124.834266
+Q1(time course)   Q1B between-set                       508       164.598526
+Q1(time course)   Q1C between-set                       373       153.202743
+Q1(time course)   Q1D between-set                       549       124.569093
+            Q1A   Q1B  within-set                         2        85.001186
+            Q1A   Q1C  within-set                         9        73.267765
+            Q1A   Q1D  within-set                        13        48.263220
+            Q1B   Q1C  within-set                         6        59.895889
+            Q1B   Q1D  within-set                        17        90.896809
+            Q1C   Q1D  within-set                        15        70.966592
+D_genes_|lfc|>=1_p<=0.01: between-set min 373 median 460; within-set max 17 median 11; ratio of medians 41.9; decision rule met (all 4 between > max within): True
+C_centroid_dist: between-set min 125 median 139; within-set max 90.9 median 72.1; ratio of medians 1.93; decision rule met (all 4 between > max within): True
+
+Mean centroid distance of each tube to the other four:
+  Q1(time course)  141.80
+  Q1A              82.84
+  Q1B              100.10
+  Q1C              89.33
+  Q1D              83.67
+
+PCA of 15 root T1 samples (log2, filtered): variance explained PC1 0.425, PC2 0.140, PC3 0.105
+  GSM6604838 Q1(time course)  PC1  -114.26 PC2    57.59 PC3    16.79
+  GSM6604839 Q1(time course)  PC1  -109.71 PC2    42.78 PC3   -12.90
+  GSM6604840 Q1(time course)  PC1   -82.60 PC2     5.62 PC3   -13.21
+  GSM6604865 Q1A              PC1   -10.59 PC2   -35.02 PC3   -24.84
+  GSM6604866 Q1A              PC1     5.31 PC2   -25.36 PC3     1.91
+  GSM6604867 Q1A              PC1     5.09 PC2   -30.68 PC3    -2.20
+  GSM6604868 Q1B              PC1     5.35 PC2   -31.56 PC3   -11.76
+  GSM6604869 Q1B              PC1   104.72 PC2    56.40 PC3   -85.24
+  GSM6604870 Q1B              PC1    68.74 PC2    38.51 PC3    41.17
+  GSM6604871 Q1C              PC1    -2.23 PC2   -36.72 PC3   -14.50
+  GSM6604872 Q1C              PC1    67.15 PC2    24.54 PC3    31.92
+  GSM6604873 Q1C              PC1    65.95 PC2    21.82 PC3    47.71
+  GSM6604874 Q1D              PC1    -6.04 PC2   -32.08 PC3     6.99
+  GSM6604875 Q1D              PC1     2.21 PC2   -29.42 PC3    10.70
+  GSM6604876 Q1D              PC1     0.91 PC2   -26.41 PC3     7.46
+
+Mean Pearson r (log2) of each time-course sample to: other time-course samples / reproducibility samples
+  GSM6604838: 0.9423 / 0.8996
+  GSM6604839: 0.9426 / 0.9035
+  GSM6604840: 0.9513 / 0.9257
+  reproducibility samples: same tube 0.9630 / other KFT tubes 0.9576
+
+Roots T1 vs Tk: my method (|lfc|>=1, Welch p<=0.01, genes mean>=10 over the samples involved)
+  k  ref=pooled15  ref=time-course3  ref=reproducibility12  r(myPooledLFC, NASA Log2fc)  r(myTC3LFC, NASA Log2fc)  NASA_adjp<0.05
+  2           840                66                   1076                        0.752                     0.227             991
+      overlap pooled vs time-course reference: 36 shared, 804 only pooled, 30 only time-course
+  3           693                48                    890                        0.736                     0.324            1988
+      overlap pooled vs time-course reference: 14 shared, 679 only pooled, 34 only time-course
+  4           768                79                    962                        0.773                     0.435            2823
+      overlap pooled vs time-course reference: 47 shared, 721 only pooled, 32 only time-course
+  5           713                70                    913                        0.727                     0.253             729
+      overlap pooled vs time-course reference: 11 shared, 702 only pooled, 59 only time-course
+  6           126               420                    119                        0.493                     0.281             105
+      overlap pooled vs time-course reference: 43 shared, 83 only pooled, 377 only time-course

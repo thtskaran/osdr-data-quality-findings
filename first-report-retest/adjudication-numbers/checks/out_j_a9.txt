@@ -1,0 +1,12 @@
+GLDS-246_rna_seq_Normalized_Counts_GLbulkRNAseq.csv sample cols 43 F7 present False rows 36045
+GLDS-246_rna_seq_Normalized_Counts_rRNArm_GLbulkRNAseq.csv sample cols 43 F7 present False rows 36022
+GLDS-246_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv sample cols 44 F7 present True rows 57278
+GLDS-246_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv sample cols 44 F7 present True rows 56924
+GLDS-246_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv sample cols 44 F7 present True rows 57278
+GLDS-246_rna_seq_SampleTable_GLbulkRNAseq.csv rows 43 any F7 in index False
+GLDS-246_rna_seq_VST_Counts_GLbulkRNAseq.csv sample cols 43 F7 present False rows 36045
+GLDS-246_rna_seq_VST_Counts_rRNArm_GLbulkRNAseq.csv sample cols 43 F7 present False rows 36022
+GLDS-246_rna_seq_contrasts_GLbulkRNAseq.csv rows 2 any F7 in index False
+GLDS-246_rna_seq_differential_expression_GLbulkRNAseq.csv sample cols 43 F7 present False rows 36045
+GLDS-246_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv sample cols 44 F7 present True rows 37102
+GLDS-246_rna_seq_qc_metrics_GLbulkRNAseq.csv rows 44 any F7 in index False

@@ -1,0 +1,12 @@
+statocyst1 control 2015	SRR5991567	ST group	IonXpress_025
+statocyst2 control 2015	SRR5991568	ST group	IonXpress_026
+statocyst3 control 2015	SRR5991565	ST group	IonXpress_027
+statocyst4 control 2015	SRR5991566	ST group	IonXpress_028
+st experiment 4.1 space	SRR5991572	PF group	IonXpress_035
+st experiment 4.2 space	SRR5991570	PF group	IonXpress_036
+st experiment 5.1 space	SRR5991571	PF group	IonXpress_031
+st experiment 5.2 space	SRR5991569	PF group	IonXpress_032
+st k14.2 control space	SRR5991563	PF group (control in space)	IonXpress_029
+st k3.2 control space	SRR5991573	PF group (control in space)	IonXpress_030
+st k7 control space	SRR5991574	PF group (control in space)	IonXpress_034
+st k8 control space	SRR5991564	PF group (control in space)	IonXpress_033

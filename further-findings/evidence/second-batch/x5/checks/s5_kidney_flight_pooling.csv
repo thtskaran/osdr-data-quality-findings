@@ -1,0 +1,5 @@
+tissue,age,flight_cohort,n_flight,n_GC_matched,deseq2_padj05_matched,n_GC_pooled,deseq2_padj05_pooled,n_GC_other_cohort_only,deseq2_padj05_other_cohort_only,overlap_matched_pooled,only_matched,only_pooled,nasa_published_padj05_nasa_groups
+kidney,YNG,ISS-T,5,5,858,10,712,5,3364,322,536,390,
+kidney,YNG,LAR,5,5,25,10,2,5,2071,1,24,1,
+kidney,OLD,ISS-T,5,5,622,10,304,5,1009,166,456,138,
+kidney,OLD,LAR,5,5,43,10,2,5,1222,0,43,2,

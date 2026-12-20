@@ -1,0 +1,26 @@
+(24751, 60) samples in table: 60 swapped present: ['GSM8394930', 'GSM8394931', 'GSM8394937', 'GSM8394971', 'GSM8394989', 'GSM8394990', 'GSM8394998', 'GSM8394999']
+genes 16147
+variance explained PC1-5: [0.159 0.094 0.07  0.062 0.054]
+top 10 residual distances to own labelled group centroid (undisputed pool as centroid):
+GSM8394926    42.54
+GSM8394986    37.13
+GSM8394924    32.65
+GSM8394983    31.21
+GSM8394930    31.16
+GSM8394961    30.66
+GSM8394958    29.83
+GSM8394989    27.55
+GSM8394925    27.40
+GSM8394941    24.91
+GSM8394937 rank 22 of 60 dist 18.59 ; median of undisputed 13.17
+GSM8394971 rank 13 of 60 dist 23.63 ; median of undisputed 13.17
+GSM8394930 rank 5
+GSM8394931 rank 55
+GSM8394989 rank 8
+GSM8394990 rank 33
+GSM8394998 rank 57
+GSM8394999 rank 35
+males 440d undisputed: sham 3 cs137 4
+radiation LOO error: 3/7
+permuted-label LOO error: mean 4.70, min 1; P(err<=observed)=0.21
+GSM8394937 (NASA label cesium-137 100 cGy; claim: sham animal) score -1.97 (positive = sham side); sham-side scores of undisputed sham: [2.86 3.05 2.8 ] ; Cs side: [-3.43 -2.29 -2.7  -3.18]

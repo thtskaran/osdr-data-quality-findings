@@ -1,0 +1,26 @@
+(57186, 12) ['GSM5398358', 'GSM5398359', 'GSM5398360', 'GSM5398361', 'GSM5398362', 'GSM5398363', 'GSM5398364', 'GSM5398365', 'GSM5398366', 'GSM5398367', 'GSM5398368', 'GSM5398369']
+GSM5398358 Gastrocnemius [-12.7   1.4   8.2]
+GSM5398359 Gastrocnemius [-12.    3.    5.9]
+GSM5398360 Gastrocnemius [-1.8 11.5 -0. ]
+GSM5398361 Gastrocnemius [-4.4 12.1 -6.7]
+GSM5398362 Gastrocnemius [-21.8  -4.5  -0.7]
+GSM5398363 Gastrocnemius [-15.7  -0.9  -6.6]
+GSM5398364 Quadriceps femoris [ 7.6 -4.5 11.2]
+GSM5398365 Quadriceps femoris [12.6 -1.8  2.9]
+GSM5398366 Quadriceps femoris [22.6  6.1  4.1]
+GSM5398367 Quadriceps femoris [15.7  4.6 -9. ]
+GSM5398368 Quadriceps femoris [  5.3 -17.2  -3.6]
+GSM5398369 Quadriceps femoris [ 4.7 -9.7 -5.7]
+GSM5398358 Gastrocnemius Gastrocnemius
+GSM5398359 Gastrocnemius Gastrocnemius
+GSM5398360 Gastrocnemius Gastrocnemius
+GSM5398361 Gastrocnemius Gastrocnemius
+GSM5398362 Gastrocnemius Gastrocnemius
+GSM5398363 Gastrocnemius Gastrocnemius
+GSM5398364 Quadriceps femoris Quadriceps femoris
+GSM5398365 Quadriceps femoris Quadriceps femoris
+GSM5398366 Quadriceps femoris Quadriceps femoris
+GSM5398367 Quadriceps femoris Quadriceps femoris
+GSM5398368 Quadriceps femoris Quadriceps femoris
+GSM5398369 Quadriceps femoris Quadriceps femoris
+LOO correct 12 of 12

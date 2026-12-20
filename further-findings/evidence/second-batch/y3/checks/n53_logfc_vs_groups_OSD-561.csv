@@ -1,0 +1,21 @@
+A,B,nA,nB,rho_recorded_groups,rho_random_groups
+12 week & Ground Control & On Earth,12 week & Space Flight & On Earth,6,2,-0.8875952935217256,0.04843216169708849
+12 week & Ground Control & On Earth,12 week & Space Flight & On ISS,6,5,-0.9026670789488815,-0.4224054051212035
+12 week & Ground Control & On Earth,29 week & Ground Control & On Earth,6,6,-0.860035803531459,0.3345324848082546
+12 week & Ground Control & On Earth,29 week & Space Flight & On Earth,6,7,-0.8843816651165272,0.4206470416461347
+12 week & Space Flight & On Earth,12 week & Space Flight & On ISS,2,5,-0.9371391686044797,-0.14863626231453805
+12 week & Space Flight & On Earth,29 week & Ground Control & On Earth,2,6,-0.9062118469809617,0.06585181912510885
+12 week & Space Flight & On Earth,29 week & Space Flight & On Earth,2,7,-0.9139248263803869,-0.044152976207341474
+12 week & Space Flight & On ISS,29 week & Ground Control & On Earth,5,6,-0.906410021098938,0.05853767434328556
+12 week & Space Flight & On ISS,29 week & Space Flight & On Earth,5,7,-0.9044013825651106,-0.08344328179499517
+29 week & Ground Control & On Earth,29 week & Space Flight & On Earth,6,7,-0.8644059682398895,-0.03143077969334278
+12 week & Space Flight & On Earth,12 week & Ground Control & On Earth,2,6,-0.8875952935217256,0.047506234283451625
+12 week & Space Flight & On ISS,12 week & Ground Control & On Earth,5,6,-0.9026670789488815,-0.3737379874963872
+29 week & Ground Control & On Earth,12 week & Ground Control & On Earth,6,6,-0.860035803531459,0.3830527867174572
+29 week & Space Flight & On Earth,12 week & Ground Control & On Earth,7,6,-0.8843816651165272,0.26896316966560585
+12 week & Space Flight & On ISS,12 week & Space Flight & On Earth,5,2,-0.9371391686044797,0.3939963110055327
+29 week & Ground Control & On Earth,12 week & Space Flight & On Earth,6,2,-0.9062118469809617,0.22534394507438302
+29 week & Space Flight & On Earth,12 week & Space Flight & On Earth,7,2,-0.9139248263803869,-0.18207818041315182
+29 week & Ground Control & On Earth,12 week & Space Flight & On ISS,6,5,-0.906410021098938,-0.1198692786791471
+29 week & Space Flight & On Earth,12 week & Space Flight & On ISS,7,5,-0.9044013825651106,0.20807584829977088
+29 week & Space Flight & On Earth,29 week & Ground Control & On Earth,7,6,-0.8644059682398895,0.1416435130839507

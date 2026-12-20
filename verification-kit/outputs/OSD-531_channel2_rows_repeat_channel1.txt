@@ -1,0 +1,20 @@
+====================================================================================================
+LP02  OSD-531  --  four of eight rows, the Cy3 channel of every two-colour array, carry the wrong stem flank
+script run: 2026-12-20 02:03:19 UTC
+====================================================================================================
+  NASA sample row  NASA flank    GEO flank (that channel)           
+  GSM1410577 1     Lower flanks  Lower                     ok       
+  GSM1410578 1     Upper flanks  Upper                     ok       
+  GSM1410579 1     Lower flanks  Lower                     ok       
+  GSM1410580 1     Upper flanks  Upper                     ok       
+  GSM1410577 2     Lower flanks  Upper                     DISAGREES
+  GSM1410578 2     Upper flanks  Lower                     DISAGREES
+  GSM1410579 2     Lower flanks  Upper                     DISAGREES
+  GSM1410580 2     Upper flanks  Lower                     DISAGREES
+
+Count: 4 of 8 rows disagree with GEO's channel record (the channel-2 rows).
+
+Test applied: the 4 channel-2 rows disagree with GEO and the 4 channel-1 rows agree
+(downloaded 0.04 MB in 5 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

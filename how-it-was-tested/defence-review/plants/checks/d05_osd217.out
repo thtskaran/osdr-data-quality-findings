@@ -1,0 +1,38 @@
+(1) organ score = mean log2 leaf markers - mean log2 root markers (leaf if > 2, root if < -2)
+  validation on undisputed libraries:
+    Atha_Ws_root_GC_Rep1     label root score   -2.40 call root
+    Atha_Ws_root_GC_Rep2     label root score   -2.09 call root
+    Atha_Ws_root_GC_Rep3     label root score   -2.28 call root
+    Atha_Ws_leaf_FLT_Rep1    label leaf score   12.94 call leaf
+    Atha_Ws_leaf_FLT_Rep2    label leaf score   13.69 call leaf
+    Atha_Ws_leaf_FLT_Rep3    label leaf score   13.16 call leaf
+  validation: 6 of 6 correct
+  disputed libraries:
+    Atha_Ws_root_FLT_Rep1    label root score   14.27 call leaf
+    Atha_Ws_root_FLT_Rep2    label root score   14.17 call leaf
+    Atha_Ws_root_FLT_Rep3    label root score   14.01 call leaf
+    Atha_Ws_leaf_GC_Rep1     label leaf score   -1.21 call undetermined
+    Atha_Ws_leaf_GC_Rep2     label leaf score   -0.77 call undetermined
+    Atha_Ws_leaf_GC_Rep3     label leaf score   -2.16 call root
+
+(2) within each true organ: the 10 splits of its six libraries; declared = by GEO title trio
+  leaf: ['Atha_Ws_root_FLT_Rep1', 'Atha_Ws_root_FLT_Rep2', 'Atha_Ws_root_FLT_Rep3', 'Atha_Ws_leaf_FLT_Rep1', 'Atha_Ws_leaf_FLT_Rep2', 'Atha_Ws_leaf_FLT_Rep3']
+    * root_FLT_Rep1+root_FLT_Rep2+root_FLT_Rep3            v rest  M1    537 (  308)  T2 0.1017
+      root_FLT_Rep1+root_FLT_Rep2+leaf_FLT_Rep3            v rest  M1      1 (    1)  T2 -0.0200
+      root_FLT_Rep1+root_FLT_Rep3+leaf_FLT_Rep2            v rest  M1      1 (    1)  T2 -0.0055
+      root_FLT_Rep1+root_FLT_Rep2+leaf_FLT_Rep1            v rest  M1      0 (    0)  T2 0.0038
+      root_FLT_Rep1+root_FLT_Rep2+leaf_FLT_Rep2            v rest  M1      0 (    0)  T2 -0.0132
+      root_FLT_Rep1+root_FLT_Rep3+leaf_FLT_Rep1            v rest  M1      0 (    0)  T2 0.0075
+      root_FLT_Rep1+root_FLT_Rep3+leaf_FLT_Rep3            v rest  M1      0 (    0)  T2 -0.0155
+      root_FLT_Rep1+leaf_FLT_Rep1+leaf_FLT_Rep2            v rest  M1      0 (    0)  T2 -0.0305
+      root_FLT_Rep1+leaf_FLT_Rep1+leaf_FLT_Rep3            v rest  M1      0 (    0)  T2 -0.0198
+      root_FLT_Rep1+leaf_FLT_Rep2+leaf_FLT_Rep3            v rest  M1      0 (    0)  T2 -0.0083
+    declared rank T1 1/10, T2 1/10; next T1 1
+    M2 title-trio split: {'fdr05': 2076, 'fdr05_lfc1': 806}
+  root: ['Atha_Ws_root_GC_Rep1', 'Atha_Ws_root_GC_Rep2', 'Atha_Ws_root_GC_Rep3', 'Atha_Ws_leaf_GC_Rep3']
+    * root_GC_Rep1+root_GC_Rep2+root_GC_Rep3               v rest  M1      1 (    1)  T2 0.0348
+      root_GC_Rep1+root_GC_Rep2+leaf_GC_Rep3               v rest  M1      1 (    1)  T2 -0.0218
+      root_GC_Rep1+root_GC_Rep3+leaf_GC_Rep3               v rest  M1      1 (    1)  T2 0.0168
+      root_GC_Rep2+root_GC_Rep3+leaf_GC_Rep3               v rest  M1      1 (    1)  T2 -0.0298
+    declared rank T1 1/10, T2 1/10; next T1 1
+    M2 title-trio split: {'fdr05': 327, 'fdr05_lfc1': 71}

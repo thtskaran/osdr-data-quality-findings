@@ -1,0 +1,31 @@
+nasa_sample_name,nasa_organism_for_name,SAMN_nasa_lists_today,SRR_nasa_lists_today,SAMN_whose_archive_strain_equals_name,SRR_of_that_SAMN,GCA_of_that_assembly,species_of_that_assembly,status,species_mismatch_today
+F3-1F3-F,Aspergillus niger,SAMN16361146,SRR12819683,SAMN16361146,SRR12819683,GCA_015586245.1,Aspergillus niger,unchanged,
+F3-4F1-F,Aspergillus niger,SAMN16361149,SRR12819678,SAMN16361148,SRR12819679,GCA_015586235.1,Aspergillus niger,CHANGE,
+F3-4F2-F,Aspergillus niger,SAMN16361148,SRR12819679,SAMN16361149,SRR12819678,GCA_015586215.1,Aspergillus niger,CHANGE,
+IIF6SW-F2,Aspergillus unguis,SAMN16361139,SRR12819680,SAMN16361141,SRR12819688,GCA_015586375.1,Aspergillus unguis,CHANGE,"species of the listed accession is Penicillium chrysogenum, NASA organism for the name is Aspergillus unguis"
+F3-3F1-F,Penicillium camemberti,SAMN16361138,SRR12819681,SAMN16361147,SRR12819682,GCA_015586265.1,Penicillium camemberti,CHANGE,"species of the listed accession is Penicillium chrysogenum, NASA organism for the name is Penicillium camemberti"
+F3-2F3-F,Penicillium chrysogenum,SAMN16361147,SRR12819682,SAMN16361143,SRR12819686,GCA_015586315.1,Penicillium chrysogenum,CHANGE,"species of the listed accession is Penicillium camemberti, NASA organism for the name is Penicillium chrysogenum"
+F3-2F4-F,Penicillium chrysogenum,SAMN16361145,SRR12819684,SAMN16361144,SRR12819685,GCA_015586305.1,Penicillium chrysogenum,CHANGE,
+F3-2F5-F,Penicillium chrysogenum,SAMN16361144,SRR12819685,SAMN16361145,SRR12819684,GCA_015586295.1,Penicillium chrysogenum,CHANGE,
+IF1SG-B2,Penicillium chrysogenum,SAMN16361143,SRR12819686,SAMN16361138,SRR12819681,GCA_015586425.1,Penicillium chrysogenum,CHANGE,
+IF2SG-B2,Penicillium chrysogenum,SAMN16361142,SRR12819687,SAMN16361139,SRR12819680,GCA_015586415.1,Penicillium chrysogenum,CHANGE,
+IF4SG-B1,Penicillium chrysogenum,SAMN16361141,SRR12819688,SAMN16361140,SRR12819689,GCA_015586395.1,Penicillium chrysogenum,CHANGE,"species of the listed accession is Aspergillus unguis, NASA organism for the name is Penicillium chrysogenum"
+IIF2*SW-F2,Penicillium chrysogenum,SAMN16361140,SRR12819689,SAMN16361142,SRR12819687,GCA_015586365.1,Penicillium chrysogenum,CHANGE,
+IF2SW-F1,Penicillium camemberti,SAMN15915645,SRR12825349,SAMN15915638,SRR12825356,GCA_015586095.1,Penicillium camemberti,CHANGE,"species of the listed accession is Penicillium dipodomyicola, NASA organism for the name is Penicillium camemberti"
+IIF8SW-F2,Penicillium camemberti,SAMN15915644,SRR12825350,SAMN15915655,SRR12825359,GCA_015585745.1,Penicillium camemberti,CHANGE,"species of the listed accession is Penicillium chrysogenum, NASA organism for the name is Penicillium camemberti"
+IIF8SW-F3,Penicillium camemberti,SAMN15915643,SRR12825351,SAMN15915656,SRR12825358,GCA_015585755.1,Penicillium camemberti,CHANGE,"species of the listed accession is Penicillium chrysogenum, NASA organism for the name is Penicillium camemberti"
+IF1SW-F3,Penicillium chrysogenum,SAMN15915642,SRR12825352,SAMN15915636,SRR12825368,GCA_015586135.1,Penicillium chrysogenum,CHANGE,
+IF2SW-F4,Penicillium chrysogenum,SAMN15915641,SRR12825353,SAMN15915639,SRR12825355,GCA_015586075.1,Penicillium chrysogenum,CHANGE,"species of the listed accession is Penicillium griseoroseum, NASA organism for the name is Penicillium chrysogenum"
+IF2SW-F5,Penicillium chrysogenum,SAMN15915640,SRR12825354,SAMN15915640,SRR12825354,GCA_015586055.1,Penicillium chrysogenum,unchanged,
+IF3SW-F3,Penicillium chrysogenum,SAMN15915639,SRR12825355,SAMN15915642,SRR12825352,GCA_015586015.1,Penicillium chrysogenum,CHANGE,
+IF4SW-F1,Penicillium chrysogenum,SAMN15915638,SRR12825356,SAMN15915643,SRR12825351,GCA_015585965.1,Penicillium chrysogenum,CHANGE,"species of the listed accession is Penicillium camemberti, NASA organism for the name is Penicillium chrysogenum"
+IF7SW-F1,Penicillium chrysogenum,SAMN15915657,SRR12825357,SAMN15915644,SRR12825350,GCA_015585955.1,Penicillium chrysogenum,CHANGE,
+IIF3SW-F2,Penicillium chrysogenum,SAMN15915656,SRR12825358,SAMN15915649,SRR12825364,GCA_015585875.1,Penicillium chrysogenum,CHANGE,"species of the listed accession is Penicillium camemberti, NASA organism for the name is Penicillium chrysogenum"
+IIF8SW-F4,Penicillium chrysogenum,SAMN15915655,SRR12825359,SAMN15915657,SRR12825357,GCA_015585735.1,Penicillium chrysogenum,CHANGE,"species of the listed accession is Penicillium camemberti, NASA organism for the name is Penicillium chrysogenum"
+IF7SW-F3,Penicillium dipodomyicola,SAMN15915654,SRR12825360,SAMN15915645,SRR12825349,GCA_015585975.1,Penicillium dipodomyicola,CHANGE,
+IIF7SW-F2,Penicillium dipodomyicola,SAMN15915653,SRR12825361,SAMN15915653,SRR12825361,GCA_015585785.1,Penicillium dipodomyicola,unchanged,
+IIF7SW-F4,Penicillium dipodomyicola,SAMN15915651,SRR12825362,SAMN15915654,SRR12825360,GCA_015585765.1,Penicillium dipodomyicola,CHANGE,"species of the listed accession is Penicillium griseoroseum, NASA organism for the name is Penicillium dipodomyicola"
+IF3SW-F1,Penicillium griseoroseum,SAMN15915649,SRR12825364,SAMN15915641,SRR12825353,GCA_015586035.1,Penicillium griseoroseum,CHANGE,"species of the listed accession is Penicillium chrysogenum, NASA organism for the name is Penicillium griseoroseum"
+IF7SW-F5,Penicillium griseoroseum,SAMN15915648,SRR12825365,SAMN15915647,SRR12825366,GCA_015585885.1,Penicillium griseoroseum,CHANGE,"species of the listed accession is Penicillium polonicum, NASA organism for the name is Penicillium griseoroseum"
+IIF4SW-F4,Penicillium griseoroseum,SAMN15915647,SRR12825366,SAMN15915651,SRR12825362,GCA_015585865.1,Penicillium griseoroseum,CHANGE,
+IIF1SW-F3,Penicillium polonicum,SAMN15915636,SRR12825368,SAMN15915648,SRR12825365,GCA_015585905.1,Penicillium polonicum,CHANGE,"species of the listed accession is Penicillium chrysogenum, NASA organism for the name is Penicillium polonicum"

@@ -1,0 +1,8 @@
+{'Ddx3y': ['ENSMUSG00000069045'], 'Kdm5d': ['ENSMUSG00000056673'], 'Eif2s3y': ['ENSMUSG00000069049'], 'Uty': ['ENSMUSG00000068457'], 'Zfy1': [], 'Zfy2': [], 'Usp9y': ['ENSMUSG00000069044'], 'Xist': ['ENSMUSG00000086503']}
+3 genes V1 cpm 55.5 others median 132.6 min 114.7 max 186.9 ratio to median 0.42 ratio to min 0.48 V1 below all others? True
+4 genes V1 cpm 67.8 others median 152.3 min 133.6 max 210.7 ratio to median 0.45 ratio to min 0.51 V1 below all others? True
+6 genes V1 cpm 67.8 others median 152.3 min 133.6 max 210.7 ratio to median 0.45 ratio to min 0.51 V1 below all others? True
+Ddx3y V1 cpm 29.8 others median 81.8 min 64.8 max 132.4 ratio to median 0.36 ratio to min 0.46 V1 below all others? True
+Kdm5d V1 cpm 16.9 others median 12.0 min 10.3 max 15.5 ratio to median 1.41 ratio to min 1.64 V1 below all others? False
+Eif2s3y V1 cpm 8.8 others median 39.1 min 28.1 max 45.7 ratio to median 0.23 ratio to min 0.31 V1 below all others? True
+Uty V1 cpm 12.3 others median 20.6 min 15.7 max 25.6 ratio to median 0.60 ratio to min 0.78 V1 below all others? True

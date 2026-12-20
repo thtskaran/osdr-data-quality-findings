@@ -1,0 +1,31 @@
+====================================================================================================
+LA46  OSD-183  --  absorbed dose follows the micronucleus class: 20 of 50 rows contradict their treatment
+script run: 2026-12-20 01:56:48 UTC
+====================================================================================================
+
+--- NASA's table: the five groups of 10 rows
+  radiation        dish       micronucleus class  NASA dose (Gy)  rows
+  alpha-particle   bystander  greater than 20     0               10  
+  alpha-particle   bystander  less than 3         1               10  
+  alpha-particle   direct     greater than 20     0               10  
+  alpha-particle   direct     less than 3         1               10  
+  sham-irradiated  direct     -                   0               10  
+
+Reading with the rule direct = 1 gray, bystander = 0 gray: 20 of 50 rows carry a dose that contradicts the treatment; by group: {('bystander', 'less than 3'): 10, ('direct', 'greater than 20'): 10}
+
+Reading with the rule direct = 1 gray, bystander = 1 gray: 20 of 50 rows carry a dose that contradicts the treatment; by group: {('bystander', 'greater than 20'): 10, ('direct', 'greater than 20'): 10}
+
+--- Counts compared with the report (under each reading, 20 of 50 rows)
+  rows in the table: 50   [the report states: 50]  agrees
+  bystander 0 gray: wrong rows: 20   [the report states: 20]  agrees
+  bystander 0 gray: direct 'greater than 20' rows wrong: 10   [the report states: 10]  agrees
+  bystander 0 gray: bystander 'less than 3' rows wrong: 10   [the report states: 10]  agrees
+  bystander 1 gray: wrong rows: 20   [the report states: 20]  agrees
+  bystander 1 gray: direct 'greater than 20' rows wrong: 10   [the report states: 10]  agrees
+  bystander 1 gray: bystander 'greater than 20' rows wrong: 10   [the report states: 10]  agrees
+
+Test applied: 20 of 50 rows carry a dose that contradicts their treatment with the rule direct 1 gray and bystander 0 gray, and 20 of 50 with the rule direct 1 gray and bystander 1 gray; the 10 direct 'greater than 20' rows are wrong under both
+Counts compared with the report: 7 of 7 agree.
+(downloaded 0.12 MB in 5 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

@@ -1,0 +1,14 @@
+====================================================================================================
+LB25  OSD-302  --  three isolates have collection date 15-Mar-2015 at NASA; the BioSample says 2015-03-04
+script run: 2026-12-20 02:01:09 UTC
+====================================================================================================
+Rows with NASA collection date 15-Mar-2015: 3 of 19
+  isolate    NASA date    BioSample     archive date
+  IIF5SW-B1  15-Mar-2015  SAMN15061185  2015-03-04  
+  IIF5SW-B2  15-Mar-2015  SAMN15061186  2015-03-04  
+  IIF5SW-B5  15-Mar-2015  SAMN15061187  2015-03-04  
+
+Test applied: the three isolates dated 15-Mar-2015 at NASA are dated 2015-03-04 in their BioSample records
+(downloaded 0.06 MB in 9 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

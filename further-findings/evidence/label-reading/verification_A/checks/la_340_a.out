@@ -1,0 +1,52 @@
+0 SRR7749717 | 7 - 449 - 0.1 Fe +/+ | 7 - 449 - 0.1 Fe +/+ | male male | samegroup 7_S6 SAME
+1 SRR7749718 | 15 - 320 - 0.1 Fe +/+ | 15 - 320 - 0.1 Fe +/+ | male male | samegroup 15_S2 SAME
+2 SRR7749744 | 17 - 318 - 0.1 Fe +/+ | 17 - 318 - 0.1 Fe +/+ | male male | samegroup 17_2_S3 SAME
+3 SRR7749743 | 152 - 500 - 0.1 Gy Fe +/+ | 152 - 500 - 0.1 Gy Fe +/+ | female female | samegroup 152_S10 SAME
+4 SRR7749712 | 112 - 502 - 0.1 Gy Fe +/- | 170 - 409 - 0.1 Gy Fe +/- | male male | samegroup 170_S15 shift
+5 SRR7749725 | 114 - 378 - 0.1 Gy Fe +/- | 140 - 430 - 0.1 Gy Fe +/- | female female | samegroup 140_S8 shift
+6 SRR7749737 | 117 - 428 - 0.1 Gy Fe +/- | 112 - 502 - 0.1 Gy Fe +/- | male male | samegroup 112_2_S20 shift
+7 SRR7749742 | 131 - 501 - 0.1 Gy Fe +/- | 143 - 432 - 0.1 Gy Fe +/- | female female | samegroup 143_S9 shift
+8 SRR7749747 | 140 - 430 - 0.1 Gy Fe +/- | 114 - 378 - 0.1 Gy Fe +/- | female female | samegroup 114_2_S21 shift
+9 SRR7749748 | 143 - 432 - 0.1 Gy Fe +/- | 117 - 428 - 0.1 Gy Fe +/- | female male | samegroup 117_2_S24 shift
+10 SRR7749751 | 170 - 409 - 0.1 Gy Fe +/- | 131 - 501 - 0.1 Gy Fe +/- | male female | samegroup 131_S25 shift
+11 SRR7749715 | 1 - 376 - 1Gy Fe +/+ | 1 - 376 - 1Gy Fe +/+ | male male | samegroup 1_S1 SAME
+12 SRR7749716 | 5 - 415 - 1 Gy Fe +/+ | 5 - 415 - 1 Gy Fe +/+ | male male | samegroup 5_S5 SAME
+13 SRR7749723 | 62 - 366 - 1 Gy Fe +/+ | 62 - 366 - 1 Gy Fe +/+ | male male | samegroup 62_2_S10 SAME
+14 SRR7749711 | 94 - 455 - 1 Gy Fe +/- | 171 - 445 - 1 Gy Fe +/- | female female | samegroup 171_S16 shift
+15 SRR7749719 | 107 - 367 - 1 Gy Fe +/- | 139 - 446 - 1 Gy Fe +/- | male female | samegroup 139_S7 shift
+16 SRR7749728 | 108 - 331 - 1 Gy Fe +/- | 107 - 367 - 1 Gy Fe +/- | male male | samegroup 107_2_S17 shift
+17 SRR7749729 | 132 - 447 - 1 Gy Fe +/- | 108 - 331 - 1 Gy Fe +/- | female male | samegroup 108_2_S18 shift
+18 SRR7749730 | 133 - 438 - 1 Gy Fe +/- | 94 - 455 - 1 Gy Fe +/- | female female | samegroup 94_S12 shift
+19 SRR7749740 | 134 - 437 - 1 Gy Fe +/- | 165 - 518 - 1 Gy Fe +/- | female female | samegroup 165_S12 shift
+20 SRR7749750 | 135 - 351 - 1 Gy Fe +/- | 132 - 447 - 1 Gy Fe +/- | female female | samegroup 132_S26 shift
+21 SRR7749752 | 136 - 440 - 1 Gy Fe +/- | 134 - 437 - 1 Gy Fe +/- | female female | samegroup 134_S2 shift
+22 SRR7749753 | 139 - 446 - 1 Gy Fe +/- | 133 - 438 - 1 Gy Fe +/- | female female | samegroup 133_S1 shift
+23 SRR7749754 | 165 - 518 - 1 Gy Fe +/- | 136 - 440 - 1 Gy Fe +/- | female female | samegroup 136_S4 shift
+24 SRR7749755 | 171 - 445 - 1 Gy Fe +/- | 135 - 351 - 1 Gy Fe +/- | female female | samegroup 135_S3 shift
+25 SRR7749708 | 175 - 866 - 1 Gy G +/+ | 176 - 835 - 1 Gy G +/+ | female female | samegroup 176_S19 shift
+26 SRR7749709 | 176 - 835 - 1 Gy G +/+ | 175 - 866 - 1 Gy G +/+ | female female | samegroup 175_S18 shift
+27 SRR7749713 | 51 - 836 - 1 Gy G +/- | 181 - 800 - 1 Gy G +/- | female male | samegroup 181_S24 shift
+28 SRR7749714 | 80 - 611 - 1 Gy G +/- | 180 - 758 - 1 Gy G +/- | female male | samegroup 180_S23 shift
+29 SRR7749722 | 97 - 960 - 1 Gy G +/- | 51 - 836 - 1 Gy G +/- | male female | samegroup 51_S9 shift
+30 SRR7749724 | 103 - 785 - 1 Gy G +/- | 137 - 612 - 1 Gy G +/- | male female | samegroup 137_S5 shift
+31 SRR7749727 | 110 - 777 - 1 Gy G +/- | 103 - 785 - 1 Gy G +/- | female male | samegroup 103_2_S16 shift
+32 SRR7749731 | 115 - 734 - 1 Gy G +/- | 97 - 960 - 1 Gy G +/- | female male | samegroup 97_S13 shift
+33 SRR7749736 | 116 - 733 - 1 Gy G +/- | 110 - 777 - 1 Gy G +/- | female female | samegroup 110_2_S19 shift
+34 SRR7749741 | 137 - 612 - 1 Gy G +/- | 138 - 613 - 1 Gy G +/- | female female | samegroup 138_S6 shift
+35 SRR7749746 | 138 - 613 - 1 Gy G +/- | 115 - 734 - 1 Gy G +/- | female female | samegroup 115_2_S22 shift
+36 SRR7749749 | 180 - 758 - 1 Gy G +/- | 116 - 733 - 1 Gy G +/- | male female | samegroup 116_2_S23 shift
+37 SRR7749756 | 181 - 800 - 1 Gy G +/- | 80 - 611 - 1 Gy G +/- | male female | samegroup 80_S11 shift
+38 SRR7749706 | 177 - 1340 - 2.5 Gy G +/+ | 178 - 1391 - 2.5 Gy G +/+ | female female | samegroup 178_S21 shift
+39 SRR7749707 | 178 - 1391 - 2.5 Gy G +/+ | 177 - 1340 - 2.5 Gy G +/+ | female female | samegroup 177_S20 shift
+40 SRR7749738 | 182 - 1502 - 2.5 Gy G +/- | 182 - 1502 - 2.5 Gy G +/- | male male | samegroup 182_S25 SAME
+41 SRR7749739 | 184 - control | 184 - control | male male | samegroup 184_S26 SAME
+42 SRR7749710 | 23 - 395 - sham +/+ | 174 - 674 - sham +/+ | male female | samegroup 174_S17 shift
+43 SRR7749721 | 167 - 745 - sham +/+ | 23 - 395 - sham +/+ | male male | samegroup 23_S8 shift
+44 SRR7749734 | 174 - 674 - sham +/+ | 167 - 745 - sham +/+ | female male | samegroup 167_S13 shift
+45 SRR7749705 | 21 - 394 - sham +/- | 179 - 684 - sham +/- | male male | samegroup 179_S22 shift
+46 SRR7749720 | 100 - 666 - sham +/- | 21 - 394 - sham +/- | male male | samegroup 21_S4 shift
+47 SRR7749732 | 101 - 885 - sham +/- | 100 - 666 - sham +/- | male male | samegroup 100_2_S7 shift
+48 SRR7749733 | 164 - 360 - sham +/- | 101 - 885 - sham +/- | female male | samegroup 101_S14 shift
+49 SRR7749735 | 169 - 917 - sham +/- | 169 - 917 - sham +/- | male male | samegroup 169_S14 SAME
+50 SRR7749745 | 179 - 684 - sham +/- | 164 - 360 - sham +/- | male female | samegroup 164_S11 shift
+51 SRR7749726 | 102 - 896 - sham +/-; | 102 - 896 - sham +/- | male male | DIFFGROUP 102_S15 shift

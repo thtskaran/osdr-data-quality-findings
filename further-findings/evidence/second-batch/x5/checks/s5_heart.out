@@ -1,0 +1,35 @@
+heart samples: (56840, 78)
+
+== NASA sample table: group -> cohort composition (who is in each group)
+cohort                                 ISS-T  LAR
+nasa                                             
+Basal.Control...12.week...On.Earth         5    5
+Basal.Control...29.week...On.Earth         5    5
+Ground.Control...12.week...On.Earth        5    5
+Ground.Control...29.week...On.Earth        5    5
+Space.Flight...12.week...On.Earth          0    5
+Space.Flight...12.week...On.ISS            5    0
+Space.Flight...29.week...On.Earth          0    5
+Space.Flight...29.week...On.ISS            5    0
+Vivarium.control...12.week...On.Earth      3    5
+Vivarium.control...29.week...On.Earth      5    5
+
+== NASA group vs name-derived age (YNG=12 wk, OLD=29 wk)
+age                                    OLD  YNG
+nasa                                           
+Basal.Control...12.week...On.Earth       0   10
+Basal.Control...29.week...On.Earth      10    0
+Ground.Control...12.week...On.Earth      0   10
+Ground.Control...29.week...On.Earth     10    0
+Space.Flight...12.week...On.Earth        0    5
+Space.Flight...12.week...On.ISS          0    5
+Space.Flight...29.week...On.Earth        5    0
+Space.Flight...29.week...On.ISS          5    0
+Vivarium.control...12.week...On.Earth    0    8
+Vivarium.control...29.week...On.Earth   10    0
+{'tissue': 'heart', 'age': 'YNG', 'n_ISS_T_GC': 5, 'n_LAR_GC': 5, 'deseq2_padj05': 6638, 'deseq2_padj01': 4771, 'welch_p001': 1355, 'null_p001_median': 5.0, 'null_p001_95pct': 25.0, 'perm_p_count': 0.00398406374501992, 'n_perm': 250}
+{'tissue': 'heart', 'age': 'OLD', 'n_ISS_T_GC': 5, 'n_LAR_GC': 5, 'deseq2_padj05': 3077, 'deseq2_padj01': 1580, 'welch_p001': 305, 'null_p001_median': 4.0, 'null_p001_95pct': 15.0, 'perm_p_count': 0.00398406374501992, 'n_perm': 250}
+{'tissue': 'heart', 'age': 'YNG', 'flight_cohort': 'ISS-T', 'n_flight': 5, 'n_GC_matched': 5, 'deseq2_padj05_matched': 747, 'n_GC_pooled': 10, 'deseq2_padj05_pooled': 1733, 'n_GC_other_cohort_only': 5, 'deseq2_padj05_other_cohort_only': 4622, 'overlap_matched_pooled': 595, 'only_matched': 152, 'only_pooled': 1138, 'nasa_published_padj05_nasa_groups': None}
+{'tissue': 'heart', 'age': 'YNG', 'flight_cohort': 'LAR', 'n_flight': 5, 'n_GC_matched': 5, 'deseq2_padj05_matched': 65, 'n_GC_pooled': 10, 'deseq2_padj05_pooled': 55, 'n_GC_other_cohort_only': 5, 'deseq2_padj05_other_cohort_only': 5225, 'overlap_matched_pooled': 28, 'only_matched': 37, 'only_pooled': 27, 'nasa_published_padj05_nasa_groups': None}
+{'tissue': 'heart', 'age': 'OLD', 'flight_cohort': 'ISS-T', 'n_flight': 5, 'n_GC_matched': 5, 'deseq2_padj05_matched': 104, 'n_GC_pooled': 10, 'deseq2_padj05_pooled': 998, 'n_GC_other_cohort_only': 5, 'deseq2_padj05_other_cohort_only': 3522, 'overlap_matched_pooled': 72, 'only_matched': 32, 'only_pooled': 926, 'nasa_published_padj05_nasa_groups': None}
+{'tissue': 'heart', 'age': 'OLD', 'flight_cohort': 'LAR', 'n_flight': 5, 'n_GC_matched': 5, 'deseq2_padj05_matched': 52, 'n_GC_pooled': 10, 'deseq2_padj05_pooled': 36, 'n_GC_other_cohort_only': 5, 'deseq2_padj05_other_cohort_only': 2951, 'overlap_matched_pooled': 21, 'only_matched': 31, 'only_pooled': 15, 'nasa_published_padj05_nasa_groups': None}

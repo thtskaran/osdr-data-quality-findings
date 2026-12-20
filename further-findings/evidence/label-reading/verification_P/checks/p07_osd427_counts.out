@@ -1,0 +1,4 @@
+data/OSD-427/GLDS-427_rna_seq_RSEM_Unnormalized_Counts.csv: 32925 genes x 48 columns
+columns identical to GSM3331071: 0 []
+Pearson r with GSM3331071 (log2): min 0.8823, median 0.8969, max 0.9949
+identical column pairs among 48 columns: 0

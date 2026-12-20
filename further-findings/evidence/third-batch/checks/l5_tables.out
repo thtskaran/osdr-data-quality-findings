@@ -1,0 +1,82 @@
+
+===== OSD-720 GLDS-699
+runsheet rows 60 factor cols ['Factor Value[Sex]', 'Factor Value[Ionizing Radiation]', 'Factor Value[Time of Sample Collection After Treatment]']
+runsheet vs SampleTable sample join: {'both': 60, 'left_only': 0, 'right_only': 0}
+samples whose runsheet factors do not reproduce the SampleTable group (after R name mangling; parentheses in microarray tables are expected): 0
+group sizes (SampleTable): {'Male...mixed.radiation...440.day': 5, 'Male...sham.irradiated...440.day': 5, 'Male...cesium.137.gamma.radiation...440.day': 5, 'Male...mixed.radiation...660.day': 5, 'Male...sham.irradiated...660.day': 5, 'Male...cesium.137.gamma.radiation...660.day': 5, 'Female...mixed.radiation...440.day': 5, 'Female...sham.irradiated...440.day': 5, 'Female...cesium.137.gamma.radiation...440.day': 5, 'Female...mixed.radiation...550.day': 5, 'Female...sham.irradiated...550.day': 5, 'Female...cesium.137.gamma.radiation...550.day': 5}
+ISA samples 60 factors ['Factor Value[Sex]', 'Factor Value[Ionizing Radiation]', 'Factor Value[Time of Sample Collection After Treatment]']
+ISA group sizes: {'Male & mixed radiation & 440': 5, 'Male & sham-irradiated & 440': 5, 'Male & cesium-137 gamma radiation & 440': 5, 'Male & mixed radiation & 660': 5, 'Male & sham-irradiated & 660': 5, 'Male & cesium-137 gamma radiation & 660': 5, 'Female & mixed radiation & 440': 5, 'Female & sham-irradiated & 440': 5, 'Female & cesium-137 gamma radiation & 440': 5, 'Female & mixed radiation & 550': 5, 'Female & sham-irradiated & 550': 5, 'Female & cesium-137 gamma radiation & 550': 5}
+runsheet vs ISA sample join: {'both': 60, 'left_only': 0, 'right_only': 0}
+runsheet factor values all found in the ISA row for the same sample: 60 of 60
+processed matrix (24751, 60)
+column pairs with correlation > 0.99999 (possible duplicates): []
+exactly identical columns: []
+sample names: ['GSM8394922', 'GSM8394923', 'GSM8394924', 'GSM8394925', 'GSM8394926', 'GSM8394927', 'GSM8394928', 'GSM8394929', 'GSM8394930', 'GSM8394931', 'GSM8394937', 'GSM8394938', 'GSM8394939', 'GSM8394940', 'GSM8394941', 'GSM8394942', 'GSM8394943', 'GSM8394944', 'GSM8394945', 'GSM8394946', 'GSM8394947', 'GSM8394948', 'GSM8394949', 'GSM8394950', 'GSM8394951', 'GSM8394957', 'GSM8394958', 'GSM8394959', 'GSM8394960', 'GSM8394961', 'GSM8394962', 'GSM8394963', 'GSM8394964', 'GSM8394965', 'GSM8394966', 'GSM8394967', 'GSM8394968', 'GSM8394969', 'GSM8394970', 'GSM8394971', 'GSM8394977', 'GSM8394978', 'GSM8394979', 'GSM8394980', 'GSM8394981', 'GSM8394982', 'GSM8394983', 'GSM8394984', 'GSM8394985', 'GSM8394986', 'GSM8394987', 'GSM8394988', 'GSM8394989', 'GSM8394990', 'GSM8394991', 'GSM8394997', 'GSM8394998', 'GSM8394999', 'GSM8395000', 'GSM8395001']
+samples whose profile is nearer another group than their own: [('GSM8394922', 'Male...mixed.radiation...440.day', 'Male...sham.irradiated...440.day', np.float64(0.904), np.float64(0.925)), ('GSM8394923', 'Male...mixed.radiation...440.day', 'Female...cesium.137.gamma.radiation...550.day', np.float64(0.909), np.float64(0.965)), ('GSM8394924', 'Male...mixed.radiation...440.day', 'Male...cesium.137.gamma.radiation...440.day', np.float64(0.888), np.float64(0.91)), ('GSM8394925', 'Male...mixed.radiation...440.day', 'Female...cesium.137.gamma.radiation...550.day', np.float64(0.891), np.float64(0.925)), ('GSM8394926', 'Male...mixed.radiation...440.day', 'Male...sham.irradiated...660.day', np.float64(0.843), np.float64(0.911)), ('GSM8394930', 'Male...sham.irradiated...440.day', 'Male...cesium.137.gamma.radiation...440.day', np.float64(0.919), np.float64(0.944)), ('GSM8394939', 'Male...cesium.137.gamma.radiation...440.day', 'Male...sham.irradiated...440.day', np.float64(0.919), np.float64(0.952)), ('GSM8394940', 'Male...cesium.137.gamma.radiation...440.day', 'Male...sham.irradiated...440.day', np.float64(0.92), np.float64(0.951)), ('GSM8394942', 'Male...mixed.radiation...660.day', 'Female...cesium.137.gamma.radiation...550.day', np.float64(0.939), np.float64(0.949)), ('GSM8394943', 'Male...mixed.radiation...660.day', 'Male...sham.irradiated...440.day', np.float64(0.924), np.float64(0.928)), ('GSM8394945', 'Male...mixed.radiation...660.day', 'Female...cesium.137.gamma.radiation...550.day', np.float64(0.947), np.float64(0.956)), ('GSM8394947', 'Male...sham.irradiated...660.day', 'Male...cesium.137.gamma.radiation...660.day', np.float64(0.932), np.float64(0.932)), ('GSM8394948', 'Male...sham.irradiated...660.day', 'Female...cesium.137.gamma.radiation...550.day', np.float64(0.939), np.float64(0.939)), ('GSM8394950', 'Male...sham.irradiated...660.day', 'Female...mixed.radiation...440.day', np.float64(0.944), np.float64(0.947)), ('GSM8394951', 'Male...sham.irradiated...660.day', 'Male...sham.irradiated...440.day', np.float64(0.951), np.float64(0.953)), ('GSM8394957', 'Male...cesium.137.gamma.radiation...660.day', 'Female...mixed.radiation...440.day', np.float64(0.936), np.float64(0.953)), ('GSM8394958', 'Male...cesium.137.gamma.radiation...660.day', 'Male...sham.irradiated...440.day', np.float64(0.898), np.float64(0.921)), ('GSM8394959', 'Male...cesium.137.gamma.radiation...660.day', 'Male...sham.irradiated...660.day', np.float64(0.948), np.float64(0.955)), ('GSM8394960', 'Male...cesium.137.gamma.radiation...660.day', 'Male...sham.irradiated...660.day', np.float64(0.948), np.float64(0.955)), ('GSM8394961', 'Male...cesium.137.gamma.radiation...660.day', 'Female...mixed.radiation...440.day', np.float64(0.926), np.float64(0.938)), ('GSM8394967', 'Female...sham.irradiated...440.day', 'Male...sham.irradiated...440.day', np.float64(0.937), np.float64(0.955)), ('GSM8394968', 'Female...sham.irradiated...440.day', 'Female...mixed.radiation...440.day', np.float64(0.948), np.float64(0.957)), ('GSM8394969', 'Female...sham.irradiated...440.day', 'Male...sham.irradiated...440.day', np.float64(0.919), np.float64(0.948)), ('GSM8394970', 'Female...sham.irradiated...440.day', 'Female...cesium.137.gamma.radiation...440.day', np.float64(0.933), np.float64(0.956)), ('GSM8394971', 'Female...sham.irradiated...440.day', 'Female...cesium.137.gamma.radiation...440.day', np.float64(0.92), np.float64(0.95)), ('GSM8394977', 'Female...cesium.137.gamma.radiation...440.day', 'Female...mixed.radiation...440.day', np.float64(0.934), np.float64(0.958)), ('GSM8394982', 'Female...mixed.radiation...550.day', 'Female...cesium.137.gamma.radiation...550.day', np.float64(0.923), np.float64(0.965)), ('GSM8394983', 'Female...mixed.radiation...550.day', 'Female...cesium.137.gamma.radiation...550.day', np.float64(0.894), np.float64(0.965)), ('GSM8394987', 'Female...sham.irradiated...550.day', 'Female...cesium.137.gamma.radiation...550.day', np.float64(0.955), np.float64(0.963)), ('GSM8394988', 'Female...sham.irradiated...550.day', 'Female...cesium.137.gamma.radiation...550.day', np.float64(0.945), np.float64(0.964)), ('GSM8394989', 'Female...sham.irradiated...550.day', 'Female...mixed.radiation...550.day', np.float64(0.907), np.float64(0.913)), ('GSM8394990', 'Female...sham.irradiated...550.day', 'Female...cesium.137.gamma.radiation...550.day', np.float64(0.948), np.float64(0.963)), ('GSM8394991', 'Female...sham.irradiated...550.day', 'Female...cesium.137.gamma.radiation...550.day', np.float64(0.941), np.float64(0.964))]
+          Ymarkers_log2cpm             Xist_log2cpm             
+                       min median  max          min median   max
+sex_label                                                       
+Female                0.00   0.00  0.0         0.17   6.93  7.84
+Male                  6.22   6.69  7.1         0.00   0.28  0.59
+mislabelled by sex marker: Empty DataFrame
+Columns: [Ymarkers_log2cpm, Xist_log2cpm, sex_label]
+Index: []
+
+===== OSD-62 GLDS-62
+runsheet rows 17 factor cols ['Factor Value[Spaceflight]', 'Factor Value[Genotype]']
+runsheet vs SampleTable sample join: {'both': 17, 'left_only': 0, 'right_only': 0}
+samples whose runsheet factors do not reproduce the SampleTable group (after R name mangling; parentheses in microarray tables are expected): 17
+                 Sample Name                                  comp                                   group
+0  Scer_BY4742_FLO1_FLT_Rep1    Space Flight & FLO1 overexpression    (Space Flight & FLO1 overexpression)
+1  Scer_BY4742_FLO1_FLT_Rep2    Space Flight & FLO1 overexpression    (Space Flight & FLO1 overexpression)
+2   Scer_BY4742_FLO1_GC_Rep1  Ground Control & FLO1 overexpression  (Ground Control & FLO1 overexpression)
+3   Scer_BY4742_FLO1_GC_Rep2  Ground Control & FLO1 overexpression  (Ground Control & FLO1 overexpression)
+4   Scer_BY4742_FLO1_GC_Rep3  Ground Control & FLO1 overexpression  (Ground Control & FLO1 overexpression)
+5  Scer_BY4742_FLO8_FLT_Rep1                   Space Flight & FLO8                   (Space Flight & FLO8)
+6  Scer_BY4742_FLO8_FLT_Rep2                   Space Flight & FLO8                   (Space Flight & FLO8)
+7  Scer_BY4742_FLO8_FLT_Rep3                   Space Flight & FLO8                   (Space Flight & FLO8)
+8   Scer_BY4742_FLO8_GC_Rep1                 Ground Control & FLO8                 (Ground Control & FLO8)
+9   Scer_BY4742_FLO8_GC_Rep2                 Ground Control & FLO8                 (Ground Control & FLO8)
+group sizes (SampleTable): {'(Ground Control & Wild Type)': 3, '(Space Flight & Wild Type)': 3, '(Ground Control & FLO1 overexpression)': 3, '(Ground Control & FLO8)': 3, '(Space Flight & FLO8)': 3, '(Space Flight & FLO1 overexpression)': 2}
+ISA samples 17 factors ['Factor Value[Spaceflight]', 'Factor Value[Genotype]']
+ISA group sizes: {'Ground Control & Wild Type': 3, 'Space Flight & Wild Type': 3, 'Ground Control & FLO1 overexpression': 3, 'Ground Control & FLO8': 3, 'Space Flight & FLO8': 3, 'Space Flight & FLO1 overexpression': 2}
+runsheet vs ISA sample join: {'both': 17, 'left_only': 0, 'right_only': 0}
+runsheet factor values all found in the ISA row for the same sample: 17 of 17
+processed matrix (10928, 17)
+column pairs with correlation > 0.99999 (possible duplicates): []
+exactly identical columns: []
+sample-name token (FLT/GC) disagrees with Spaceflight factor: []
+sample names: ['Scer_BY4742_WT_GC_Rep1', 'Scer_BY4742_WT_GC_Rep2', 'Scer_BY4742_WT_GC_Rep3', 'Scer_BY4742_WT_FLT_Rep1', 'Scer_BY4742_WT_FLT_Rep2', 'Scer_BY4742_WT_FLT_Rep3', 'Scer_BY4742_FLO1_GC_Rep1', 'Scer_BY4742_FLO1_GC_Rep2', 'Scer_BY4742_FLO1_GC_Rep3', 'Scer_BY4742_FLO1_FLT_Rep1', 'Scer_BY4742_FLO1_FLT_Rep2', 'Scer_BY4742_FLO8_GC_Rep1', 'Scer_BY4742_FLO8_GC_Rep2', 'Scer_BY4742_FLO8_GC_Rep3', 'Scer_BY4742_FLO8_FLT_Rep1', 'Scer_BY4742_FLO8_FLT_Rep2', 'Scer_BY4742_FLO8_FLT_Rep3']
+samples whose profile is nearer another group than their own: [('Scer_BY4742_WT_GC_Rep2', '(Ground Control & Wild Type)', '(Space Flight & Wild Type)', np.float64(0.923), np.float64(0.926)), ('Scer_BY4742_WT_GC_Rep3', '(Ground Control & Wild Type)', '(Space Flight & Wild Type)', np.float64(0.919), np.float64(0.922)), ('Scer_BY4742_FLO1_GC_Rep1', '(Ground Control & FLO1 overexpression)', '(Space Flight & Wild Type)', np.float64(0.917), np.float64(0.926)), ('Scer_BY4742_FLO1_GC_Rep2', '(Ground Control & FLO1 overexpression)', '(Space Flight & Wild Type)', np.float64(0.917), np.float64(0.922)), ('Scer_BY4742_FLO1_FLT_Rep1', '(Space Flight & FLO1 overexpression)', '(Ground Control & Wild Type)', np.float64(0.882), np.float64(0.894)), ('Scer_BY4742_FLO1_FLT_Rep2', '(Space Flight & FLO1 overexpression)', '(Space Flight & Wild Type)', np.float64(0.882), np.float64(0.903)), ('Scer_BY4742_FLO8_GC_Rep1', '(Ground Control & FLO8)', '(Ground Control & FLO1 overexpression)', np.float64(0.894), np.float64(0.9)), ('Scer_BY4742_FLO8_GC_Rep2', '(Ground Control & FLO8)', '(Ground Control & FLO1 overexpression)', np.float64(0.894), np.float64(0.899)), ('Scer_BY4742_FLO8_GC_Rep3', '(Ground Control & FLO8)', '(Ground Control & FLO1 overexpression)', np.float64(0.897), np.float64(0.902)), ('Scer_BY4742_FLO8_FLT_Rep1', '(Space Flight & FLO8)', '(Ground Control & FLO1 overexpression)', np.float64(0.884), np.float64(0.898)), ('Scer_BY4742_FLO8_FLT_Rep2', '(Space Flight & FLO8)', '(Space Flight & Wild Type)', np.float64(0.878), np.float64(0.898)), ('Scer_BY4742_FLO8_FLT_Rep3', '(Space Flight & FLO8)', '(Ground Control & FLO1 overexpression)', np.float64(0.881), np.float64(0.893))]
+
+===== OSD-323 GLDS-323
+runsheet rows 8 factor cols ['Factor Value[Spaceflight]', 'Factor Value[Infection]']
+runsheet vs SampleTable sample join: {'both': 7, 'left_only': 1, 'right_only': 0}
+samples whose runsheet factors do not reproduce the SampleTable group (after R name mangling; parentheses in microarray tables are expected): 0
+group sizes (SampleTable): {'Space.Flight...uninfected': 2, 'Ground.Control...uninfected': 2, 'Ground.Control...Infected.with.Salmonella.Typhimurium': 2, 'Space.Flight...Infected.with.Salmonella.Typhimurium': 1}
+ISA samples 8 factors ['Factor Value[Spaceflight]', 'Factor Value[Infection]']
+ISA group sizes: {'Space Flight & uninfected': 2, 'Space Flight & Infected with Salmonella Typhimurium': 2, 'Ground Control & uninfected': 2, 'Ground Control & Infected with Salmonella Typhimurium': 2}
+runsheet vs ISA sample join: {'left_only': 8, 'right_only': 8, 'both': 0}
+runsheet factor values all found in the ISA row for the same sample: 0 of 0
+processed matrix (17369, 7)
+column pairs with correlation > 0.99999 (possible duplicates): []
+exactly identical columns: []
+sample-name token (FLT/GC) disagrees with Spaceflight factor: []
+sample names: ['Flight_Uninfected-1', 'Flight_Uninfected-2', 'Flight_Infected_1-1', 'Flight_Infected_1-2', 'Ground_Uninfected-2', 'Ground_Infected-1', 'Ground_Infected-2', 'Ground_Uninfected-1']
+samples whose profile is nearer another group than their own: [('Flight_Uninfected-1', 'Space.Flight...uninfected', 'Space.Flight...Infected.with.Salmonella.Typhimurium', np.float64(0.869), np.float64(0.9)), ('Flight_Uninfected-2', 'Space.Flight...uninfected', 'Space.Flight...Infected.with.Salmonella.Typhimurium', np.float64(0.869), np.float64(0.931)), ('Ground_Uninfected-2', 'Ground.Control...uninfected', 'Space.Flight...uninfected', np.float64(0.894), np.float64(0.903)), ('Ground_Infected-2', 'Ground.Control...Infected.with.Salmonella.Typhimurium', 'Ground.Control...uninfected', np.float64(0.847), np.float64(0.892))]
+
+===== OSD-397 GLDS-397
+runsheet rows 16 factor cols ['Factor Value[Spaceflight]']
+runsheet vs SampleTable sample join: {'both': 16, 'left_only': 0, 'right_only': 0}
+samples whose runsheet factors do not reproduce the SampleTable group (after R name mangling; parentheses in microarray tables are expected): 0
+group sizes (SampleTable): {'Space.Flight': 9, 'Ground.Control': 7}
+ISA samples 17 factors ['Factor Value[Spaceflight]']
+ISA group sizes: {'Space Flight': 9, 'Ground Control': 8}
+runsheet vs ISA sample join: {'both': 16, 'right_only': 1, 'left_only': 0}
+runsheet factor values all found in the ISA row for the same sample: 16 of 16
+processed matrix (25437, 16)
+column pairs with correlation > 0.99999 (possible duplicates): []
+exactly identical columns: []
+sample-name token (FLT/GC) disagrees with Spaceflight factor: []
+sample names: ['M21', 'M22', 'M23', 'M24', 'M25', 'M26', 'M27', 'M29', 'M30', 'M31', 'M32', 'M33', 'M34', 'M35', 'M36', 'M37']
+samples whose profile is nearer another group than their own: [('M31', 'Ground.Control', 'Space.Flight', np.float64(0.783), np.float64(0.813)), ('M32', 'Ground.Control', 'Space.Flight', np.float64(0.894), np.float64(0.938)), ('M33', 'Ground.Control', 'Space.Flight', np.float64(0.912), np.float64(0.942)), ('M34', 'Ground.Control', 'Space.Flight', np.float64(0.896), np.float64(0.936)), ('M37', 'Ground.Control', 'Space.Flight', np.float64(0.909), np.float64(0.931))]

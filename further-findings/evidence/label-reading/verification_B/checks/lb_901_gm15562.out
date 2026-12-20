@@ -1,0 +1,8 @@
+                   gene_name  Ground-1  ...  Space-2  Space-3
+gene_id                                 ...                  
+ENSMUSG00000025418      Bsnd         0  ...        0        0
+ENSMUSG00000030827     Fgf21         4  ...        2        0
+ENSMUSG00000089835    Gm7097         0  ...        0        0
+ENSMUSG00000089870   Gm15562         0  ...        0        0
+
+[4 rows x 7 columns]

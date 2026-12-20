@@ -1,0 +1,32 @@
+53 47
+100
+(a) corr(col1 , gm1-gm2)= 1.0  max abs diff 8.704148513061227e-14  col2 vs gm2-gm1 maxdiff 8.704148513061227e-14
+computed from sample cols: maxdiff 4.083539062449404e-14
+n sig adj<0.05 (both) 0  min adj 0.999385311410047  n raw p<0.05 148 rows 10208
+GEO shape (10208, 8)  NASA shape (10208, 32)  common probesets 10208
+(d) Spearman NASA col (columns) x GEO GSM (rows)
+           Ecol_K-12MG1655_1G_CTRL_Rep1  Ecol_K-12MG1655_1G_CTRL_Rep2  Ecol_K-12MG1655_1G_CTRL_Rep3  Ecol_K-12MG1655_1G_CTRL_Rep4  Ecol_K-12MG1655_uG_Clinorotation_Rep1  Ecol_K-12MG1655_uG_Clinorotation_Rep2  Ecol_K-12MG1655_uG_Clinorotation_Rep3  Ecol_K-12MG1655_uG_Clinorotation_Rep4
+GSM998832                         0.960                         0.951                         0.952                         0.897                                  0.941                                  0.923                                  0.948                                  0.897
+GSM998833                         0.944                         0.956                         0.946                         0.893                                  0.936                                  0.917                                  0.940                                  0.892
+GSM998834                         0.947                         0.946                         0.956                         0.892                                  0.939                                  0.917                                  0.941                                  0.892
+GSM998835                         0.109                         0.111                         0.113                         0.101                                  0.108                                  0.112                                  0.108                                  0.105
+GSM998836                         0.929                         0.928                         0.930                         0.858                                  0.947                                  0.886                                  0.913                                  0.861
+GSM998837                         0.918                         0.918                         0.917                         0.924                                  0.895                                  0.940                                  0.933                                  0.918
+GSM998838                         0.939                         0.938                         0.938                         0.910                                  0.920                                  0.929                                  0.951                                  0.906
+GSM998839                         0.091                         0.092                         0.093                         0.087                                  0.085                                  0.101                                  0.093                                  0.090
+best GEO per NASA col: {'Ecol_K-12MG1655_1G_CTRL_Rep1': 'GSM998832', 'Ecol_K-12MG1655_1G_CTRL_Rep2': 'GSM998833', 'Ecol_K-12MG1655_1G_CTRL_Rep3': 'GSM998834', 'Ecol_K-12MG1655_1G_CTRL_Rep4': 'GSM998837', 'Ecol_K-12MG1655_uG_Clinorotation_Rep1': 'GSM998836', 'Ecol_K-12MG1655_uG_Clinorotation_Rep2': 'GSM998837', 'Ecol_K-12MG1655_uG_Clinorotation_Rep3': 'GSM998838', 'Ecol_K-12MG1655_uG_Clinorotation_Rep4': 'GSM998837'}
+100 probes; found in NASA 100
+NASA agree sign: 4  GEO MAS5 agree: 30
+corr paper vs nasa log2 SignificanceResult(statistic=np.float64(-0.8176521882722553), pvalue=np.float64(3.0951277461591803e-25))
+corr paper vs geo SignificanceResult(statistic=np.float64(-0.4498077309320083), pvalue=np.float64(2.666199544905549e-06))
+corr nasa vs geo (100) SignificanceResult(statistic=np.float64(0.4473327332733273), pvalue=np.float64(3.070729528637836e-06))
+count    100.000000
+mean       0.225371
+std        0.136930
+min        0.000690
+25%        0.127600
+50%        0.208358
+75%        0.303561
+max        0.817650
+Name: nasa_abs, dtype: float64
+all probes corr nasa log2fc vs GEO MAS5 log ratio 0.059964121535803036

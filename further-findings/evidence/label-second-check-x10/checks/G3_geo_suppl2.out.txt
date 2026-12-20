@@ -1,0 +1,4 @@
+== GSE214377_Q1R_Q2R_RNAseq_results.xlsx header row 6
+   columns: ['Gene_ID', 'BaseMean', 'log2FoldChange', 'p_value', 'p_adj', 'Q1R1', 'Q1R2', 'Q1R3', 'Q2R1', 'Q2R2', 'Q2R3', 'Gene_symbol', 'Gene_def\n']
+== GSE214377_Q1P_Q1A_RNAseq_results.xlsx header row 6
+   columns: ['Gene_ID', 'BaseMean', 'log2FoldChange', 'p_value', 'p_adj', 'Q1P-R1_S13', 'Q1P-R2_S14', 'Q1P-R3_S15', 'Q1A-R1_S1', 'Q1A-R2_S2', 'Q1A-R3_S3', 'Gene_symbol', 'Gene_def\n']

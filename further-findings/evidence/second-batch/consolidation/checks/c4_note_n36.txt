@@ -1,0 +1,1 @@
+N36: field header is 'Comment[RFID (last 4 digit)]'; OSD-253 column 61: 112 rows, 4E12 appears twice (awk/uniq check 2026-12-19). Expected coincident pairs among 112 four-character values drawn from 65,536 = 112*111/2/65536 = 0.095. No full tag is public. Verdict NOT CONFIRMED (weaker of y2 CONFIRMED and x5 NOT CONFIRMED).

@@ -1,0 +1,11 @@
+normalised table (28501, 78) raw table (56840, 78) same columns: True
+
+== YNG: ISS-T GC n=5, LAR GC n=5
+  x5 stored DESeq2 table: genes tested 17315, padj<0.05: 6638, padj<0.01: 4771
+  Welch on log2(NASA normalised+1), y3 filter (median>0, all 78 cols): genes 22436, BH<0.05 2382, p<0.001 952, p<0.01 3315
+  Welch on log2(NASA normalised+1), x5 filter (>=10 raw counts in >=3 of these 10): genes 17304, BH<0.05 2844, p<0.001 917, p<0.01 3132
+
+== OLD: ISS-T GC n=5, LAR GC n=5
+  x5 stored DESeq2 table: genes tested 17221, padj<0.05: 3077, padj<0.01: 1580
+  Welch on log2(NASA normalised+1), y3 filter (median>0, all 78 cols): genes 22436, BH<0.05 22, p<0.001 211, p<0.01 1272
+  Welch on log2(NASA normalised+1), x5 filter (>=10 raw counts in >=3 of these 10): genes 17207, BH<0.05 28, p<0.001 192, p<0.01 1148

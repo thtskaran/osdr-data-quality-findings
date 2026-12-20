@@ -1,0 +1,19 @@
+====================================================================================================
+LB01  OSD-86  --  sequencing runs of two of four samples, controlMe and microgHm, are exchanged
+script run: 2026-12-20 01:56:04 UTC
+====================================================================================================
+Archive: ENA PRJNA274134 lists 8 runs.
+
+--- Runs per sample: NASA's assay table against the archive (ENA experiment titles name the sample)
+  sample     runs NASA lists        runs archive gives              
+  controlHm  SRR1781971 SRR1781972  SRR1781971 SRR1781972  ok       
+  controlMe  SRR1781973 SRR1781974  SRR1781975 SRR1781976  DIFFERENT
+  microgHm   SRR1781975 SRR1781976  SRR1781973 SRR1781974  DIFFERENT
+  microgMe   SRR1781977 SRR1781978  SRR1781977 SRR1781978  ok       
+
+Runs attached to the wrong sample: 4 of 8; samples affected: 2 of 4
+
+Test applied: exactly controlMe and microgHm have different run sets, 4 runs in all
+(downloaded 0.02 MB in 6 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

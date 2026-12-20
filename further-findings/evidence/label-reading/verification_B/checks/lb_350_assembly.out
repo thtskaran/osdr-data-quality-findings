@@ -1,0 +1,7 @@
+rows 30
+assembly accession in assay table: NCBI strain equals NASA sample name: 3 of 30
+derived-file assembly accession: NCBI strain equals NASA sample name: 2 of 30
+assembly accession == derived-file accession within NASA assay row: 29 of 30
+assembly BioSample equals sample-table SAMN: 30 of 30
+assembly species equals NASA organism: 15 of 30
+assay-table Genus equals genus of its own assembly record: 29 of 30

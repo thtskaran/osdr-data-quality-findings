@@ -1,0 +1,148 @@
+fetched at (UTC): 2026-12-19T08:20:43Z
+
+== OSD-38: 295 files; by category: {'Study Metadata Files': 1, 'GeneLab Processed RNA-Seq Files': 224, 'RNA-Seq': 52, 'Soluble Proteomics Data Files': 9, 'Membrane Proteomics Data Files': 9}
+   GLDS-38_membrane_BRIC20_membrane_ISA.zip  updated   size 4198
+   GLDS-38_rna_seq_Normalized_Counts_GLbulkRNAseq.csv  updated 2026-10-06  size 5715124
+   GLDS-38_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv  updated 2026-10-06  size 1851213
+   GLDS-38_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv  updated 2026-10-06  size 1723373
+   GLDS-38_rna_seq_SampleTable_GLbulkRNAseq.csv  updated 2026-10-06  size 765
+   GLDS-38_rna_seq_bulkRNASeq_v2_runsheet.csv  updated 2026-10-06  size 5310
+   GLDS-38_rna_seq_contrasts_GLbulkRNAseq.csv  updated 2026-10-06  size 735
+   GLDS-38_rna_seq_differential_expression_GLbulkRNAseq.csv  updated 2026-10-06  size 28263243
+   GLDS-38_soluble_BRIC20_soluble_ISA.zip  updated   size 4164
+   OSD-38_metadata_OSD-38-ISA.zip  updated 2026-10-06  size 124563
+   publications in live metadata (6):
+     PMID=28423006 DOI=10.1371/journal.pone.0175943 | Transcriptome and proteome responses in RNAlater preserved tissue of Arabidopsis thaliana.
+     PMID=29198318 DOI=10.1016/j.lssr.2017.09.001 | Growth in spaceflight hardware results in alterations to the transcriptome and proteome.
+     PMID= DOI= | Methods for on-orbit germination of Arabidopsis thaliana for proteomic analysis.
+     PMID=25981772 DOI=10.1007/978-1-4939-2697-8_10 | Proteomic approaches and their application to plant gravitropism.
+     PMID=32460700 DOI=10.1186/s12870-020-02392-6 | Spaceflight induces novel regulatory responses in Arabidopsis seedling as revealed by combined proteomic and t
+     PMID=32265943 DOI=10.3389/fpls.2020.00147 | Test of Arabidopsis Space Transcriptome: A Discovery Environment to Explore Multiple Plant Biology Spaceflight
+   title: Proteomics and Transcriptomics analysis of Arabidopsis Seedlings in Microgravity
+
+== OSD-476: 457 files; by category: {'Study Metadata Files': 1, 'GeneLab Processed RNA-Seq Files': 349, 'RNA-Seq': 41, 'Supplemental Materials': 1, 'Morphometric Photography': 65}
+   GLDS-476_rna_seq_Normalized_Counts_GLbulkRNAseq.csv  updated 2026-08-15  size 7689765
+   GLDS-476_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv  updated 2026-08-15  size 2641512
+   GLDS-476_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv  updated 2026-08-15  size 2624642
+   GLDS-476_rna_seq_SampleTable_GLbulkRNAseq.csv  updated 2026-08-15  size 719
+   GLDS-476_rna_seq_contrasts_GLbulkRNAseq.csv  updated 2026-08-15  size 1079
+   GLDS-476_rna_seq_differential_expression_GLbulkRNAseq.csv  updated 2026-08-15  size 38048533
+   OSD-476_metadata_OSD-476-ISA.zip  updated 2026-08-15  size 131800
+   publications in live metadata (1):
+     PMID=35552509 DOI=10.1038/s42003-022-03334-8 | Plants grown in Apollo lunar regolith present stress-associated transcriptomes that inform prospects for lunar
+   title: Plants grown in Apollo lunar regolith present stress-associated transcriptomes that inform prospects for lunar exploration
+
+== OSD-510: 656 files; by category: {'Study Metadata Files': 1, 'RNA-Seq': 49, 'GeneLab Processed RNA-Seq Files': 606}
+   GLDS-510_rna_seq_Normalized_Counts_GLbulkRNAseq.csv  updated 2026-08-15  size 19310537
+   GLDS-510_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv  updated 2026-08-15  size 5933829
+   GLDS-510_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv  updated 2026-08-15  size 5171148
+   GLDS-510_rna_seq_SampleTable_GLbulkRNAseq.csv  updated 2026-08-15  size 2939
+   GLDS-510_rna_seq_bulkRNASeq_v2_runsheet.csv  updated 2026-08-15  size 13007
+   GLDS-510_rna_seq_contrasts_GLbulkRNAseq.csv  updated 2026-08-15  size 37035
+   GLDS-510_rna_seq_differential_expression_GLbulkRNAseq.csv  updated 2026-08-15  size 361552438
+   OSD-510_metadata_GLDS-510-ISA.zip  updated 2026-08-15  size 213567
+   publications in live metadata (1):
+     PMID=30541889 DOI=10.1073/pnas.1810582115 | SOG1 activator and MYB3R repressors regulate a complex DNA damage network in Arabidopsis.
+   title: The SOG1 transcriptional activator and the MYB3R family of repressors control a complex gene network in response to DNA damage in Arabidopsis [RNA-seq
+
+== OSD-136: 21 files; by category: {'Study Metadata Files': 1, 'GeneLab Processed Microarray Data Files': 11, 'Microarray Data Files': 9}
+   GLDS-136_array_SampleTable_GLmicroarray.csv  updated 2024-08-01  size 563
+   GLDS-136_array_contrasts_GLmicroarray.csv  updated 2024-08-01  size 583
+   GLDS-136_array_differential_expression_GLmicroarray.csv  updated 2024-08-01  size 24321308
+   GLDS-136_array_microarray_v0_runsheet.csv  updated 2024-08-01  size 5564
+   GLDS-136_array_normalized_expression_probeset_GLmicroarray.csv  updated 2024-08-01  size 10310640
+   GLDS-136_array_normalized_intensities_probe_GLmicroarray.csv  updated 2024-08-01  size 115185970
+   OSD-136_metadata_GSE87868-ISA.zip  updated 2024-08-01  size 27012
+   publications in live metadata (1):
+     PMID=28443120 DOI=10.3389/fpls.2017.00528 | Dissecting Low Atmospheric Pressure Stress: Transcriptome Responses to the Components of Hypobaria in Arabidop
+   title: Dissecting Low Atmospheric Pressure Stress: Transcriptome Responses to the Components of Hypobaria in Arabidopsis [Experiment 2]
+
+== OSD-134: 34 files; by category: {'Study Metadata Files': 1, 'Microarray Data Files': 33}
+   OSD-134_metadata_OSD-134-ISA.zip  updated 2024-08-29  size 52091
+   publications in live metadata (1):
+     PMID= DOI=10.3389/fpls.2017.00528 | Dissecting Low Atmospheric Pressure Stress: Transcriptome Responses to the Components of Hypobaria in Arabidop
+   title: Dissecting Low Atmospheric Pressure Stress: Transcriptome Responses to the Components of Hypobaria in Arabidopsis [Experiment 1]
+
+== OSD-147: 33 files; by category: {'GeneLab Processed Microarray Data Files': 11, 'Microarray Data Files': 21, 'Study Metadata Files': 1}
+   GLDS-147_array_SampleTable.csv  updated 2023-10-04  size 1238
+   GLDS-147_array_contrasts.csv  updated 2023-10-04  size 1331
+   GLDS-147_array_differential_expression.csv  updated 2023-10-04  size 38579409
+   GLDS-147_array_microarray_v0_runsheet.csv  updated 2023-10-04  size 5744
+   GLDS-147_array_normalized_expression_probeset.csv  updated 2023-10-04  size 13776730
+   GLDS-147_array_normalized_intensities_probe.csv  updated 2023-10-04  size 153397457
+   OSD-147_metadata_GLDS-147-ISA.zip  updated 2023-10-04  size 44159
+   publications in live metadata (2):
+     PMID=29088549 DOI=10.1089/ast.2016.1538 | ARG1 Functions in the Physiological Adaptation of Undifferentiated Plant Cells to Spaceflight.
+     PMID=30658467 DOI= | HSFA2 Functions in the Physiological Adaptation of Undifferentiated Plant Cells to Spaceflight
+   title: Arg1 functions in the physiological adaptation of undifferentiated plant cells to spaceflight
+
+== OSD-205: 44 files; by category: {'GeneLab Processed Microarray Data Files': 11, 'Microarray Data Files': 32, 'Study Metadata Files': 1}
+   GLDS-205_array_SampleTable.csv  updated 2023-10-27  size 1111
+   GLDS-205_array_contrasts.csv  updated 2023-10-27  size 1355
+   GLDS-205_array_differential_expression.csv  updated 2023-10-27  size 37817883
+   GLDS-205_array_microarray_v0_runsheet.csv  updated 2023-10-27  size 8275
+   GLDS-205_array_normalized_expression_probeset.csv  updated 2023-10-27  size 13007758
+   GLDS-205_array_normalized_intensities_probe.csv  updated 2023-10-27  size 144820518
+   OSD-205_metadata_GSE95388-ISA.zip  updated 2023-10-27  size 45645
+   publications in live metadata (1):
+     PMID=30658467 DOI=10.3390/ijms20020390 | HSFA2 Functions in the Physiological Adaptation of Undifferentiated Plant Cells to Spaceflight
+   title: HSFA2 functions in the physiological adaptation of undifferentiated plant cells to spaceflight microgravity environment
+
+== OSD-193: 579 files; by category: {'Study Metadata Files': 1, 'GeneLab Processed RNA-Seq Files': 544, 'RNA-Seq': 34}
+   GLDS-193_rna_seq_Normalized_Counts_GLbulkRNAseq.csv  updated 2026-02-14  size 12668132
+   GLDS-193_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv  updated 2026-02-14  size 4029024
+   GLDS-193_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv  updated 2026-02-14  size 3667962
+   GLDS-193_rna_seq_SampleTable_GLbulkRNAseq.csv  updated 2026-02-14  size 1439
+   GLDS-193_rna_seq_bulkRNASeq_v2_runsheet.csv  updated 2026-02-14  size 12274
+   GLDS-193_rna_seq_contrasts_GLbulkRNAseq.csv  updated 2026-02-14  size 7179
+   GLDS-193_rna_seq_differential_expression_GLbulkRNAseq.csv  updated 2026-02-14  size 124816077
+   OSD-193_metadata_APEX03-2_RNA-Seq_Col0-ISA.zip  updated 2026-02-20  size 153021
+   publications in live metadata (1):
+     PMID=32194611 DOI=10.3389/fpls.2020.00239 | Root skewing-associated genes impact the spaceflight response of Arabidopsis thaliana
+   title: During development, the Sku6 mutant roots engage different genes than wild type Col-0 roots, either on the ground or in spaceflight
+
+== OSD-218: 652 files; by category: {'Study Metadata Files': 1, 'GeneLab Processed RNA-Seq Files': 544, 'RNA-Seq': 107}
+   GLDS-218_rna_seq_Normalized_Counts_GLbulkRNAseq.csv  updated 2026-08-20  size 12607139
+   GLDS-218_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv  updated 2026-08-20  size 3982550
+   GLDS-218_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv  updated 2026-08-20  size 3643344
+   GLDS-218_rna_seq_SampleTable_GLbulkRNAseq.csv  updated 2026-08-20  size 1471
+   GLDS-218_rna_seq_bulkRNASeq_v2_runsheet.csv  updated 2026-08-20  size 11617
+   GLDS-218_rna_seq_contrasts_GLbulkRNAseq.csv  updated 2026-08-20  size 6955
+   GLDS-218_rna_seq_differential_expression_GLbulkRNAseq.csv  updated 2026-08-20  size 126194748
+   OSD-218_metadata_OSD-218-ISA.zip  updated 2026-08-20  size 149299
+   publications in live metadata (0):
+   title: Plant development on ISS differs from the development on the ground and is influenced by the genetic background
+
+== OSD-281: 578 files; by category: {'Study Metadata Files': 1, 'GeneLab Processed RNA-Seq Files': 544, 'RNA-Seq': 33}
+   GLDS-281_rna_seq_Normalized_Counts_GLbulkRNAseq.csv  updated 2026-09-21  size 12563398
+   GLDS-281_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv  updated 2026-09-21  size 3964769
+   GLDS-281_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv  updated 2026-09-21  size 3631287
+   GLDS-281_rna_seq_SampleTable_GLbulkRNAseq.csv  updated 2026-09-21  size 1455
+   GLDS-281_rna_seq_bulkRNASeq_v2_runsheet.csv  updated 2026-09-21  size 8913
+   GLDS-281_rna_seq_contrasts_GLbulkRNAseq.csv  updated 2026-09-21  size 6843
+   GLDS-281_rna_seq_differential_expression_GLbulkRNAseq.csv  updated 2026-09-21  size 124505599
+   OSD-281_metadata_OSD-281-ISA.zip  updated 2026-09-21  size 146193
+   publications in live metadata (1):
+     PMID=28662188 DOI=10.1371/journal.pone.0180186 | Genetic dissection of the Arabidopsis spaceflight transcriptome: Are some responses dispensable for the physio
+   title: During development, the Sku5 mutant roots engage different genes than wild type WS roots, either on the ground or in spaceflight.
+
+== OSD-223: 455 files; by category: {'Study Metadata Files': 1, 'GeneLab Processed RNA-Seq Files': 413, 'RNA-Seq': 41}
+   GLDS-223_rna_seq_RSEM_Unnormalized_Counts.csv  updated 2023-12-09  size 4830178
+   GLDS-223_rna_seq_STAR_Unnormalized_Counts.csv  updated 2023-12-09  size 4746678
+   GLDS-223_rna_seq_bulkRNASeq_v1_runsheet.csv  updated 2023-12-09  size 4682
+   OSD-223_metadata_OSD-223-ISA.zip  updated 2024-08-31  size 109009
+   publications in live metadata (2):
+     PMID=34685382 DOI=10.3390/life11101010 | Uncovering Transcriptional Responses to Fractional Gravity in Arabidopsis Roots
+     PMID= DOI=10.3389/fpls.2023.1308713 | Conserved plant transcriptional responses to microgravity from two consecutive spaceflight experiments
+   title: The effect of spaceflight on transgenic Arabidopsis plants with compromised signaling
+
+== OSD-217: 414 files; by category: {'Study Metadata Files': 1, 'GeneLab Processed RNA-Seq Files': 251, 'RNA-Seq': 74, 'Whole Genome Bisulfite Sequencing': 88}
+   GLDS-217_rna_seq_Normalized_Counts.csv  updated 2022-03-01  size 4791239
+   GLDS-217_rna_seq_SampleTable.csv  updated 2022-03-01  size 573
+   GLDS-217_rna_seq_Unnormalized_Counts.csv  updated 2022-03-01  size 1788499
+   GLDS-217_rna_seq_contrasts.csv  updated 2022-03-01  size 1139
+   GLDS-217_rna_seq_differential_expression.csv  updated 2022-03-01  size 35323188
+   OSD-217_metadata_OSD-217-ISA.zip  updated 2024-06-26  size 87442
+   publications in live metadata (1):
+     PMID=30866818 DOI=10.1186/s12864-019-5554-z | Epigenomics in an extraterrestrial environment: organ-specific alteration of DNA methylation and gene expressi
+   title: Characterization of Epigenetic Regulation in an Extraterrestrial Environment: The Arabidopsis Spaceflight Methylome

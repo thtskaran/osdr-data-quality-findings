@@ -1,0 +1,119 @@
+== specificity of panels in clean reference tissues (reference studies: skeletal_muscle:['576', '665', '666', '770'], heart:['580', '599'], liver:['463'], lung:['464'], kidney:['513'], adrenal:['161', '98'], thymus_lymphoid:['421', '244'], brain:['561'], spleen:['506'])
+  skeletal_muscle  genes=13  median specificity ratio=   112.3  min=    9.5  usable=True
+  heart            genes=10  median specificity ratio=    13.9  min=    2.3  usable=False
+  liver            genes=10  median specificity ratio=   365.4  min=    5.0  usable=True
+  lung             genes= 7  median specificity ratio=   252.5  min=  146.6  usable=True
+  kidney           genes= 9  median specificity ratio=    83.0  min=    0.1  usable=True
+  adrenal          genes= 8  median specificity ratio=   225.0  min=   62.9  usable=True
+  thymus_lymphoid  genes= 9  median specificity ratio=    12.7  min=    4.9  usable=False
+  brain            genes= 7  median specificity ratio=    28.1  min=    2.6  usable=False
+
+== FLAGGED (S>=3.0 and >=60% genes >=2x)
+          study                  sample           panel    S  frac_genes_2x  approx_share_of_reads  FLAGGED
+ OSD-515 thymus         RR23_TMS_FLT_F7 skeletal_muscle 6.82           1.00                 0.0228     True
+ OSD-515 thymus         RR23_TMS_FLT_F8 skeletal_muscle 6.36           1.00                 0.0268     True
+ OSD-515 thymus         RR23_TMS_FLT_F9 skeletal_muscle 6.11           1.00                 0.0198     True
+ OSD-515 thymus          RR23_TMS_GC_G2 skeletal_muscle 5.73           1.00                 0.0138     True
+ OSD-515 thymus          RR23_TMS_GC_G7 skeletal_muscle 5.51           0.92                 0.0146     True
+ OSD-515 thymus         RR23_TMS_VIV_V7 skeletal_muscle 5.49           1.00                 0.0124     True
+ OSD-515 thymus         RR23_TMS_FLT_F7            lung 4.44           0.86                 0.0017     True
+ OSD-515 thymus         RR23_TMS_FLT_F8            lung 4.22           0.71                 0.0032     True
+ OSD-515 thymus         RR23_TMS_FLT_F9            lung 3.32           0.71                 0.0027     True
+ OSD-515 thymus          RR23_TMS_GC_G4            lung 3.10           0.86                 0.0008     True
+ OSD-515 thymus         RR23_TMS_VIV_V9            lung 5.09           0.86                 0.0041     True
+OSD-512 adrenal         RR23_ADR_FLT_F9 skeletal_muscle 4.97           1.00                 0.0020     True
+OSD-512 adrenal         RR23_ADR_FLT_F2           liver 4.68           1.00                 0.0392     True
+OSD-512 adrenal         RR23_ADR_FLT_F5           liver 9.21           1.00                 0.9940     True
+OSD-512 adrenal         RR23_ADR_FLT_F7           liver 7.66           1.00                 0.2719     True
+OSD-512 adrenal RR23_ADR_GC_G1_techrep1           liver 7.47           1.00                 0.2503     True
+OSD-512 adrenal          RR23_ADR_GC_G5           liver 3.15           1.00                 0.0104     True
+OSD-512 adrenal          RR23_ADR_GC_G9           liver 7.19           1.00                 0.1954     True
+OSD-512 adrenal         RR23_ADR_VIV_V1           liver 7.04           1.00                 0.1614     True
+OSD-512 adrenal         RR23_ADR_VIV_V3           liver 5.24           1.00                 0.0514     True
+OSD-512 adrenal         RR23_ADR_VIV_V4           liver 6.25           1.00                 0.1012     True
+OSD-512 adrenal         RR23_ADR_VIV_V5           liver 7.10           1.00                 0.1805     True
+OSD-512 adrenal         RR23_ADR_VIV_V6           liver 4.35           1.00                 0.0274     True
+OSD-512 adrenal         RR23_ADR_FLT_F5          kidney 7.54           0.88                 0.0497     True
+OSD-512 adrenal RR23_ADR_GC_G1_techrep1          kidney 6.02           0.88                 0.0151     True
+
+== highest S per study and panel (not flagged)
+          study                   sample           panel    S  frac_genes_2x  approx_share_of_reads  FLAGGED
+ OSD-515 thymus          RR23_TMS_VIV_V9 skeletal_muscle 2.73           0.85                 0.0006    False
+ OSD-515 thymus           RR23_TMS_GC_G9 skeletal_muscle 2.71           0.77                 0.0010    False
+ OSD-515 thymus          RR23_TMS_VIV_V7            lung 2.71           0.71                 0.0005    False
+OSD-512 adrenal          RR23_ADR_VIV_V9          kidney 2.34           0.25                 0.0000    False
+ OSD-515 thymus RR23_TMS_VIV_V1_techrep1            lung 2.31           0.71                 0.0003    False
+ OSD-515 thymus           RR23_TMS_GC_G3 skeletal_muscle 2.25           0.69                 0.0006    False
+ OSD-515 thymus           RR23_TMS_GC_G2            lung 1.99           0.57                 0.0002    False
+OSD-512 adrenal          RR23_ADR_FLT_F2          kidney 1.83           0.50                 0.0001    False
+ OSD-515 thymus          RR23_TMS_FLT_F5            lung 1.40           0.57                 0.0011    False
+OSD-512 adrenal RR23_ADR_FLT_F1_techrep1          kidney 1.38           0.50                 0.0000    False
+OSD-512 adrenal           RR23_ADR_GC_G3          kidney 1.36           0.38                 0.0001    False
+ OSD-515 thymus          RR23_TMS_FLT_F9         adrenal 1.32           0.62                 0.0006    False
+OSD-512 adrenal          RR23_ADR_FLT_F5            lung 1.09           0.60                 0.0000    False
+OSD-512 adrenal          RR23_ADR_FLT_F4          kidney 0.94           0.38                 0.0001    False
+OSD-512 adrenal          RR23_ADR_VIV_V5            lung 0.93           0.40                 0.0001    False
+OSD-512 adrenal          RR23_ADR_VIV_V1          kidney 0.84           0.38                 0.0000    False
+
+== negative control: flags raised in reference studies (own panel excluded)
+              study                            sample           panel    S  frac_genes_2x  approx_share_of_reads  FLAGGED
+skeletal_muscle:576                  RR23_R-TA_VIV_V1            lung 3.71           1.00                 0.0011     True
+          heart:580         RRRM2_HRT_BSL_LAR_OLD_BO7           liver 4.38           0.90                 0.0002     True
+          heart:580         RRRM2_HRT_BSL_LAR_YNG_BY9           liver 6.78           1.00                 0.0016     True
+          heart:580        RRRM2_HRT_BSL_LAR_OLD_BO15           liver 4.23           0.90                 0.0002     True
+          heart:580       RRRM2_HRT_FLT_ISS-T_YNG_FY3           liver 3.29           0.90                 0.0001     True
+          heart:580       RRRM2_HRT_FLT_ISS-T_YNG_FY7           liver 8.78           1.00                 0.0055     True
+          heart:580      RRRM2_HRT_FLT_ISS-T_OLD_FO13           liver 3.84           0.90                 0.0001     True
+          heart:580      RRRM2_HRT_BSL_ISS-T_OLD_BO11            lung 3.02           0.71                 0.0000     True
+          heart:580      RRRM2_HRT_BSL_ISS-T_OLD_BO17            lung 4.91           0.71                 0.0002     True
+          heart:580      RRRM2_HRT_BSL_ISS-T_OLD_BO19            lung 6.82           1.00                 0.0013     True
+          heart:580       RRRM2_HRT_FLT_ISS-T_YNG_FY1            lung 4.40           0.71                 0.0001     True
+          heart:580       RRRM2_HRT_FLT_ISS-T_YNG_FY3            lung 4.91           0.86                 0.0001     True
+          heart:580       RRRM2_HRT_FLT_ISS-T_YNG_FY5            lung 3.54           0.86                 0.0000     True
+          heart:580       RRRM2_HRT_FLT_ISS-T_YNG_FY7            lung 7.44           1.00                 0.0023     True
+          heart:580      RRRM2_HRT_FLT_ISS-T_OLD_FO11            lung 5.04           0.86                 0.0002     True
+          heart:599                        GSM6996080           liver 3.92           1.00                 0.0004     True
+           lung:464                   RR23_LNG_FLT_F8 skeletal_muscle 8.17           1.00                 0.0383     True
+           lung:464                    RR23_LNG_GC_G1 skeletal_muscle 6.01           0.92                 0.0122     True
+           lung:464                    RR23_LNG_GC_G8 skeletal_muscle 8.93           1.00                 0.1079     True
+           lung:464                   RR23_LNG_VIV_V1 skeletal_muscle 4.69           0.92                 0.0045     True
+           lung:464                   RR23_LNG_VIV_V9 skeletal_muscle 7.57           1.00                 0.0257     True
+           lung:464                   RR23_LNG_FLT_F8           liver 4.03           1.00                 0.0005     True
+           lung:464                    RR23_LNG_GC_G6           liver 4.32           1.00                 0.0007     True
+         adrenal:98       Mmus_C57-6J_ADR_GC_Rep3_M35           liver 8.71           1.00                 0.0196     True
+thymus_lymphoid:244   Mmus_C57-6T_TMS_BSL_LAR_Rep5_B5 skeletal_muscle 6.33           1.00                 0.0155     True
+thymus_lymphoid:244   Mmus_C57-6T_TMS_BSL_LAR_Rep8_B8 skeletal_muscle 6.61           1.00                 0.0199     True
+thymus_lymphoid:244    Mmus_C57-6T_TMS_GC_LAR_Rep8_G9 skeletal_muscle 7.01           1.00                 0.0288     True
+thymus_lymphoid:244   Mmus_C57-6T_TMS_FLT_LAR_Rep3_F4 skeletal_muscle 7.51           1.00                 0.0373     True
+thymus_lymphoid:244 Mmus_C57-6T_TMS_BSL_ISS-T_Rep2_B2 skeletal_muscle 5.85           1.00                 0.0138     True
+thymus_lymphoid:244 Mmus_C57-6T_TMS_BSL_ISS-T_Rep3_B3 skeletal_muscle 6.61           1.00                 0.0284     True
+thymus_lymphoid:244  Mmus_C57-6T_TMS_GC_ISS-T_Rep3_G3 skeletal_muscle 4.22           1.00                 0.0023     True
+thymus_lymphoid:244  Mmus_C57-6T_TMS_GC_ISS-T_Rep5_G5 skeletal_muscle 8.86           1.00                 0.0859     True
+thymus_lymphoid:244 Mmus_C57-6T_TMS_FLT_ISS-T_Rep2_F2 skeletal_muscle 4.78           0.92                 0.0069     True
+thymus_lymphoid:244 Mmus_C57-6T_TMS_FLT_ISS-T_Rep3_F3 skeletal_muscle 6.17           1.00                 0.0206     True
+thymus_lymphoid:244 Mmus_C57-6T_TMS_FLT_ISS-T_Rep8_F8 skeletal_muscle 4.43           1.00                 0.0038     True
+thymus_lymphoid:244 Mmus_C57-6T_TMS_BSL_ISS-T_Rep2_B2           liver 5.09           1.00                 0.0035     True
+thymus_lymphoid:244  Mmus_C57-6T_TMS_GC_ISS-T_Rep3_G3           liver 4.01           1.00                 0.0011     True
+thymus_lymphoid:244  Mmus_C57-6T_TMS_GC_ISS-T_Rep4_G4           liver 5.42           1.00                 0.0035     True
+thymus_lymphoid:244  Mmus_C57-6T_TMS_GC_ISS-T_Rep5_G5           liver 4.35           1.00                 0.0014     True
+thymus_lymphoid:244 Mmus_C57-6T_TMS_FLT_ISS-T_Rep1_F1           liver 7.65           1.00                 0.0153     True
+thymus_lymphoid:244 Mmus_C57-6T_TMS_FLT_ISS-T_Rep2_F2           liver 3.78           1.00                 0.0011     True
+thymus_lymphoid:244 Mmus_C57-6T_TMS_FLT_ISS-T_Rep3_F3           liver 7.24           1.00                 0.0115     True
+thymus_lymphoid:244 Mmus_C57-6T_TMS_FLT_ISS-T_Rep4_F4           liver 7.85           1.00                 0.0189     True
+thymus_lymphoid:244 Mmus_C57-6T_TMS_FLT_ISS-T_Rep5_F5           liver 5.58           1.00                 0.0035     True
+thymus_lymphoid:244 Mmus_C57-6T_TMS_FLT_ISS-T_Rep6_F6           liver 3.22           1.00                 0.0006     True
+thymus_lymphoid:244 Mmus_C57-6T_TMS_FLT_ISS-T_Rep8_F8           liver 9.71           1.00                 0.0586     True
+thymus_lymphoid:244   Mmus_C57-6T_TMS_BSL_LAR_Rep3_B3            lung 7.40           1.00                 0.0155     True
+thymus_lymphoid:244   Mmus_C57-6T_TMS_BSL_LAR_Rep4_B4            lung 9.24           1.00                 0.0763     True
+thymus_lymphoid:244    Mmus_C57-6T_TMS_GC_LAR_Rep8_G9            lung 4.19           0.71                 0.0016     True
+thymus_lymphoid:244   Mmus_C57-6T_TMS_FLT_LAR_Rep2_F2            lung 4.63           0.71                 0.0020     True
+thymus_lymphoid:244   Mmus_C57-6T_TMS_FLT_LAR_Rep3_F4            lung 9.63           1.00                 0.1178     True
+thymus_lymphoid:244   Mmus_C57-6T_TMS_FLT_LAR_Rep4_F5            lung 7.93           1.00                 0.0274     True
+thymus_lymphoid:244  Mmus_C57-6T_TMS_GC_ISS-T_Rep5_G5            lung 8.31           1.00                 0.0404     True
+thymus_lymphoid:244 Mmus_C57-6T_TMS_FLT_ISS-T_Rep3_F3            lung 6.04           1.00                 0.0075     True
+thymus_lymphoid:244 Mmus_C57-6T_TMS_FLT_ISS-T_Rep7_F7            lung 5.47           0.86                 0.0049     True
+          brain:561       RRRM2_Cb_FLT_ISS-T_OLD_FO13 skeletal_muscle 4.21           0.92                 0.0005     True
+          brain:561          RRRM2_Cb_FLT_LAR_OLD_FO2 skeletal_muscle 3.99           0.92                 0.0005     True
+          brain:561          RRRM2_Cb_FLT_LAR_OLD_FO5 skeletal_muscle 3.29           0.85                 0.0003     True
+         spleen:506                   RR23_SPL_FLT_F6           liver 3.18           1.00                 0.0004     True
+         spleen:506                    RR23_SPL_GC_G4           liver 3.49           1.00                 0.0004     True

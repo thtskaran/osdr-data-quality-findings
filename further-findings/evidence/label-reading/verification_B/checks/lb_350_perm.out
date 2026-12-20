@@ -1,0 +1,19 @@
+rows 30 | BioSample strain equals NASA sample name: 3
+ENA species of attached run equals NASA organism for the sample: 15 of 30
+ENA species equals NASA organism of the sample named by the BioSample strain: 30 of 30
+distinct NASA names 30 distinct BioSample strains 30 sets equal True
+[4, 'IIF6SW-F2', 'Aspergillus unguis', 'SAMN16361139', 'IF2SG-B2', 'Penicillium chrysogenum', 'Penicillium chrysogenum', 'N', 'Y', 'differs']
+[5, 'F3-3F1-F', 'Penicillium camemberti', 'SAMN16361138', 'IF1SG-B2', 'Penicillium chrysogenum', 'Penicillium chrysogenum', 'N', 'Y', 'differs']
+[6, 'F3-2F3-F', 'Penicillium chrysogenum', 'SAMN16361147', 'F3_3F1_F', 'Penicillium camemberti', 'Penicillium camemberti', 'N', 'Y', 'differs']
+[11, 'IF4SG-B1', 'Penicillium chrysogenum', 'SAMN16361141', 'IIF6SW-F2', 'Aspergillus unguis', 'Aspergillus unguis', 'N', 'Y', 'differs']
+[13, 'IF2SW-F1', 'Penicillium camemberti', 'SAMN15915645', 'IF7SW-F3', 'Penicillium dipodomyicola', 'Penicillium dipodomyicola', 'N', 'Y', 'differs']
+[14, 'IIF8SW-F2', 'Penicillium camemberti', 'SAMN15915644', 'IF7SW-F1', 'Penicillium chrysogenum', 'Penicillium chrysogenum', 'N', 'Y', 'differs']
+[15, 'IIF8SW-F3', 'Penicillium camemberti', 'SAMN15915643', 'IF4SW-F1', 'Penicillium chrysogenum', 'Penicillium chrysogenum', 'N', 'Y', 'differs']
+[17, 'IF2SW-F4', 'Penicillium chrysogenum', 'SAMN15915641', 'IF3SW-F1', 'Penicillium griseoroseum', 'Penicillium griseoroseum', 'N', 'Y', 'differs']
+[20, 'IF4SW-F1', 'Penicillium chrysogenum', 'SAMN15915638', 'IF2SW-F1', 'Penicillium camemberti', 'Penicillium camemberti', 'N', 'Y', 'differs']
+[22, 'IIF3SW-F2', 'Penicillium chrysogenum', 'SAMN15915656', 'IIF8SW-F3', 'Penicillium camemberti', 'Penicillium camemberti', 'N', 'Y', 'differs']
+[23, 'IIF8SW-F4', 'Penicillium chrysogenum', 'SAMN15915655', 'IIF8SW-F2', 'Penicillium camemberti', 'Penicillium camemberti', 'N', 'Y', 'differs']
+[26, 'IIF7SW-F4', 'Penicillium dipodomyicola', 'SAMN15915651', 'IIF4SW-F4', 'Penicillium griseoroseum', 'Penicillium griseoroseum', 'N', 'Y', 'differs']
+[27, 'IF3SW-F1', 'Penicillium griseoroseum', 'SAMN15915649', 'IIF3SW-F2', 'Penicillium chrysogenum', 'Penicillium chrysogenum', 'N', 'Y', 'differs']
+[28, 'IF7SW-F5', 'Penicillium griseoroseum', 'SAMN15915648', 'IIF1SW-F3', 'Penicillium polonicum', 'Penicillium polonicum', 'N', 'Y', 'differs']
+[30, 'IIF1SW-F3', 'Penicillium polonicum', 'SAMN15915636', 'IF1SW-F3', 'Penicillium chrysogenum', 'Penicillium chrysogenum', 'N', 'Y', 'differs']

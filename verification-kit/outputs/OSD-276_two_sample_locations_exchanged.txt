@@ -1,0 +1,27 @@
+====================================================================================================
+LA03  OSD-276  --  locations of samples SP7 and SP8 differ between NASA and the archive (exchanged)
+script run: 2026-12-20 02:00:09 UTC
+====================================================================================================
+  sample  BioSample     NASA location                      BioSample location                          
+  SP1     SAMN06392621  lab fwd ATU hand held mic          lab fwd ATU hand held mic          ok       
+  SP2     SAMN06392622  lab RWS PCS keyboard               lab RWS PCS keyboard               ok       
+  SP3     SAMN06392623  lab aft ATU hand held mic          lab aft ATU hand held mic          ok       
+  SP4     SAMN06392624  lab RWS THC                        lab RWS THC                        ok       
+  SP5     SAMN06392625  lab RWS left foothold              lab RWS left foothold              ok       
+  SP6     SAMN06392626  lab RWS right foothold             lab RWS right foothold             ok       
+  SP7     SAMN06392627  STBD crew quarters air vent        lab aft air vent                   DISAGREES
+  SP8     SAMN06392628  lab aft air vent                   STBD crew quarters air vent        DISAGREES
+  SP9     SAMN06392629  STBD crew quarters interior nomex  STBD crew quarters interior nomex  ok       
+  SP10    SAMN06392630  pot crew quarters air vent         port crew quarters air vent        ok       
+  SP11    SAMN06392631  pot crew quarter interior nomex    port crew quarter interior nomex   ok       
+  SP12    SAMN06392632  node 2 STBD ATU hand held mic      node 2 STBD ATU hand held mic      ok       
+  SP13    SAMN06392633  lab scc 8 laptop keyboard          lab scc 8 laptop keyboard          ok       
+  SP14    SAMN06392634  lab express right rack 6 handrail  lab express right rack 6 handrail  ok       
+  SP15    SAMN06392635  lab fwd air vent                   lab fwd air vent                   ok       
+
+Count: 2 of 15 samples disagree: ['SP7', 'SP8']
+
+Test applied: exactly SP7 and SP8 of 15 samples have a location different from their BioSample record
+(downloaded 0.11 MB in 27 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

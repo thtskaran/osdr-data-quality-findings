@@ -1,0 +1,14 @@
+markers found: ['BBC3', 'CDKN1A', 'DDB2', 'FDXR', 'GADD45A', 'MDM2', 'PHLDA3', 'POLH', 'RRM2B', 'SESN1', 'TNFRSF10B', 'TP53INP1', 'ZMAT3']
+t=0.5 direct n=4 mean 0.253  bystander n=4 mean 0.258 direct [0.05, 0.13, 0.12, 0.71] bys [0.13, 0.1, 0.12, 0.67]
+t=1 direct n=4 mean 0.117  bystander n=4 mean 0.042 direct [-0.12, -0.09, 0.65, 0.03] bys [-0.17, -0.14, 0.5, -0.02]
+t=2 direct n=4 mean 0.626  bystander n=4 mean 0.006 direct [0.42, 0.4, 1.09, 0.59] bys [-0.21, -0.2, 0.49, -0.04]
+t=4 direct n=4 mean 1.069  bystander n=3 mean 0.082 direct [1.04, 1.1, 1.18, 0.95] bys [-0.01, 0.46, -0.2]
+t=6 direct n=4 mean 0.891  bystander n=4 mean 0.108 direct [0.95, 0.94, 1.13, 0.55] bys [0.24, 0.16, 0.44, -0.41]
+t=24 direct n=4 mean 0.500  bystander n=4 mean 0.099 direct [0.65, 0.41, 0.68, 0.26] bys [-0.09, 0.29, 0.29, -0.09]
+LOO accuracy undisputed, all times: 28/47
+ t=2 LOO 7/8
+ t=4 LOO 7/7
+ t=6 LOO 6/8
+GSM526647 score 0.026 ; 4h direct mean 1.069 ; 4h bystander mean 0.082
+called bystander
+all 4h scores {'GSM526646': -0.01, 'GSM526648': 0.46, 'GSM526649': -0.2, 'GSM526650': -0.2, 'GSM526651': -0.45, 'GSM526652': 0.37, 'GSM526653': 0.27, 'GSM526642': 1.04, 'GSM526643': 1.1, 'GSM526644': 1.18, 'GSM526645': 0.95, 'GSM526647': 0.03}

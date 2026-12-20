@@ -1,0 +1,44 @@
+====================================================================================================
+LB07  OSD-350  --  27 of 30 sample names carry another isolate's BioSample, run and assembly
+script run: 2026-12-20 02:00:04 UTC
+====================================================================================================
+ENA projects read: ['PRJNA659567', 'PRJNA667181'] (32 runs)
+  strain (NASA)  SAMN NASA     SRR NASA     strain of that run (ENA)  right SRR    right SAMN                                            
+  F3-1F3-F       SAMN16361146  SRR12819683  F3_1F3_F                                                                                     
+  F3-4F1-F       SAMN16361149  SRR12819678  F3_4F2_F                  SRR12819679  SAMN16361148                                          
+  F3-4F2-F       SAMN16361148  SRR12819679  F3_4F1_F                  SRR12819678  SAMN16361149                                          
+  IIF6SW-F2      SAMN16361139  SRR12819680  IF2SG-B2                  SRR12819688  SAMN16361141  other species: Penicillium chrysogenum  
+  F3-3F1-F       SAMN16361138  SRR12819681  IF1SG-B2                  SRR12819682  SAMN16361147  other species: Penicillium chrysogenum  
+  F3-2F3-F       SAMN16361147  SRR12819682  F3_3F1_F                  SRR12819686  SAMN16361143  other species: Penicillium camemberti   
+  F3-2F4-F       SAMN16361145  SRR12819684  F3_2F5_F                  SRR12819685  SAMN16361144                                          
+  F3-2F5-F       SAMN16361144  SRR12819685  F3_2F4_F                  SRR12819684  SAMN16361145                                          
+  IF1SG-B2       SAMN16361143  SRR12819686  F3_2F3_F                  SRR12819681  SAMN16361138                                          
+  IF2SG-B2       SAMN16361142  SRR12819687  IIF2*SW-F2                SRR12819680  SAMN16361139                                          
+  IF4SG-B1       SAMN16361141  SRR12819688  IIF6SW-F2                 SRR12819689  SAMN16361140  other species: Aspergillus unguis       
+  IIF2*SW-F2     SAMN16361140  SRR12819689  IF4SG-B1                  SRR12819687  SAMN16361142                                          
+  IF2SW-F1       SAMN15915645  SRR12825349  IF7SW-F3                  SRR12825356  SAMN15915638  other species: Penicillium dipodomyicola
+  IIF8SW-F2      SAMN15915644  SRR12825350  IF7SW-F1                  SRR12825359  SAMN15915655  other species: Penicillium chrysogenum  
+  IIF8SW-F3      SAMN15915643  SRR12825351  IF4SW-F1                  SRR12825358  SAMN15915656  other species: Penicillium chrysogenum  
+  IF1SW-F3       SAMN15915642  SRR12825352  IF3SW-F3                  SRR12825368  SAMN15915636                                          
+  IF2SW-F4       SAMN15915641  SRR12825353  IF3SW-F1                  SRR12825355  SAMN15915639  other species: Penicillium griseoroseum 
+  IF2SW-F5       SAMN15915640  SRR12825354  IF2SW-F5                                                                                     
+  IF3SW-F3       SAMN15915639  SRR12825355  IF2SW-F4                  SRR12825352  SAMN15915642                                          
+  IF4SW-F1       SAMN15915638  SRR12825356  IF2SW-F1                  SRR12825351  SAMN15915643  other species: Penicillium camemberti   
+  IF7SW-F1       SAMN15915657  SRR12825357  IIF8SW-F4                 SRR12825350  SAMN15915644                                          
+  IIF3SW-F2      SAMN15915656  SRR12825358  IIF8SW-F3                 SRR12825364  SAMN15915649  other species: Penicillium camemberti   
+  IIF8SW-F4      SAMN15915655  SRR12825359  IIF8SW-F2                 SRR12825357  SAMN15915657  other species: Penicillium camemberti   
+  IF7SW-F3       SAMN15915654  SRR12825360  IIF7SW-F4                 SRR12825349  SAMN15915645                                          
+  IIF7SW-F2      SAMN15915653  SRR12825361  IIF7SW-F2                                                                                    
+  IIF7SW-F4      SAMN15915651  SRR12825362  IIF4SW-F4                 SRR12825360  SAMN15915654  other species: Penicillium griseoroseum 
+  IF3SW-F1       SAMN15915649  SRR12825364  IIF3SW-F2                 SRR12825353  SAMN15915641  other species: Penicillium chrysogenum  
+  IF7SW-F5       SAMN15915648  SRR12825365  IIF1SW-F3                 SRR12825366  SAMN15915647  other species: Penicillium polonicum    
+  IIF4SW-F4      SAMN15915647  SRR12825366  IF7SW-F5                  SRR12825362  SAMN15915651                                          
+  IIF1SW-F3      SAMN15915636  SRR12825368  IF1SW-F3                  SRR12825365  SAMN15915648  other species: Penicillium chrysogenum  
+
+Strain names whose listed run belongs to another strain: 27 of 30
+Of these, the attached genome is of another species than NASA's organism: 15
+
+Test applied: 27 of 30 listed runs have an ENA strain different from the strain name, 15 of them a different species
+(downloaded 0.17 MB in 16 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

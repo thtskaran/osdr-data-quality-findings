@@ -1,0 +1,96 @@
+### S7: euthanasia date of 'ISS-T Baseline' animals, by study (all six RR-6 sisters)
+ISS-T Baseline 1  244:16-Jan-2018 245:09-Dec-2017 247:09-Dec-2017
+ISS-T Baseline 2  243:09-Dec-2017 244:16-Jan-2018 245:09-Dec-2017 248:09-Dec-2017
+ISS-T Baseline 3  243:09-Dec-2017 244:16-Jan-2018 245:09-Dec-2017 247:09-Dec-2017 248:09-Dec-2017
+ISS-T Baseline 4  243:09-Dec-2017 244:16-Jan-2018 245:09-Dec-2017 247:09-Dec-2017 248:09-Dec-2017
+ISS-T Baseline 5  244:16-Jan-2018 245:09-Dec-2017 247:09-Dec-2017 248:09-Dec-2017
+ISS-T Baseline 6  244:16-Jan-2018 245:09-Dec-2017 246:9-Dec-17 247:09-Dec-2017 248:09-Dec-2017
+ISS-T Baseline 7  243:09-Dec-2017 244:16-Jan-2018 245:09-Dec-2017 246:9-Dec-17 247:09-Dec-2017 248:09-Dec-2017
+ISS-T Baseline 8  243:09-Dec-2017 244:16-Jan-2018 245:09-Dec-2017 246:9-Dec-17 247:09-Dec-2017 248:09-Dec-2017
+ISS-T Baseline 9  243:09-Dec-2017 244:16-Jan-2018 245:09-Dec-2017 247:09-Dec-2017 248:09-Dec-2017
+ISS-T Baseline 10  245:09-Dec-2017 247:09-Dec-2017 248:09-Dec-2017
+### S8: carcass weight by ALSDA source name, OSD-246 vs 244/245/248 (mismatches only)
+246 vs 244: 326F 246=36.7 (ISS-T Flight 7) 244=28.8 (ISS-T Flight 7)
+246 vs 244: 3E6E 246=22.3 (ISS-T GC 6) 244=28 (ISS-T GC 6)
+246 vs 245: 326F 246=36.7 (ISS-T Flight 7) 245=28.8 (ISS-T Flight 7)
+246 vs 245: 3E6E 246=22.3 (ISS-T GC 6) 245=28 (ISS-T GC 6)
+246 vs 248: 326F 246=36.7 (ISS-T Flight 7) 248=28.8 (ISS-T Flight 7)
+246 vs 248: 3E6E 246=22.3 (ISS-T GC 6) 248=28 (ISS-T GC 6)
+rows compared:
+43
+44
+44
+2A77	22.3	ISS-T GC 7	Mmus_C57-6T_TMS_GC_ISS-T_Rep7_G7
+3800	36.7	ISS-T Flight 6	Mmus_C57-6T_TMS_FLT_ISS-T_Rep6_F6
+### S9: OSD-254 rows with dissection year >= 2020
+B17 Basal Control 0 euth=30-Jun-2018 diss=06-Feb-2020
+B19 Basal Control 0 euth=30-Jun-2018 diss=06-Feb-2021
+F17 Space Flight ~25 euth=24-Jul-2018 diss=06-Feb-2021
+F15 Space Flight ~75 euth=13-Sep-2018 diss=06-Feb-2021
+F19 Space Flight ~75 euth=13-Sep-2018 diss=06-Feb-2021
+GC13 Ground Control ~25 euth=27-Jul-2018 diss=05-Feb-2020
+GC17 Ground Control ~25 euth=27-Jul-2018 diss=06-Feb-2021
+GC15 Ground Control ~75 euth=16-Sep-2018 diss=06-Feb-2021
+GC11 Ground Control ~75 euth=16-Sep-2018 diss=05-Feb-2020
+GC19 Ground Control ~75 euth=16-Sep-2018 diss=06-Feb-2021
+V9 Vivarium Control ~25 euth=27-Jul-2018 diss=04-Feb-2020
+V13 Vivarium Control ~25 euth=27-Jul-2018 diss=05-Feb-2020
+V17 Vivarium Control ~25 euth=27-Jul-2018 diss=06-Feb-2021
+V15 Vivarium Control ~75 euth=16-Sep-2018 diss=06-Feb-2021
+V19 Vivarium Control ~75 euth=16-Sep-2018 diss=06-Feb-2021
+B18 Basal Control 0 euth=30-Jun-2018 diss=06-Feb-2021
+B20 Basal Control 0 euth=30-Jun-2018 diss=06-Feb-2021
+F14 Space Flight ~25 euth=27-Jul-2018 diss=05-Feb-2020
+F18 Space Flight ~25 euth=27-Jul-2018 diss=06-Feb-2021
+F16 Space Flight ~75 euth=12-Sep-2018 diss=06-Feb-2021
+F20 Space Flight ~75 euth=12-Sep-2018 diss=06-Feb-2021
+GC18 Ground Control ~25 euth=28-Jul-2018 diss=06-Feb-2021
+GC16 Ground Control ~75 euth=15-Sep-2018 diss=06-Feb-2021
+GC20 Ground Control ~75 euth=15-Sep-2018 diss=06-Feb-2021
+V10 Vivarium Control ~25 euth=28-Jul-2018 diss=04-Feb-2020
+V18 Vivarium Control ~25 euth=28-Jul-2018 diss=06-Feb-2021
+V16 Vivarium Control ~75 euth=15-Sep-2018 diss=06-Feb-2021
+V20 Vivarium Control ~75 euth=15-Sep-2018 diss=06-Feb-2021
+rows=80 dissection year>=2020: 28
+### S9a: 25-day flight rows euthanasia date, OSD-253 vs OSD-254
+F1  253:24-Jul-2018 254:24-Jul-2018
+F2  253:25-Jul-2018 254:27-Jul-2018
+F5  253:24-Jul-2018 254:24-Jul-2018
+F6  253:25-Jul-2018 254:27-Jul-2018
+F9  253:24-Jul-2018 254:24-Jul-2018
+F10  253:25-Jul-2018 254:27-Jul-2018
+F13  253:24-Jul-2018 254:24-Jul-2018
+F14  253:25-Jul-2018 254:27-Jul-2018
+F17  253:24-Jul-2018 254:24-Jul-2018
+F18  253:25-Jul-2018 254:27-Jul-2018
+### S10: OSD-511 dissection date by group; OSD-379 LAR flight euthanasia
+     15 Ground Control | 17-Jan-2019
+      7 Space Flight | 16-Jan-2019
+      3 Space Flight | 18-Jan-2019
+     18 Vivarium Control | 18-Jan-2019
+FL_LAR_03 18-Jan-2019
+FL_LAR_11 18-Jan-2019
+FL_LAR_17 18-Jan-2019
+     15 16-Jan-19
+### S11: OSD-253 RFID (last 4) duplicates
+dup 4E12  GCRerun_14 GCRerun_39
+### S11b: OSD-240 vs OSD-241 ALSDA source name (RFID) per animal
+F8-LAR	23	MISSING
+GC1-LAR	645	646
+### S12: carcass weight of RR3 B7-9 / G7-9 and F in 161 (adrenal), 137, 162, 270, 352
+161	RR3_BSL_B7	Basal Control	20.1
+161	RR3_BSL_B8	Basal Control	18.8
+161	RR3_BSL_B9	Basal Control	19.5
+161	RR3_GC_G7	Ground Control	22.1
+161	RR3_GC_G8	Ground Control	20
+161	RR3_GC_G9	Ground Control	23.2
+137	RR3_BSL_B7	Basal Control	20.1
+137	RR3_GC_G7	Ground Control	22.1
+162	RR3_BSL_B7	Basal Control	20.1
+162	RR3_GC_G7	Ground Control	22.1
+270	RR3_GC_G7	Ground Control	20.1
+270	RR3_GC_G8	Ground Control	18.8
+270	RR3_GC_G9	Ground Control	19.5
+352	RR3_GC_G7	Ground Control	20.1
+352	RR3_GC_G8	Ground Control	18.8
+352	RR3_GC_G9	Ground Control	19.5

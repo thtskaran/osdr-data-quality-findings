@@ -1,0 +1,158 @@
+rows 90
+geo_agrees {True: 90}
+file_on_service {True: 88, False: 2}
+file_matches_sample {True: 88, False: 2}
+wb_final_assay_same_name {True: 90}
+wb_final_assay_same_source {True: 90}
+wb_final_assay_same_file {True: 89, False: 1}
+                                                                                                                          25                                                                                      88                                               89
+row                                                                                                                       26                                                                                      89                                               90
+sample_name                                                             Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day00                                     Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13  Atha_Col-0_root_GC_Alight_Rep3_GSM2493761_Day13
+geo_title                                                                             Light grown, Ground Control, PhyD Rep1                                                      Dark grown, Spaceflight, PhyD Rep3          Light grown, Ground Control, Col-0 Rep3
+geo_agrees                                                                                                              True                                                                                    True                                             True
+source                                                                        Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765                                           Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794        Atha_Col-0_root_GC_Alight_Rep3_GSM2493761
+file                        LSDS-33_morphometric-photography_Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day00_image0.jpg  LSDS-33_morphometric-photography_Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13_image2.jpg                                                 
+file_on_service                                                                                                        False                                                                                    True                                            False
+file_matches_sample                                                                                                     True                                                                                   False                                            False
+wb_final_assay_same_name                                                                                                True                                                                                    True                                             True
+wb_final_assay_same_source                                                                                              True                                                                                    True                                             True
+wb_final_assay_same_file                                                                                                True                                                                                   False                                             True
+wb_images_gsm                                                                                                                                                                                                                                                        
+wb_images_orig_name                                                                                                                                                                                                                                                  
+wb_images_in_final                                                                                                                                                                                                                                                   
+== Images tab rows for GSM2493794_Day13 2
+                                                                    File_Name                                   Name_working_sheet                                                                                        LSDS_name         GSM Plate-Label image    Day                                                                                  Final File Name In Final Assay Table
+203   Dark_9_flight_harvest_lid_on.jpg_SpaceX_3_KSC00XX04_2017_334_081132.jpg  Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13   LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13_image2.jpg  GSM2493794    CDK13109     2  Day13  LSDS-33_morphometric-photography_Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13_image2.jpg                  Yes
+204  Dark_9_flight_harvest_lid_on2.jpg_SpaceX_3_KSC00XX04_2017_334_081142.jpg  Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13  LSDS-33_morphometric-photography_Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13_image1.jpg  GSM2493794    CDK13109     1  Day13  LSDS-33_morphometric-photography_Atha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13_image1.jpg                   No
+== Images tab rows for GSM2493773_Day13 2
+                                                           File_Name                          Name_working_sheet                                                                               LSDS_name         GSM Plate-Label image    Day                                                                         Final File Name In Final Assay Table
+81  Dark_7_ground_lid_off.jpg_SpaceX_3_KSC00XX04_2017_334_101140.jpg  Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13  LSDS-33_morphometric-photography_Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13_image1.jpg  GSM2493773    CDK13143     1  Day13  LSDS-33_morphometric-photography_Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13_image1.jpg                  Yes
+82   Dark_7_ground_lid_on.jpg_SpaceX_3_KSC00XX04_2017_334_101151.jpg  Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13   LSDS-33_morphometric-photographyAtha_Ws_root_GC_dark_Rep3_GSM2493773_Day13_image2.jpg  GSM2493773    CDK13143     2  Day13  LSDS-33_morphometric-photography_Atha_Ws_root_GC_dark_Rep3_GSM2493773_Day13_image2.jpg                   No
+== Images tab rows for GSM2493761_Day13 0
+Empty DataFrame
+Columns: [File_Name, Name_working_sheet, LSDS_name, GSM, Plate-Label, image, Day, Final File Name, In Final Assay Table]
+Index: []
+== Images tab rows for GSM2493765_Day00 1
+                                                          File_Name                                    Name_working_sheet                                                                                        LSDS_name         GSM Plate-Label image    Day                                                                                   Final File Name In Final Assay Table
+48  cara_plates_on_floor.jpg_SpaceX_3_KSC00XX04_2017_334_101103.jpg  Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day00  LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day00_image0.jpg  GSM2493765        none     0  Day00  LSDS-33_morphometric-photography_Atha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day00_image0.jpg                  Yes
+Images-tab internal mismatches 119
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day06_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day09_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_GC_Alight_Rep1_GSM2493759_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day06_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day06_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day09_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day13_image5.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_GC_Alight_Rep2_GSM2493760_Day13_image4.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_GC_Alight_Rep3_GSM2493761_Day06_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_GC_Alight_Rep3_GSM2493761_Day09_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_GC_Alight_Rep1_GSM2493762_Day09_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_GC_Alight_Rep1_GSM2493762_Day06_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_GC_Alight_Rep1_GSM2493762_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_GC_Alight_Rep2_GSM2493763_Day06_image4.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_GC_Alight_Rep2_GSM2493763_Day06_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_GC_Alight_Rep2_GSM2493763_Day09_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_GC_Alight_Rep2_GSM2493763_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_GC_Alight_Rep2_GSM2493763_Day13_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_GC_Alight_Rep3_GSM2493764_Day09_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_GC_Alight_Rep3_GSM2493764_Day09_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_GC_Alight_Rep3_GSM2493764_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day13_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day00_image0.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day06_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_GC_Alight_Rep1_GSM2493765_Day09_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day06_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day09_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_GC_Alight_Rep2_GSM2493766_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day06_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day09_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day13_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_GC_Alight_Rep3_GSM2493767_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_GC_dark_Rep1_GSM2493768_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_GC_dark_Rep1_GSM2493768_Day13_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_GC_dark_Rep2_GSM2493769_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_GC_dark_Rep2_GSM2493769_Day13_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_GC_dark_Rep3_GSM2493770_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_GC_dark_Rep1_GSM2493771_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_GC_dark_Rep2_GSM2493772_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_GC_dark_Rep3_GSM2493773_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_GC_dark_Rep1_GSM2493774_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_GC_dark_Rep2_GSM2493775_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_GC_dark_Rep3_GSM2493776_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day06_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day09_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day03_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day09_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_FLT_Alight_Rep1_GSM2493777_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_FLT_Alight_Rep2_GSM2493778_Day06_image5.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day03_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day09_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day03_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day06_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_FLT_Alight_Rep3_GSM2493779_Day09_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day03_image6.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day03_image5.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day03_image4.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day03_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day03_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day06_image4.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day06_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day06_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day13_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep1_GSM2493780_Day13_image4.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day06_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day09_image4.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13_image6.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day03_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day09_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day09_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13_image4.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep2_GSM2493781_Day13_image5.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13_image6.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13_image5.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13_image4.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day03_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day06_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day09_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_Alight_Rep3_GSM2493782_Day13_image7.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day06_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day09_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_Alight_Rep1_GSM2493783_Day13_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_Alight_Rep2_GSM2493784_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day03_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day03_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day06_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_Alight_Rep3_GSM2493785_Day13_image4.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13_image4.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_FLT_dark_Rep1_GSM2493786_Day13_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_FLT_dark_Rep2_GSM2493787_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0_root_FLT_dark_Rep3_GSM2493788_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_dark_Rep1_GSM2493789_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_dark_Rep1_GSM2493789_Day13_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_dark_Rep1_GSM2493789_Day13_image5.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_dark_Rep1_GSM2493789_Day13_image4.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13_image4.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Ws_root_FLT_dark_Rep3_GSM2493791_Day13_image5.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792_Day13_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_dark_Rep1_GSM2493792_Day13_image4.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13_image5.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13_image4.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13_image3.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_dark_Rep2_GSM2493793_Day13_image2.jpg', '')
+('LSDS_name missing underscore', 'LSDS-33_morphometric-photographyAtha_Col-0-PhyD_root_FLT_dark_Rep3_GSM2493794_Day13_image2.jpg', '')
+Images rows with In Final Assay values: {'No': 116, 'Yes': 89}

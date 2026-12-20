@@ -1,0 +1,12 @@
+515 all ERCC drop alpha 0.1 samples 25 genes 29882 sig05 4123
+515 all ERCC drop alpha 0.05 samples 25 genes 29882 sig05 4174
+515 all ERCC keep alpha 0.1 samples 25 genes 29972 sig05 4204
+515 all ERCC keep alpha 0.05 samples 25 genes 29972 sig05 4253
+515 minus3 ERCC drop alpha 0.1 samples 22 genes 29342 sig05 368
+515 minus3 ERCC drop alpha 0.05 samples 22 genes 29342 sig05 365
+515 minus3 ERCC keep alpha 0.1 samples 22 genes 29431 sig05 422
+515 minus3 ERCC keep alpha 0.05 samples 22 genes 29431 sig05 428
+515 minus2_F7F8 ERCC drop alpha 0.1 samples 23 genes 29563 sig05 563
+515 minus2_F7F8 ERCC drop alpha 0.05 samples 23 genes 29563 sig05 572
+515 minus2_F7F8 ERCC keep alpha 0.1 samples 23 genes 29652 sig05 636
+515 minus2_F7F8 ERCC keep alpha 0.05 samples 23 genes 29652 sig05 653

@@ -1,0 +1,55 @@
+genes       nasa        scale   method                  side  group_gap_min  group_gap_max  replicate_margin_min
+  651        CPM         log2  pearson leaf side (X02/04/06)          0.117          0.167                 0.012
+  651        CPM         log2  pearson root side (X07/09/11)          0.031          0.046                 0.010
+  651        CPM         log2 spearman leaf side (X02/04/06)          0.135          0.176                 0.010
+  651        CPM         log2 spearman root side (X07/09/11)          0.040          0.053                 0.010
+  651        CPM       linear  pearson leaf side (X02/04/06)          0.028          0.034                -0.024
+  651        CPM       linear  pearson root side (X07/09/11)          0.009          0.017                -0.002
+  651        CPM       linear spearman leaf side (X02/04/06)          0.135          0.176                 0.010
+  651        CPM       linear spearman root side (X07/09/11)          0.040          0.053                 0.010
+  651        CPM centred log2  pearson leaf side (X02/04/06)          0.290          0.386                 0.052
+  651        CPM centred log2  pearson root side (X07/09/11)          0.061          0.093                 0.031
+  651        CPM centred log2 spearman leaf side (X02/04/06)          0.329          0.411                 0.059
+  651        CPM centred log2 spearman root side (X07/09/11)          0.063          0.100                 0.039
+  651 normalised         log2  pearson leaf side (X02/04/06)          0.115          0.168                 0.020
+  651 normalised         log2  pearson root side (X07/09/11)          0.017          0.037                 0.005
+  651 normalised         log2 spearman leaf side (X02/04/06)          0.133          0.177                 0.012
+  651 normalised         log2 spearman root side (X07/09/11)          0.039          0.054                 0.008
+  651 normalised       linear  pearson leaf side (X02/04/06)          0.028          0.034                -0.023
+  651 normalised       linear  pearson root side (X07/09/11)          0.011          0.020                -0.004
+  651 normalised       linear spearman leaf side (X02/04/06)          0.133          0.177                 0.012
+  651 normalised       linear spearman root side (X07/09/11)          0.039          0.054                 0.008
+  651 normalised centred log2  pearson leaf side (X02/04/06)          0.285          0.363                 0.043
+  651 normalised centred log2  pearson root side (X07/09/11)          0.048          0.075                 0.028
+  651 normalised centred log2 spearman leaf side (X02/04/06)          0.317          0.398                 0.055
+  651 normalised centred log2 spearman root side (X07/09/11)          0.055          0.088                 0.036
+  649        CPM         log2  pearson leaf side (X02/04/06)          0.116          0.165                 0.012
+  649        CPM         log2  pearson root side (X07/09/11)          0.031          0.046                 0.010
+  649        CPM         log2 spearman leaf side (X02/04/06)          0.135          0.177                 0.010
+  649        CPM         log2 spearman root side (X07/09/11)          0.040          0.054                 0.010
+  649        CPM       linear  pearson leaf side (X02/04/06)          0.028          0.034                -0.024
+  649        CPM       linear  pearson root side (X07/09/11)          0.009          0.017                -0.002
+  649        CPM       linear spearman leaf side (X02/04/06)          0.135          0.177                 0.010
+  649        CPM       linear spearman root side (X07/09/11)          0.040          0.054                 0.010
+  649        CPM centred log2  pearson leaf side (X02/04/06)          0.290          0.386                 0.052
+  649        CPM centred log2  pearson root side (X07/09/11)          0.061          0.092                 0.031
+  649        CPM centred log2 spearman leaf side (X02/04/06)          0.329          0.410                 0.059
+  649        CPM centred log2 spearman root side (X07/09/11)          0.062          0.100                 0.039
+  649 normalised         log2  pearson leaf side (X02/04/06)          0.112          0.165                 0.022
+  649 normalised         log2  pearson root side (X07/09/11)          0.017          0.039                 0.005
+  649 normalised         log2 spearman leaf side (X02/04/06)          0.134          0.178                 0.012
+  649 normalised         log2 spearman root side (X07/09/11)          0.040          0.054                 0.008
+  649 normalised       linear  pearson leaf side (X02/04/06)          0.028          0.034                -0.023
+  649 normalised       linear  pearson root side (X07/09/11)          0.011          0.020                -0.004
+  649 normalised       linear spearman leaf side (X02/04/06)          0.134          0.178                 0.012
+  649 normalised       linear spearman root side (X07/09/11)          0.040          0.054                 0.008
+  649 normalised centred log2  pearson leaf side (X02/04/06)          0.285          0.364                 0.044
+  649 normalised centred log2  pearson root side (X07/09/11)          0.048          0.074                 0.028
+  649 normalised centred log2 spearman leaf side (X02/04/06)          0.317          0.397                 0.055
+  649 normalised centred log2 spearman root side (X07/09/11)          0.055          0.088                 0.036
+
+Over all 12 settings per side: group gap range
+                       gap_min  gap_max  replicate_margin_min
+side                                                         
+leaf side (X02/04/06)    0.028    0.411                -0.024
+root side (X07/09/11)    0.009    0.100                -0.004

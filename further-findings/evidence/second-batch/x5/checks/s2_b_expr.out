@@ -1,0 +1,24 @@
+['MHU1_FLT_1G_Rep1', 'MHU1_FLT_1G_Rep2', 'MHU1_FLT_1G_Rep3', 'MHU1_FLT_uG_Rep1', 'MHU1_FLT_uG_Rep2', 'MHU1_FLT_uG_Rep3', 'MHU1_GC_1G_Rep1', 'MHU1_GC_1G_Rep2', 'MHU1_GC_1G_Rep3', 'MHU2_FLT_1G_Rep1', 'MHU2_FLT_1G_Rep2', 'MHU2_FLT_1G_Rep3', 'MHU2_FLT_uG_Rep1', 'MHU2_FLT_uG_Rep2', 'MHU2_FLT_uG_Rep3', 'MHU2_GC_1G_Rep1', 'MHU2_GC_1G_Rep2', 'MHU2_GC_1G_Rep3']
+MHU1 uG vs GC genes |t|>4: 1452   AG vs GC: 376
+selected 1452
+projection onto MHU1 microgravity effect (higher = more MG-like): A (NASA 1G / DDBJ mg)=15.22  B (NASA uG / DDBJ ag)=7.72
+   MHU1 own: uG=25.31 AG=11.51
+MHU2_FLT_1G_Rep1 17.52
+MHU2_FLT_1G_Rep2 12.07
+MHU2_FLT_1G_Rep3 16.08
+MHU2_FLT_uG_Rep1 5.59
+MHU2_FLT_uG_Rep2 11.76
+MHU2_FLT_uG_Rep3 5.8
+MHU2_GC_1G_Rep1 -0.07
+MHU2_GC_1G_Rep2 -1.31
+MHU2_GC_1G_Rep3 1.37
+observed diff (A-B) = 7.51 ; rank of A-vs-B among 20 splits by A-B (1=most extreme positive): 1 ; of B-vs-A: 20
+cellcycle 20 genes; mean z per sample:
+   MHU1 GC 0.79 | AG 0.44 | MG -0.26
+   MHU2 GC 0.77 | A(NASA 1G / DDBJ mg) -1.84 | B(NASA uG / DDBJ ag) 0.10  per-sample A: [-1.99, -1.76, -1.79]  B: [0.27, -0.15, 0.18]
+histone 64 genes; mean z per sample:
+   MHU1 GC 0.96 | AG 0.35 | MG -0.28
+   MHU2 GC 0.69 | A(NASA 1G / DDBJ mg) -1.64 | B(NASA uG / DDBJ ag) -0.08  per-sample A: [-1.71, -1.46, -1.76]  B: [0.23, -0.28, -0.19]
+glucocorticoid 10 genes; mean z per sample:
+   MHU1 GC -0.34 | AG 0.47 | MG 1.12
+   MHU2 GC -0.50 | A(NASA 1G / DDBJ mg) -0.14 | B(NASA uG / DDBJ ag) -0.62  per-sample A: [0.14, -0.23, -0.33]  B: [-1.01, -0.13, -0.72]

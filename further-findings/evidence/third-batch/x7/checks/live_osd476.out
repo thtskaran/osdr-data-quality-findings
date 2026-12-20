@@ -1,0 +1,30 @@
+study OSD-476 version 6 submission 15-Nov-2021 release 16-May-2022
+GSM5691011 | {'Treatment': None}
+GSM5691012 | {'Treatment': None}
+GSM5691013 | {'Treatment': None}
+GSM5691014 | {'Treatment': None}
+GSM5691015 | {'Treatment': None}
+GSM5691016 | {'Treatment': None}
+GSM5691017 | {'Treatment': None}
+GSM5691018 | {'Treatment': None}
+GSM5691019 | {'Treatment': None}
+GSM5691020 | {'Treatment': None}
+GSM5691021 | {'Treatment': None}
+GSM5691022 | {'Treatment': None}
+GSM5691023 | {'Treatment': None}
+GSM5691024 | {'Treatment': None}
+GSM5691025 | {'Treatment': None}
+GSM5691026 | {'Treatment': None}
+GSM5691027 | {'Treatment': None}
+GSM5691028 | {'Treatment': None}
+GSM5691029 | {'Treatment': None}
+GSM5691030 | {'Treatment': None}
+----- files (date_updated, UTC)
+OSD-476_metadata_OSD-476-ISA.zip | updated 2026-08-15 01:15 | bytes 131800
+GLDS-476_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv | updated 2026-08-15 01:15 | bytes 2624642
+GLDS-476_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv | updated 2026-08-15 01:15 | bytes 2639435
+GLDS-476_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv | updated 2026-08-15 01:15 | bytes 2641512
+GLDS-476_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv | updated 2026-08-15 01:15 | bytes 38033892
+GLDS-476_rna_seq_differential_expression_GLbulkRNAseq.csv | updated 2026-08-15 01:15 | bytes 38048533
+GLDS-476_rna_seq_contrasts_GLbulkRNAseq.csv | updated 2026-08-15 01:15 | bytes 1079
+GLDS-476_rna_seq_SampleTable_GLbulkRNAseq.csv | updated 2026-08-15 01:15 | bytes 719

@@ -1,0 +1,13 @@
+runsheet rows 60 ; SRS maps to a different GSM alias than the sample name: 8
+   Sample Name Source Name          srs sample_alias sample_title  nasa_read_depth  read_count  srs_alias_equals_name  depth_equals_ena_srs  depth_equals_ena_by_gsm
+8   GSM8394930          M9  SRS21984501   GSM8394931          M10         19742987    19742987                  False                  True                    False
+9   GSM8394931         M10  SRS21984502   GSM8394930           M9         21278290    21278290                  False                  True                    False
+10  GSM8394937         M16  SRS21984508   GSM8394936          M15         23315764    23315764                  False                  True                    False
+39  GSM8394971         F10  SRS21984542   GSM8394972          F11         23833896    23833896                  False                  True                    False
+52  GSM8394989         F28  SRS21984560   GSM8394990          F29         24812444    24812444                  False                  True                    False
+53  GSM8394990         F29  SRS21984561   GSM8394989          F28         22799282    22799282                  False                  True                    False
+56  GSM8394998         F37  SRS21984569   GSM8394999          F38         23846528    23846528                  False                  True                    False
+57  GSM8394999         F38  SRS21984570   GSM8394998          F37         20149937    20149937                  False                  True                    False
+NASA read_depth equals ENA read count of the SRS in its own runsheet row: 60 of 60
+NASA read_depth equals ENA read count looked up by the GSM name: 52 of 60
+Source Name vs ENA title mismatches: 8

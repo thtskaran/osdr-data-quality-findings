@@ -1,0 +1,18 @@
+====================================================================================================
+LB10  OSD-936  --  sample s-microg_1h_laminin is recorded 'Non-coated' although its name and GEO record say laminin
+script run: 2026-12-20 02:02:59 UTC
+====================================================================================================
+
+--- NASA's coating value against the word 'laminin' in NASA's own sample name
+  sample name           NASA coating    name says laminin
+  s-microg_1h_laminin   Non-coated      True             
+  s-microg_24h_laminin  Laminin coated  True             
+  1g_laminin_1          Laminin coated  True             
+  1g_laminin_2          Laminin coated  True             
+
+Count: 1 of 16 samples have a coating that contradicts their own name.
+
+Test applied: exactly one of 16 samples (s-microg_1h_laminin) is laminin by name and not laminin by coating
+(downloaded 0.55 MB in 13 s from live services)
+Meaning of the last line: FINDING REPRODUCED = the discrepancy described above is still present in the live record (it does not say which side is wrong); FINDING NOT REPRODUCED = it is not, or a count differs from the report.
+FINDING REPRODUCED

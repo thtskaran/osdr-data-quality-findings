@@ -1,0 +1,46 @@
+id,study,reader,reader_confidence,rows,flag_as_given
+LA01,OSD-340,R1,sure (pattern 41 of 52; 16 sex rows) + probable (row 41),"52 (41 shifted, 16 with another sex; 1 control row)","Animal names shifted within groups in 41 of 52 rows; the sex differs in 16; row for animal 184 (control) carries 'cesium-137 gamma radiation, dose 0 gray' where the archive says none"
+LA02,OSD-14,R2,sure,8 (5 flagged),"Two groups exchanged: horizontal RWV (NASA uG by RWV, GEO ""normal gravity (NG)"") and vertical RWV (NASA 1G by RWV, GEO LSMMG); GSM424829-33"
+LA03,OSD-276,R1,sure,15 (2 flagged),Two samples' locations exchanged: SP7 and SP8 (aft air vent v starboard crew quarters air vent)
+LA04,OSD-128,R2,sure,72 (2 flagged),Time factor swapped between GSM502123 (24h-1g-A) and GSM502332 (4h-mmg-A)
+LA05,OSD-255,R2,sure,16 of 16,NASA lists GEO accessions GSM3932693-GSM3932708 of an unrelated study
+LA06,OSD-132,R2,sure,8 (4 changed in meaning),"Organism names of SAMN06076679, 680, 682, 684 differ from BioSample (A. terreus v A. aff. floccosus; A. pullulans v Scedosporium; C. cladosporioides v Byssochlamys; F. solani v F. oxysporum)"
+LA07,OSD-303,R2,sure,30 (1 + 1 flagged),"SRR11948415: organism ""Thermus amyloliquefaciens""; SRR11948398: strain IIF7SG-B4 against source name IIF7SW-P1"
+LA08,OSD-54,R1,sure,24 (12 reference-channel rows),"Two-colour array: reference-RNA channel carries ""Spaceflight"" and a radiation dose"
+LA09,OSD-20,R1,sure,16,Duplicate accession: each of 8 GSM on one Ground and one Space Flight sample
+LA10,OSD-28,R1,sure,4,Duplicate accession: each of 2 GSM on two NASA samples (4 of 4)
+LA11,OSD-31,R1,sure,20,Duplicate accession: 3 GSM shared by 20 samples with different labels
+LA12,OSD-396,R1,sure,30,Duplicate accession: each of 15 GSM on two NASA samples
+LA13,OSD-21,R1,sure,8 (4+4); 23 for age,GEO descriptions of the ground (AEM) and flight groups appear exchanged; NASA follows the titles. Also age 65 day v 77 days (guess)
+LA14,OSD-113,R1,sure,6,"GEO description of Ground_001-003 says ""Gene expression in space flight"" and of Flight_001-003 ""in ground control"""
+LA15,OSD-11,R2,sure (3 flags),48 (6 + 24 + 6),"(a) growth medium LB v M9 for GSM341670-75; (b) GSM341673-75 source ""on ground"" v characteristic ""after exposure to space flight""; (c) reference channel rows carry the same GSM"
+LA16,OSD-287,R2,sure,8,"One BioSample SAMN07571853 for all 8 libraries says ""pooled male and female""; NASA gives sex per library"
+LA17,OSD-368,R2,sure (2 flags),12,"NASA He-4 / 1 hour, 16 hour against archive descriptions ""proton irradiated tissue model"", ""0 Gy-proton ... 1h ...4h"""
+LA18,OSD-3,R2,sure,18 of 18,Archive accession on the assay table is the mirror (opposite group) of the sample-table accession for every sample
+LA19,OSD-289,R1,sure,6 of 18,MHU-2 flight thymus: 1G by centrifugation and uG exchanged against the DDBJ titles (MHU2_thymus_mg1-3 / ag1-3)
+LA20,OSD-532,R2,sure + probable,17 (1 known; 5 new),"GSM6594654 Altered Gravity ""1G on Earth"" in the microgravity group (KNOWN); GSM6594655-59 strain C57BL/6NCrl v C57BL/6J (NEW)"
+LA21,OSD-825,R2,sure,11 of 40,"Animal (run) attached to the wrong sample; GEO titles M9 and M10, M15, F10 and F11 against the ENA sample reached through the assay-table accession"
+LA22,OSD-871,R1,sure,"13 of 23 (6 cross the microglia factor, 7 swaps inside one condition)",ENA sample reached through each GSM is another sample's in 13 of 23 rows
+LA23,OSD-288,R2,sure + probable,9 (3 strain),Accession mirror order (KNOWN: extract name runs in reverse); GSM ground-control strain C57BL/6NCrl v C57BL/6J (NEW)
+LA24,OSD-9,R1,probable,3 of 6,"NASA factor ""Fe-56 ion radiation"" for cells that, in the archive, were exposed to activated medium"
+LA25,OSD-34,R1,probable,7 of 50,"Exposure duration ""80h"" in GEO titles of 7 samples is absent from NASA's factors"
+LA26,OSD-286,R1,probable,8,NASA capsule CRV2/CRV1 against BioSample CRV6/CRV5
+LA27,OSD-306,R1,probable,3,"NASA organism ""Agrobacterium genomosp. 3"" against ENA sample title ""Agrobacterium tumefaciens"" (1 of 3)"
+LA28,OSD-524,R1,probable,41 (18 irradiated labels; 5 standards),Offspring labelled irradiated where the parents were treated; standard-curve records in the study
+LA29,OSD-539,R1,probable,18 (1),GSM6238910 title letter c (lab control) but NASA Parabolic Flight
+LA30,OSD-793,R1,probable + guess,16 (8 + 6),"Archive splits flight animals into High 5mC and Low 5mC groups, NASA does not; ground-control library names (HCLAR v HGCISS) against NASA 23/40 day"
+LA31,OSD-15,R2,probable,8 (2),"OSD-15 lists GSM424832/33, which OSD-14 lists as its own vertical RWV samples (foreign samples?)"
+LA32,OSD-35,R2,probable + guess,5 (2),"GSM889562 hypergravity ""3G"" (NASA) against GEO description ""10G""; GSM889561 NASA comment names ""Space Flight"" for the clinorotation sample"
+LA33,OSD-318,R2,probable,23 (10),"NASA sham-irradiated for GSM3688552-61 against archive ""BALB/c-Irradiated host"" on every row"
+LA34,OSD-326,R2,probable,8,NASA age at launch 9 week against GEO age 6-8 weeks
+LA35,OSD-354,R2,probable + guess,230 (1 + 2),GSM4716215 developmental stage Middle Adult v young adult; A584 post (young adult) against A584 pre (middle aged)
+LA36,OSD-369,R2,probable,6,"NASA He-4 / 0.5 Gy against archive description ""0.1 Gy-proton irradiated"""
+LA37,OSD-546,R2,probable,13 (3),"GSM2696768-70 NASA ""standard"" medium; GEO source text ""cultured in osteogenic medium"""
+LA39,OSD-278,R1,guess,"3 of 12 (flagged), 6 by the same logic",Spaceflight = Space Flight for host flies injected with bacteria that were flown
+LA40,OSD-548,R1,guess,6,Age 10 week (NASA) against 11 weeks (GEO)
+LA41,OSD-946,R1,guess,44 (22),"NASA time ""plus 64 day"" against archive ""after 70d Bed Rest"""
+LA42,OSD-722,R2,guess,96 (3),"Hatchling baseline samples labelled ""Inoculated with V. fischeri / Symbiotic"" at 0 hour"
+LA43,OSD-881,R2,guess,76 (1),GSM9055395 (F16): NASA cesium-137 gamma group; GEO field Gamma but dose 0 cGy
+LA44,OSD-998,R2,guess,20 (8),NASA 1 / 4 / 15 minute; archive file names in description read instant / 1 min / 15 min
+LA45,OSD-1005,R2,guess,23 (2),"GSM8954641/42: NASA ""1G by random positioning machine"" for the in-flight simulated-Earth-gravity samples"
+LA46,OSD-183,R2,guess,50 (20),"Dose 0 gray on ""direct irradiated bystander positive"", 1 gray on ""bystander negative"" groups"

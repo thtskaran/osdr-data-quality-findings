@@ -1,0 +1,230 @@
+GSM4716065 HYPAT10A young adult Young Adult 10 18-39 
+GSM4716066 HYPAT10B young adult Young Adult 10 18-39 
+GSM4716067 HYPAT10C young adult Young Adult 10 18-39 
+GSM4716068 HYPAT11A young adult Young Adult 11 18-39 
+GSM4716069 HYPAT11B young adult Young Adult 11 18-39 
+GSM4716070 HYPAT11C young adult Young Adult 11 18-39 
+GSM4716071 HYPAT12A young adult Young Adult 12 18-39 
+GSM4716072 HYPAT12B young adult Young Adult 12 18-39 
+GSM4716073 HYPAT12C young adult Young Adult 12 18-39 
+GSM4716074 HYPAT13A young adult Young Adult 13 18-39 
+GSM4716075 HYPAT13B young adult Young Adult 13 18-39 
+GSM4716076 HYPAT13C young adult Young Adult 13 18-39 
+GSM4716077 HYPAT14A young adult Young Adult 14 18-39 
+GSM4716078 HYPAT14B young adult Young Adult 14 18-39 
+GSM4716079 HYPAT14C young adult Young Adult 14 18-39 
+GSM4716080 HYPAT1A young adult Young Adult 1 18-39 
+GSM4716081 HYPAT1B young adult Young Adult 1 18-39 
+GSM4716082 HYPAT1C young adult Young Adult 1 18-39 
+GSM4716083 HYPAT2A young adult Young Adult 2 18-39 
+GSM4716084 HYPAT2B young adult Young Adult 2 18-39 
+GSM4716085 HYPAT2C young adult Young Adult 2 18-39 
+GSM4716086 HYPAT4A young adult Young Adult 4 18-39 
+GSM4716087 HYPAT4B young adult Young Adult 4 18-39 
+GSM4716088 HYPAT4C young adult Young Adult 4 18-39 
+GSM4716089 HYPAT6A young adult Young Adult 6 18-39 
+GSM4716090 HYPAT6B young adult Young Adult 6 18-39 
+GSM4716091 HYPAT6C young adult Young Adult 6 18-39 
+GSM4716092 HYPAT7A young adult Young Adult 7 18-39 
+GSM4716093 HYPAT7B young adult Young Adult 7 18-39 
+GSM4716094 HYPAT7C young adult Young Adult 7 18-39 
+GSM4716095 HYPAT8A young adult Young Adult 8 18-39 
+GSM4716096 HYPAT8B young adult Young Adult 8 18-39 
+GSM4716097 HYPAT8C young adult Young Adult 8 18-39 
+GSM4716098 HYPAT9A young adult Young Adult 9 18-39 
+GSM4716099 HYPAT9B young adult Young Adult 9 18-39 
+GSM4716100 HYPAT9C young adult Young Adult 9 18-39 
+GSM4716101 A584_post young adult Young Adult A584 18-39  SUBJECT(A584_post vs A584)
+GSM4716102 C459_post young adult Young Adult C459 18-39  SUBJECT(C459_post vs C459)
+GSM4716103 S10A_SWOLL young adult Young Adult S10 18-39  SUBJECT(S10A_SWOL vs S10)
+GSM4716104 S10B_SWOLL young adult Young Adult S10 18-39  SUBJECT(S10B_SWOL vs S10)
+GSM4716105 S13A_2_SWOLL young adult Young Adult S13 18-39  SUBJECT(S13A_2_SWOL vs S13)
+GSM4716106 S13B_2_SWOLL young adult Young Adult S13 18-39  SUBJECT(S13B_2_SWOL vs S13)
+GSM4716107 S16A_SWOLL young adult Young Adult S16 18-39  SUBJECT(S16A_SWOL vs S16)
+GSM4716108 S16B_SWOLL young adult Young Adult S16 18-39  SUBJECT(S16B_SWOL vs S16)
+GSM4716109 S17A_SWOLL young adult Young Adult S17 18-39  SUBJECT(S17A_SWOL vs S17)
+GSM4716110 S17b_SWOLL young adult Young Adult S17 18-39  SUBJECT(S17b_SWOL vs S17)
+GSM4716111 S18A_SWOLL young adult Young Adult S18 18-39  SUBJECT(S18A_SWOL vs S18)
+GSM4716112 S18B_SWOLL young adult Young Adult S18 18-39  SUBJECT(S18B_SWOL vs S18)
+GSM4716113 S19A_SWOLL young adult Young Adult S19 18-39  SUBJECT(S19A_SWOL vs S19)
+GSM4716114 S19B_SWOLL young adult Young Adult S19 18-39  SUBJECT(S19B_SWOL vs S19)
+GSM4716115 S22A_SWOLL young adult Young Adult S22 18-39  SUBJECT(S22A_SWOL vs S22)
+GSM4716116 S22B_SWOLL young adult Young Adult S22 18-39  SUBJECT(S22B_SWOL vs S22)
+GSM4716117 S23A_2_SWOLL young adult Young Adult S23 18-39  SUBJECT(S23A_2_SWOL vs S23)
+GSM4716118 S23B_SWOLL young adult Young Adult S23 18-39  SUBJECT(S23B_SWOL vs S23)
+GSM4716119 S28A_SWOLL young adult Young Adult S28 18-39  SUBJECT(S28A_SWOL vs S28)
+GSM4716120 S28B_SWOLL young adult Young Adult S28 18-39  SUBJECT(S28B_SWOL vs S28)
+GSM4716121 S2A_SWOLL young adult Young Adult S2 18-39  SUBJECT(S2A_SWOL vs S2)
+GSM4716122 S2B_SWOLL young adult Young Adult S2 18-39  SUBJECT(S2B_SWOL vs S2)
+GSM4716123 S31A_SWOLL young adult Young Adult S31 18-39  SUBJECT(S31A_SWOL vs S31)
+GSM4716124 S31B_SWOLL young adult Young Adult S31 18-39  SUBJECT(S31B_SWOL vs S31)
+GSM4716125 S32A_SWOLL young adult Young Adult S32 18-39  SUBJECT(S32A_SWOL vs S32)
+GSM4716126 S32B_SWOLL young adult Young Adult S32 18-39  SUBJECT(S32B_SWOL vs S32)
+GSM4716127 S33A_SWOLL young adult Young Adult S33 18-39  SUBJECT(S33A_SWOL vs S33)
+GSM4716128 S33B_SWOLL young adult Young Adult S33 18-39  SUBJECT(S33B_SWOL vs S33)
+GSM4716129 S35A_SWOLL young adult Young Adult S35 18-39  SUBJECT(S35A_SWOL vs S35)
+GSM4716130 S35B_SWOLL young adult Young Adult S35 18-39  SUBJECT(S35B_SWOL vs S35)
+GSM4716131 S38A_SWOLL young adult Young Adult S38 18-39  SUBJECT(S38A_SWOL vs S38)
+GSM4716132 S38B_SWOLL young adult Young Adult S38 18-39  SUBJECT(S38B_SWOL vs S38)
+GSM4716133 S39A_SWOLL young adult Young Adult S39 18-39  SUBJECT(S39A_SWOL vs S39)
+GSM4716134 S39B_SWOLL young adult Young Adult S39 18-39  SUBJECT(S39B_SWOL vs S39)
+GSM4716135 S40A_SWOLL young adult Young Adult S40 18-39  SUBJECT(S40A_SWOL vs S40)
+GSM4716136 S40B_SWOLL young adult Young Adult S40 18-39  SUBJECT(S40B_SWOL vs S40)
+GSM4716137 S41A_SWOLL young adult Young Adult S41 18-39  SUBJECT(S41A_SWOL vs S41)
+GSM4716138 S41B_SWOLL young adult Young Adult S41 18-39  SUBJECT(S41B_SWOL vs S41)
+GSM4716139 S43A_SWOLL young adult Young Adult S43 18-39  SUBJECT(S43A_SWOL vs S43)
+GSM4716140 S43B_SWOLL young adult Young Adult S43 18-39  SUBJECT(S43B_SWOL vs S43)
+GSM4716141 S45A_SWOLL young adult Young Adult S45 18-39  SUBJECT(S45A_SWOL vs S45)
+GSM4716142 S45B_SWOLL young adult Young Adult S45 18-39  SUBJECT(S45B_SWOL vs S45)
+GSM4716143 S47A_SWOLL young adult Young Adult S47 18-39  SUBJECT(S47A_SWOL vs S47)
+GSM4716144 S47B_SWOLL young adult Young Adult S47 18-39  SUBJECT(S47B_SWOL vs S47)
+GSM4716145 S48A_SWOLL young adult Young Adult S48 18-39  SUBJECT(S48A_SWOL vs S48)
+GSM4716146 S48B_SWOLL young adult Young Adult S48 18-39  SUBJECT(S48B_SWOL vs S48)
+GSM4716147 S49A_SWOLL young adult Young Adult S49 18-39  SUBJECT(S49A_SWOL vs S49)
+GSM4716148 S49B_SWOLL young adult Young Adult S49 18-39  SUBJECT(S49B_SWOL vs S49)
+GSM4716149 S4A_SWOLL young adult Young Adult S4 18-39  SUBJECT(S4A_SWOL vs S4)
+GSM4716150 S4B_SWOLL young adult Young Adult S4 18-39  SUBJECT(S4B_SWOL vs S4)
+GSM4716151 S50A_SWOLL young adult Young Adult S50 18-39  SUBJECT(S50A_SWOL vs S50)
+GSM4716152 S50B_SWOLL young adult Young Adult S50 18-39  SUBJECT(S50B_SWOL vs S50)
+GSM4716153 S51A_2_SWOLL young adult Young Adult S51 18-39  SUBJECT(S51A_2_SWOL vs S51)
+GSM4716154 S51B_2_SWOLL young adult Young Adult S51 18-39  SUBJECT(S51B_2_SWOL vs S51)
+GSM4716155 S52A_2_SWOLL young adult Young Adult S52 18-39  SUBJECT(S52A_2_SWOL vs S52)
+GSM4716156 S52B_2_SWOLL young adult Young Adult S52 18-39  SUBJECT(S52B_2_SWOL vs S52)
+GSM4716157 S57A_2_SWOLL young adult Young Adult S57 18-39  SUBJECT(S57A_2_SWOL vs S57)
+GSM4716158 S57B_2_SWOLL young adult Young Adult S57 18-39  SUBJECT(S57B_2_SWOL vs S57)
+GSM4716159 S58A_2_SWOLL young adult Young Adult S58 18-39  SUBJECT(S58A_2_SWOL vs S58)
+GSM4716160 S58B_2_SWOLL young adult Young Adult S58 18-39  SUBJECT(S58B_2_SWOL vs S58)
+GSM4716161 S59A_2_SWOLL young adult Young Adult S59 18-39  SUBJECT(S59A_2_SWOL vs S59)
+GSM4716162 S59B_2_SWOLL young adult Young Adult S59 18-39  SUBJECT(S59B_2_SWOL vs S59)
+GSM4716163 S7A_SWOLL young adult Young Adult S7 18-39  SUBJECT(S7A_SWOL vs S7)
+GSM4716164 S7B_SWOLL young adult Young Adult S7 18-39  SUBJECT(S7B_SWOL vs S7)
+GSM4716165 S8A_SWOLL young adult Young Adult S8 18-39  SUBJECT(S8A_SWOL vs S8)
+GSM4716166 S8B_SWOLL young adult Young Adult S8 18-39  SUBJECT(S8B_SWOL vs S8)
+GSM4716167 S9A_SWOLL young adult Young Adult S9 18-39  SUBJECT(S9A_SWOL vs S9)
+GSM4716168 S9B_SWOLL young adult Young Adult S9 18-39  SUBJECT(S9B_SWOL vs S9)
+GSM4716169 B295 young adult Young Adult B295 18-39 
+GSM4716170 C330 young adult Young Adult C330 18-39 
+GSM4716171 C78 young adult Young Adult C78 18-39 
+GSM4716172 C141 young adult Young Adult C141 18-39 
+GSM4716173 A140 young adult Young Adult A140 18-39 
+GSM4716174 C99 young adult Young Adult C99 18-39 
+GSM4716175 A116 middle aged adult Middle Adult A116 40-60 
+GSM4716176 C102 middle aged adult Middle Adult C102 40-60 
+GSM4716177 A494 young adult Young Adult A494 18-39 
+GSM4716178 A275 young adult Young Adult A275 18-39 
+GSM4716179 A8 young adult Young Adult A8 18-39 
+GSM4716180 C9 young adult Young Adult C9 18-39 
+GSM4716181 C6 middle aged adult Middle Adult C6 40-60 
+GSM4716182 B7 middle aged adult Middle Adult B7 40-60 
+GSM4716183 B190 young adult Young Adult B190 18-39 
+GSM4716184 B43 young adult Young Adult B43 18-39 
+GSM4716185 A377 middle aged adult Middle Adult A377 40-60 
+GSM4716186 C354 middle aged adult Middle Adult C354 40-60 
+GSM4716187 A326 young adult Young Adult A326 18-39 
+GSM4716188 A455 young adult Young Adult A455 18-39 
+GSM4716189 C168 middle aged adult Middle Adult C168 40-60 
+GSM4716190 A287 middle aged adult Middle Adult A287 40-60 
+GSM4716191 B175 middle aged adult Middle Adult B175 40-60 
+GSM4716192 B244 middle aged adult Middle Adult B244 40-60 
+GSM4716193 B559 middle aged adult Middle Adult B559 40-60 
+GSM4716194 C498 middle aged adult Middle Adult C498 40-60 
+GSM4716195 B181 young adult Young Adult B181 18-39 
+GSM4716196 A239 young adult Young Adult A239 18-39 
+GSM4716197 B298 middle aged adult Middle Adult B298 40-60 
+GSM4716198 A137 middle aged adult Middle Adult A137 40-60 
+GSM4716199 A176 young adult Young Adult A176 18-39 
+GSM4716200 C222 young adult Young Adult C222 18-39 
+GSM4716201 A143 young adult Young Adult A143 18-39 
+GSM4716202 C120 young adult Young Adult C120 18-39 
+GSM4716203 A53 middle aged adult Middle Adult A53 40-60 
+GSM4716204 B127 middle aged adult Middle Adult B127 40-60 
+GSM4716205 B130 young adult Young Adult B130 18-39 
+GSM4716206 C57 young adult Young Adult C57 18-39 
+GSM4716207 B136 young adult Young Adult B136 18-39 
+GSM4716208 A164 young adult Young Adult A164 18-39 
+GSM4716209 A203 young adult Young Adult A203 18-39 
+GSM4716210 C117 young adult Young Adult C117 18-39 
+GSM4716211 C39 young adult Young Adult C39 18-39 
+GSM4716212 B166 young adult Young Adult B166 18-39 
+GSM4716213 B31 middle aged adult Middle Adult B31 40-60 
+GSM4716214 C321 middle aged adult Middle Adult C321 40-60 
+GSM4716215 C600 young adult Middle Adult C600 18-39  STAGE
+GSM4716216 B538 young adult Young Adult B538 18-39 
+GSM4716217 C195 middle aged adult Middle Adult C195 40-60 
+GSM4716218 C528 middle aged adult Middle Adult C528 40-60 
+GSM4716219 C582 middle aged adult Middle Adult C582 40-60 
+GSM4716220 B193 middle aged adult Middle Adult B193 40-60 
+GSM4716221 B424 young adult Young Adult B424 18-39 
+GSM4716222 B274 young adult Young Adult B274 18-39 
+GSM4716223 B595 middle aged adult Middle Adult B595 40-60 
+GSM4716224 A566 middle aged adult Middle Adult A566 40-60 
+GSM4716225 B565 young adult Young Adult B565 18-39 
+GSM4716226 A524 young adult Young Adult A524 18-39 
+GSM4716227 C570 young adult Young Adult C570 18-39 
+GSM4716228 B586 young adult Young Adult B586 18-39 
+GSM4716229 A590 middle aged adult Middle Adult A590 40-60 
+GSM4716230 B589 middle aged adult Middle Adult B589 40-60 
+GSM4716231 A584 middle aged adult Middle Adult A584 40-60 
+GSM4716232 B220 middle aged adult Middle Adult B220 40-60 
+GSM4716233 C558 middle aged adult Middle Adult C558 40-60 
+GSM4716234 A503 young adult Young Adult A503 18-39 
+GSM4716235 C15 young adult Young Adult C15 18-39 
+GSM4716236 A92 young adult Young Adult A92 18-39 
+GSM4716237 A347 young adult Young Adult A347 18-39 
+GSM4716238 C573 middle aged adult Middle Adult C573 40-60 
+GSM4716239 A536 middle aged adult Middle Adult A536 40-60 
+GSM4716240 A587 young adult Young Adult A587 18-39 
+GSM4716241 C546 young adult Young Adult C546 18-39 
+GSM4716242 C534 young adult Young Adult C534 18-39 
+GSM4716243 C540 young adult Young Adult C540 18-39 
+GSM4716244 A299 middle aged adult Middle Adult A299 40-60 
+GSM4716245 A548 middle aged adult Middle Adult A548 40-60 
+GSM4716246 C375 middle aged adult Middle Adult C375 40-60 
+GSM4716247 B376 middle aged adult Middle Adult B376 40-60 
+GSM4716248 A98 young adult Young Adult A98 18-39 
+GSM4716249 B196 young adult Young Adult B196 18-39 
+GSM4716250 A146 young adult Young Adult A146 18-39 
+GSM4716251 C30 young adult Young Adult C30 18-39 
+GSM4716252 C459 young adult Young Adult C459 18-39 
+GSM4716253 B574 middle aged adult Middle Adult B574 40-60 
+GSM4716254 A551 middle aged adult Middle Adult A551 40-60 
+GSM4716255 C486 young adult Young Adult C486 18-39 
+GSM4716256 B499 young adult Young Adult B499 18-39 
+GSM4716257 C282 young adult Young Adult C282 18-39 
+GSM4716258 C561 young adult Young Adult C561 18-39 
+GSM4716259 B547 young adult Young Adult B547 18-39 
+GSM4716260 B361 young adult Young Adult B361 18-39 
+GSM4716261 B325 young adult Young Adult B325 18-39 
+GSM4716262 A500 young adult Young Adult A500 18-39 
+GSM4716263 A485 young adult Young Adult A485 18-39 
+GSM4716264 B466 young adult Young Adult B466 18-39 
+GSM4716265 A395 young adult Young Adult A395 18-39 
+GSM4716266 A353 young adult Young Adult A353 18-39 
+GSM4716267 A530 young adult Young Adult A530 18-39 
+GSM4716268 C576 young adult Young Adult C576 18-39 
+GSM4716269 C510 young adult Young Adult C510 18-39 
+GSM4716270 A68 young adult Young Adult A68 18-39 
+GSM4716271 C378 young adult Young Adult C378 18-39 
+GSM4716272 B85 young adult Young Adult B85 18-39 
+GSM4716273 C81 young adult Young Adult C81 18-39 
+GSM4716274 C549 young adult Young Adult C549 18-39 
+GSM4716275 C51 young adult Young Adult C51 18-39 
+GSM4716276 B106 young adult Young Adult B106 18-39 
+GSM4716277 A11 young adult Young Adult A11 18-39 
+GSM4716278 C27 young adult Young Adult C27 18-39 
+GSM4716279 A107 young adult Young Adult A107 18-39 
+GSM4716280 A194 young adult Young Adult A194 18-39 
+GSM4716281 C126 young adult Young Adult C126 18-39 
+GSM4716282 B19 young adult Young Adult B19 18-39 
+GSM4716283 B163 young adult Young Adult B163 18-39 
+GSM4716284 A5 young adult Young Adult A5 18-39 
+GSM4716285 C402 young adult Young Adult C402 18-39 
+GSM4716286 B103 young adult Young Adult B103 18-39 
+GSM4716287 A305 young adult Young Adult A305 18-39 
+GSM4716288 C297 young adult Young Adult C297 18-39 
+GSM4716289 C237 young adult Young Adult C237 18-39 
+GSM4716290 B313 young adult Young Adult B313 18-39 
+GSM4716291 B550 young adult Young Adult B550 18-39 
+GSM4716292 C54 young adult Young Adult C54 18-39 
+GSM4716293 C543 young adult Young Adult C543 18-39 
+GSM4716294 C504 young adult Young Adult C504 18-39 

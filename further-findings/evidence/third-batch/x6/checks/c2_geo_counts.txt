@@ -1,0 +1,3 @@
+GSM5043468_EU190 featureCounts total (GEO supplementary file): 23858
+GSM5043461_EU188 featureCounts total (GEO supplementary file): 10418096
+GSM5043464_EU189 featureCounts total (GEO supplementary file): 7940811

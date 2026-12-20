@@ -1,0 +1,37 @@
+id,study,verdict,tier,new_or_known,rows_affected,nasa_processed_table_affected,who_is_wrong,correction_in_one_line,confidence
+LP01,OSD-301,CONFIRMED,1,new,18 of 18,no processed table exists,NASA metadata (Treatment factor),"Exchange Dry and CAAT in Factor Value[Treatment] on every row (Dry on _noCAAT_ rows, CAAT on _CAAT_ rows)",high
+LP02,OSD-531,CONFIRMED,1,new,4 of 8 (all channel-2 samples),no processed table exists,NASA metadata (channel-2 rows copied from channel 1),"GSM1410577 2 and GSM1410579 2 -> Upper flanks; GSM1410578 2 and GSM1410580 2 -> Lower flanks (factor and Source Name)",high
+LP03,OSD-416,ALREADY KNOWN (report C7),as reported,known (re-found),4 of 48,no processed table exists; organ is not a factor,NASA metadata,As report C7: organism part Plant Roots for GSM3330770-773,high
+LP04,OSD-321,CONFIRMED IN PART,3,new,4 of 44,"yes, 4 groups have 5 not 4; effect no different from any replicate",nobody strictly (depositor's note not carried),Optional comment on GSM4486051/055/069/072 that the depositor did not use them,high
+LP05,OSD-321,CONFIRMED,3,new,4 of 44,no,NASA metadata,"GSM4486057-060: growth environment ISS-US Laboratory, radiation source outer space",high
+LP06,OSD-321,CONFIRMED,3,new,2 of 44,no (file-name cells; same group),NASA metadata (assay table),Exchange aligned-data and RSEM file-name cells between rows GSM4486043 and GSM4486044,high
+LP07,OSD-120,CONFIRMED,2,new,1 of 90 image rows,no (image table not used by RNA-seq processing),NASA metadata (image assay table),"Row ..._GSM2493794_Day13: raw image file ..._GSM2493794_Day13_image2.jpg, as in NASA's curation sheet",high
+LP08,OSD-120,NOT CONFIRMED,,new (rejected),72 of 90,no,nobody (intended: imaging days of one plate),None; optional note that only _Day13 rows are RNA samples,high
+LP09,OSD-120,NOT CONFIRMED,,new (rejected),36 of 90,no,nobody shown (13 days agrees with camera dates; 11 is the paper's count),None; optional note of the paper's 11 days,medium
+LP10,OSD-44,ALREADY KNOWN (report C8),as reported,known (re-found),12 of 12,data files right: ACT2 test 12 of 12,NASA metadata (assay-table names),As report C8,high
+LP11,OSD-427,CONFIRMED,3,new,47 of 48,no (count columns distinct; per-sample files exist),NASA metadata (assay table),Parameter Value[Raw Counts Data]: each row's own genes.results / isoforms.results,high
+LP12,OSD-434,ALREADY KNOWN (fourth batch A18),3,known (re-found),8 of 9,no,NASA metadata (assay table),As A18: each sample's own accession + LE,high
+LP13,OSD-193,CONFIRMED,3,new,8 of 32,no,NASA metadata,GSM2516743-746 and 751-754: growth environment ISSES,high
+LP14,OSD-625,CONFIRMED,3,new,2 of 16,no processed comparison exists,NASA metadata,SRS13753918-919: growth environment ISSES,high
+LP15,OSD-625,CONFIRMED,2,new,1 of 16,no processed comparison exists (would split a group),NASA metadata,SRS13753913: Factor Value[Genotype] Wild Type,high
+LP16,OSD-210,CONFIRMED,2,new,2 of 5,no processed table exists,NASA metadata (Genotype text),"GSM3426326/327: Mutant #4 / #5, from the M1 generation of BNL plants",high
+LP17,OSD-565,CONFIRMED IN PART,1,new,15 of 45 (12 pooled into a group of 3),"yes: all root contrasts against Treatment 1 (fold changes follow the pooled set, r 0.73-0.77)",NASA metadata design carried into processing,Give KFT A-D rows their own level and regenerate root contrasts with Treatment 1 = GSM6604838-840,medium-high
+LP18,OSD-565,NOT CONFIRMED,,new (rejected),1 of 45,no,original deposit (GEO source name); NASA right,None (laboratory could fix GEO source name),high
+LP19,OSD-147,ALREADY KNOWN (third batch TP11),2,known (re-found),6 / 8 / 10 of 18,no,NASA metadata,As TP11,high
+LP20,OSD-147,CONFIRMED,3,new item in known study,9 of 18,no,NASA metadata,Parameter Value[Environment]: a ground value on the 9 Ground Control rows,high
+LP21,OSD-205,ALREADY KNOWN (third batch TP10),2,known (re-found),6 of 16,no,NASA metadata,As TP10: GSM2509682-687,high
+LP22,OSD-217,ALREADY KNOWN (report A1; TP09; v4 NEW-2),1,known (re-found),12 of 24,as reported (A1),original deposit copied by NASA (RNA-seq half); GEO only (bisulfite half),As report A1,high
+LP23,OSD-476,ALREADY KNOWN (third batch TP02),1,known (re-found),4 of 20,as reported,NASA processing / deposit note not carried,As TP02,high
+LP24,OSD-476,CONFIRMED,2,new item in known study,16 of 20,no (age not a factor),original deposit (GEO characteristic) copied by NASA,Age at sample harvest 20 day for the 16 rows that say 21 (paper: harvested on day 20),high
+LP25,OSD-510,ALREADY KNOWN (third batch TP03),1,known (re-found),24 of 48,as reported,NASA metadata,As TP03,high
+LP26,OSD-510,CONFIRMED,3,known lead (third batch X7-NEW-2; was unverified),1 of 48,no,NASA metadata,GSM3072338: irradiation source and energy Not Applicable,high
+LP27,OSD-436,ALREADY KNOWN (report C10),as reported,known (re-found),3 of 21,no,NASA metadata,As report C10,high
+LP28,OSD-144,NOT CONFIRMED,,new (rejected),24 of 24,no processed table exists,nobody (BR1/BR2 kept in NASA's comment columns),None; optional biological-replicate characteristic,high
+LP29,OSD-134,NOT CONFIRMED,,new (rejected),1 of 33,no,GEO description only; NASA right (file names A/B/C),None,high
+LP30,OSD-136,NOT CONFIRMED,,new (rejected),1 of 9,no,GEO description only; NASA right (file names A/B/C),None,high
+LP31,OSD-301,NOT CONFIRMED,,new (rejected),3 of 18,no,archive internal; which numbering is the lab's cannot be determined,None,medium
+LP32,OSD-301,NOT CONFIRMED,,new (rejected),18 of 18,no,nobody (depositor design),None,high
+LP33,OSD-46,NOT CONFIRMED,,new (rejected),8 of 44,no (Age factor separates the controls),nobody (missing descriptive value),None; clock times could be added,high
+LP34,OSD-508,NOT CONFIRMED,,new (rejected),4 of 36,no,nobody,None,high
+LP35,OSD-8; OSD-45; OSD-144,NOT CONFIRMED,,known for OSD-8 (fourth batch R11); expected,88 rows,no,nobody,None,high
+LP36,OSD-120,CONFIRMED,3,NEW (not a run flag),88 of 89 image rows,no,NASA metadata (image assay table),Fill Date Photo Taken from each linked photograph's camera date,high

@@ -1,0 +1,48 @@
+('asm_bs_eq_nasa_bs', False) 30
+('asm_ok', False) 27
+('asm_ok', True) 3
+('asm_species_same', False) 15
+('asm_species_same', True) 15
+('bs_of_run_eq_nasa_bs', True) 30
+('bs_ok', False) 27
+('bs_ok', True) 3
+('run_ok', False) 27
+('run_ok', True) 3
+('run_species_same', False) 15
+('run_species_same', True) 15
+ENA runs 32 NASA runs not in ENA []
+ENA runs not in NASA ['SRR12825367', 'SRR12825363']
+assembly vs ENA biosample strain disagreements 0
+paper table rows 30
+('archive_asm_species_eq_paper_ITS_species_for_run', True) 30
+('archive_run_strain_eq_paper_strain_for_run', True) 30
+('nasa_run_eq_paper_run_for_NASA_strain', False) 27
+('nasa_run_eq_paper_run_for_NASA_strain', True) 3
+('nasa_species_eq_paper_ITS_species_of_NASA_strain', True) 30
+NASA strain F3-4F1-F paper run SRR12819679 NASA run SRR12819678 paper strain of NASA run ['F3-4F2-F']
+NASA strain F3-4F2-F paper run SRR12819678 NASA run SRR12819679 paper strain of NASA run ['F3-4F1-F']
+NASA strain IIF6SW-F2 paper run SRR12819688 NASA run SRR12819680 paper strain of NASA run ['IF2SG-B2']
+NASA strain F3-3F1-F paper run SRR12819682 NASA run SRR12819681 paper strain of NASA run ['IF1SG-B2']
+NASA strain F3-2F3-F paper run SRR12819686 NASA run SRR12819682 paper strain of NASA run ['F3-3F1-F']
+NASA strain F3-2F4-F paper run SRR12819685 NASA run SRR12819684 paper strain of NASA run ['F3-2F5-F']
+NASA strain F3-2F5-F paper run SRR12819684 NASA run SRR12819685 paper strain of NASA run ['F3-2F4-F']
+NASA strain IF1SG-B2 paper run SRR12819681 NASA run SRR12819686 paper strain of NASA run ['F3-2F3-F']
+NASA strain IF2SG-B2 paper run SRR12819680 NASA run SRR12819687 paper strain of NASA run ['IIF2*SW-F2']
+NASA strain IF4SG-B1 paper run SRR12819689 NASA run SRR12819688 paper strain of NASA run ['IIF6SW-F2']
+NASA strain IIF2*SW-F2 paper run SRR12819687 NASA run SRR12819689 paper strain of NASA run ['IF4SG-B1']
+NASA strain IF2SW-F1 paper run SRR12825356 NASA run SRR12825349 paper strain of NASA run ['IF7SW-F3']
+NASA strain IIF8SW-F2 paper run SRR12825359 NASA run SRR12825350 paper strain of NASA run ['IF7SW-F1']
+NASA strain IIF8SW-F3 paper run SRR12825358 NASA run SRR12825351 paper strain of NASA run ['IF4SW-F1']
+NASA strain IF1SW-F3 paper run SRR12825368 NASA run SRR12825352 paper strain of NASA run ['IF3SW-F3']
+NASA strain IF2SW-F4 paper run SRR12825355 NASA run SRR12825353 paper strain of NASA run ['IF3SW-F1']
+NASA strain IF3SW-F3 paper run SRR12825352 NASA run SRR12825355 paper strain of NASA run ['IF2SW-F4']
+NASA strain IF4SW-F1 paper run SRR12825351 NASA run SRR12825356 paper strain of NASA run ['IF2SW-F1']
+NASA strain IF7SW-F1 paper run SRR12825350 NASA run SRR12825357 paper strain of NASA run ['IIF8SW-F4']
+NASA strain IIF3SW-F2 paper run SRR12825364 NASA run SRR12825358 paper strain of NASA run ['IIF8SW-F3']
+NASA strain IIF8SW-F4 paper run SRR12825357 NASA run SRR12825359 paper strain of NASA run ['IIF8SW-F2']
+NASA strain IF7SW-F3 paper run SRR12825349 NASA run SRR12825360 paper strain of NASA run ['IIF7SW-F4']
+NASA strain IIF7SW-F4 paper run SRR12825360 NASA run SRR12825362 paper strain of NASA run ['IIF4SW-F4']
+NASA strain IF3SW-F1 paper run SRR12825353 NASA run SRR12825364 paper strain of NASA run ['IIF3SW-F2']
+NASA strain IF7SW-F5 paper run SRR12825366 NASA run SRR12825365 paper strain of NASA run ['IIF1SW-F3']
+NASA strain IIF4SW-F4 paper run SRR12825362 NASA run SRR12825366 paper strain of NASA run ['IF7SW-F5']
+NASA strain IIF1SW-F3 paper run SRR12825365 NASA run SRR12825368 paper strain of NASA run ['IF1SW-F3']

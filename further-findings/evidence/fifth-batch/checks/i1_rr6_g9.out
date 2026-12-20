@@ -1,0 +1,32 @@
+Per study: median Xist cpm, minimum Xist cpm, number of samples with Xist < 5 cpm, samples with Y > 0.5 cpm
+OSD-243 skin n 53 Xist median 3201.8 min 5.88 | Xist<5: [] | Y>0.5: []
+OSD-244 thymus n 57 Xist median 3774.3 min 0.28 | Xist<5: ['TMS_GC_LAR_Rep8_G9'] | Y>0.5: ['TMS_GC_LAR_Rep7_G8', 'TMS_FLT_LAR_Rep1_F1']
+OSD-245 liver n 59 Xist median 1019.9 min 0.26 | Xist<5: ['LVR_GC_LAR_Rep7_G9'] | Y>0.5: ['LVR_BSL_ISS-T_Rep2_B3']
+OSD-246 spleen n 44 Xist median 3996.6 min 3.03 | Xist<5: ['SPL_GC_LAR_Rep7_G9'] | Y>0.5: []
+OSD-247 colon n 54 Xist median 1253.7 min 3.05 | Xist<5: ['CLN_GC_LAR_Rep7_G9'] | Y>0.5: []
+OSD-248 lung n 58 Xist median 2182.2 min 0.92 | Xist<5: ['LNG_GC_LAR_Rep8_G9'] | Y>0.5: []
+
+All G9 columns:
+                                     study  tissue    arm group  xist_cpm  tsix_cpm  Y_cpm  escapee_cpm    lib_counts  xist_z
+column                                                                                                                       
+Mmus_C57-6T_DSKN_GC_LAR_Rep8_G9    OSD-243    skin    LAR    GC      5.88      1.22   0.09      1349.56  3.348288e+07  -27.90
+Mmus_C57-6T_DSKN_GC_ISS-T_Rep9_G9  OSD-243    skin  ISS-T    GC   2355.01      2.16   0.00      1089.87  3.889035e+07   -1.36
+Mmus_C57-6T_TMS_GC_LAR_Rep8_G9     OSD-244  thymus    LAR    GC      0.28      0.26   0.00       641.69  6.045664e+07  -15.52
+Mmus_C57-6T_TMS_GC_ISS-T_Rep9_G9   OSD-244  thymus  ISS-T    GC   4077.05      0.69   0.00       718.74  4.105269e+07    0.13
+Mmus_C57-6T_LVR_GC_LAR_Rep7_G9     OSD-245   liver    LAR    GC      0.26      0.00   0.00       183.33  1.026049e+08  -18.39
+Mmus_C57-6T_LVR_GC_ISS-T_Rep2_G9   OSD-245   liver  ISS-T    GC    754.18      0.03   0.00       260.53  7.636389e+07   -0.70
+Mmus_C57-6T_SPL_GC_LAR_Rep7_G9     OSD-246  spleen    LAR    GC      3.03      0.27   0.05       403.72  4.090794e+07  -26.15
+Mmus_C57-6T_SPL_GC_ISS-T_Rep6_G9   OSD-246  spleen  ISS-T    GC   3704.47      0.41   0.02       432.82  4.643219e+07   -0.28
+Mmus_C57-6T_CLN_GC_LAR_Rep7_G9     OSD-247   colon    LAR    GC      3.05      0.07   0.00       525.10  5.944041e+07   -6.86
+Mmus_C57-6T_CLN_GC_ISS-T_Rep9_G9   OSD-247   colon  ISS-T    GC   1524.93      0.45   0.02       710.03  4.441075e+07    0.22
+Mmus_C57-6T_LNG_GC_LAR_Rep8_G9     OSD-248    lung    LAR    GC      0.92      2.68   0.00       973.78  4.249433e+07  -17.47
+Mmus_C57-6T_LNG_GC_ISS-T_Rep9_G9   OSD-248    lung  ISS-T    GC   1691.64      1.24   0.00       823.06  5.645797e+07   -0.58
+
+All samples with Xist<5 cpm in any RR-6 study:
+                                  study  tissue  arm animal  xist_cpm  Y_cpm  escapee_cpm
+column                                                                                   
+Mmus_C57-6T_TMS_GC_LAR_Rep8_G9  OSD-244  thymus  LAR     G9      0.28   0.00       641.69
+Mmus_C57-6T_LVR_GC_LAR_Rep7_G9  OSD-245   liver  LAR     G9      0.26   0.00       183.33
+Mmus_C57-6T_SPL_GC_LAR_Rep7_G9  OSD-246  spleen  LAR     G9      3.03   0.05       403.72
+Mmus_C57-6T_CLN_GC_LAR_Rep7_G9  OSD-247   colon  LAR     G9      3.05   0.00       525.10
+Mmus_C57-6T_LNG_GC_LAR_Rep8_G9  OSD-248    lung  LAR     G9      0.92   0.00       973.78

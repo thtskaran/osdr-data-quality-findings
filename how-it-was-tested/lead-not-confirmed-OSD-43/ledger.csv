@@ -1,0 +1,7 @@
+claim_id,claim,test,result,verdict,what_would_change_it
+L1-a,NASA comparison is written opposite to the paper,table log2fc column vs its own group means,uG v 1G column = uG mean minus 1G mean in 10208 of 10208 rows; paper-to-table comparison used the right column,NOT CONFIRMED,none
+L1-b,paper table direction reversed,paper's 100 probe sets vs NASA and vs depositor MAS5 matrix,NASA 4/100 signs agree (rho -0.82); GEO matrix 30/100 (rho -0.45); reversed in both,CONFIRMED IN PART (paper or deposit labels disagree; NASA follows the deposit),paper's own GeneSpring matrix or the authors' statement of group direction
+L1-c,NASA sample/group assignment wrong,ISA+runsheet+SampleTable vs GEO titles and files,identical chain for all 8 samples,NOT CONFIRMED,none
+L1-d,NASA columns hold other samples' data,CEL md5 NASA vs GEO (4 files); correlation to GEO matrix,4 of 4 compared CELs byte-identical; GEO MAS5 columns of chips 4 and 8 anomalous in the depositor matrix,NOT CONFIRMED,recompute of all 8 CELs
+L1-e,design degenerate,4v4 limma vs paper 3v3 unadjusted,raw p null-like (148/10208<0.05); paired and Welch also 0 significant; paper used p<=0.05 without correction,NOT CONFIRMED as a NASA error,none
+L1-record,NASA record changed since Dec copy,live md5 of DE file and NASA md5 list,identical to local copy (files dated 2024-09-17),NOT CONFIRMED (no change),

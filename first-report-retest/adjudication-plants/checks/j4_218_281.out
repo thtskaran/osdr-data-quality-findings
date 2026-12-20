@@ -1,0 +1,66 @@
+
+== STAR: OSD-218 (32833, 32), OSD-281 (32833, 32), shared genes 32833; dtype int64
+      osd218       osd281  share_equal  genes_any_diff  genes_diff_gt_0p5  genes_diff_gt_1  total_abs_diff  max_abs_diff  share_of_diffs_le_1  lib_total
+SAMN06465160 SAMN06468829      1.00000               0                  0                0             0.0           0.0                  NaN   10281176
+SAMN06465163 SAMN06468830      1.00000               0                  0                0             0.0           0.0                  NaN   11326900
+SAMN06465165 SAMN06468832      1.00000               0                  0                0             0.0           0.0                  NaN   10850306
+SAMN06465168 SAMN06468833      1.00000               0                  0                0             0.0           0.0                  NaN    9468624
+SAMN06465170 SAMN06468835      1.00000               0                  0                0             0.0           0.0                  NaN   13329212
+SAMN06465174 SAMN06468828      1.00000               0                  0                0             0.0           0.0                  NaN    7014790
+SAMN06465177 SAMN06468838      1.00000               0                  0                0             0.0           0.0                  NaN   13042111
+SAMN06465267 SAMN06468812      1.00000               0                  0                0             0.0           0.0                  NaN   15516766
+SAMN06465275 SAMN06468821      1.00000               0                  0                0             0.0           0.0                  NaN   18762682
+SAMN06465269 SAMN06468815      1.00000               0                  0                0             0.0           0.0                  NaN   14811429
+SAMN06465270 SAMN06468814      1.00000               0                  0                0             0.0           0.0                  NaN   13925442
+SAMN06465272 SAMN06468816      1.00000               0                  0                0             0.0           0.0                  NaN   18218382
+SAMN06465276 SAMN06468818      1.00000               0                  0                0             0.0           0.0                  NaN   15289044
+SAMN06465273 SAMN06468817      1.00000               0                  0                0             0.0           0.0                  NaN   16613867
+SAMN06465268 SAMN06468813      0.93321            2193               2193              380          3035.0          57.0                0.827   13322311
+SAMN06465172 SAMN06468836      0.92885            2336               2336              586          9543.0        3928.0                0.749   11843187
+   pairs found 16; identical (0 genes differ) 14; identical after rounding to whole counts 14; within 1 count everywhere 14
+
+== RSEM: OSD-218 (32833, 32), OSD-281 (32833, 32), shared genes 32833; dtype float64
+      osd218       osd281  share_equal  genes_any_diff  genes_diff_gt_0p5  genes_diff_gt_1  total_abs_diff  max_abs_diff  share_of_diffs_le_1  lib_total
+SAMN06465177 SAMN06468838      1.00000               0                  0                0            0.00          0.00                  NaN   11615178
+SAMN06465170 SAMN06468835      1.00000               0                  0                0            0.00          0.00                  NaN   12112801
+SAMN06465165 SAMN06468832      1.00000               0                  0                0            0.00          0.00                  NaN    9845629
+SAMN06465168 SAMN06468833      1.00000               0                  0                0            0.00          0.00                  NaN    8569474
+SAMN06465163 SAMN06468830      1.00000               0                  0                0            0.00          0.00                  NaN   10160187
+SAMN06465160 SAMN06468829      1.00000               0                  0                0            0.00          0.00                  NaN    9418946
+SAMN06465275 SAMN06468821      1.00000               0                  0                0            0.00          0.00                  NaN   17114215
+SAMN06465276 SAMN06468818      1.00000               0                  0                0            0.00          0.00                  NaN   13565659
+SAMN06465269 SAMN06468815      1.00000               0                  0                0            0.00          0.00                  NaN   13374037
+SAMN06465267 SAMN06468812      1.00000               0                  0                0            0.00          0.00                  NaN   14226151
+SAMN06465273 SAMN06468817      1.00000               0                  0                0            0.00          0.00                  NaN   14842599
+SAMN06465272 SAMN06468816      1.00000               0                  0                0            0.00          0.00                  NaN   16359173
+SAMN06465174 SAMN06468828      0.99976               8                  0                0            0.08          0.01                1.000    6488412
+SAMN06465270 SAMN06468814      0.99951              16                  0                0            0.16          0.01                1.000   12560032
+SAMN06465172 SAMN06468836      0.94783            1713               1450              337         2179.09        195.00                0.803   10990846
+SAMN06465268 SAMN06468813      0.92836            2352               2030              431         2851.76        187.98                0.817   12052768
+   pairs found 16; identical (0 genes differ) 12; identical after rounding to whole counts 14; within 1 count everywhere 14
+
+Same pairing in both tables: True
+      osd218       osd281  genes_any_diff_STAR  genes_any_diff_RSEM  max_abs_diff_STAR  max_abs_diff_RSEM
+SAMN06465160 SAMN06468829                    0                    0                0.0               0.00
+SAMN06465163 SAMN06468830                    0                    0                0.0               0.00
+SAMN06465165 SAMN06468832                    0                    0                0.0               0.00
+SAMN06465168 SAMN06468833                    0                    0                0.0               0.00
+SAMN06465170 SAMN06468835                    0                    0                0.0               0.00
+SAMN06465177 SAMN06468838                    0                    0                0.0               0.00
+SAMN06465267 SAMN06468812                    0                    0                0.0               0.00
+SAMN06465275 SAMN06468821                    0                    0                0.0               0.00
+SAMN06465273 SAMN06468817                    0                    0                0.0               0.00
+SAMN06465269 SAMN06468815                    0                    0                0.0               0.00
+SAMN06465272 SAMN06468816                    0                    0                0.0               0.00
+SAMN06465276 SAMN06468818                    0                    0                0.0               0.00
+SAMN06465174 SAMN06468828                    0                    8                0.0               0.01
+SAMN06465270 SAMN06468814                    0                   16                0.0               0.01
+SAMN06465172 SAMN06468836                 2336                 1713             3928.0             195.00
+SAMN06465268 SAMN06468813                 2193                 2352               57.0             187.98
+
+OSD-218 processed files with 'differential' or 'Normalized' in the name:
+   GLDS-218_rna_seq_Normalized_Counts_GLbulkRNAseq.csv
+   GLDS-218_rna_seq_Normalized_Counts_rRNArm_GLbulkRNAseq.csv
+   GLDS-218_rna_seq_SampleTable_GLbulkRNAseq.csv
+   GLDS-218_rna_seq_differential_expression_GLbulkRNAseq.csv
+   GLDS-218_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv

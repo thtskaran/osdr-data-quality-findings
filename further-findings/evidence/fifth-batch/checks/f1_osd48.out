@@ -1,0 +1,52 @@
+route x flag:
+col_0                    False  True 
+condition                            
+fresh (upon euthanasia)      2      2
+frozen carcass              10      0
+Fisher 2x2 fresh vs carcass, flagged: SignificanceResult(statistic=inf, pvalue=np.float64(0.06593406593406594))
+NASA contrasts: 12
+                                A                               B  nasa_sig  nasa_sig_muscle  my_all  my_all_muscle  my_drop  my_drop_muscle  lost  gained  lost_muscle  flag_in_groups  ctrl2carcass_sig_mean  ctrl2carcass_lost_mean
+0          Ground.Control.Carcass  Ground.Control.Upon.euthanasia      7021              308    7263            314     4708              43  2768     213          279               1                 6905.4                   640.0
+1          Ground.Control.Carcass            Space.Flight.Carcass       635                7     645              1      720               8    62     137            0               0                  461.7                   310.1
+2          Ground.Control.Carcass    Space.Flight.Upon.euthanasia      6233              161    6652            165     2349              16  4436     133          155               1                 6237.0                   696.0
+3  Ground.Control.Upon.euthanasia            Space.Flight.Carcass      7147              309    7237            307     4583              39  2831     177          275               1                 6763.2                   775.6
+4  Ground.Control.Upon.euthanasia    Space.Flight.Upon.euthanasia        65                0      45              0       22               0    42      19            0               2                   42.5                     8.7
+5            Space.Flight.Carcass    Space.Flight.Upon.euthanasia      6264              174    6476            173     2498              17  4127     149          163               1                 5938.7                   851.3
+
+SIBLING CONTROL (n=2 groups; each variant leaves 1 sample in the affected group)
+                       variant                               A                               B  n_sig  n_sig_muscle  jaccard_vs_all
+0                          all          Ground.Control.Carcass  Ground.Control.Upon.euthanasia   7263           314           1.000
+1                          all          Ground.Control.Carcass    Space.Flight.Upon.euthanasia   6652           165           1.000
+2                          all  Ground.Control.Upon.euthanasia            Space.Flight.Carcass   7237           307           1.000
+3                          all  Ground.Control.Upon.euthanasia    Space.Flight.Upon.euthanasia     45             0           1.000
+4                          all            Space.Flight.Carcass    Space.Flight.Upon.euthanasia   6476           173           1.000
+5      drop flagged M32 (GC_I)          Ground.Control.Carcass  Ground.Control.Upon.euthanasia   4267            26           0.560
+6      drop flagged M32 (GC_I)          Ground.Control.Carcass    Space.Flight.Upon.euthanasia   6619           238           0.942
+7      drop flagged M32 (GC_I)  Ground.Control.Upon.euthanasia            Space.Flight.Carcass   4164            23           0.551
+8      drop flagged M32 (GC_I)  Ground.Control.Upon.euthanasia    Space.Flight.Upon.euthanasia     25             8           0.207
+9      drop flagged M32 (GC_I)            Space.Flight.Carcass    Space.Flight.Upon.euthanasia   6429           230           0.942
+10     drop sibling M31 (GC_I)          Ground.Control.Carcass  Ground.Control.Upon.euthanasia   4703           335           0.600
+11     drop sibling M31 (GC_I)          Ground.Control.Carcass    Space.Flight.Upon.euthanasia   6619           249           0.935
+12     drop sibling M31 (GC_I)  Ground.Control.Upon.euthanasia            Space.Flight.Carcass   4961           330           0.631
+13     drop sibling M31 (GC_I)  Ground.Control.Upon.euthanasia    Space.Flight.Upon.euthanasia     96            46           0.156
+14     drop sibling M31 (GC_I)            Space.Flight.Carcass    Space.Flight.Upon.euthanasia   6429           243           0.937
+15    drop flagged M21 (FLT_I)          Ground.Control.Carcass  Ground.Control.Upon.euthanasia   7664           327           0.931
+16    drop flagged M21 (FLT_I)          Ground.Control.Carcass    Space.Flight.Upon.euthanasia   2498             5           0.345
+17    drop flagged M21 (FLT_I)  Ground.Control.Upon.euthanasia            Space.Flight.Carcass   7658           319           0.934
+18    drop flagged M21 (FLT_I)  Ground.Control.Upon.euthanasia    Space.Flight.Upon.euthanasia    130            35           0.042
+19    drop flagged M21 (FLT_I)            Space.Flight.Carcass    Space.Flight.Upon.euthanasia   2615             4           0.372
+20    drop sibling M22 (FLT_I)          Ground.Control.Carcass  Ground.Control.Upon.euthanasia   7691           331           0.926
+21    drop sibling M22 (FLT_I)          Ground.Control.Carcass    Space.Flight.Upon.euthanasia   6575           205           0.689
+22    drop sibling M22 (FLT_I)  Ground.Control.Upon.euthanasia            Space.Flight.Carcass   7628           324           0.934
+23    drop sibling M22 (FLT_I)  Ground.Control.Upon.euthanasia    Space.Flight.Upon.euthanasia    361             4           0.109
+24    drop sibling M22 (FLT_I)            Space.Flight.Carcass    Space.Flight.Upon.euthanasia   6429           204           0.681
+25   drop both flagged M32+M21          Ground.Control.Carcass  Ground.Control.Upon.euthanasia   4708            43           0.601
+26   drop both flagged M32+M21          Ground.Control.Carcass    Space.Flight.Upon.euthanasia   2349            16           0.327
+27   drop both flagged M32+M21  Ground.Control.Upon.euthanasia            Space.Flight.Carcass   4583            39           0.594
+28   drop both flagged M32+M21  Ground.Control.Upon.euthanasia    Space.Flight.Upon.euthanasia     22             0           0.047
+29   drop both flagged M32+M21            Space.Flight.Carcass    Space.Flight.Upon.euthanasia   2498            17           0.355
+30  drop both siblings M31+M22          Ground.Control.Carcass  Ground.Control.Upon.euthanasia   5301           361           0.623
+31  drop both siblings M31+M22          Ground.Control.Carcass    Space.Flight.Upon.euthanasia   6666           315           0.666
+32  drop both siblings M31+M22  Ground.Control.Upon.euthanasia            Space.Flight.Carcass   5491           356           0.652
+33  drop both siblings M31+M22  Ground.Control.Upon.euthanasia    Space.Flight.Upon.euthanasia    406           110           0.092
+34  drop both siblings M31+M22            Space.Flight.Carcass    Space.Flight.Upon.euthanasia   6504           311           0.658

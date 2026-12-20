@@ -1,0 +1,6 @@
+NASA SampleTable group sizes: {'JSC.1A.lunar.simulant': 8, 'Apollo.11.regolith': 4, 'Apollo.12.regolith': 4, 'Apollo.17.regolith': 4}
+NASA DE table A11 v JSC-1A (NASA groups, 4 v 8): Adj.p<0.05: 6923 ; and |log2FC|>=1: 3304
+NASA DE table A12 v JSC-1A (NASA groups, 4 v 8): Adj.p<0.05: 2141 ; and |log2FC|>=1: 1089
+NASA DE table A17 v JSC-1A (NASA groups, 4 v 8): Adj.p<0.05: 3631 ; and |log2FC|>=1: 1433
+  NASA grouping: A17(4) v JSC(8)                             padj<0.05:  4743 ; and |log2FC|>=1:  1733   VALIDATION r(log2FC, NASA)=0.9320; significant in both=3230
+  A17(4) v JSC plates 1-4 only                               padj<0.05:   868 ; and |log2FC|>=1:   358

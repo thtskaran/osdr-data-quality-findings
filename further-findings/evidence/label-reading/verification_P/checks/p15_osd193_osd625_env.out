@@ -1,0 +1,69 @@
+OSD-193 s_OSD-193.txt: Sample Name | Genotype | Spaceflight | Time | growth environment (columns 2, 6, 10, 13, 35)
+GSM2516735 | Col-0 | Ground Control | 4 | International Space Station Environmental Simulator (ISSES)
+GSM2516736 | Col-0 | Ground Control | 4 | International Space Station Environmental Simulator (ISSES)
+GSM2516737 | Col-0 | Ground Control | 4 | International Space Station Environmental Simulator (ISSES)
+GSM2516738 | Col-0 | Ground Control | 4 | International Space Station Environmental Simulator (ISSES)
+GSM2516739 | Col-0 | Space Flight | 4 | ISS-Columbus
+GSM2516740 | Col-0 | Space Flight | 4 | ISS-Columbus
+GSM2516741 | Col-0 | Space Flight | 4 | ISS-Columbus
+GSM2516742 | Col-0 | Space Flight | 4 | ISS-Columbus
+GSM2516743 | Sku6 | Ground Control | 4 | ISS-Columbus
+GSM2516744 | Sku6 | Ground Control | 4 | ISS-Columbus
+GSM2516745 | Sku6 | Ground Control | 4 | ISS-Columbus
+GSM2516746 | Sku6 | Ground Control | 4 | ISS-Columbus
+GSM2516747 | Sku6 | Space Flight | 4 | ISS-Columbus
+GSM2516748 | Sku6 | Space Flight | 4 | ISS-Columbus
+GSM2516749 | Sku6 | Space Flight | 4 | ISS-Columbus
+GSM2516750 | Sku6 | Space Flight | 4 | ISS-Columbus
+GSM2516751 | Col-0 | Ground Control | 8 | ISS-Columbus
+GSM2516752 | Col-0 | Ground Control | 8 | ISS-Columbus
+GSM2516753 | Col-0 | Ground Control | 8 | ISS-Columbus
+GSM2516754 | Col-0 | Ground Control | 8 | ISS-Columbus
+GSM2516755 | Col-0 | Space Flight | 8 | ISS-Columbus
+GSM2516756 | Col-0 | Space Flight | 8 | ISS-Columbus
+GSM2516757 | Col-0 | Space Flight | 8 | ISS-Columbus
+GSM2516758 | Col-0 | Space Flight | 8 | ISS-Columbus
+GSM2516759 | Sku6 | Ground Control | 8 | International Space Station Environmental Simulator (ISSES)
+GSM2516760 | Sku6 | Ground Control | 8 | International Space Station Environmental Simulator (ISSES)
+GSM2516761 | Sku6 | Ground Control | 8 | International Space Station Environmental Simulator (ISSES)
+GSM2516762 | Sku6 | Ground Control | 8 | International Space Station Environmental Simulator (ISSES)
+GSM2516763 | Sku6 | Space Flight | 8 | ISS-Columbus
+GSM2516764 | Sku6 | Space Flight | 8 | ISS-Columbus
+GSM2516765 | Sku6 | Space Flight | 8 | ISS-Columbus
+GSM2516766 | Sku6 | Space Flight | 8 | ISS-Columbus
+
+counts:
+      4 Ground Control | Col-0 | 4 day | International Space Station Environmental Simulator (ISSES)
+      4 Ground Control | Col-0 | 8 day | ISS-Columbus
+      4 Ground Control | Sku6 | 4 day | ISS-Columbus
+      4 Ground Control | Sku6 | 8 day | International Space Station Environmental Simulator (ISSES)
+      4 Space Flight | Col-0 | 4 day | ISS-Columbus
+      4 Space Flight | Col-0 | 8 day | ISS-Columbus
+      4 Space Flight | Sku6 | 4 day | ISS-Columbus
+      4 Space Flight | Sku6 | 8 day | ISS-Columbus
+
+OSD-625 s_OSD-625.txt: Source Name | Sample Name | Genotype | Spaceflight | growth environment (columns 1, 2, 6, 23, 54)
+Ground control, Col-0, Roots, replicate 1 | SRS13753904 | Wild Type | Ground Control | International Space Station Environmental Simulator (ISSES)
+Ground control, Col-0, Roots, replicate 2 | SRS13753905 | Wild Type | Ground Control | International Space Station Environmental Simulator (ISSES)
+Ground control, elp2-5, Roots, replicate 3 | SRS13753906 | elp2-5 | Ground Control | International Space Station Environmental Simulator (ISSES)
+Flight, elp2-5, Roots, replicate 1 | SRS13753908 | elp2-5 | Space Flight | ISS-Columbus
+Ground control, elp2-5, Roots, replicate 4 | SRS13753907 | elp2-5 | Ground Control | International Space Station Environmental Simulator (ISSES)
+Flight, elp2-5, Roots, replicate 2 | SRS13753909 | elp2-5 | Space Flight | ISS-Columbus
+Flight, elp2-5, Roots, replicate 3 | SRS13753910 | elp2-5 | Space Flight | ISS-Columbus
+Flight, elp2-5, Roots, replicate 4 | SRS13753911 | elp2-5 | Space Flight | ISS-Columbus
+Ground control, Col-0, Roots, replicate 3 | SRS13753912 | Wild Type | Ground Control | International Space Station Environmental Simulator (ISSES)
+Ground control, Col-0, Roots, replicate 4 | SRS13753913 | Col-0 | Ground Control | International Space Station Environmental Simulator (ISSES)
+Flight, Col-0, Roots, replicate 1 | SRS13753914 | Wild Type | Space Flight | ISS-Columbus
+Flight, Col-0, Roots, replicate 2 | SRS13753915 | Wild Type | Space Flight | ISS-Columbus
+Flight, Col-0, Roots, replicate 3 | SRS13753916 | Wild Type | Space Flight | ISS-Columbus
+Flight, Col-0, Roots, replicate 4 | SRS13753917 | Wild Type | Space Flight | ISS-Columbus
+Ground control, elp2-5, Roots, replicate 1 | SRS13753918 | elp2-5 | Ground Control | ISS-Columbus
+Ground control, elp2-5, Roots, replicate 2 | SRS13753919 | elp2-5 | Ground Control | ISS-Columbus
+
+counts:
+      1 Ground Control | Col-0 | International Space Station Environmental Simulator (ISSES)
+      2 Ground Control | elp2-5 | International Space Station Environmental Simulator (ISSES)
+      2 Ground Control | elp2-5 | ISS-Columbus
+      3 Ground Control | Wild Type | International Space Station Environmental Simulator (ISSES)
+      4 Space Flight | elp2-5 | ISS-Columbus
+      4 Space Flight | Wild Type | ISS-Columbus

@@ -1,0 +1,23 @@
+GLDS-246_rna_seq_Normalized_Counts_rRNArm_GLbulkRNAseq.csv rows 36022 Mmus cols 43 ncols 44
+GLDS-246_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv rows 56924 Mmus cols 44 ncols 45
+GLDS-246_rna_seq_VST_Counts_rRNArm_GLbulkRNAseq.csv rows 36022 Mmus cols 43 ncols 44
+GLDS-246_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv rows 37102 Mmus cols 44 ncols 186
+GLDS-246_rna_seq_Normalized_Counts_GLbulkRNAseq.csv rows 36045 Mmus cols 43 ncols 44
+GLDS-246_rna_seq_Normalized_Counts_rRNArm_GLbulkRNAseq.csv rows 36022 Mmus cols 43 ncols 44
+GLDS-246_rna_seq_RSEM_Unnormalized_Counts_GLbulkRNAseq.csv rows 57278 Mmus cols 44 ncols 45
+GLDS-246_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv rows 56924 Mmus cols 44 ncols 45
+GLDS-246_rna_seq_STAR_Unnormalized_Counts_GLbulkRNAseq.csv rows 57278 Mmus cols 44 ncols 45
+GLDS-246_rna_seq_SampleTable_GLbulkRNAseq.csv rows 43 Mmus cols 0 ncols 2
+GLDS-246_rna_seq_VST_Counts_GLbulkRNAseq.csv rows 36045 Mmus cols 43 ncols 44
+GLDS-246_rna_seq_VST_Counts_rRNArm_GLbulkRNAseq.csv rows 36022 Mmus cols 43 ncols 44
+GLDS-246_rna_seq_contrasts_GLbulkRNAseq.csv rows 2 Mmus cols 0 ncols 31
+GLDS-246_rna_seq_differential_expression_GLbulkRNAseq.csv rows 36045 Mmus cols 43 ncols 185
+GLDS-246_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv rows 37102 Mmus cols 44 ncols 186
+GLDS-246_rna_seq_qc_metrics_GLbulkRNAseq.csv rows 44 Mmus cols 0 ncols 118
+only in DE ['Mmus_C57-6T_SPL_FLT_LAR_Rep5_F7']
+only in norm []
+['ENSEMBL', 'SYMBOL', 'GENENAME', 'REFSEQ', 'ENTREZID', 'STRING_id', 'GOSLIM_IDS', 'Mmus_C57-6T_SPL_BSL_LAR_Rep1_B3', 'Mmus_C57-6T_SPL_BSL_LAR_Rep2_B4', 'Mmus_C57-6T_SPL_BSL_LAR_Rep3_B5', 'Mmus_C57-6T_SPL_BSL_LAR_Rep4_B6', 'Mmus_C57-6T_SPL_BSL_LAR_Rep5_B7'] Mmus col positions 7 50
+genes DE 37102 norm 36022 shared 36022
+max abs diff shared 230760.78522699885 ('ENSMUSG00000118841', 'Mmus_C57-6T_SPL_FLT_ISS-T_Rep4_F7')
+ratio check +1 mean diff 0.6419551470019016
+main: DE 43 36045 norm (36045, 43) maxdiff 1.0000000000309228 median diff 1.0

@@ -1,0 +1,37 @@
+subset  0: FLT(3) vs ['GC_G2S1', 'GC_G2S2', 'GC_G2S3'] n=3 rl_in_subset=0: 3783
+subset  1: FLT(3) vs ['GC_G2S1', 'GC_G2S2', 'RNAlat_rl1'] n=3 rl_in_subset=1: 2828
+subset  2: FLT(3) vs ['GC_G2S1', 'GC_G2S2', 'RNAlat_rl2'] n=3 rl_in_subset=1: 2442
+subset  3: FLT(3) vs ['GC_G2S1', 'GC_G2S2', 'RNAlat_rl3'] n=3 rl_in_subset=1: 2616
+subset  4: FLT(3) vs ['GC_G2S1', 'GC_G2S3', 'RNAlat_rl1'] n=3 rl_in_subset=1: 3195
+elapsed 406 s
+subset  5: FLT(3) vs ['GC_G2S1', 'GC_G2S3', 'RNAlat_rl2'] n=3 rl_in_subset=1: 3036
+subset  6: FLT(3) vs ['GC_G2S1', 'GC_G2S3', 'RNAlat_rl3'] n=3 rl_in_subset=1: 3115
+subset  7: FLT(3) vs ['GC_G2S1', 'RNAlat_rl1', 'RNAlat_rl2'] n=3 rl_in_subset=2: 3046
+subset  8: FLT(3) vs ['GC_G2S1', 'RNAlat_rl1', 'RNAlat_rl3'] n=3 rl_in_subset=2: 3396
+subset  9: FLT(3) vs ['GC_G2S1', 'RNAlat_rl2', 'RNAlat_rl3'] n=3 rl_in_subset=2: 3368
+elapsed 527 s
+subset 10: FLT(3) vs ['GC_G2S2', 'GC_G2S3', 'RNAlat_rl1'] n=3 rl_in_subset=1: 4008
+subset 11: FLT(3) vs ['GC_G2S2', 'GC_G2S3', 'RNAlat_rl2'] n=3 rl_in_subset=1: 3231
+subset 12: FLT(3) vs ['GC_G2S2', 'GC_G2S3', 'RNAlat_rl3'] n=3 rl_in_subset=1: 3718
+subset 13: FLT(3) vs ['GC_G2S2', 'RNAlat_rl1', 'RNAlat_rl2'] n=3 rl_in_subset=2: 4320
+subset 14: FLT(3) vs ['GC_G2S2', 'RNAlat_rl1', 'RNAlat_rl3'] n=3 rl_in_subset=2: 5219
+elapsed 526 s
+subset 15: FLT(3) vs ['GC_G2S2', 'RNAlat_rl2', 'RNAlat_rl3'] n=3 rl_in_subset=2: 4567
+subset 16: FLT(3) vs ['GC_G2S3', 'RNAlat_rl1', 'RNAlat_rl2'] n=3 rl_in_subset=2: 3498
+subset 17: FLT(3) vs ['GC_G2S3', 'RNAlat_rl1', 'RNAlat_rl3'] n=3 rl_in_subset=2: 4140
+subset 18: FLT(3) vs ['GC_G2S3', 'RNAlat_rl2', 'RNAlat_rl3'] n=3 rl_in_subset=2: 3717
+subset 19: FLT(3) vs ['RNAlat_rl1', 'RNAlat_rl2', 'RNAlat_rl3'] n=3 rl_in_subset=3: 6138
+subset 20: FLT(3) vs ['GC_G2S1', 'GC_G2S2', 'GC_G2S3', 'RNAlat_rl1', 'RNAlat_rl2', 'RNAlat_rl3'] n=6 rl_in_subset=3: 5072
+elapsed 536 s
+split 0: ['GC_G2S1', 'GC_G2S2', 'GC_G2S3'] vs ['RNAlat_rl1', 'RNAlat_rl2', 'RNAlat_rl3']: 2185 <== declared split
+split 1: ['GC_G2S1', 'GC_G2S2', 'RNAlat_rl1'] vs ['GC_G2S3', 'RNAlat_rl2', 'RNAlat_rl3']: 0 
+split 2: ['GC_G2S1', 'GC_G2S2', 'RNAlat_rl2'] vs ['GC_G2S3', 'RNAlat_rl1', 'RNAlat_rl3']: 0 
+split 3: ['GC_G2S1', 'GC_G2S2', 'RNAlat_rl3'] vs ['GC_G2S3', 'RNAlat_rl1', 'RNAlat_rl2']: 1 
+split 4: ['GC_G2S1', 'GC_G2S3', 'RNAlat_rl1'] vs ['GC_G2S2', 'RNAlat_rl2', 'RNAlat_rl3']: 1 
+elapsed 322 s
+split 5: ['GC_G2S1', 'GC_G2S3', 'RNAlat_rl2'] vs ['GC_G2S2', 'RNAlat_rl1', 'RNAlat_rl3']: 108 
+split 6: ['GC_G2S1', 'GC_G2S3', 'RNAlat_rl3'] vs ['GC_G2S2', 'RNAlat_rl1', 'RNAlat_rl2']: 3 
+split 7: ['GC_G2S1', 'RNAlat_rl1', 'RNAlat_rl2'] vs ['GC_G2S2', 'GC_G2S3', 'RNAlat_rl3']: 8 
+split 8: ['GC_G2S1', 'RNAlat_rl1', 'RNAlat_rl3'] vs ['GC_G2S2', 'GC_G2S3', 'RNAlat_rl2']: 7 
+split 9: ['GC_G2S1', 'RNAlat_rl2', 'RNAlat_rl3'] vs ['GC_G2S2', 'GC_G2S3', 'RNAlat_rl1']: 3 
+elapsed 312 s
