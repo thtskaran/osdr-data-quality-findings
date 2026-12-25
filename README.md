@@ -1,14 +1,15 @@
 # Record and data-quality findings in the NASA Open Science Data Repository
 
-This repository holds our findings of errors in records and processed tables of NASA's [Open Science Data Repository](https://osdr.nasa.gov/bio/) (OSDR).
+This repository holds our findings on the quality of records and processed tables in NASA's [Open Science Data Repository](https://osdr.nasa.gov/bio/) (OSDR). They include errors, omissions and discrepancies within records, between records and with the original deposits or the data themselves.
 It contains the first report, on 42 findings, which we sent to NASA on 18 December 2026.
 It also contains a second report, dated 20 December 2026, on 101 further findings and on corrections to the first report.
-The evidence, the scripts and their saved outputs are included, with a kit of 62 scripts that repeat findings against NASA's live record.
+A third set, added on 25 December 2026, holds 63 findings, one question and five additions to previously reported items. It is published here only and has not been sent to NASA: [third-set/FINDINGS.md](third-set/FINDINGS.md).
+For the two reports, the evidence, the scripts and their saved outputs are included, with a kit of 62 scripts that repeat findings against NASA's live record.
 The folder `how-it-was-tested/` describes how the findings were tested and what did not survive.
 
 **Ledger.** What was reported, when, which commit holds each report as it stood, what has been sent to NASA and what has not: [LEDGER.md](LEDGER.md).
 
-> **Seriousness.** 1 = a sample is recorded in, or grouped with, the wrong group or condition, or a NASA processed result is built on a wrong value; 2 = a wrong value that a careful user of the record would be misled by; 3 = an inconsistency inside the record that does not mislead about the data.
+> **Seriousness in the two reports.** 1 = a sample is recorded in, or grouped with, the wrong group or condition, or a NASA processed result is built on a wrong value; 2 = a wrong value that a careful user of the record would be misled by; 3 = an inconsistency inside the record that does not mislead about the data.
 > Of the 28 findings of seriousness 1 of the second report, 17 have a NASA processed result built on them and 11 do not.
 
 ## Status on 20 December 2026
@@ -23,6 +24,16 @@ The folder `how-it-was-tested/` describes how the findings were tested and what 
 | Not counted among the findings | not applicable | 38 lesser items, 15 quality observations, 11 undetermined items, 5 withdrawn items: [further-findings/not-confirmed/](further-findings/not-confirmed/) and the lesser items in [further-findings/FINDINGS.md](further-findings/FINDINGS.md) |
 
 **Studies.** "Studies with a finding" counts the studies in whose own record a finding lies: 87 for the first report and 90 for the second. The first report's text names 107 study numbers in all, including studies named only for comparison; the second report names 126. [further-findings/studies_named.csv](further-findings/studies_named.csv) lists every one of these study numbers for both reports and says whether the study has a finding in its own record or is named for comparison or reference only.
+
+## The third set, added on 25 December 2026
+
+The set contains 63 findings (7 of seriousness 1, 32 of seriousness 2 and 24 of seriousness 3), one question and five additions to previously reported items. The Studies fields of the findings and question identify 89 studies. See [third-set/FINDINGS.md](third-set/FINDINGS.md) and the supporting values, sources and calculations in [third-set/evidence.csv](third-set/evidence.csv).
+
+- **Not sent.** No report was written for this set, and it has not been sent to NASA. It is published here only; see the [ledger](LEDGER.md).
+- **What it holds.** Discrepancies and omissions in sample, assay, protocol and mission records and in file listings, comparisons between studies, and differences between recorded labels and measurements derived from count tables. One entry examines NASA's differential-expression tables for RR-7 kidney and skin. Each finding states the limits of the evidence.
+- **Its scale.** The set words the three classes of seriousness for its own entries, with the uncertainty stated in each entry; the wording is at the top of [third-set/FINDINGS.md](third-set/FINDINGS.md). Its ids run from R3-001 and are not renumbered.
+- **How it was checked.** The findings were examined in separate readings or analyses of NASA's files. A script checked the supporting values against the files, recomputed quantities or compared them with existing analysis results, as applicable. We made 5,410 comparisons of recorded values, text, search results, file listings and file checksums against files NASA served on 23 and 24 December 2026 (UTC) for 115 studies, counting repeated comparisons separately. All 5,410 matched, and 411 of 411 metadata files were byte for byte identical to our copies. Of the 2,333 rows of the evidence table, 1,876 were covered by these comparisons. The other 457 were excluded: 393 because their values were read from or calculated from NASA's count tables, and 64 because they were counted from NASA's differential-expression tables.
+- **Not covered by the kit.** The scripts in `verification-kit/` do not cover this set.
 
 ## Terms
 
@@ -47,6 +58,7 @@ The folder `how-it-was-tested/` describes how the findings were tested and what 
 - **If you curate OSDR records:** read [further-findings/FINDINGS.md](further-findings/FINDINGS.md), which has one row per finding and the change requested, and run the scripts in [verification-kit/](verification-kit/), which repeat findings against NASA's live record. 62 scripts: 59 for findings of the second report, 2 for items not counted among the findings (a quality observation, OSD-245, and a lesser item, OSD-565) and 1 for finding A1 of the first report. For the first report start with [FINDINGS.md](FINDINGS.md) and [CORRECTIONS.md](CORRECTIONS.md).
 - **If you use OSDR data:** open "Affected studies at a glance" in [further-findings/FINDINGS.md](further-findings/FINDINGS.md) and the list of studies in [FINDINGS.md](FINDINGS.md). If your study is listed, read its finding before relying on the fields it names.
 - **If you want to check our work:** read [how-it-was-tested/METHODS.md](how-it-was-tested/METHODS.md), then [further-findings/not-confirmed/](further-findings/not-confirmed/) for what did not survive, and [CORRECTIONS.md](CORRECTIONS.md).
+- **The third set**, added on 25 December 2026, is in [third-set/FINDINGS.md](third-set/FINDINGS.md). Supporting values, source files and calculation descriptions are in [third-set/evidence.csv](third-set/evidence.csv).
 
 ## What is here
 
@@ -63,8 +75,9 @@ The folder `how-it-was-tested/` describes how the findings were tested and what 
 | [`further-findings/`](further-findings) | Index, one sheet for each of the 58 findings of seriousness 1 and 2, a table of all 170 items, `not-confirmed/`, `tables/` and the working evidence |
 | [`verification-kit/`](verification-kit) | 62 scripts (Python standard library only) with saved outputs |
 | [`how-it-was-tested/`](how-it-was-tested) | The protocol, the tests with their limits, and their working files |
+| [`third-set/`](third-set) | The third set, added on 25 December 2026 and not sent to NASA: `FINDINGS.md`, `findings.csv`, `evidence.csv` (supporting values, source files and calculation descriptions) and `additions.csv` |
 
-## How the findings were tested
+## How the findings of the two reports were tested
 
 [how-it-was-tested/METHODS.md](how-it-was-tested/METHODS.md) describes each test, what it can and cannot show, and its numbers. The tests, in its order:
 
@@ -88,7 +101,7 @@ The re-derivation of the first report and the OSD-43 lead are described in METHO
 - For several findings the archive, not NASA, could itself be the side in error; the entry says so and gives the basis of its judgement.
 - NASA's files were copied between 16 December 2026, 20:31 and 17 December 2026, 21:13 UTC (the first report gave these as 17 and 18 December 2026, the dates on the machine that made the copy). The first report compared them with NASA's live service on 18 December 2026; the second report's findings were examined between 18 and 20 December 2026 (UTC).
 - No NASA data file, archive record or paper is copied here. Saved outputs show the fields compared; most list only the rows that differ, and some list every row of the compared fields. Sheets quote single sentences of papers where a finding rests on them.
-- The analysis was carried out with Argus (argus.obvix.io), an AI-assisted research tool. Each entry of seriousness 1 or 2 was written from NASA's files and the archive records by one run of the tool, and a separate run then checked each statement of the entry against those files and records; each such entry gives a check that a person can do without the tool. This text check is not the second check described below, which derived a finding again from the start.
+- The analysis was carried out with Argus (argus.obvix.io), an AI-assisted research tool. Each entry of seriousness 1 or 2 in the second report was written from NASA's files and the archive records by one run of the tool, and a separate run then checked each statement of the entry against those files and records; each such entry gives a check that a person can do without the tool. This text check is not the second check described below, which derived a finding again from the start.
 
 ## Corrections and withdrawals
 

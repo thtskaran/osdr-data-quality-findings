@@ -2,6 +2,18 @@
 
 Dated entries, newest first. Times are UTC.
 
+## 25 December 2026: a third set of findings added, not sent to NASA; the opening of README.md reworded
+
+A third set of findings was added in the new folder `third-set/`: 63 findings (7 of seriousness 1, 32 of seriousness 2 and 24 of seriousness 3), one question and five additions to previously reported items. It was not sent to NASA: no report was written for it, and it is published in this repository only. No finding, number, sheet, table, script or saved output of the two reports changed, and neither report changed.
+
+- **third-set/**: `FINDINGS.md` (the text of the set), `findings.csv` (one row for each entry and question), `evidence.csv` (supporting values, source files and calculation descriptions) and `additions.csv` (what is new for five previously reported items).
+- **README.md**: the opening sentence said "our findings of errors in records and processed tables" and now says "our findings on the quality of records and processed tables", because many findings show that two records disagree without showing which of them is in error, and a second sentence was added, "They include errors, omissions and discrepancies within records, between records and with the original deposits or the data themselves"; a section on the third set was added, with a line under "Where to start" and a row under "What is here". The README also distinguishes the scope, seriousness scale and checks of the third set from those of the two reports: "For the two reports" was put before the sentence on evidence, scripts and saved outputs, the label of the scale now reads "Seriousness in the two reports", the heading "How the findings were tested" now reads "How the findings of the two reports were tested", and the sentence on how entries of seriousness 1 or 2 were written and checked now names the second report.
+- **LEDGER.md**: a row for the third set in the table at the top (not sent), a dated entry, and a line in the list of what has not been done.
+
+### Files, against commit `22b1090` (the public commit before this one)
+
+Added (4 files): `third-set/FINDINGS.md`, `third-set/additions.csv`, `third-set/evidence.csv`, `third-set/findings.csv`. Removed: none. Renamed: none. Changed (3 files): `CHANGELOG.md`, `LEDGER.md`, `README.md`.
+
 ## 20 December 2026: the revised second report sent to NASA
 
 The revised second report was sent to NASA by email on 20 December 2026, as a reply to the email of 18 December 2026. The file sent is the one held by commit `7675dc5` (tag `second-report-revised-2026-12-20`). No finding, number, sheet, table, script or saved output changed, and neither report changed.
