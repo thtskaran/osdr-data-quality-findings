@@ -77,11 +77,16 @@ for file. The full list of files added, changed and removed is in [CHANGELOG.md]
 
 **28 December 2026.** Corrections to both reports were added to [CORRECTIONS.md](CORRECTIONS.md): the request of first report A9 is replaced, because NASA's protocol text already explains the sample that was left out; the wording of first report A3 and A4 is more careful about what transcript counts can show; and six requests of the second report are amended (R2-010, R2-012, R2-033, R2-034, R2-035 and R2-053). Eleven study numbers were added to [studies_named.csv](further-findings/studies_named.csv). No finding is withdrawn, and neither report changed.
 
+**28 December 2026, later the same day.** A further change by NASA, as we saw it in its live service at 20:21 UTC:
+
+- **First report A5, OSD-576.** The sample `RR23_R-TA_VIV_V1` is no longer in the record: its row is gone from `s_OSD-576.txt` and from the assay table, which now hold 26 samples instead of 27, and its raw read files are no longer served. Nothing else in the metadata differs from our copy of 17 December 2026, so the euthanasia dates of first report C2 are as they were. The processed files, among them the count tables and the differential-expression tables, are no longer served; the raw read files of the other 26 samples, two checksum lists and the metadata are. New processed files had not been published. NASA has not told us its reason for this change.
+- We listed the files of all 209 studies with a finding again between 20:25 and 20:28 UTC. In the 206 studies other than OSD-576, OSD-719 and OSD-771, no file had been added or replaced since 17 December 2026, by the dates that NASA's service gives.
+
 ## What has not been done, as of the last entry
 
 - **The third set has not been sent to NASA.** It is published in this repository only.
-- **We cannot say which other findings NASA has looked at.** On 28 December 2026 we saw changes in OSD-719 and OSD-771. In the other
-  207 studies with a finding, the dates of NASA's files showed nothing added or replaced since 17 December 2026. This does not
+- **We cannot say which other findings NASA has looked at.** On 28 December 2026 we saw changes in OSD-576, OSD-719 and OSD-771. In the other
+  206 studies with a finding, the dates of NASA's files showed nothing added or replaced since 17 December 2026. This does not
   show what work is under way.
 - **We have not contacted any depositing laboratory.** Where a finding lists a point as open for the laboratory, we ask
   NASA's curators to raise it with the depositor, or to tell us if they would prefer that we do.
