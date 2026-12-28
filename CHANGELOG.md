@@ -2,6 +2,20 @@
 
 Dated entries, newest first. Times are UTC.
 
+## 28 December 2026: NASA's reply and first changes; corrections to both reports
+
+NASA replied to the two reports on 28 December 2026 and changed the records of two studies. While answering its questions we checked our own requests again in NASA's files, and corrected those that were wrong or incomplete. No finding was added or withdrawn, no seriousness or status changed, and neither report changed.
+
+- **CORRECTIONS.md**: the title now says that the file covers both reports, and a new section was added at the end. First report A9 (OSD-246): the request is replaced by a smaller one, because NASA's protocol text already explains the sample that was left out. First report A3 and A4 (OSD-244, OSD-515): the wording now says what transcript counts can and cannot show, with one further measurement and one comparison, and the shares of the flight effect in their titles are explained as numbers of genes. Second report R2-010, R2-012, R2-033, R2-034, R2-035 and R2-053: requests amended. The number of studies that the first report names is corrected from 107 to 118. Lines at the top of the file and in the entry of A9 point to the new section; the rest of the file is as it was.
+- **LEDGER.md**: three dated entries (NASA's reply and our answer; the changes in NASA's live service for OSD-771 and OSD-719; the corrections), and an updated list of what has not been done.
+- **README.md**: the status table is dated 28 December 2026 and names the two studies that NASA changed and the findings with a correction; the number of studies named in the first report is corrected; the descriptions of CORRECTIONS.md say that it covers both reports.
+- **FINDINGS.md**, **further-findings/FINDINGS.md** and the six sheets of the findings named above: a dated note that points to the corrections. Their other text is unchanged.
+- **further-findings/studies_named.csv**: eleven rows added for study numbers that the first report writes without the prefix 'OSD-': six with a finding and five named for comparison.
+
+### Files, against commit `14df36f` (the public commit before this one)
+
+Added: none. Removed: none. Renamed: none. Changed (13 files): `CHANGELOG.md`, `CORRECTIONS.md`, `FINDINGS.md`, `LEDGER.md`, `README.md`, `further-findings/FINDINGS.md`, `further-findings/sheets/R2-010_OSD-289_labels_contradict_depositors_titles.md`, `further-findings/sheets/R2-012_OSD-561_euthanasia_location_wrong_for_8_rows.md`, `further-findings/sheets/R2-033_OSD-279_non_station_samples_labelled_space_flight.md`, `further-findings/sheets/R2-034_OSD-303_wrong_taxon_and_duplicate_source_name.md`, `further-findings/sheets/R2-035_OSD-354_one_subject_in_two_age_groups.md`, `further-findings/sheets/R2-053_OSD-255_GEO_accessions_100000_too_high.md`, `further-findings/studies_named.csv`.
+
 ## 25 December 2026: a third set of findings added, not sent to NASA; the opening of README.md reworded
 
 A third set of findings was added in the new folder `third-set/`: 63 findings (7 of seriousness 1, 32 of seriousness 2 and 24 of seriousness 3), one question and five additions to previously reported items. It was not sent to NASA: no report was written for it, and it is published in this repository only. No finding, number, sheet, table, script or saved output of the two reports changed, and neither report changed.

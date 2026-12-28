@@ -2,6 +2,8 @@
 
 101 findings in 90 studies, reported in the second report dated 20 December 2026 ([OSDR-further-findings-report.pdf](../OSDR-further-findings-report.pdf)). They are not in the first report. 25 stand outright and 76 stand with a caveat; the caveat is in the column "Status after testing". Read [README.md](README.md) first: it defines the seriousness scale, the status words and the other terms.
 
+> **Note of 28 December 2026.** We have amended our requests for R2-010, R2-012, R2-033, R2-034, R2-035 and R2-053. The tables below and findings.csv keep them as sent; read them together with the amendments in the last section of [CORRECTIONS.md](../CORRECTIONS.md). This note is about our requests, not about a change in NASA's records.
+
 **Seriousness.** 1 = a sample is recorded in, or grouped with, the wrong group or condition, or a NASA processed result is built on a wrong value; 2 = a wrong value that a careful user of the record would be misled by; 3 = an inconsistency inside the record that does not mislead about the data. Of the 28 findings of seriousness 1, 17 have a NASA processed result built on them (part 1A) and 11 do not (part 1B).
 
 Each finding has a public id R2-001 to R2-101 (R2 = second report). The working id is needed only to find the evidence files. Sheets exist for seriousness 1 and 2; follow the id.

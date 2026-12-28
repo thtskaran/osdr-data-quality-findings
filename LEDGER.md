@@ -67,12 +67,22 @@ for file. The full list of files added, changed and removed is in [CHANGELOG.md]
 
 **25 December 2026.** A third set was added in [`third-set/`](third-set): 63 findings (7 of seriousness 1, 32 of seriousness 2 and 24 of seriousness 3), one question, and five additions to previously reported items. No report was written for it, and it has not been sent to NASA: it is published in this repository only. It is held by the commit that carries the tag `third-set-2026-12-25`. We made 5,410 comparisons of recorded values, text, search results, file listings and file checksums against files NASA served on 23 and 24 December 2026 (UTC) for 115 studies, counting repeated comparisons separately. All 5,410 matched, and 411 of 411 metadata files were byte for byte identical to our copies. Of the 2,333 rows of the evidence table, 1,876 were covered by these comparisons. The other 457 were excluded: 393 because their values were read from or calculated from NASA's count tables, and 64 because they were counted from NASA's differential-expression tables. The opening sentence of [README.md](README.md) was reworded: it said "our findings of errors in records and processed tables" and now says "our findings on the quality of records and processed tables", because many findings show that two records disagree without showing which of them is in error. The README also distinguishes the scope, seriousness scale and checks of the third set from those of the two reports. Neither report changed: both PDF files are byte for byte as before.
 
+**28 December 2026.** NASA replied by email to the two reports. We answered its questions on the same day, with the names of the files and samples concerned in OSD-244, OSD-246, OSD-515 and OSD-576 (first report A3, A9, A4 and A5).
+
+**28 December 2026.** Changes by NASA, as we saw them in its live service on that day (UTC):
+
+- **First report A6, OSD-771.** The age is corrected in `s_OSD-771.txt` for the 16 samples. All 80 rows now agree with the age codes YNG and OLD in the sample names. The four processed files that were built on the old ages are no longer served: the run sheet, the sample table and both differential-expression tables. The count tables are still served.
+- **First report A10, OSD-719.** The processed files, among them the run sheet that assigned files to the wrong samples, are no longer served. The raw read files, their checksum list and the metadata are. New processed files had not been published.
+- In the other 207 studies with a finding, no file had been added or replaced since 17 December 2026, by the dates that NASA's service gives. (209 studies in all: those in the study columns of the two findings indexes and of `third-set/findings.csv`, each counted once.)
+
+**28 December 2026.** Corrections to both reports were added to [CORRECTIONS.md](CORRECTIONS.md): the request of first report A9 is replaced, because NASA's protocol text already explains the sample that was left out; the wording of first report A3 and A4 is more careful about what transcript counts can show; and six requests of the second report are amended (R2-010, R2-012, R2-033, R2-034, R2-035 and R2-053). Eleven study numbers were added to [studies_named.csv](further-findings/studies_named.csv). No finding is withdrawn, and neither report changed.
+
 ## What has not been done, as of the last entry
 
-- **No reply from NASA is recorded** in this ledger. When one arrives, it will be entered here with its date.
 - **The third set has not been sent to NASA.** It is published in this repository only.
-- **No finding is known to us to have been corrected** in NASA's live record: the studies of the first report were compared
-  on 19 December 2026, and the scripts of the kit found each discrepancy they cover still present on 20 December 2026.
+- **We cannot say which other findings NASA has looked at.** On 28 December 2026 we saw changes in OSD-719 and OSD-771. In the other
+  207 studies with a finding, the dates of NASA's files showed nothing added or replaced since 17 December 2026. This does not
+  show what work is under way.
 - **We have not contacted any depositing laboratory.** Where a finding lists a point as open for the laboratory, we ask
   NASA's curators to raise it with the depositor, or to tell us if they would prefer that we do.
 - **We have not examined everything.** The lists are not complete, and the limits of each check are stated in

@@ -12,18 +12,20 @@ The folder `how-it-was-tested/` describes how the findings were tested and what 
 > **Seriousness in the two reports.** 1 = a sample is recorded in, or grouped with, the wrong group or condition, or a NASA processed result is built on a wrong value; 2 = a wrong value that a careful user of the record would be misled by; 3 = an inconsistency inside the record that does not mislead about the data.
 > Of the 28 findings of seriousness 1 of the second report, 17 have a NASA processed result built on them and 11 do not.
 
-## Status on 20 December 2026
+## Status on 28 December 2026
+
+NASA replied on 28 December 2026 and has begun to make corrections. The dates and the studies are in the [ledger](LEDGER.md).
 
 | | First report | Second report |
 |---|---|---|
 | Findings | 42 findings in 87 studies | 101 findings in 90 studies: 25 stand and 76 stand with a caveat; seriousness 1: 28, 2: 30, 3: 43 |
-| Report | Sent to NASA on 18 December 2026; tag `first-report-as-sent-2026-12-18` | Dated 20 December 2026, revised before it was sent (186 pages); tag `second-report-revised-2026-12-20` (the report as first published stays at tag `second-report-2026-12-20`); sent to NASA on 20 December 2026 as a reply to the email of 18 December 2026; see the [ledger](LEDGER.md). There is no embargo: the records are public. We will note NASA's responses in the ledger |
-| In NASA's live record | None corrected, as of the comparison on 19 December 2026 (UTC) | The scripts found each of the findings they cover (59 findings) still present on the date of the run, 20 December 2026 (UTC) |
+| Report | Sent to NASA on 18 December 2026; tag `first-report-as-sent-2026-12-18` | Dated 20 December 2026, revised before it was sent (186 pages); tag `second-report-revised-2026-12-20` (the report as first published stays at tag `second-report-2026-12-20`); sent to NASA on 20 December 2026 as a reply to the email of 18 December 2026; see the [ledger](LEDGER.md). There is no embargo: the records are public. NASA's responses are noted in the ledger |
+| In NASA's live record | None corrected, as of the comparison on 19 December 2026 (UTC). On 28 December 2026 NASA had acted on two: A6 (OSD-771), ages corrected in the sample table and the four processed files built on the old ages taken down; A10 (OSD-719), the processed files taken down | The scripts found each of the findings they cover (59 findings) still present on the date of the run, 20 December 2026 (UTC). By the file dates on 28 December 2026 (UTC), no file of the 90 studies had been added or replaced since 17 December 2026; this does not show what work is under way |
 | Tested | Every finding re-derived from scratch on 19 December 2026 (UTC): 32 stand exactly as written, 9 needed a number or phrase corrected, 1 (first report B2: it named five samples; at least eight are affected), none falls | A first check for every finding, a second check for 38, then five further tests, each applied to the findings it suits; no check showed a finding to be wrong, and the defence review weakened 6 of the 53 items it reviewed |
-| Corrections | 11 findings carry a corrected sentence: the 10 of the re-test and first report A8, to which the adjudication added a clarification (the metric and count set are now named). See [CORRECTIONS.md](CORRECTIONS.md) | not applicable |
+| Corrections | 11 findings carry a corrected sentence: the 10 of the re-test and first report A8, to which the adjudication added a clarification (the metric and count set are now named). Three of them (A3, A4 and A9) have a further correction of 28 December 2026. See [CORRECTIONS.md](CORRECTIONS.md) | Six findings have an amended request, added on 28 December 2026: R2-010, R2-012, R2-033, R2-034, R2-035 and R2-053. See [CORRECTIONS.md](CORRECTIONS.md) |
 | Not counted among the findings | not applicable | 38 lesser items, 15 quality observations, 11 undetermined items, 5 withdrawn items: [further-findings/not-confirmed/](further-findings/not-confirmed/) and the lesser items in [further-findings/FINDINGS.md](further-findings/FINDINGS.md) |
 
-**Studies.** "Studies with a finding" counts the studies in whose own record a finding lies: 87 for the first report and 90 for the second. The first report's text names 107 study numbers in all, including studies named only for comparison; the second report names 126. [further-findings/studies_named.csv](further-findings/studies_named.csv) lists every one of these study numbers for both reports and says whether the study has a finding in its own record or is named for comparison or reference only.
+**Studies.** "Studies with a finding" counts the studies in whose own record a finding lies: 87 for the first report and 90 for the second. The first report's text names 118 study numbers in all, including studies named only for comparison; the entries of the 101 findings of the second report name 126. [further-findings/studies_named.csv](further-findings/studies_named.csv) lists these study numbers for both reports and says whether the study has a finding in its own record or is named for comparison or reference only. The other sections of the second report name further studies, which are not in the list.
 
 ## The third set, added on 25 December 2026
 
@@ -67,7 +69,7 @@ The set contains 63 findings (7 of seriousness 1, 32 of seriousness 2 and 24 of 
 | [`OSDR-findings-verification-report.pdf`](OSDR-findings-verification-report.pdf) | The first report, unchanged since 18 December 2026 |
 | [`OSDR-further-findings-report.pdf`](OSDR-further-findings-report.pdf) | The second report |
 | [`FINDINGS.md`](FINDINGS.md) | Index of the first report's findings, with a dated note at the top |
-| [`CORRECTIONS.md`](CORRECTIONS.md) | Corrections to the first report |
+| [`CORRECTIONS.md`](CORRECTIONS.md) | Corrections to both reports: those of 20 December 2026 to the first, and those of 28 December 2026 to both |
 | [`LEDGER.md`](LEDGER.md) | The dated record of reports, commits, what has been sent and what has not |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changed in this repository, by date |
 | [`evidence/`](evidence) | Evidence of the first report: 86 evidence sheets, 386 scripts with saved outputs, result tables; unchanged. Start with [`evidence/README.md`](evidence/README.md) |
@@ -105,7 +107,7 @@ The re-derivation of the first report and the OSD-43 lead are described in METHO
 
 ## Corrections and withdrawals
 
-Corrections to the first report are in [CORRECTIONS.md](CORRECTIONS.md). If a finding here is shown to be wrong we will mark it withdrawn in this repository, with the reason, and keep the record of it.
+Corrections to both reports are in [CORRECTIONS.md](CORRECTIONS.md). If a finding here is shown to be wrong we will mark it withdrawn in this repository, with the reason, and keep the record of it.
 We have not contacted the depositing laboratories. Where an entry lists a point as open for the laboratory, we ask NASA's curators to raise it with the depositor, or to tell us if they would prefer that we do.
 
 ## How to cite

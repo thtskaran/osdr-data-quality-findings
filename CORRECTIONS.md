@@ -1,6 +1,10 @@
-# Corrections to the first report
+# Corrections to both reports
+
+The first part, dated 20 December 2026, corrects the first report. The last section, dated 28 December 2026, corrects both.
 
 Five statements in the first report were wrong or too strong as written; six more omitted a definition (scale, gene set, count table or filter setting) that is needed to reproduce the number. This file gives each one: the sentence as sent, the corrected sentence, the reason, and the effect on the finding. The report [OSDR-findings-verification-report.pdf](OSDR-findings-verification-report.pdf) is unchanged; the same corrections are in section 7 of the second report ([OSDR-further-findings-report.pdf](OSDR-further-findings-report.pdf)).
+
+**Added on 28 December 2026:** corrections to both reports, in the last section of this file. They replace the request of first report A9, make the wording of first report A3 and A4 more careful, and amend six requests of the second report.
 
 ## How the re-test was done
 
@@ -65,6 +69,8 @@ On 19 December 2026 (UTC) each of the 42 findings was re-derived from scratch fr
 
 ### First report A9: A results table was computed on a different set of samples from the count table it is published with (OSD-246)
 
+**Note of 28 December 2026.** The request below, and the files it names, are replaced: see the last section of this file.
+
 **1. Correction requested**
 
 - As sent: “Regenerate the differential-expression table from the same 43 samples as the counts, or replace the counts, variance-stabilised table and sample table with the 44-sample run; state which sample set each file used.”
@@ -76,6 +82,8 @@ On 19 December 2026 (UTC) each of the 42 findings was re-derived from scratch fr
 - As sent: (nothing; this is an addition)
 - Corrected: “In the main version too, the unnormalized counts (44 samples) hold sample F7 and the differential-expression and normalized tables (43) do not.”
 - Why they differ: Stated for the rRNA-removed version only in the report.
+
+**Superseded on 28 December 2026:** the next sentence that names files to regenerate is withdrawn; the present request is in the last section.
 
 **Effect on the finding:** The finding stands. The files to regenerate are the normalized counts, the variance-stabilised table and the sample table; the unnormalized counts of both versions already hold 44 samples.
 
@@ -236,3 +244,47 @@ Stood as written in the re-test, with no correction: A2, A6, A7, B1, B4, B5, B6,
 ## What the re-test could not test
 
 Several statements were not re-tested, and are neither confirmed nor withdrawn by the re-test: the dose claims of A2 (the 20 arrays, the reconstruction and the classifier accuracy); the raw-read classification of the 48 read files of A1; the mixture-model validation of A3 and A4 and their rank correlations (0.89, 0.96, 0.57); the m6A workbook figures of A8; the expression-similarity test of C1; the depositor workbook of C6; the mission fields of OSD-26 and OSD-193 (C12); the light schedule of C14; the raw-file checksums for OSD-55/128, 56/129, 147/205 and 14/15 (D3); the figures '19 of 49' and 'truncated responses' of E1; '29,038 of 29,062' of F1; the 421 result tables and the 237-sample controls of the screen of NASA's own processing; and the header figures '17 to 38 of 3,365'.
+
+## Added on 28 December 2026: corrections to both reports
+
+While answering NASA's questions about the two reports, we checked our own requests again in NASA's files. No finding is withdrawn. One request was wrong and is replaced (first report A9). The wording of two findings is made more careful (first report A3 and A4). Six requests of the second report are amended: they were incomplete, and one of them also named a row that does not exist. Both PDF reports are unchanged. The index pages, the tables and the sheets keep each request as it was sent; a dated note on the two index pages and on the six sheets points here. This section is about our requests. What NASA has changed in its records is in the [ledger](LEDGER.md).
+
+### First report A9: a results table was computed on a different set of samples (OSD-246): the request is replaced
+
+- Summary of the earlier requests (first report, and with small changes in section 7 of the second report): regenerate the differential-expression table from the same 43 samples as the counts, or replace the normalized counts, the variance-stabilised table and the sample table with the 44-sample run; state which sample set each file used.
+- Corrected: “Regenerate `GLDS-246_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv` from the 43 samples listed in `GLDS-246_rna_seq_SampleTable_GLbulkRNAseq.csv`, without `Mmus_C57-6T_SPL_FLT_LAR_Rep5_F7`, and update its line in `GLDS-246_rna_seq_processed_md5sum_GLbulkRNAseq.tsv`. No other table needs to be regenerated for this finding.”
+- Why they differ: we had missed a sentence in NASA's own protocol text for the study (`i_Investigation.txt`). It says that this sample was excluded from count normalization and differential expression analysis because more than 60% of its reads were classified as unalignable to the transcriptome. The normalized counts, the variance-stabilised tables, the main differential-expression table and the processed SampleTable hold 43 samples and follow that text. The rRNA-removed differential-expression table still holds F7. The study's own sample table (`s_OSD-246.txt`), the run sheet, the unnormalized counts and the QC table hold all 44 samples, which agrees with the text too.
+- Withdrawn: the second option of the earlier request, and the sentence in the entry above that names the normalized counts, the variance-stabilised table and the sample table as the files to regenerate.
+
+**Effect on the finding:** the finding stands; the request is now smaller.
+
+### First report A3 and A4: thymus samples with transcripts of other organs (OSD-244 and OSD-515): what the counts can and cannot show
+
+- As sent: “Ten thymus samples contain little thymus, and they produce most of the flight effect in NASA's table” (A3) and “Three flight thymus samples carry muscle and heart tissue and produce about 90% of the flight effect” (A4).
+- More careful, on the samples: “In these 13 samples the genes of developing T cells are far below the study median. In 12 of them at least one gene that is typical of heart, muscle, lung or liver (Myh6, Acta1, Sftpc, Alb) is more than ten times the study median. The counts measure transcripts. They do not give the share of each tissue in a sample, and they do not show how the other transcripts came into it.”
+- More careful, on the effect: “most of the flight effect” and “about 90%” describe how many genes pass the significance threshold with and without these samples in our re-run. They do not measure how much of the biological response to flight these samples carry.
+- What is added: two genes of the supporting cells of the thymus cortex, Psmb11 (`ENSMUSG00000072423`) and Prss16 (`ENSMUSG00000006179`), are low as well: both are below 18% of the study median in 12 of the 13 samples. A simple loss of developing T cells, with everything else unchanged, is therefore a less complete explanation. All medians are taken over all 57 libraries of OSD-244 and all 30 of OSD-515, in counts per million from NASA's RSEM count tables without rRNA removal.
+- The two least clear samples, both in OSD-244: `FLT_LAR_Rep2_F2` has Prss16 at 23% and Psmb11 at 31% of the median, but its heart gene Myh6 is 94 times the median. `FLT_LAR_Rep7_F8` has none of the four organ genes above ten times the median; it is mainly high in B-cell and fat genes, which can also come from the thymus itself or from the fat around it.
+- What stays open: other tissue in the tube, a very shrunken thymus collected together with the tissue around it, changes among the cells of the thymus itself, or a mix-up of samples. Dissection notes and tissue weights could help to tell these apart.
+- For A4, a comparison that belongs beside the count of 368: removing F7, F8 and F9 lowers the number of significant genes from 4,123 to 368. Removing any three of the other four flight samples instead gives 8,713 to 9,970 (saved output: [p2_13_random_control_515.out](evidence/x2_tissue_second_check/checks/p2_13_random_control_515.out)). Four flight samples remain in every case, so the smaller number of samples alone does not explain the fall. The result depends strongly on which samples are kept. This does not show how much of the difference between flight and ground is biology. All these counts are genes with adjusted p below 0.05, without the spike-in rows. The “significance cut of 0.1” named in the entries for A3 and A4 above is a setting of the independent filter of DESeq2 (`alpha`), not the threshold of the gene list.
+
+**Effect on the findings:** both stand, and their requests are the same.
+
+### Second report: six requests amended
+
+Read each amendment together with the request in the sheet. Where a file changes, its line in the md5 list changes too.
+
+| Finding | Study | What the request left out or had wrong | Amendment to the request |
+|---|---|---|---|
+| [R2-010](further-findings/sheets/R2-010_OSD-289_labels_contradict_depositors_titles.md) | OSD-289 | The assay table, and most of the processed files that name samples by the same labels | Only if the laboratory's animal sheet confirms the titles at the DNA Data Bank of Japan. The six names then change places between the two gravity groups, so the names of files that exist now would be used again for other samples. Follow each sample by its SAMD number (two of the 'Original Sample Name' cells begin with 'mus_' where the others begin with 'Mmus_'). Change the names together in the sample table, in the assay table (Sample Name, Raw Data File and the columns that name processed files), in the run sheet (Sample Name, both read paths, Original Sample Name), in the headers of all count tables, in the QC table and in the names of the files. Regenerate both differential-expression tables, also the rRNA-removed one, and regenerate or annotate the 12 trimming reports that hold the old names |
+| [R2-012](further-findings/sheets/R2-012_OSD-561_euthanasia_location_wrong_for_8_rows.md) | OSD-561 | A run-sheet change was requested for all five samples of OSD-561. `RRRM2_Cb_FLT_ISS-T_OLD_FO11` is not in that run sheet | In `GLDS-556_rna_seq_bulkRNASeq_v2_runsheet.csv` change four rows: FO12, FO13, FO15 and FO18. All five rows change in `s_OSD-561.txt`. The rest of the request, for OSD-562 and for the files built on this field, stays |
+| [R2-033](further-findings/sheets/R2-033_OSD-279_non_station_samples_labelled_space_flight.md) | OSD-279 | The two cells beside the value, 'Term Source REF' (MESH) and 'Term Accession Number' (D013026), which stand for 'Space Flight' | If the factor gives each sample's condition, make the two cells fit the new value in the same 17 rows |
+| [R2-034](further-findings/sheets/R2-034_OSD-303_wrong_taxon_and_duplicate_source_name.md) | OSD-303 | The ontology number beside the organism name | In row SRR11948415 also change 'Term Accession Number' from NCBITAXON/1449080 to NCBITAXON/1390, the number in the 8 other rows of Bacillus amyloliquefaciens. The separate change of the 'Source Name' of SRR11948398 stays |
+| [R2-035](further-findings/sheets/R2-035_OSD-354_one_subject_in_two_age_groups.md) | OSD-354 | The ontology number beside the developmental stage, and the second possible answer for subject A584 | In row GSM4716215 also change 'Term Accession Number' from C91108 to C91107, the number that stands beside 'Young Adult' in the other rows. For subject A584 the laboratory's answer decides. If 'Middle Adult': GSM4716101 becomes 'Middle Adult', C91108, '40-60'. If 'Young Adult': GSM4716231 becomes 'Young Adult', C91107, '18-39' |
+| [R2-053](further-findings/sheets/R2-053_OSD-255_GEO_accessions_100000_too_high.md) | OSD-255 | Seven more files, and more columns of two files that were named | Also correct the accessions in the four rRNA-removed tables (RSEM counts, normalized counts, variance-stabilised counts, differential expression), in the QC table, in both md5 lists, in the run sheet's 'Original Sample Name', and in the assay table's 'Extract Name' and the columns that name files. The 16 trimming reports hold the old accessions in their text: regenerate them or say in a note that the names are historical. The run accessions (SRR) and the expression values do not change |
+
+**Effect on the findings:** none of the six changes its statement, its seriousness or its status.
+
+### Second report: the number of studies that the first report names
+
+The second report says that the text of the first report names 107 study numbers. It names 118. Eleven were missed in that count, because the text writes them without the prefix, as in “OSD-20, 36, 46”. Six of them have a finding (E1): OSD-36, OSD-107, OSD-124, OSD-127, OSD-140 and OSD-159. Five are named for comparison only: OSD-161, OSD-270, OSD-352, OSD-564 and OSD-612. All eleven are now in [studies_named.csv](further-findings/studies_named.csv). The number of studies with a finding in the first report, 87, was right. The count of 126 for the second report covers the entries of its 101 findings; its other sections name further studies.

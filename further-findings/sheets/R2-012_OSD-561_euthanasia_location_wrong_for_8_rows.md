@@ -2,6 +2,8 @@
 
 *Finding R2-012 of the second report (dated 20 December 2026). It is not in the first report. Status after testing: **stands with a caveat**.*
 
+> **Note of 28 December 2026.** We have amended the request in this sheet. Read it together with the amendment in the last section of [CORRECTIONS.md](../../CORRECTIONS.md). This note is about our request, not about a change in NASA's record.
+
 | | |
 |---|---|
 | Public id | R2-012 |
