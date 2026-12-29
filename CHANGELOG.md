@@ -2,6 +2,17 @@
 
 Dated entries, newest first. Times are UTC.
 
+## 29 December 2026: NASA's change in OSD-418 entered in the ledger
+
+NASA changed the record of a fourth study, and we entered the change on 29 December 2026. No finding was added or withdrawn, no seriousness or status changed, and neither report changed.
+
+- **LEDGER.md**: a dated entry for the change in OSD-418 (first report A7) and a new comparison of the file dates of the other studies with a finding; the list of what has not been done names the four studies that NASA changed.
+- **README.md**: the status table is dated 29 December 2026 and names the four findings of the first report that NASA has acted on.
+
+### Files, against commit `17bbd0c` (the public commit before this one)
+
+Added: none. Removed: none. Renamed: none. Changed (3 files): `CHANGELOG.md`, `LEDGER.md`, `README.md`.
+
 ## 28 December 2026: NASA's change in OSD-576 entered in the ledger
 
 NASA changed the record of a third study on 28 December 2026. No finding was added or withdrawn, no seriousness or status changed, and neither report changed.

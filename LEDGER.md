@@ -82,11 +82,16 @@ for file. The full list of files added, changed and removed is in [CHANGELOG.md]
 - **First report A5, OSD-576.** The sample `RR23_R-TA_VIV_V1` is no longer in the record: its row is gone from `s_OSD-576.txt` and from the assay table, which now hold 26 samples instead of 27, and its raw read files are no longer served. Nothing else in the metadata differs from our copy of 17 December 2026, so the euthanasia dates of first report C2 are as they were. The processed files, among them the count tables and the differential-expression tables, are no longer served; the raw read files of the other 26 samples, two checksum lists and the metadata are. New processed files had not been published. NASA has not told us its reason for this change.
 - We listed the files of all 209 studies with a finding again between 20:25 and 20:28 UTC. In the 206 studies other than OSD-576, OSD-719 and OSD-771, no file had been added or replaced since 17 December 2026, by the dates that NASA's service gives.
 
+**29 December 2026.** A further change by NASA, as we saw it in its live service on that day (UTC):
+
+- **First report A7, OSD-418.** NASA has processed this study again. The count column of `MM_GST_PWB40_571577` is no longer a copy of the column of `MM_GST_PWB100_571576`, and no two of the eight columns are identical. The trimming report of `MM_GST_PWB40_571577` now counts 80,997,287 reads, the number that the assay table gives for this sample; the earlier one counted 71,109,207, the number of the other animal. The processed copy of its raw read file now has the size of the submitted file and the MD5 checksum that NASA lists for it. In NASA's differential-expression table, 46 genes have an adjusted p-value below 0.05 between the two groups; in the earlier table 2 had. NASA also moved from version F to version G of its processing pipeline (GL-DPPD-7101), so the difference between the two lists cannot be put down to the replaced file alone. The sample table `s_OSD-418.txt` is as in our copy of 17 December 2026.
+- We listed the files of all 209 studies with a finding again between 12:27 and 12:30 UTC. In the 205 studies other than OSD-418, OSD-576, OSD-719 and OSD-771, no file had been added or replaced since 17 December 2026, by the dates that NASA's service gives.
+
 ## What has not been done, as of the last entry
 
 - **The third set has not been sent to NASA.** It is published in this repository only.
-- **We cannot say which other findings NASA has looked at.** On 28 December 2026 we saw changes in OSD-576, OSD-719 and OSD-771. In the other
-  206 studies with a finding, the dates of NASA's files showed nothing added or replaced since 17 December 2026. This does not
+- **We cannot say which other findings NASA has looked at.** On 28 and 29 December 2026 we saw changes in OSD-418, OSD-576, OSD-719 and OSD-771. In the other
+  205 studies with a finding, the dates of NASA's files showed nothing added or replaced since 17 December 2026. This does not
   show what work is under way.
 - **We have not contacted any depositing laboratory.** Where a finding lists a point as open for the laboratory, we ask
   NASA's curators to raise it with the depositor, or to tell us if they would prefer that we do.
