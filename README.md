@@ -4,6 +4,7 @@ This repository holds our findings on the quality of records and processed table
 It contains the first report, on 42 findings, which we sent to NASA on 18 December 2026.
 It also contains a second report, dated 20 December 2026, on 101 further findings and on corrections to the first report.
 A third set, added on 25 December 2026, holds 63 findings, one question and five additions to previously reported items. It is published here only and has not been sent to NASA: [third-set/FINDINGS.md](third-set/FINDINGS.md).
+A fourth set, added on 29 December 2026, holds 8 findings and one question: [fourth-set/FINDINGS.md](fourth-set/FINDINGS.md). The [ledger](LEDGER.md) says whether it has been sent to NASA.
 For the two reports, the evidence, the scripts and their saved outputs are included, with a kit of 62 scripts that repeat findings against NASA's live record.
 The folder `how-it-was-tested/` describes how the findings were tested and what did not survive.
 
@@ -37,6 +38,16 @@ The set contains 63 findings (7 of seriousness 1, 32 of seriousness 2 and 24 of 
 - **How it was checked.** The findings were examined in separate readings or analyses of NASA's files. A script checked the supporting values against the files, recomputed quantities or compared them with existing analysis results, as applicable. We made 5,410 comparisons of recorded values, text, search results, file listings and file checksums against files NASA served on 23 and 24 December 2026 (UTC) for 115 studies, counting repeated comparisons separately. All 5,410 matched, and 411 of 411 metadata files were byte for byte identical to our copies. Of the 2,333 rows of the evidence table, 1,876 were covered by these comparisons. The other 457 were excluded: 393 because their values were read from or calculated from NASA's count tables, and 64 because they were counted from NASA's differential-expression tables.
 - **Not covered by the kit.** The scripts in `verification-kit/` do not cover this set.
 
+## The fourth set, added on 29 December 2026
+
+The set contains 8 findings (1 of seriousness 1, 2 of seriousness 2 and 5 of seriousness 3) and one question. Their Studies fields identify 12 studies. See [fourth-set/FINDINGS.md](fourth-set/FINDINGS.md) and the supporting values in [fourth-set/evidence.csv](fourth-set/evidence.csv).
+
+- **What it holds.** Pairs of read files in different studies that show matching read sequences or unusually high cell-barcode overlap under different sample or tissue names, library fields that disagree with the kit, the protocol text or the counts, and cells of sample and assay tables whose value increments from row to row.
+- **For curators.** [fourth-set/corrections.csv](fourth-set/corrections.csv) lists each of the 129 cells or fields to confirm, with file, line, column, present value and the value to confirm.
+- **Its scale.** The set uses the three classes of seriousness as worded for the third set; the wording is at the top of [fourth-set/FINDINGS.md](fourth-set/FINDINGS.md). Its ids run from R4-001 and are not renumbered.
+- **How it was checked.** The checks and the dates of the source files are described in [fourth-set/FINDINGS.md](fourth-set/FINDINGS.md). The two items that rest on read files can be repeated with [fourth-set/scripts/check_R4-001_R4-002.py](fourth-set/scripts/check_R4-001_R4-002.py), which reads the first part of the files from NASA's service.
+- **Not covered by the kit.** The scripts in `verification-kit/` do not cover this set.
+
 ## Terms
 
 - **Seriousness.** See the scale above.
@@ -61,6 +72,7 @@ The set contains 63 findings (7 of seriousness 1, 32 of seriousness 2 and 24 of 
 - **If you use OSDR data:** open "Affected studies at a glance" in [further-findings/FINDINGS.md](further-findings/FINDINGS.md) and the list of studies in [FINDINGS.md](FINDINGS.md). If your study is listed, read its finding before relying on the fields it names.
 - **If you want to check our work:** read [how-it-was-tested/METHODS.md](how-it-was-tested/METHODS.md), then [further-findings/not-confirmed/](further-findings/not-confirmed/) for what did not survive, and [CORRECTIONS.md](CORRECTIONS.md).
 - **The third set**, added on 25 December 2026, is in [third-set/FINDINGS.md](third-set/FINDINGS.md). Supporting values, source files and calculation descriptions are in [third-set/evidence.csv](third-set/evidence.csv).
+- **The fourth set**, added on 29 December 2026, is in [fourth-set/FINDINGS.md](fourth-set/FINDINGS.md), with one row for each cell to confirm in [fourth-set/corrections.csv](fourth-set/corrections.csv).
 
 ## What is here
 
@@ -78,6 +90,7 @@ The set contains 63 findings (7 of seriousness 1, 32 of seriousness 2 and 24 of 
 | [`verification-kit/`](verification-kit) | 62 scripts (Python standard library only) with saved outputs |
 | [`how-it-was-tested/`](how-it-was-tested) | The protocol, the tests with their limits, and their working files |
 | [`third-set/`](third-set) | The third set, added on 25 December 2026 and not sent to NASA: `FINDINGS.md`, `findings.csv`, `evidence.csv` (supporting values, source files and calculation descriptions) and `additions.csv` |
+| [`fourth-set/`](fourth-set) | The fourth set, added on 29 December 2026: `FINDINGS.md`, `findings.csv`, `evidence.csv`, `corrections.csv` (one row for each cell or field to confirm), `tables/` (five tables) and a script that repeats the two read-file checks |
 
 ## How the findings of the two reports were tested
 

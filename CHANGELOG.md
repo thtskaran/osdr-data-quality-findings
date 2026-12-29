@@ -2,6 +2,18 @@
 
 Dated entries, newest first. Times are UTC.
 
+## 29 December 2026: a fourth set of findings added
+
+A fourth set of findings was added in the new folder `fourth-set/`: 8 findings (1 of seriousness 1, 2 of seriousness 2 and 5 of seriousness 3) and one question, in 12 studies. It was prepared for NASA's curators and had not been sent when this entry was written. No finding, number, sheet, table, script or saved output of the two reports or of the third set changed, and neither report changed.
+
+- **fourth-set/**: `FINDINGS.md` (the text of the set), `findings.csv` (one row for each entry and the question), `evidence.csv` (supporting values and source files), `corrections.csv` (one row for each of the 129 cells or fields to confirm), `tables/` (five tables) and `scripts/check_R4-001_R4-002.py` (repeats the two read-file checks against NASA's service).
+- **README.md**: a sentence on the fourth set in the opening, a section on it, a line under "Where to start" and a row under "What is here".
+- **LEDGER.md**: a row for the fourth set in the table at the top, a dated entry, and a line in the list of what has not been done.
+
+### Files, against commit `5c02658` (the public commit before this one)
+
+Added (10 files): `fourth-set/FINDINGS.md`, `fourth-set/corrections.csv`, `fourth-set/evidence.csv`, `fourth-set/findings.csv`, `fourth-set/scripts/check_R4-001_R4-002.py`, `fourth-set/tables/R4-001_shared_cell_barcodes.csv`, `fourth-set/tables/R4-001_shared_molecule_tags.csv`, `fourth-set/tables/R4-002_file_pairs.csv`, `fourth-set/tables/library_selection_and_non_polyA_RNAs.csv`, `fourth-set/tables/sheet_cells_counting_up.csv`. Removed: none. Renamed: none. Changed (3 files): `CHANGELOG.md`, `LEDGER.md`, `README.md`.
+
 ## 29 December 2026: NASA's change in OSD-418 entered in the ledger
 
 NASA changed the record of a fourth study, and we entered the change on 29 December 2026. No finding was added or withdrawn, no seriousness or status changed, and neither report changed.
