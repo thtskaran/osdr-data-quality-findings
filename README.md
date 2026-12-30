@@ -4,7 +4,7 @@ This repository holds our findings on the quality of records and processed table
 It contains the first report, on 42 findings, which we sent to NASA on 18 December 2026.
 It also contains a second report, dated 20 December 2026, on 101 further findings and on corrections to the first report.
 A third set, added on 25 December 2026, holds 63 findings, one question and five additions to previously reported items. It is published here only and has not been sent to NASA: [third-set/FINDINGS.md](third-set/FINDINGS.md).
-A fourth set, added on 29 December 2026, holds 8 findings and one question: [fourth-set/FINDINGS.md](fourth-set/FINDINGS.md). The [ledger](LEDGER.md) says whether it has been sent to NASA.
+A fourth set, added on 29 December 2026, holds 8 findings and one question: [fourth-set/FINDINGS.md](fourth-set/FINDINGS.md). It was sent to NASA's curators on 30 December 2026; see the [ledger](LEDGER.md).
 For the two reports, the evidence, the scripts and their saved outputs are included, with a kit of 62 scripts that repeat findings against NASA's live record.
 The folder `how-it-was-tested/` describes how the findings were tested and what did not survive.
 

@@ -14,7 +14,7 @@ The analysis was carried out with Argus ([argus.obvix.io](https://argus.obvix.io
 | **Second report**: 101 further findings in 90 studies, and corrections to 11 findings of the first report ([OSDR-further-findings-report.pdf](OSDR-further-findings-report.pdf)) | 20 December 2026 | `df0f01275a6545d433810c3486b1291ab0c58a95`, committed on 20 December 2026 at 04:33 UTC | `second-report-2026-12-20` | **Not sent.** This version was revised before sending; the revised version in the next row is the one that was sent |
 | **Second report, revised**: 101 further findings in 90 studies, and corrections to 11 findings of the first report ([OSDR-further-findings-report.pdf](OSDR-further-findings-report.pdf)) | 20 December 2026 | `7675dc587452f9cbe2a39f373cdcb76c566a3f03`, committed on 20 December 2026 at 15:42 UTC | `second-report-revised-2026-12-20` | **Sent** by email on 20 December 2026, as a reply to the email of 18 December 2026 |
 | **Third set**: 63 findings, one question and five additions to previously reported items ([third-set/FINDINGS.md](third-set/FINDINGS.md)); no report was written | 25 December 2026 | The commit that carries the tag in the next column | `third-set-2026-12-25` | **Not sent.** Published in this repository only |
-| **Fourth set**: 8 findings and one question ([fourth-set/FINDINGS.md](fourth-set/FINDINGS.md)); no report was written | 29 December 2026 | The commit that carries the tag in the next column | `fourth-set-2026-12-29` | **Not yet sent.** Prepared for NASA's curators; an entry will be added here when it is sent |
+| **Fourth set**: 8 findings and one question ([fourth-set/FINDINGS.md](fourth-set/FINDINGS.md)); no report was written | 29 December 2026 | The commit that carries the tag in the next column | `fourth-set-2026-12-29` | **Sent on 30 December 2026.** By email to NASA's curators, as a reply in the thread of the earlier emails, with a workbook that has one row for each cell to confirm |
 
 To see the repository exactly as it stood for a report, open the tag: for the first report,
 [github.com/thtskaran/osdr-data-quality-findings/tree/first-report-as-sent-2026-12-18](https://github.com/thtskaran/osdr-data-quality-findings/tree/first-report-as-sent-2026-12-18);
@@ -90,10 +90,11 @@ for file. The full list of files added, changed and removed is in [CHANGELOG.md]
 
 **29 December 2026.** A fourth set was added in [`fourth-set/`](fourth-set): 8 findings (1 of seriousness 1, 2 of seriousness 2 and 5 of seriousness 3) and one question, in 12 studies. No report was written for it. It was prepared for NASA's curators and had not been sent when this entry was written. It is held by the commit that carries the tag `fourth-set-2026-12-29`. The sample, assay and investigation tables it quotes were downloaded from NASA's service on 29 December 2026 (UTC) and were byte for byte identical to our copies of 17 December 2026. Neither report changed: both PDF files are byte for byte as before.
 
+**30 December 2026.** The fourth set was sent to NASA's curators by email, as a reply in the thread of the earlier emails, with a workbook that has one row for each of its 129 cells or fields to confirm. No reply had been received when this entry was written. Before it was sent, the sample, assay and investigation tables of nine of the set's 12 studies were downloaded from NASA's service again (30 December 2026, 16:02 UTC) and were byte for byte identical to our copies; the tables of OSD-401, OSD-481 and OSD-483 were not compared again on that day. No finding, number, sheet, table or script changed, and neither report changed.
+
 ## What has not been done, as of the last entry
 
-- **The third set has not been sent to NASA.** It is published in this repository only.
-- **The fourth set had not been sent to NASA when its entry was written.** An entry will be added when it is sent.
+- **The third set has not been sent to NASA.** It is published in this repository only; the email of 30 December 2026 names its folder in one sentence.
 - **We cannot say which other findings NASA has looked at.** On 28 and 29 December 2026 we saw changes in OSD-418, OSD-576, OSD-719 and OSD-771. In the other
   205 studies with a finding, the dates of NASA's files showed nothing added or replaced since 17 December 2026. This does not
   show what work is under way.

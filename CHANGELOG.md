@@ -2,6 +2,17 @@
 
 Dated entries, newest first. Times are UTC.
 
+## 30 December 2026: the fourth set sent to NASA
+
+The fourth set was sent to NASA's curators by email on 30 December 2026, and the ledger says so. No finding was added or withdrawn, no seriousness or status changed, no file of the fourth set changed, and neither report changed.
+
+- **LEDGER.md**: the row of the fourth set in the table at the top now gives the date on which it was sent; a dated entry was added; the line on the fourth set was taken out of the list of what has not been done, and the line on the third set says that the email names its folder.
+- **README.md**: the sentence on the fourth set in the opening gives the date on which it was sent.
+
+### Files, against commit `e95f1cc` (the public commit before this one)
+
+Added: none. Removed: none. Renamed: none. Changed (3 files): `CHANGELOG.md`, `LEDGER.md`, `README.md`.
+
 ## 29 December 2026: a fourth set of findings added
 
 A fourth set of findings was added in the new folder `fourth-set/`: 8 findings (1 of seriousness 1, 2 of seriousness 2 and 5 of seriousness 3) and one question, in 12 studies. It was prepared for NASA's curators and had not been sent when this entry was written. No finding, number, sheet, table, script or saved output of the two reports or of the third set changed, and neither report changed.
