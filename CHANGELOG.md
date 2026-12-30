@@ -2,6 +2,16 @@
 
 Dated entries, newest first. Times are UTC.
 
+## 30 December 2026: NASA's change in OSD-244 entered in the ledger
+
+NASA changed the sample table of a fifth study with a finding, and we entered the change on 30 December 2026. No finding was added or withdrawn, no seriousness or status changed, and neither report changed.
+
+- **LEDGER.md**: a dated entry for the change in OSD-244 (one day of euthanasia for each of ten flight samples in place of a range of days; not a correction of first report A3) and a new comparison of the file dates of the other studies with a finding; the list of what has not been done names the five studies in which we saw changes.
+
+### Files, against commit `5616839` (the public commit before this one)
+
+Added: none. Removed: none. Renamed: none. Changed (2 files): `CHANGELOG.md`, `LEDGER.md`.
+
 ## 30 December 2026: the fourth set sent to NASA
 
 The fourth set was sent to NASA's curators by email on 30 December 2026, and the ledger says so. No finding was added or withdrawn, no seriousness or status changed, no file of the fourth set changed, and neither report changed.

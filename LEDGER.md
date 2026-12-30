@@ -92,11 +92,17 @@ for file. The full list of files added, changed and removed is in [CHANGELOG.md]
 
 **30 December 2026.** The fourth set was sent to NASA's curators by email, as a reply in the thread of the earlier emails, with a workbook that has one row for each of its 129 cells or fields to confirm. No reply had been received when this entry was written. Before it was sent, the sample, assay and investigation tables of nine of the set's 12 studies were downloaded from NASA's service again (30 December 2026, 16:02 UTC) and were byte for byte identical to our copies; the tables of OSD-401, OSD-481 and OSD-483 were not compared again on that day. No finding, number, sheet, table or script changed, and neither report changed.
 
+**30 December 2026.** A further change by NASA, as we saw it in its live service on that day (21:10 UTC):
+
+- **OSD-244** (the study of first report A3). In the sample table `s_OSD-244.txt`, the field `Comment[Euthanasia Date]` of the ten flight samples `Mmus_C57-6T_TMS_FLT_ISS-T_Rep1_F1` to `Mmus_C57-6T_TMS_FLT_ISS-T_Rep10_F10` now gives one day for each sample: 06-Feb-2018 for F1 and F2, 07-Feb-2018 for F3, F4 and F5, 08-Feb-2018 for F6 and F7, and 09-Feb-2018 for F8, F9 and F10. Before, all ten rows gave the range "06-Feb-2018 to 09-Feb-2018". No other cell of the table changed (58 rows and 64 columns, compared cell by cell), and the assay and investigation tables are byte for byte as in our copy. This is not a correction of what first report A3 describes, and no count table or other processed file of the study has a new date.
+- The sample, assay and investigation tables of OSD-246 and OSD-515 were byte for byte as in our copies.
+- We listed the files of 208 of the 209 studies with a finding again at about 21:15 UTC; one study was not listed on that day. In the 203 listed studies other than OSD-244, OSD-418, OSD-576, OSD-719 and OSD-771, no file had been added or replaced since 17 December 2026, by the dates that NASA's service gives.
+
 ## What has not been done, as of the last entry
 
 - **The third set has not been sent to NASA.** It is published in this repository only; the email of 30 December 2026 names its folder in one sentence.
-- **We cannot say which other findings NASA has looked at.** On 28 and 29 December 2026 we saw changes in OSD-418, OSD-576, OSD-719 and OSD-771. In the other
-  205 studies with a finding, the dates of NASA's files showed nothing added or replaced since 17 December 2026. This does not
+- **We cannot say which other findings NASA has looked at.** On 28, 29 and 30 December 2026 we saw changes in OSD-244, OSD-418, OSD-576, OSD-719 and OSD-771. In the other
+  203 studies with a finding that we listed on 30 December 2026, the dates of NASA's files showed nothing added or replaced since 17 December 2026. This does not
   show what work is under way.
 - **We have not contacted any depositing laboratory.** Where a finding lists a point as open for the laboratory, we ask
   NASA's curators to raise it with the depositor, or to tell us if they would prefer that we do.
